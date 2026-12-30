@@ -578,7 +578,6 @@ with st.sidebar:
     _pages = [
             "Overview",
             "Dataset",
-            "Generation",
             "Leaderboard",
             "Local Models (Phase II)",
             "Subject & Type Analysis",
@@ -587,7 +586,6 @@ with st.sidebar:
             "Answer Explorer",
             "Auto-marker & Human Validation",
             "Cost & Resources",
-            "Methodology",
             "Downloads",
         ]
     _default = 0
@@ -1170,187 +1168,6 @@ elif page == "Dataset":
                     st.write("Reference answer:", ms.get("reference_answer"))
 
 # ============================================================
-# Generation
-# ============================================================
-elif page == "Generation":
-    st.header("Model generation dashboard")
-    rows = []
-    progress_rows = D.get("progress", [])
-    progress_by_key = {r["key"]: r for r in progress_rows}
-    for m in CANONICAL_MODELS:
-        key = m["key"]
-        g = D["gen"][key]
-        init = _status_counts_for_answers(g["initial"])
-        full = _status_counts_for_answers(g["full"])
-        held_generation = _heldout_generation_counts(g["heldout"], D["heldout_ids"])
-        merged = g["merged"]
-        merged_counts = _status_counts_for_answers(merged)
-        pr = progress_by_key.get(key, {})
-        canonical_success = pr.get("canonical_success", merged_counts["success"])
-        initial_success = pr.get("initial_success", init["success"])
-        additional_success = pr.get("additional_success", max(0, canonical_success - initial_success))
-        recovery_success = pr.get("recovery_success", 0)
-        combined_success = pr.get("combined_success", canonical_success)
-        remaining = pr.get("remaining", max(0, 1670 - combined_success))
-        completion = pr.get("completion_pct", round(100.0 * combined_success / 1670, 1) if 1670 else 0.0)
-        nontruncated_success = sum(
-            1 for a in merged.values()
-            if a.get("status") == "success"
-            and not _is_truncated_answer(a)
-        )
-        status = pr.get("status", "Inactive")
-        canonical_failed = pr.get("canonical_failed", merged_counts["failed"])
-        recovery_failed = pr.get("recovery_failed", 0)
-        canonical_truncated = pr.get("canonical_truncated", merged_counts["truncated"])
-        recovery_truncated = pr.get("recovery_truncated", 0)
-        canonical_missing = pr.get("canonical_missing", max(0, 1670 - merged_counts["total"]))
-        recovery_active = pr.get("recovery_active", False)
-        provenance_ok = pr.get("provenance_ok", True)
-        issues = pr.get("provenance_issues", [])
-        rows.append({
-            "Model": m["name"],
-            "API platform": m["platform"],
-            "Combined successful answers": combined_success,
-            "Target": 1670,
-            "Remaining": pr.get("combined_remaining", remaining),
-            "Completion %": completion,
-            "Status": status,
-            "Initial unique successes": initial_success,
-            "Additional unique successes": additional_success,
-            "Canonical successes": canonical_success,
-            "Canonical failures": canonical_failed,
-            "Canonical truncated": canonical_truncated,
-            "Canonical missing": canonical_missing,
-            "Recovery successes": recovery_success,
-            "Recovery failures": recovery_failed,
-            "Recovery truncated": recovery_truncated,
-            "Combined remaining detail": pr.get("combined_remaining", remaining),
-            "Provenance OK": provenance_ok,
-            "Provenance issues": ", ".join(issues),
-            "Held-out records": held_generation["processed"],
-            "Held-out target": held_generation["target"],
-            "Held-out success": held_generation["successful"],
-            "Held-out failed": held_generation["failed"],
-            "Held-out truncated": held_generation["truncated"],
-            "Held-out remaining": held_generation["remaining"],
-            "Held-out completion %": round(100.0 * held_generation["successful"] / held_generation["target"], 1) if held_generation["target"] else 0.0,
-            "Held-out provenance": "; ".join(sorted({f"{run.get('provider') or 'unknown'}: {run.get('model_id') or 'unknown'}" for run in g["runs"] if run.get("bucket") == "heldout"})),
-            "Retained tokens": _retained_tokens(merged),
-            "Recovery active": recovery_active,
-        })
-    gdf = pd.DataFrame(rows)
-    display_cols = ["Model", "API platform", "Combined successful answers", "Target", "Remaining", "Completion %", "Status"]
-    gen_display = gdf[display_cols].copy()
-    gen_display["Status"] = gen_display["Status"].map(
-        lambda s: "🟢" if str(s).lower() in ("complete", "completed", "done", "active") else ("🟡" if "recover" in str(s).lower() else "⚪")
-    )
-    gen_styler = (
-        gen_display.style
-        .set_properties(subset=["Combined successful answers", "Target", "Remaining", "Completion %"], **{"text-align": "right"})
-        .set_properties(subset=["Model"], **{"text-align": "left", "font-weight": "600"})
-        .set_properties(subset=["Status"], **{"text-align": "center"})
-        .background_gradient(subset=["Completion %"], cmap="Blues", vmin=0, vmax=100)
-        .format({"Completion %": "{:.2f}%"}, na_rep="—")
-    )
-    with st.container():
-        st.dataframe(
-            gen_styler,
-            use_container_width=True,
-            hide_index=True,
-            column_config={
-                "Model": st.column_config.TextColumn("Model", width="large", pinned=True),
-                "API platform": st.column_config.TextColumn("API platform", width="small"),
-                "Combined successful answers": st.column_config.NumberColumn("Answered", width="small", format="%d"),
-                "Target": st.column_config.NumberColumn("Target", width="small", format="%d"),
-                "Remaining": st.column_config.NumberColumn("Remaining", width="small", format="%d"),
-                "Completion %": st.column_config.NumberColumn("Completion %", width="small", format="%.2f%%"),
-                "Status": st.column_config.TextColumn("Status", width="small", help="🟢 Complete/Active · 🟡 Recovering · ⚪ Inactive"),
-            },
-        )
-
-    st.caption("Generation completion above is answer coverage only. Evaluation completion is separate and is shown in the evaluation sections.")
-    st.subheader("Generation progress")
-    for r in rows:
-        pct = r["Completion %"] / 100.0 if r["Completion %"] else 0.0
-        st.write(f"{r['Model']}: {r['Combined successful answers']} / 1670 ({r['Completion %']}%)")
-        st.progress(min(1.0, max(0.0, pct)))
-
-    # Overall progress indicator
-    total_combined = sum(r.get("combined_success", 0) for r in progress_rows) if progress_rows else int(gdf["Combined successful answers"].sum())
-    st.metric("Combined successful answers across all models", f"{total_combined} / 16700", delta=f"{round(100.0*total_combined/16700,1)}%")
-    st.caption("Mixed-configuration coverage: canonical and recovery answers are unioned by question ID; recovery settings differ from canonical generation settings.")
-    if any(not r.get("Provenance OK", True) for r in rows):
-        st.warning("Recovery provenance issues detected. See terminal monitor for details.")
-
-    with st.expander("Detailed generation counts, provenance and token usage"):
-        detail_cols = [
-            "Model", "Initial unique successes", "Additional unique successes", "Canonical successes",
-            "Canonical failures", "Canonical truncated", "Canonical missing", "Recovery successes",
-            "Recovery failures", "Recovery truncated", "Combined successful answers", "Combined remaining detail",
-            "Provenance OK", "Provenance issues", "Retained tokens", "Recovery active",
-        ]
-        st.dataframe(gdf[detail_cols], use_container_width=True, hide_index=True)
-
-    st.subheader("2026 held-out generation (separate from main 1,670)")
-    st.caption("Unique generation outcomes only. Remaining is the success shortfall, including failed or truncated answers; held-out grading/evaluation coverage is reported separately.")
-    held_df = pd.DataFrame([
-        {
-            "Model": r["Model"],
-            "Held-out successful answers": r["Held-out success"],
-            "Failed": r["Held-out failed"],
-            "Truncated": r["Held-out truncated"],
-            "Target": r["Held-out target"],
-            "Remaining": r["Held-out remaining"],
-            "Completion %": r["Held-out completion %"],
-            "Provider / actual model ID": r["Held-out provenance"],
-        }
-        for r in rows
-    ])
-    st.dataframe(held_df, use_container_width=True, hide_index=True)
-    for r in rows:
-        st.write(f"{r['Model']} held-out: {r['Held-out success']} / {r['Held-out target']} ({r['Held-out completion %']}%)")
-        st.progress(min(1.0, max(0.0, r["Held-out completion %"] / 100.0)))
-
-    from ea465_dashboard import render
-    render(st)
-
-    import plotly.express as px
-    if not gdf.empty:
-        fig = px.bar(gdf, x="Model", y="Combined successful answers", title="Successful generated answers (merged, deduplicated)")
-        st.plotly_chart(fig, use_container_width=True)
-        fig = px.bar(gdf, x="Model", y="Retained tokens", title="Retained token usage (merged records)")
-        st.plotly_chart(fig, use_container_width=True)
-
-    st.subheader("Configuration differences between runs")
-    cfg_rows = []
-    for m in CANONICAL_MODELS:
-        for run in D["gen"][m["key"]]["runs"]:
-            cfg_rows.append({
-                "Model": m["name"],
-                "Bucket": run["bucket"],
-                "Max output tokens": run.get("max_output_tokens"),
-                "Temperature": run.get("temperature"),
-                "Reasoning effort": run.get("reasoning_effort"),
-                "Thinking level": run.get("thinking_level"),
-                "Stopped reason": run.get("stopped_reason"),
-            })
-    if cfg_rows:
-        st.dataframe(pd.DataFrame(cfg_rows), use_container_width=True, hide_index=True)
-    else:
-        st.info("No generation runs discovered yet.")
-
-    st.subheader("Infrastructure vs academic failures")
-    st.write("Infrastructure failures (API/transport) are tracked separately from incorrect academic answers.")
-    fail_rows = []
-    for m in CANONICAL_MODELS:
-        merged = D["gen"][m["key"]]["merged"]
-        for status in ("failed", "empty", "truncated"):
-            pass
-        infra = sum(1 for a in merged.values() if a.get("status") in ("failed", "error") or (a.get("http_status") or 0) >= 400)
-        fail_rows.append({"Model": m["name"], "Infra/API failures": infra, "Empty responses": sum(1 for a in merged.values() if a.get("status") == "empty"), "Truncated": sum(1 for a in merged.values() if _is_truncated_answer(a))})
-    st.dataframe(pd.DataFrame(fail_rows), use_container_width=True, hide_index=True)
-
-# ============================================================
 # Leaderboard
 # ============================================================
 elif page == "Leaderboard":
@@ -1850,24 +1667,6 @@ elif page == "Cost & Resources":
         })
     st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
     st.caption("Token and latency figures above reflect retained answer records.")
-
-# ============================================================
-# Methodology
-# ============================================================
-elif page == "Methodology":
-    st.header("Methodology and reproducibility")
-    st.write("**Dataset source and extraction:** Official CBSE PDFs collected per manifest.csv; questions extracted to JSON.")
-    st.write("**Benchmark selection:** v3_full2000 contains 2,000 questions: 1,670 older (2022-2025) + 330 held-out (2026).")
-    st.write("**Model configuration:** Each run manifest stores model, provider, max output tokens, temperature, reasoning/thinking settings.")
-    st.write("**Initial/main/held-out splits:** Initial 500 subset is contained in the 1,670 older-year questions; 330 newest-year are reserved.")
-    st.write("**Marking scheme extraction:** Official marking schemes parsed to step-level rubrics.")
-    st.write("**Automated evaluation:** GLM 5.3 Flash via NVIDIA NIM is the primary evaluator; historical Gemini/Kimi experiments are separate.")
-    st.write("**Human validation:** 50-sample blind internal evaluation; target 90% agreement within one mark.")
-    st.write("**Fair model comparison:** Use common evaluated subsets and disclose coverage; pending models are not scored as zero.")
-    st.write("**Known limitations:** Partial evaluation coverage; 58/120 source-verification rows pending, 7 unreadable; held-out coverage is reported separately in V7.")
-    st.write("**Reproducibility:** No README.md is present in the repository, so the original one-command reproducibility requirement is not currently fulfilled. "
-             "Safe local dashboard launch (no paid inference):")
-    st.code("streamlit run cbse_bench_site.py", language="powershell")
 
 # ============================================================
 # Downloads
