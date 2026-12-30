@@ -1041,6 +1041,69 @@ def _render_failure_analysis_tabs():
             st.info("No step-level missed-point data yet.")
 
 
+@st.cache_data(ttl=3600, show_spinner=False)
+def _load_human_vs_ai_pairs(human_mtime: float) -> list[dict]:
+    """Load paired Human vs. GLM 5.3 Flash auto-marker scores (cached; blind identity map not exposed)."""
+    root_dir = DATA / "teacher_validation" / "internal_human50"
+    id_map = load_json(root_dir / "identity_map.json") or {}
+    human_records = read_jsonl(root_dir / "human_grades.jsonl")
+    sample_rows = read_jsonl(root_dir / "sample.jsonl")
+    sample_by_eid = {s.get("eval_id"): s for s in sample_rows if s.get("eval_id")}
+    if not human_records or not id_map:
+        return []
+
+    alias_to_key = {
+        "Gemini": "gemini-3.5-flash-lite",
+        "GPT120": "gpt-oss-120b",
+        "GPT20": "gpt-oss-20b",
+        "Mistral": "mistral-small-3.1",
+    }
+    ai_by_pair = {}
+    for gdir in (DATA / "grades" / "glm-5.3-flash", DATA / "grades" / "production_v6_1"):
+        for sp in gdir.glob("**/scores.jsonl"):
+            for rec in read_jsonl(sp):
+                if rec.get("counts_toward_performance") and rec.get("awarded_marks") is not None:
+                    mk = MODEL_ID_TO_KEY.get(rec.get("evaluated_model_id"))
+                    if mk and rec.get("question_id"):
+                        ai_by_pair[(mk, rec["question_id"])] = float(rec["awarded_marks"])
+    for cp in (DATA / "grades" / "ea465_v7_live").glob("**/completed/*.json"):
+        rec = load_json(cp)
+        if not isinstance(rec, dict) or rec.get("status") != "valid":
+            continue
+        g = rec.get("grade") or rec
+        if g.get("awarded_marks") is not None:
+            mk = MODEL_ID_TO_KEY.get(g.get("evaluated_model_id")) or rec.get("model")
+            qid = g.get("question_id") or rec.get("question_id")
+            if mk and qid:
+                ai_by_pair[(mk, qid)] = float(g["awarded_marks"])
+
+    paired_rows = []
+    for r in sorted(human_records, key=lambda x: str(x.get("eval_id") or "")):
+        if r.get("review_status") != "graded" or r.get("human_marks") is None:
+            continue
+        eid = r.get("eval_id")
+        mkey = alias_to_key.get((id_map.get(eid) or {}).get("model"))
+        qid = r.get("question_id")
+        if (mkey, qid) in ai_by_pair:
+            hm = float(r.get("human_marks") or 0.0)
+            am = ai_by_pair[(mkey, qid)]
+            mx = float(r.get("max_marks") or 0.0)
+            s = sample_by_eid.get(eid, {})
+            diff = round(am - hm, 2)
+            err_pct = round(100.0 * abs(diff) / mx, 1) if mx > 0 else 0.0
+            paired_rows.append({
+                "Eval ID": eid,
+                "Question ID": qid,
+                "Subject": str(s.get("subject") or "—").title(),
+                "Human Marks": hm,
+                "AI Auto-Marker": am,
+                "Max Marks": mx,
+                "Diff (AI − Human)": diff,
+                "Error %": err_pct,
+            })
+    return paired_rows
+
+
 # ============================================================
 # Overview
 # ============================================================
@@ -1590,69 +1653,6 @@ elif page == "Answer Explorer":
             if r and r.get("status") == "success":
                 st.text_area(f"{m['name']} answer", r.get("answer", ""), height=120, key=f"demo_{subj}_{m['key']}")
                 break
-
-@st.cache_data(ttl=3600, show_spinner=False)
-def _load_human_vs_ai_pairs(human_mtime: float) -> list[dict]:
-    """Load paired Human vs. GLM 5.3 Flash auto-marker scores (cached; blind identity map not exposed)."""
-    root_dir = DATA / "teacher_validation" / "internal_human50"
-    id_map = load_json(root_dir / "identity_map.json") or {}
-    human_records = read_jsonl(root_dir / "human_grades.jsonl")
-    sample_rows = read_jsonl(root_dir / "sample.jsonl")
-    sample_by_eid = {s.get("eval_id"): s for s in sample_rows if s.get("eval_id")}
-    if not human_records or not id_map:
-        return []
-
-    alias_to_key = {
-        "Gemini": "gemini-3.5-flash-lite",
-        "GPT120": "gpt-oss-120b",
-        "GPT20": "gpt-oss-20b",
-        "Mistral": "mistral-small-3.1",
-    }
-    ai_by_pair = {}
-    for gdir in (DATA / "grades" / "glm-5.3-flash", DATA / "grades" / "production_v6_1"):
-        for sp in gdir.glob("**/scores.jsonl"):
-            for rec in read_jsonl(sp):
-                if rec.get("counts_toward_performance") and rec.get("awarded_marks") is not None:
-                    mk = MODEL_ID_TO_KEY.get(rec.get("evaluated_model_id"))
-                    if mk and rec.get("question_id"):
-                        ai_by_pair[(mk, rec["question_id"])] = float(rec["awarded_marks"])
-    for cp in (DATA / "grades" / "ea465_v7_live").glob("**/completed/*.json"):
-        rec = load_json(cp)
-        if not isinstance(rec, dict) or rec.get("status") != "valid":
-            continue
-        g = rec.get("grade") or rec
-        if g.get("awarded_marks") is not None:
-            mk = MODEL_ID_TO_KEY.get(g.get("evaluated_model_id")) or rec.get("model")
-            qid = g.get("question_id") or rec.get("question_id")
-            if mk and qid:
-                ai_by_pair[(mk, qid)] = float(g["awarded_marks"])
-
-    paired_rows = []
-    for r in sorted(human_records, key=lambda x: str(x.get("eval_id") or "")):
-        if r.get("review_status") != "graded" or r.get("human_marks") is None:
-            continue
-        eid = r.get("eval_id")
-        mkey = alias_to_key.get((id_map.get(eid) or {}).get("model"))
-        qid = r.get("question_id")
-        if (mkey, qid) in ai_by_pair:
-            hm = float(r.get("human_marks") or 0.0)
-            am = ai_by_pair[(mkey, qid)]
-            mx = float(r.get("max_marks") or 0.0)
-            s = sample_by_eid.get(eid, {})
-            diff = round(am - hm, 2)
-            err_pct = round(100.0 * abs(diff) / mx, 1) if mx > 0 else 0.0
-            paired_rows.append({
-                "Eval ID": eid,
-                "Question ID": qid,
-                "Subject": str(s.get("subject") or "—").title(),
-                "Human Marks": hm,
-                "AI Auto-Marker": am,
-                "Max Marks": mx,
-                "Diff (AI − Human)": diff,
-                "Error %": err_pct,
-            })
-    return paired_rows
-
 
 # ============================================================
 # Auto-marker & Human Validation
