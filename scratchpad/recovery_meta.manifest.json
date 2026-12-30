@@ -1,0 +1,67 @@
+{
+  "source_benchmark": "data\\benchmark\\v3_full2000\\benchmark.jsonl",
+  "production_answers": "data\\runs\\meta-muse-ember-1.1-free\\full2000_meta_upstream\\answers.jsonl",
+  "diagnostic_answers": "scratchpad\\diag_muse_auto_route\\answers.jsonl",
+  "eligible_total": 1670,
+  "reserved_2026_excluded": 330,
+  "production_successful": 1385,
+  "production_remaining": 285,
+  "reused_diagnostic_successes": 0,
+  "reused_diagnostic_ids": [],
+  "recovery_subset_count": 285,
+  "recovery_subset": "scratchpad\\recovery_meta.jsonl",
+  "old_production_config_distribution": {
+    "{\"base_url\": null, \"max_output_tokens\": 4096, \"provider\": \"openrouter\", \"reasoning_effort\": null, \"temperature\": 0.0}": 492,
+    "{\"base_url\": null, \"max_output_tokens\": 8192, \"provider\": \"openrouter\", \"reasoning_effort\": null, \"temperature\": 0.0}": 7,
+    "{\"base_url\": null, \"max_output_tokens\": 8192, \"provider\": \"openrouter\", \"reasoning_effort\": null, \"temperature\": 0.0, \"thinking_level\": null}": 891
+  },
+  "recovery_config": {
+    "provider": "openrouter",
+    "model": "meta/muse-ember-1.1:free",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "reasoning_effort": null,
+    "thinking_level": null,
+    "openrouter_upstream_provider": null
+  },
+  "assertions": {
+    "unique_recovery_ids": true,
+    "no_2026_recovery_ids": true,
+    "remaining_accounted": true
+  },
+  "canonical_config": {
+    "provider": "openrouter",
+    "model": "meta/muse-ember-1.1:free",
+    "platform": "OpenRouter",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "reasoning_effort": null,
+    "thinking_level": null,
+    "openrouter_upstream_provider": "meta",
+    "canonical_run": "data/runs/meta-muse-ember-1.1-free/full2000_meta_upstream"
+  },
+  "diagnostic_config": {
+    "provider": "openrouter",
+    "model": "meta/muse-ember-1.1:free",
+    "platform": "OpenRouter",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "reasoning_effort": null,
+    "thinking_level": null,
+    "openrouter_upstream_provider": null,
+    "diagnostic_run": "scratchpad/diag_muse_auto_route",
+    "diagnostic_success_count": 5,
+    "diagnostic_reuse_allowed": false,
+    "diagnostic_reuse_reason": "All 5 diagnostic successes are already successful in the canonical run; recovery does not need them. Upstream route also differs (canonical pinned meta, diagnostic automatic)."
+  },
+  "provider_provenance": {
+    "model": "meta/muse-ember-1.1:free",
+    "api_platform": "OpenRouter",
+    "canonical_upstream_provider": "meta (pinned)",
+    "recovery_upstream_provider": "automatic (no pinning)",
+    "diagnostic_upstream_provider": "automatic (no pinning)",
+    "track_usage_only": false,
+    "quota_state_file": "data/quota_state.json (default; not a separate file)"
+  },
+  "recovery_output_dir": "scratchpad/recovery_meta_auto_route"
+}

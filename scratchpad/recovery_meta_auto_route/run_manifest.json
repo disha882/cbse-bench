@@ -1,0 +1,71 @@
+{
+  "provider": "openrouter",
+  "model": "meta/muse-ember-1.1:free",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "scratchpad\\recovery_meta.jsonl",
+  "benchmark_hash": "629a78008ca8d02ab65dd1fba102b7a91d691fb155f76caeaa114bf36c58d22d",
+  "started_at": "2026-12-14T11:43:40.002454+00:00",
+  "max_output_tokens": 8192,
+  "max_retries": 1,
+  "temperature": 0.0,
+  "reasoning_effort": null,
+  "thinking_level": null,
+  "generation_config": {
+    "provider": "openrouter",
+    "model": "meta/muse-ember-1.1:free",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": null,
+    "openrouter_upstream_provider": null
+  },
+  "zero_budget": true,
+  "track_usage_only": false,
+  "quota_limits": {
+    "rpm": 1,
+    "tpm": 20000,
+    "rpd": 50,
+    "tpd": null
+  },
+  "rejection_source": "local",
+  "quota_scope": "openrouter::default::open...uter",
+  "quota_date": "2026-12-14",
+  "provider_error_code": null,
+  "provider_error_message": null,
+  "http_request_attempted": false,
+  "next_retry_at": "2026-12-15T00:00:00+00:00",
+  "finished_at": "2026-12-14T11:43:40.720263+00:00",
+  "processed_this_run": 0,
+  "completed_total": 26,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 59607,
+  "usage_totals": {
+    "questions": 39,
+    "requests": 39,
+    "successes": 26,
+    "errors": 8,
+    "empties": 5,
+    "prompt_tokens": 4192,
+    "completion_tokens": 54278,
+    "total_tokens": 58470,
+    "latency_ms": 203044,
+    "finish_reasons": {
+      "stop": 26,
+      "length": 4
+    },
+    "estimated_neurons": {
+      "input": 0.0,
+      "output": 0.0,
+      "total": 0.0
+    }
+  },
+  "stopped_reason": "daily_quota_exhausted",
+  "successful_total": 26,
+  "failed_total": 0,
+  "missing_total": 259,
+  "truncated_total": 0
+}

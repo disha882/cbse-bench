@@ -1,0 +1,57 @@
+{
+  "runner_reported": {
+    "provisional_valid": 4821,
+    "provisional_manual_review": 3159,
+    "unresolved_failures": 416,
+    "unattempted_main_api_requests": 0
+  },
+  "consolidated_ledger_main": {
+    "total_main_pairs": 16700,
+    "authoritative_validated": 6278,
+    "historical_compatible_valid": 132,
+    "provisional_valid": 4821,
+    "provisional_manual_review": 3159,
+    "manual_review": 1578,
+    "failed_unresolved": 416,
+    "missing_candidate": 282,
+    "deferred": 2,
+    "historical_manual_review": 32,
+    "unattempted": 0
+  },
+  "reconciliation": {
+    "sum_main_statuses": 16700,
+    "unattempted_matches_runner": true,
+    "failed_unresolved_count": 416,
+    "note": "Runner reports 0 unattempted main API requests. Consolidated ledger confirms 0 unattempted main pairs. The 416 unresolved failures are terminal (billed_failed/uncertain_terminal) entries, not unattempted. Each of the 416 corresponds to a unique model-question pair in failed_unresolved; none overlap with provisional or V2 checkpoints."
+  },
+  "investigation_buckets": {
+    "recovered_offline_awaiting_approval": 0,
+    "needs_new_judge_request": 414,
+    "needs_teacher_review": 0,
+    "billing_or_provenance_uncertain": 2
+  },
+  "budget": {
+    "total_entries": 8678,
+    "spent_usd": 1.912233597,
+    "held_usd": 0.00408304,
+    "cap_usd": 4.5,
+    "stop_at_usd": 4.25,
+    "states": {"settled": 8229, "billed_failed": 446, "uncertain_terminal": 3},
+    "phases": {"provisional_main": 8404, "main": 194, "pilot": 76, "diagnostic": 4}
+  },
+  "generation_summary": {
+    "eligible_per_model": 1670,
+    "models": {
+      "gemini-3.5-flash-lite": {"completed": 1670, "remaining": 0},
+      "gemma-4-26b": {"completed": 902, "remaining": 768},
+      "glm-4.7-flash": {"completed": 1267, "remaining": 403},
+      "gpt-oss-120b": {"completed": 1670, "remaining": 0},
+      "gpt-oss-20b": {"completed": 1670, "remaining": 0},
+      "llama-4-scout": {"completed": 1670, "remaining": 0},
+      "meta-muse-ember": {"completed": 1670, "remaining": 0},
+      "minimax-m3.1-flash": {"completed": 1488, "remaining": 182},
+      "mistral-small-3.1": {"completed": 1670, "remaining": 0},
+      "nemotron-lightning": {"completed": 1669, "remaining": 1}
+    }
+  }
+}

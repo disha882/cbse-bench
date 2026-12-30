@@ -1,0 +1,90 @@
+{
+  "provider": "cloudflare",
+  "model": "@cf/zai-org/glm-4.7-flash",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "scratchpad\\recovery_glm.jsonl",
+  "benchmark_hash": "4b3cd18d456cd82144196376d1d4be58f001e637a8bef99d2917073cab6f1ed2",
+  "started_at": "2026-12-14T06:50:28.281720+00:00",
+  "max_output_tokens": 4096,
+  "max_retries": 1,
+  "temperature": 0.0,
+  "reasoning_effort": "none",
+  "thinking_level": null,
+  "generation_config": {
+    "provider": "cloudflare",
+    "model": "@cf/zai-org/glm-4.7-flash",
+    "temperature": 0.0,
+    "max_output_tokens": 4096,
+    "reasoning_effort": "none",
+    "base_url": null,
+    "openrouter_upstream_provider": null
+  },
+  "zero_budget": true,
+  "track_usage_only": false,
+  "quota_limits": {
+    "rpm": null,
+    "tpm": null,
+    "rpd": null,
+    "tpd": null
+  },
+  "rejection_source": null,
+  "quota_scope": null,
+  "quota_date": null,
+  "provider_error_code": null,
+  "provider_error_message": null,
+  "http_request_attempted": null,
+  "next_retry_at": null,
+  "neuron_rates": {
+    "@cf/zai-org/glm-4.7-flash": {
+      "input": 5500,
+      "output": 36400
+    },
+    "@cf/nvidia/nemotron-3-120b-a12b": {
+      "input": 45455,
+      "output": 136364
+    },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": {
+      "input": 24545,
+      "output": 77273
+    },
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+      "input": 31876,
+      "output": 50488
+    }
+  },
+  "finished_at": "2026-12-14T08:20:08.262041+00:00",
+  "processed_this_run": 282,
+  "completed_total": 400,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 151342,
+  "usage_totals": {
+    "questions": 400,
+    "requests": 400,
+    "successes": 400,
+    "errors": 0,
+    "empties": 0,
+    "prompt_tokens": 60714,
+    "completion_tokens": 90628,
+    "total_tokens": 151342,
+    "latency_ms": 3311144,
+    "finish_reasons": {
+      "stop": 397,
+      "length": 3
+    },
+    "estimated_neurons": {
+      "input": 333.9269999999995,
+      "output": 3298.8591999999994,
+      "total": 3632.7862000000064
+    }
+  },
+  "cumulative_neurons": 3632.7862000000064,
+  "stopped_reason": null,
+  "successful_total": 400,
+  "failed_total": 0,
+  "missing_total": 0,
+  "truncated_total": 3
+}

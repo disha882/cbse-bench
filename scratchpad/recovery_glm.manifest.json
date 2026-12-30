@@ -1,0 +1,35 @@
+{
+  "source_benchmark": "data\\benchmark\\v3_full2000\\benchmark.jsonl",
+  "production_answers": "data\\runs\\cloudflare\\glm-4.7-flash\\full2000\\answers.jsonl",
+  "diagnostic_answers": "scratchpad\\diag_glm_4096_no_thinking\\answers.jsonl",
+  "eligible_total": 1670,
+  "reserved_2026_excluded": 330,
+  "production_successful": 1266,
+  "production_remaining": 404,
+  "reused_diagnostic_successes": 4,
+  "reused_diagnostic_ids": [
+    "2023-english-s4-q3",
+    "2023-maths-s1-q8",
+    "2024-maths-s1-q15",
+    "2024-sst-s1-q5"
+  ],
+  "recovery_subset_count": 400,
+  "recovery_subset": "scratchpad\\recovery_glm.jsonl",
+  "old_production_config_distribution": {
+    "{\"base_url\": null, \"max_output_tokens\": 4096, \"provider\": \"cloudflare\", \"reasoning_effort\": null, \"temperature\": 0.0, \"thinking_level\": null}": 801,
+    "{\"base_url\": null, \"max_output_tokens\": 4096, \"provider\": \"cloudflare\", \"reasoning_effort\": null, \"temperature\": 0.0}": 466
+  },
+  "recovery_config": {
+    "provider": "cloudflare",
+    "model": "@cf/zai-org/glm-4.7-flash",
+    "temperature": 0.0,
+    "max_output_tokens": 4096,
+    "reasoning_effort": "none",
+    "thinking_level": null
+  },
+  "assertions": {
+    "unique_recovery_ids": true,
+    "no_2026_recovery_ids": true,
+    "remaining_accounted": true
+  }
+}

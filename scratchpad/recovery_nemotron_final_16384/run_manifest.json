@@ -1,0 +1,72 @@
+{
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "scratchpad\\recovery_nemotron_final.jsonl",
+  "benchmark_hash": "c760cb1747a7779ecd209c9753af755593fc4be045087b4221ef032751171d3e",
+  "started_at": "2026-12-16T05:24:49.609070+00:00",
+  "max_output_tokens": 16384,
+  "max_retries": 1,
+  "temperature": 0.0,
+  "reasoning_effort": null,
+  "thinking_level": null,
+  "generation_config": {
+    "provider": "nvidia",
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "temperature": 0.0,
+    "max_output_tokens": 16384,
+    "reasoning_effort": null,
+    "base_url": null,
+    "openrouter_upstream_provider": null
+  },
+  "zero_budget": true,
+  "track_usage_only": false,
+  "cross_run_resume": false,
+  "quota_limits": {
+    "rpm": 1,
+    "tpm": null,
+    "rpd": 10000,
+    "tpd": null
+  },
+  "rejection_source": null,
+  "quota_scope": null,
+  "quota_date": null,
+  "provider_error_code": null,
+  "provider_error_message": null,
+  "http_request_attempted": null,
+  "next_retry_at": null,
+  "finished_at": "2026-12-16T05:29:31.881725+00:00",
+  "processed_this_run": 2,
+  "completed_total": 2,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 29091,
+  "usage_totals": {
+    "questions": 2,
+    "requests": 2,
+    "successes": 1,
+    "errors": 0,
+    "empties": 1,
+    "prompt_tokens": 277,
+    "completion_tokens": 28814,
+    "total_tokens": 29091,
+    "latency_ms": 200681,
+    "finish_reasons": {
+      "length": 1,
+      "stop": 1
+    },
+    "estimated_neurons": {
+      "input": 0.0,
+      "output": 0.0,
+      "total": 0.0
+    }
+  },
+  "stopped_reason": null,
+  "successful_total": 1,
+  "failed_total": 1,
+  "missing_total": 0,
+  "truncated_total": 1
+}

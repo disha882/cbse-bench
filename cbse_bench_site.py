@@ -1997,10 +1997,7 @@ elif page == "Cost & Resources":
             "Answer records": len(merged),
         })
     st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
-    st.subheader("Budget note")
-    st.write("Total project budget: USD 5 (not per day). Operational spending cap: USD 4.50 with USD 0.50 safety buffer.")
-    st.write("Recorded costs in run manifests may be incomplete; remaining budget is not inferred from local logs.")
-    st.write("Retained record usage is separated from cumulative provider-reported usage.")
+    st.caption("Token and latency figures above reflect retained answer records.")
 
 # ============================================================
 # Methodology

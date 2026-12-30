@@ -1,0 +1,22 @@
+{
+  "source_benchmark": "data/benchmark/v3_full2000/benchmark.jsonl",
+  "eligible_total": 1670,
+  "reserved_2026_excluded": 330,
+  "verified_successes_before_recovery": 1167,
+  "missing_before_recovery": 503,
+  "recovery_subset_count": 463,
+  "recovery_subset": "scratchpad/recovery_gemma_cloudflare.jsonl",
+  "recovery_config": {
+    "provider": "cloudflare",
+    "model": "@cf/google/gemma-4-26b-a4b-it",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "reasoning_effort": null,
+    "thinking_level": null
+  },
+  "assertions": {
+    "unique_ids": true,
+    "no_2026": true,
+    "disjoint_from_verified_successes": true
+  }
+}

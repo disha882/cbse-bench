@@ -1,0 +1,36 @@
+{
+  "source_benchmark": "data\\benchmark\\v3_full2000\\benchmark.jsonl",
+  "production_answers": "data\\runs\\gemini-gemma-4-26b-a4b-it\\full2000\\answers.jsonl",
+  "diagnostic_answers": "scratchpad\\diag_gemma_minimal\\answers.jsonl",
+  "eligible_total": 1670,
+  "reserved_2026_excluded": 330,
+  "production_successful": 897,
+  "production_remaining": 773,
+  "reused_diagnostic_successes": 4,
+  "reused_diagnostic_ids": [
+    "2022-maths-s1-q2",
+    "2023-english-s5-q3",
+    "2023-english-s6-q3",
+    "2023-maths-s1-q16"
+  ],
+  "recovery_subset_count": 769,
+  "recovery_subset": "scratchpad\\recovery_gemma.jsonl",
+  "old_production_config_distribution": {
+    "{\"base_url\": null, \"max_output_tokens\": 4096, \"provider\": \"gemini\", \"reasoning_effort\": null, \"temperature\": 0.0}": 400,
+    "{\"base_url\": null, \"max_output_tokens\": 8192, \"provider\": \"gemini\", \"reasoning_effort\": null, \"temperature\": 0.0}": 8,
+    "{\"base_url\": null, \"max_output_tokens\": 8192, \"provider\": \"gemini\", \"reasoning_effort\": null, \"temperature\": 0.0, \"thinking_level\": null}": 494
+  },
+  "recovery_config": {
+    "provider": "gemini",
+    "model": "gemma-4-26b-a4b-it",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "reasoning_effort": null,
+    "thinking_level": "minimal"
+  },
+  "assertions": {
+    "unique_recovery_ids": true,
+    "no_2026_recovery_ids": true,
+    "remaining_accounted": true
+  }
+}
