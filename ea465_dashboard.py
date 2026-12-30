@@ -663,10 +663,31 @@ def build_config_correlation_rows(canonical_models: list[dict], gen_data: dict) 
     return out
 
 
-def render(st, splits=("main", "heldout")):
-    release = Release()
-    summary, excluded = display_coverage(release, splits)
+_RENDER_STATE_CACHE: dict[tuple, tuple] = {}
+
+
+def _load_render_state(splits):
+    """Cache Release(), display_coverage(), and gateway.progress() across reruns."""
+    key = tuple(splits)
+    now = time.time()
+    cached = _RENDER_STATE_CACHE.get(key)
+    if cached and now - cached[0] < 3600:
+        return cached[1]
+    release = _RENDER_STATE_CACHE.get("_release")
+    if not release or now - release[0] >= 3600:
+        rel_obj = Release()
+        _RENDER_STATE_CACHE["_release"] = (now, rel_obj)
+    else:
+        rel_obj = release[1]
+    summary, excluded = display_coverage(rel_obj, splits)
     budget = gateway.progress()
+    state = (rel_obj, summary, excluded, budget)
+    _RENDER_STATE_CACHE[key] = (now, state)
+    return state
+
+
+def render(st, splits=("main", "heldout")):
+    release, summary, excluded, budget = _load_render_state(splits)
     st.header("Benchmark Leaderboard & Evaluation Progress")
     st.caption(
         "Three separate views: **Main (2022–2025)** shows all valid GLM-evaluated grades; "
