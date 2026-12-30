@@ -1280,16 +1280,24 @@ elif page == "Subject & Type Analysis":
 
     if all_valid_rows:
         full_df = pd.DataFrame(all_valid_rows)
+        overall_df = full_df.groupby("Model", as_index=False)[["Awarded", "Max"]].sum()
+        overall_df["Overall %"] = (overall_df["Awarded"] / overall_df["Max"].replace(0, float("nan")) * 100.0).round(2)
+        overall_df = overall_df.sort_values("Overall %", ascending=False)
+        full_order = overall_df["Model"].tolist()
+        full_overall_map = dict(zip(overall_df["Model"], overall_df["Overall %"]))
+
         tab_subj_m, tab_type_m = st.tabs(["Leaderboard by Subject", "Leaderboard by Question Type"])
         with tab_subj_m:
             s_piv = full_df.groupby(["Model", "Subject"], as_index=False)[["Awarded", "Max"]].sum()
             s_piv["Pct"] = (s_piv["Awarded"] / s_piv["Max"].replace(0, float("nan")) * 100.0).round(2)
-            s_mat = s_piv.pivot(index="Model", columns="Subject", values="Pct").reset_index()
+            s_mat = s_piv.pivot(index="Model", columns="Subject", values="Pct").reindex(full_order).reset_index()
+            s_mat.insert(1, "Overall %", s_mat["Model"].map(full_overall_map))
             st.dataframe(s_mat, use_container_width=True, hide_index=True)
         with tab_type_m:
             t_piv = full_df.groupby(["Model", "Type"], as_index=False)[["Awarded", "Max"]].sum()
             t_piv["Pct"] = (t_piv["Awarded"] / t_piv["Max"].replace(0, float("nan")) * 100.0).round(2)
-            t_mat = t_piv.pivot(index="Model", columns="Type", values="Pct").reset_index()
+            t_mat = t_piv.pivot(index="Model", columns="Type", values="Pct").reindex(full_order).reset_index()
+            t_mat.insert(1, "Overall %", t_mat["Model"].map(full_overall_map))
             st.dataframe(t_mat, use_container_width=True, hide_index=True)
 
     st.divider()
@@ -1400,7 +1408,7 @@ elif page == "Subject & Type Analysis":
             "Status": "🔵" if D["glm"][m["key"]]["by_q"] else "⚪",
         }
         for m in CANONICAL_MODELS
-    ])
+    ]).sort_values("Total (N)", ascending=False).reset_index(drop=True)
     pres_styler = (
         pres.style
         .set_properties(subset=["Total (N)"], **{"text-align": "right"})
