@@ -127,10 +127,28 @@ HELDOUT_PATH = DATA / "benchmark" / "heldout" / "benchmark.jsonl"
 HELDOUT_MS_PATH = DATA / "benchmark" / "heldout" / "marking_schemes.jsonl"
 V3_HELDOUT_PATH = DATA / "benchmark" / "v3_heldout2026" / "benchmark.jsonl"
 
+def sha256_variants(path: Path) -> set[str]:
+    """Return raw, LF-normalized, and CRLF-normalized SHA-256 digests for text files."""
+    if not path.exists():
+        return set()
+    data = path.read_bytes()
+    lf = data.replace(b"\r\n", b"\n")
+    crlf = lf.replace(b"\n", b"\r\n")
+    return {
+        hashlib.sha256(data).hexdigest(),
+        hashlib.sha256(lf).hexdigest(),
+        hashlib.sha256(crlf).hexdigest(),
+    }
+
+
 V2_MAIN_HASH = sha256_file(V2_MAIN_PATH)
 V3_HASH = sha256_file(V3_PATH)
 HELDOUT_HASH = sha256_file(HELDOUT_PATH)
 V3_HELDOUT_HASH = sha256_file(V3_HELDOUT_PATH)
+V2_MAIN_HASHES = sha256_variants(V2_MAIN_PATH)
+V3_HASHES = sha256_variants(V3_PATH)
+HELDOUT_HASHES = sha256_variants(HELDOUT_PATH)
+V3_HELDOUT_HASHES = sha256_variants(V3_HELDOUT_PATH)
 
 
 @st.cache_resource(ttl=3600, show_spinner=False)
@@ -176,13 +194,13 @@ def load_all() -> Dict[str, Any]:
         if key == "meta-muse-ember" and "full2000_8192" not in run_path_s and "full2000" in run_path_s:
             continue
         bench_hash = manifest.get("benchmark_hash") or checkpoint.get("benchmark_hash")
-        if bench_hash == V2_MAIN_HASH:
+        if bench_hash in V2_MAIN_HASHES:
             bucket = "initial"
             ids = v2_main_ids
-        elif bench_hash == V3_HASH:
+        elif bench_hash in V3_HASHES:
             bucket = "full"
             ids = older_ids
-        elif V3_HELDOUT_HASH and bench_hash == V3_HELDOUT_HASH:
+        elif bench_hash in V3_HELDOUT_HASHES:
             bucket = "heldout"
             ids = heldout_ids
         else:
