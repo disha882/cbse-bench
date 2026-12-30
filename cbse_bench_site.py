@@ -586,7 +586,6 @@ with st.sidebar:
             "Memorisation (Held-out)",
             "Answer Explorer",
             "Auto-marker & Human Validation",
-            "Evaluator Comparison",
             "Cost & Resources",
             "Methodology",
             "Downloads",
@@ -602,22 +601,7 @@ with st.sidebar:
         _default = 0
     page = st.radio(
         "Page",
-        [
-            "Overview",
-            "Dataset",
-            "Generation",
-            "Leaderboard",
-            "Local Models (Phase II)",
-            "Subject & Type Analysis",
-            "Failure Analysis",
-            "Memorisation (Held-out)",
-            "Answer Explorer",
-            "Auto-marker & Human Validation",
-            "Evaluator Comparison",
-            "Cost & Resources",
-            "Methodology",
-            "Downloads",
-        ],
+        _pages,
         index=_default,
     )
     st.divider()
@@ -1102,14 +1086,6 @@ if page == "Overview":
         render(st)
     except Exception as exc:
         st.error(f"Could not load the interactive leaderboard: {exc}")
-
-    st.subheader("Historical Kimi grades (separate)")
-    for m in CANONICAL_MODELS:
-        key = m["key"]
-        grades = D["kimi"][key]["by_q"]
-        if grades:
-            valid = sum(1 for r in grades.values() if r.get("counts_toward_performance"))
-            st.write(f"{m['name']}: {valid} valid grades, {len(grades)} records")
 
     st.caption(f"Last refreshed: {LAST_REFRESH}")
 
@@ -1855,151 +1831,6 @@ elif page == "Auto-marker & Human Validation":
     st.progress(D["human_graded_count"] / 50.0 if 50 else 0.0)
     st.caption("Internal human evaluation is not presented as qualified teacher validation. "
                "Blind evaluation identity map is not exposed.")
-
-# ============================================================
-# Evaluator Comparison
-# ============================================================
-elif page == "Evaluator Comparison":
-    st.header("Evaluator (judge) comparison")
-    st.write("Compares saved judge pilots. Each judge remains separate; marks are not averaged across judges.")
-    pilot_root = DATA / "grades" / "judge_pilots"
-    judges = {}
-    if pilot_root.exists():
-        for judge_dir in sorted(pilot_root.iterdir()):
-            if not judge_dir.is_dir():
-                continue
-            for model_dir in sorted(judge_dir.iterdir()):
-                sp = model_dir / "scores.jsonl"
-                if sp.exists():
-                    judges[f"{judge_dir.name} / {model_dir.name}"] = (sp, model_dir)
-    if not judges:
-        st.info("No judge pilot scores found yet. Run the GLM 5.3 Flash and Mistral Large 4 pilots first.")
-    else:
-        rows = []
-        loaded = {}
-        for name, (sp, model_dir) in judges.items():
-            records = read_jsonl(sp)
-            loaded[name] = records
-            manifest = load_json(model_dir / "run_manifest.json")
-            valid = sum(1 for r in records if r.get("counts_toward_performance"))
-            failed = sum(1 for r in records if r.get("review_status") in ("judge_error", "invalid_judge_response", "failed_request"))
-            subj = [r for r in records if str(r.get("scoring_method", "")).lower() != "deterministic"]
-            subj_valid = sum(1 for r in subj if r.get("counts_toward_performance"))
-            tokens = sum((r.get("token_usage") or {}).get("total", 0) for r in records)
-            cost = sum(float(r.get("estimated_cost_usd", 0) or 0) for r in records)
-            latency = None
-            if manifest and manifest.get("started_at") and manifest.get("finished_at"):
-                try:
-                    from datetime import datetime
-                    s = datetime.strptime(manifest["started_at"], "%Y-%m-%dT%H:%M:%SZ")
-                    f = datetime.strptime(manifest["finished_at"], "%Y-%m-%dT%H:%M:%SZ")
-                    latency = round((f - s).total_seconds(), 1)
-                except Exception:
-                    latency = None
-            rows.append({
-                "Judge": name,
-                "Records": len(records),
-                "Valid": valid,
-                "Failed": failed,
-                "Subjective success rate": (round(100.0 * subj_valid / len(subj), 1) if subj else None),
-                "Tokens": tokens,
-                "Estimated cost (USD)": round(cost, 4),
-                "Latency (s)": latency,
-            })
-        st.dataframe(pd.DataFrame(rows), use_container_width=True)
-
-        if len(loaded) >= 2 and jc is not None:
-            st.subheader("Pairwise agreement")
-            result = jc.compare_judges({n: recs for n, recs in loaded.items()})
-            pw_rows = []
-            for key, val in result.get("pairwise", {}).items():
-                pw_rows.append({
-                    "Comparison": key,
-                    "Common questions": val.get("common_questions"),
-                    "Exact agreement": val.get("exact_agreement"),
-                    "Exact %": val.get("exact_agreement_pct"),
-                    "Within one mark": val.get("within_one_mark"),
-                    "Within one %": val.get("within_one_mark_pct"),
-                    "Mean abs. difference": val.get("mean_absolute_difference"),
-                    "Rubric-level agreement %": val.get("rubric_level_agreement_pct"),
-                })
-            if pw_rows:
-                st.dataframe(pd.DataFrame(pw_rows), use_container_width=True)
-
-        human_path = DATA / "teacher_validation" / "internal_human50" / "human_grades.jsonl"
-        human = read_jsonl(human_path)
-        if human and jc is not None and len(loaded) >= 1:
-            st.subheader("Comparison against human-graded answers")
-            hc_rows = []
-            # Use direct human comparison helper.
-            for name, recs in loaded.items():
-                hc = jc._human_comparison(recs, human)
-                if hc:
-                    hc_rows.append({"Judge": name, **hc})
-            if hc_rows:
-                st.dataframe(pd.DataFrame(hc_rows), use_container_width=True)
-            else:
-                st.caption("No overlapping human-graded questions yet.")
-
-    st.subheader("Secondary judge: GPT-OSS 120B (Groq)")
-    st.write("Available GPT-OSS 120B secondary judge results are shown separately from the GLM primary leaderboard.")
-    groq_files = sorted((DATA / "grades" / "gpt-oss-120b").glob("**/scores.jsonl"))
-    groq_files = [p for p in groq_files if "backup" not in str(p).lower()]
-    if not groq_files:
-        st.info("No GPT-OSS 120B (Groq) scores found.")
-    else:
-        g_rows = []
-        for sp in groq_files:
-            recs = read_jsonl(sp)
-            valid = sum(1 for r in recs if r.get("counts_toward_performance"))
-            failed = sum(1 for r in recs if r.get("review_status") in ("judge_error", "invalid_judge_response", "failed_request"))
-            g_rows.append({
-                "File": str(sp.relative_to(ROOT)),
-                "Records": len(recs),
-                "Valid": valid,
-                "Failed/unresolved": len(recs) - valid,
-                "Judge errors": failed,
-            })
-        st.dataframe(pd.DataFrame(g_rows), use_container_width=True)
-
-        st.subheader("Common-question comparison: GLM primary vs GPT-OSS 120B (Groq)")
-        cmp_rows = []
-        for sp in groq_files:
-            recs = read_jsonl(sp)
-            by_model = {}
-            for r in recs:
-                if r.get("counts_toward_performance"):
-                    by_model.setdefault(r.get("evaluated_model_id"), {})[r.get("question_id")] = r
-            for mid, qmap in by_model.items():
-                key = MODEL_ID_TO_KEY.get(mid)
-                if key is None:
-                    continue
-                glm_q = {qid: rr for qid, rr in D["glm"][key]["by_q"].items() if rr.get("counts_toward_performance")}
-                common = sorted(set(qmap) & set(glm_q))
-                if not common:
-                    continue
-                diffs = [abs(float(qmap[q].get("awarded_marks", 0)) - float(glm_q[q].get("awarded_marks", 0))) for q in common]
-                exact = sum(1 for d in diffs if d < 1e-9)
-                within = sum(1 for d in diffs if d <= 1.0 + 1e-9)
-                cmp_rows.append({
-                    "Secondary file": str(sp.relative_to(ROOT)),
-                    "Evaluated model": mid,
-                    "Common valid questions": len(common),
-                    "Exact agreement": exact,
-                    "Exact %": round(100.0 * exact / len(common), 2),
-                    "Within one mark": within,
-                    "Within one %": round(100.0 * within / len(common), 2),
-                    "Mean abs. difference": round(sum(diffs) / len(diffs), 4),
-                })
-        if cmp_rows:
-            st.dataframe(pd.DataFrame(cmp_rows), use_container_width=True)
-        else:
-            st.info("No overlapping valid question IDs between GLM primary and GPT-OSS 120B secondary yet.")
-
-    st.subheader("Same-family bias check")
-    st.warning("Potential same-family bias: GLM 5.3 Flash judge vs benchmark participant GLM 4.7 Flash; "
-               "Mistral Large 4 judge vs benchmark participant Mistral Small 3.1. Compare these judges against "
-               "Kimi and the available human grades before drawing conclusions.")
 
 # ============================================================
 # Cost & Resources
