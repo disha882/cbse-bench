@@ -1075,12 +1075,15 @@ if page == "Overview":
     c7.metric("Selected benchmark", len(v3_rows))
     c8.metric("Held-out 2026", D["v3_counts"].get("by_split", {}).get("newest", 330))
 
-    st.subheader("All 10 participating models")
-    mdf = pd.DataFrame([{"Model": m["name"], "API platform": m["platform"]} for m in CANONICAL_MODELS])
-    st.dataframe(mdf, use_container_width=True, hide_index=True)
+    with st.expander("All 10 participating models & API platforms", expanded=False):
+        mdf = pd.DataFrame([{"Model": m["name"], "API platform": m["platform"]} for m in CANONICAL_MODELS])
+        st.dataframe(mdf, use_container_width=True, hide_index=True)
 
-    from ea465_dashboard import render
-    render(st)
+    try:
+        from ea465_dashboard import render
+        render(st)
+    except Exception as exc:
+        st.error(f"Could not load the interactive leaderboard: {exc}")
 
     st.subheader("Historical Kimi grades (separate)")
     for m in CANONICAL_MODELS:

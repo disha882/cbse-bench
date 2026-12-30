@@ -411,6 +411,24 @@ def _render_leaderboard_table(
                 format="%.2f%%",
                 help="Percentage of available marks earned across evaluated questions",
             )
+        for split_col, split_help in (
+            ("Main %", "Percentage of marks earned on Main (2022–2025) questions"),
+            ("2026 %", "Percentage of marks earned on 2026 Held-out questions"),
+        ):
+            if split_col in df.columns:
+                col_cfg[split_col] = cc.NumberColumn(
+                    split_col,
+                    width="small",
+                    format="%.2f%%",
+                    help=split_help,
+                )
+        if "Delta (2026−Main)" in df.columns:
+            col_cfg["Delta (2026−Main)"] = cc.NumberColumn(
+                "Delta (2026−Main)",
+                width="small",
+                format="%+.2f pp",
+                help="Percentage-point change from Main (2022–2025) to 2026 Held-out",
+            )
         if "Mem-Risk Index" in df.columns:
             col_cfg["Mem-Risk Index"] = cc.NumberColumn(
                 "Mem-Risk Index",
@@ -440,7 +458,7 @@ def _render_leaderboard_table(
 
         styler = df.style
         right_cols = [
-            c for c in ("Rank", score_col, "Mem-Risk Index", "Common Set Count", total_col)
+            c for c in ("Rank", score_col, "Main %", "2026 %", "Delta (2026−Main)", "Mem-Risk Index", "Common Set Count", total_col)
             if c in df.columns
         ]
         if right_cols:
@@ -453,8 +471,31 @@ def _render_leaderboard_table(
         fmt_map = {}
         if "Rank" in df.columns:
             fmt_map["Rank"] = "{:.0f}"
+        for pct_col in ("Main %", "2026 %"):
+            if pct_col in df.columns:
+                fmt_map[pct_col] = "{:.2f}%"
+        if "Delta (2026−Main)" in df.columns:
+            fmt_map["Delta (2026−Main)"] = "{:+.2f} pp"
         if "Common Set Count" in df.columns:
             fmt_map["Common Set Count"] = "{:.0f}"
+        for split_col, split_help in (
+            ("Main %", "Percentage of marks earned on Main (2022–2025) questions"),
+            ("2026 %", "Percentage of marks earned on 2026 Held-out questions"),
+        ):
+            if split_col in df.columns:
+                col_cfg[split_col] = cc.NumberColumn(
+                    split_col,
+                    width="small",
+                    format="%.2f%%",
+                    help=split_help,
+                )
+        if "Delta (2026−Main)" in df.columns:
+            col_cfg["Delta (2026−Main)"] = cc.NumberColumn(
+                "Delta (2026−Main)",
+                width="small",
+                format="%+.2f pp",
+                help="Percentage-point change from Main (2022–2025) to 2026 Held-out",
+            )
         if "Mem-Risk Index" in df.columns:
             styler = styler.map(_mem_risk_cell_style, subset=["Mem-Risk Index"])
             fmt_map["Mem-Risk Index"] = "{:.3f}"
@@ -626,7 +667,7 @@ def render(st, splits=("main", "heldout")):
     release = Release()
     summary, excluded = display_coverage(release, splits)
     budget = gateway.progress()
-    st.header("EA-465 · Benchmark Leaderboard & Evaluation Progress")
+    st.header("Benchmark Leaderboard & Evaluation Progress")
     st.caption(
         "Three separate views: **Main (2022–2025)** shows all valid GLM-evaluated grades; "
         "**Common Set** compares all 10 models on identical questions; "
@@ -634,10 +675,10 @@ def render(st, splits=("main", "heldout")):
     )
     # --- All Models sidebar toggle ---
     selected_models = st.sidebar.multiselect(
-        "All Models",
+        "Filter Models",
         options=sorted(summary["splits"]["main"].keys()),
         default=None,
-        help="Select specific models to display; leave empty for all 10 models")
+        help="Select specific models to compare; leave empty for all 10 models")
     # --- Master ledger data ---
     ledger = load_master_ledger()
     ledger_counts, ledger_total, multi_status_count = compute_status_counts(ledger)
@@ -648,10 +689,10 @@ def render(st, splits=("main", "heldout")):
             "Combined (All 2,000)",
             "Main (2022–2025)",
             "2026 Held-out",
-            "OR-resolved & Coverage",
+            "Optional Questions (OR) & Coverage",
         ])
         with tab_all:
-            render_all_combined_section(st)
+            render_all_combined_section(st, selected_models=selected_models)
         with tab_main:
             render_combined_glm_section(st, nested=False)
         with tab_held:
@@ -660,7 +701,7 @@ def render(st, splits=("main", "heldout")):
             render_or_resolved_glm_section(st, splits=splits)
     else:
         if splits == ("main", "heldout"):
-            render_all_combined_section(st)
+            render_all_combined_section(st, selected_models=selected_models)
             with _expander(st, "Main (2022–2025) & 2026 Held-out Separate Leaderboards", expanded=False):
                 render_combined_glm_section(st, nested=True)
                 render_heldout_glm_section(st, nested=True)
@@ -853,7 +894,81 @@ def _details_block(st_obj, label: str, toggle_key: str, nested: bool = False):
     return nullcontext()
 
 
-def render_all_combined_section(st_obj, root: Path = Path(".")):
+def _render_model_comparison_chart(st_obj, rows: list[dict]) -> None:
+    """Render a grouped bar chart comparing Main (2022-2025) vs 2026 Held-out scores."""
+    plotly_chart = getattr(st_obj, "plotly_chart", None)
+    if not callable(plotly_chart) or not rows:
+        return
+    try:
+        import pandas as pd
+        import plotly.express as px
+    except Exception:
+        return
+
+    chart_rows = []
+    for r in rows:
+        if isinstance(r.get("Main %"), (int, float)):
+            chart_rows.append({"Model": r["Model"], "Split": "Main (2022–2025)", "Score %": r["Main %"]})
+        if isinstance(r.get("2026 %"), (int, float)):
+            chart_rows.append({"Model": r["Model"], "Split": "2026 Held-out", "Score %": r["2026 %"]})
+    if not chart_rows:
+        return
+
+    df_chart = pd.DataFrame(chart_rows)
+    fig = px.bar(
+        df_chart,
+        x="Model",
+        y="Score %",
+        color="Split",
+        barmode="group",
+        title="Model Comparison: Main (2022–2025) vs 2026 Held-out",
+        text_auto=".1f",
+    )
+    fig.update_layout(
+        xaxis_title="",
+        yaxis_title="Score (%)",
+        yaxis_range=[0, 100],
+        legend_title="",
+        margin=dict(l=10, r=10, t=45, b=10),
+    )
+    plotly_chart(fig, use_container_width=True)
+
+
+def _render_head_to_head_comparison(st_obj, details: list[dict]) -> None:
+    """Render an interactive side-by-side comparison of selected models."""
+    multiselect_fn = getattr(st_obj, "multiselect", None)
+    columns_fn = getattr(st_obj, "columns", None)
+    if not callable(multiselect_fn) or not callable(columns_fn) or len(details) < 2:
+        return
+
+    st_obj.subheader("Head-to-Head Model Comparison")
+    options = [r["Model"] for r in details]
+    default_pick = options[:min(3, len(options))]
+    picked = multiselect_fn(
+        "Select 2 to 4 models to compare side-by-side",
+        options=options,
+        default=default_pick,
+        max_selections=4,
+        key="head_to_head_model_compare",
+    )
+    if not picked:
+        st_obj.info("Select at least one model above to inspect side-by-side metrics.")
+        return
+
+    by_model = {r["Model"]: r for r in details}
+    chosen = [by_model[m] for m in picked if m in by_model]
+    cols = columns_fn(len(chosen))
+    for col, r in zip(cols, chosen):
+        delta_val = r.get("Delta (2026−Main)")
+        delta_str = f"{delta_val:+.2f} pp (2026 vs Main)" if isinstance(delta_val, (int, float)) else None
+        col.metric(f"#{r['Rank']} {r['Model']}", f"{r['Score %']:.2f}%", delta=delta_str)
+        main_s = f"{r['Main %']:.2f}%" if isinstance(r.get("Main %"), (int, float)) else "—"
+        held_s = f"{r['2026 %']:.2f}%" if isinstance(r.get("2026 %"), (int, float)) else "—"
+        mem_s = f"{r['Mem-Risk Index']:.3f}" if isinstance(r.get("Mem-Risk Index"), (int, float)) else "N/A"
+        col.caption(f"Main: {main_s} · 2026: {held_s}\nMem-Risk: {mem_s} · Common: {r['Common Set Count']} · Total: {r['Total']}")
+
+
+def render_all_combined_section(st_obj, root: Path = Path("."), selected_models: list[str] | None = None):
     """Render one combined leaderboard table across all 2,000 questions (Main 2022-2025 + 2026 Held-out)."""
     st_obj.subheader("Overall Combined Leaderboard (All 2,000 Questions: Main + 2026 Held-out)")
     main_data = load_or_compute_combined_glm(root)
@@ -865,6 +980,9 @@ def render_all_combined_section(st_obj, root: Path = Path(".")):
     main_cq_by_m = {r["model"]: int(r.get("n", 0)) for r in main_data.get("common_questions", {}).get("rows", []) if r.get("model")}
     held_cq_by_m = {r["model"]: int(r.get("n", 0)) for r in held_data.get("common_questions", {}).get("rows", []) if r.get("model")}
     all_models = sorted(set(main_by_m.keys()) | set(held_by_m.keys()))
+    if selected_models:
+        selected_set = set(selected_models)
+        all_models = [m for m in all_models if m in selected_set]
 
     combined_details = []
     for model in all_models:
@@ -880,25 +998,27 @@ def render_all_combined_section(st_obj, root: Path = Path(".")):
         glm_n = int(mm.get("glm_valid_n", mm.get("provisional_n", 0))) + int(hm.get("glm_valid_n", 0))
         det_n = int(mm.get("deterministic_valid_n", 0)) + int(hm.get("det_added_n", 0))
         or_n = int(mm.get("or_resolved_valid_n", 0)) + int(hm.get("or_resolved_valid_n", 0))
-        main_pct = mm.get("pct") if main_scored > 0 else None
-        held_pct = hm.get("pct") if held_scored > 0 else None
+        main_pct = round(float(mm["pct"]), 2) if main_scored > 0 and isinstance(mm.get("pct"), (int, float)) else None
+        held_pct = round(float(hm["pct"]), 2) if held_scored > 0 and isinstance(hm.get("pct"), (int, float)) else None
+        delta_pct = round(held_pct - main_pct, 2) if (main_pct is not None and held_pct is not None) else None
         mem_idx = compute_memorization_index(main_pct, held_pct, main_scored, held_scored)
         common_cnt = main_cq_by_m.get(model, 0) + held_cq_by_m.get(model, 0)
         dot, status_label = _status_indicator(glm_n, det_n, or_n, has_scored=scored_n > 0)
         combined_details.append({
             "Model": model,
             "Score %": pct,
+            "Main %": main_pct,
+            "2026 %": held_pct,
+            "Delta (2026−Main)": delta_pct,
             "Mem-Risk Index": mem_idx,
             "Common Set Count": common_cnt,
-            "Total (N)": f"{scored_n}/{eligible}",
+            "Total": f"{scored_n}/{eligible}",
             "Status": dot,
             "_status_label": status_label,
             "_marks": f"{marks:.2f}/{possible:.2f}",
             "_glm": glm_n,
             "_det": det_n,
             "_or": or_n,
-            "_main_pct": main_pct,
-            "_held_pct": held_pct,
             "_scored_n": scored_n,
         })
 
@@ -910,23 +1030,29 @@ def render_all_combined_section(st_obj, root: Path = Path(".")):
             "Rank": rank,
             "Model": r["Model"],
             "Score %": r["Score %"],
+            "Main %": r["Main %"],
+            "2026 %": r["2026 %"],
+            "Delta (2026−Main)": r["Delta (2026−Main)"],
             "Mem-Risk Index": r["Mem-Risk Index"],
             "Common Set Count": r["Common Set Count"],
+            "Total": r["Total"],
         })
 
     st_obj.caption(
         "All valid evaluations combined across Main (2022–2025) and 2026 Held-out (not teacher-validated). "
         "Common Set uses the 9-of-10 grace period; Mem-Risk Index = 2026 % / Main % (<0.85 yellow, <0.70 red)."
     )
-    _render_leaderboard_table(st_obj, summary_rows)
+    _render_leaderboard_table(st_obj, summary_rows, total_col="Total")
+    _render_model_comparison_chart(st_obj, summary_rows)
+    _render_head_to_head_comparison(st_obj, combined_details)
 
-    for r in combined_details:
-        with _expander(st_obj, f"Details — {r['Model']} ({r['Score %']:.2f}%)", expanded=False):
-            main_s = f"{r['_main_pct']:.2f}%" if isinstance(r["_main_pct"], (int, float)) else "—"
-            held_s = f"{r['_held_pct']:.2f}%" if isinstance(r["_held_pct"], (int, float)) else "—"
+    with _expander(st_obj, "Per-Model Evaluation Breakdown (Marks & Grading Sources)", expanded=False):
+        for r in combined_details:
+            main_s = f"{r['Main %']:.2f}%" if isinstance(r["Main %"], (int, float)) else "—"
+            held_s = f"{r['2026 %']:.2f}%" if isinstance(r["2026 %"], (int, float)) else "—"
             mem_s = f"{r['Mem-Risk Index']:.3f}" if isinstance(r["Mem-Risk Index"], (int, float)) else "N/A"
             st_obj.caption(
-                f"Rank #{r['Rank']} · {r['Status']} {r['_status_label']} · Total: {r['Total (N)']} · "
+                f"**#{r['Rank']} {r['Model']}** ({r['Score %']:.2f}%) · {r['Status']} {r['_status_label']} · Total: {r['Total']} · "
                 f"Marks: {r['_marks']} · GLM: {r['_glm']} · Det.: {r['_det']} · OR-resolved: {r['_or']} · "
                 f"Main %: {main_s} · 2026 %: {held_s} · Mem-Risk Index: {mem_s}"
             )
@@ -966,7 +1092,7 @@ def render_combined_glm_section(st_obj, root: Path = Path("."), cache_path: Path
             "Rank": m["rank"],
             "Model": m["model"],
             "Score %": round(float(m["pct"]), 2),
-            "Total (N)": m["coverage"],
+            "Total": m["coverage"],
             "Status": dot,
         })
         detail_rows.append({
@@ -988,7 +1114,7 @@ def render_combined_glm_section(st_obj, root: Path = Path("."), cache_path: Path
             "By Provider": ", ".join(f"{k}:{v}" for k, v in m.get("by_provider", {}).items()) or "none",
             "By Configuration": ", ".join(f"{k}:{v}" for k, v in m.get("by_config", {}).items()) or "none",
         })
-    _render_leaderboard_table(st_obj, summary_rows)
+    _render_leaderboard_table(st_obj, summary_rows, total_col="Total")
 
     cq = data.get("common_questions", {})
     held_data = load_or_compute_heldout_glm(root, include_deterministic=True, include_or_resolved=True)
