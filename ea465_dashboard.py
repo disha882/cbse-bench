@@ -1003,15 +1003,13 @@ def render_all_combined_section(st_obj, root: Path = Path("."), selected_models:
             "Score %": r["Score %"],
             "Main %": r["Main %"],
             "2026 %": r["2026 %"],
-            "Delta (2026−Main)": r["Delta (2026−Main)"],
-            "Mem-Risk Index": r["Mem-Risk Index"],
             "Common Set Count": r["Common Set Count"],
             "Total": r["Total"],
         })
 
     st_obj.caption(
         "All valid evaluations combined across Main (2022–2025) and 2026 Held-out (not teacher-validated). "
-        "Common Set uses the 9-of-10 grace period; Mem-Risk Index = 2026 % / Main % (<0.85 yellow, <0.70 red)."
+        "Common Set uses the 9-of-10 grace period."
     )
     _render_leaderboard_table(st_obj, summary_rows, total_col="Total")
     _render_model_comparison_chart(st_obj, summary_rows)

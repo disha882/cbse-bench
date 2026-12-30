@@ -791,20 +791,20 @@ def _render_local_phase2_feasibility():
         hide_index=True,
     )
     st.caption(
-        "Pairwise common sets: Local vs Cloud Gemma (508 Qs): 97.83% vs 98.24% (-0.41 pp) | "
-        "Local vs Meta Muse Ember (429 Qs): 97.20% vs 98.53% (-1.33 pp) | "
-        "Local vs Gemini 3.5 Flash Lite (515 Qs): 97.49% vs 97.55% (-0.06 pp)."
+        "Pairwise common sets: Local Gemma 4 26B vs Cloud Gemma (508 Qs): 97.83% vs 98.24% (-0.41 pp) | "
+        "Local Gemma 4 26B vs Meta Muse Ember (429 Qs): 97.20% vs 98.53% (-1.33 pp) | "
+        "Local Gemma 4 26B vs Gemini 3.5 Flash Lite (515 Qs): 97.49% vs 97.55% (-0.06 pp)."
     )
 
     col_s, col_t = st.columns(2)
     with col_s:
-        st.markdown("#### 3. Local Subject Performance & Latency")
+        st.markdown("#### 3. Local Gemma 4 26B Subject Performance & Latency")
         st.dataframe(
             pd.DataFrame([
-                {"Subject": "Science", "Valid / Total": "321 / 522 (61.5%)", "Score %": 96.68, "Avg Lat.": "8.63 s", "Q/hr": 417.0, "Fail %": "3.3% (12/361)"},
-                {"Subject": "Social Science", "Valid / Total": "350 / 520 (67.3%)", "Score %": 96.76, "Avg Lat.": "10.48 s", "Q/hr": 343.5, "Fail %": "1.8% (7/397)"},
-                {"Subject": "English", "Valid / Total": "84 / 133 (63.2%)", "Score %": 97.42, "Avg Lat.": "28.20 s", "Q/hr": 127.7, "Fail %": "14.3% (19/133)"},
                 {"Subject": "Mathematics", "Valid / Total": "412 / 495 (83.2%)", "Score %": 97.80, "Avg Lat.": "11.49 s", "Q/hr": 313.4, "Fail %": "2.0% (10/495)"},
+                {"Subject": "English", "Valid / Total": "84 / 133 (63.2%)", "Score %": 97.42, "Avg Lat.": "28.20 s", "Q/hr": 127.7, "Fail %": "14.3% (19/133)"},
+                {"Subject": "Social Science", "Valid / Total": "350 / 520 (67.3%)", "Score %": 96.76, "Avg Lat.": "10.48 s", "Q/hr": 343.5, "Fail %": "1.8% (7/397)"},
+                {"Subject": "Science", "Valid / Total": "321 / 522 (61.5%)", "Score %": 96.68, "Avg Lat.": "8.63 s", "Q/hr": 417.0, "Fail %": "3.3% (12/361)"},
             ]),
             use_container_width=True,
             hide_index=True,
@@ -1308,16 +1308,21 @@ elif page == "Subject & Type Analysis":
         with st.expander(f"Inspect {len(adf)} individual graded records"):
             st.dataframe(adf, use_container_width=True, hide_index=True)
 
+        model_order = agg["Model"].tolist()
+        overall_map = dict(zip(agg["Model"], agg["Score %"]))
+
         st.subheader("Leaderboard by Subject (Model × Subject Score %)")
         subj_piv = adf.groupby(["Model", "Subject"]).apply(
             lambda x: round(x["Awarded"].sum() / x["Max"].sum() * 100, 2) if x["Max"].sum() else 0.0
-        ).unstack(fill_value="—").reset_index()
+        ).unstack(fill_value="—").reindex(model_order).reset_index()
+        subj_piv.insert(1, "Overall %", subj_piv["Model"].map(overall_map))
         st.dataframe(subj_piv, use_container_width=True, hide_index=True)
 
         st.subheader("Leaderboard by Question Type (Model × Type Score %)")
         type_piv = adf.groupby(["Model", "Type"]).apply(
             lambda x: round(x["Awarded"].sum() / x["Max"].sum() * 100, 2) if x["Max"].sum() else 0.0
-        ).unstack(fill_value="—").reset_index()
+        ).unstack(fill_value="—").reindex(model_order).reset_index()
+        type_piv.insert(1, "Overall %", type_piv["Model"].map(overall_map))
         st.dataframe(type_piv, use_container_width=True, hide_index=True)
     else:
         st.info("No evaluated data for the selected filters yet. All 10 models are listed but pending scores are not treated as zero.")
@@ -1614,6 +1619,78 @@ elif page == "Auto-marker & Human Validation":
 
         st.progress(min(1.0, D["human_graded_count"] / 50.0))
         st.caption("Blind internal human evaluation against official CBSE marking schemes (target: 90% within one mark; blind identity map is not exposed).")
+
+        # --- Paired Human vs AI Auto-Marker Comparison ---
+        id_map_path = DATA / "teacher_validation" / "internal_human50" / "identity_map.json"
+        id_map = load_json(id_map_path) or {}
+        if graded_records and id_map:
+            alias_to_key = {
+                "Gemini": "gemini-3.5-flash-lite",
+                "GPT120": "gpt-oss-120b",
+                "GPT20": "gpt-oss-20b",
+                "Mistral": "mistral-small-3.1",
+            }
+            ai_by_pair = {}
+            for gdir in (DATA / "grades" / "glm-5.3-flash", DATA / "grades" / "production_v6_1"):
+                for sp in gdir.glob("**/scores.jsonl"):
+                    for rec in read_jsonl(sp):
+                        if rec.get("counts_toward_performance") and rec.get("awarded_marks") is not None:
+                            mk = MODEL_ID_TO_KEY.get(rec.get("evaluated_model_id"))
+                            if mk and rec.get("question_id"):
+                                ai_by_pair[(mk, rec["question_id"])] = float(rec["awarded_marks"])
+            for cp in (DATA / "grades" / "ea465_v7_live").glob("**/completed/*.json"):
+                rec = load_json(cp)
+                if not isinstance(rec, dict) or rec.get("status") != "valid":
+                    continue
+                g = rec.get("grade") or rec
+                if g.get("awarded_marks") is not None:
+                    mk = MODEL_ID_TO_KEY.get(g.get("evaluated_model_id")) or rec.get("model")
+                    qid = g.get("question_id") or rec.get("question_id")
+                    if mk and qid:
+                        ai_by_pair[(mk, qid)] = float(g["awarded_marks"])
+
+            paired_rows = []
+            for r in sorted(graded_records, key=lambda x: str(x.get("eval_id") or "")):
+                eid = r.get("eval_id")
+                mkey = alias_to_key.get((id_map.get(eid) or {}).get("model"))
+                qid = r.get("question_id")
+                if (mkey, qid) in ai_by_pair:
+                    hm = float(r.get("human_marks") or 0.0)
+                    am = ai_by_pair[(mkey, qid)]
+                    mx = float(r.get("max_marks") or 0.0)
+                    s = sample_by_eid.get(eid, {})
+                    diff = round(am - hm, 2)
+                    err_pct = round(100.0 * abs(diff) / mx, 1) if mx > 0 else 0.0
+                    paired_rows.append({
+                        "Eval ID": eid,
+                        "Question ID": qid,
+                        "Subject": str(s.get("subject") or "—").title(),
+                        "Human Marks": hm,
+                        "AI Auto-Marker": am,
+                        "Max Marks": mx,
+                        "Diff (AI − Human)": diff,
+                        "Error %": err_pct,
+                    })
+
+            if paired_rows:
+                n_p = len(paired_rows)
+                exact_n = sum(1 for row in paired_rows if abs(row["Diff (AI − Human)"]) < 1e-9)
+                within1_n = sum(1 for row in paired_rows if abs(row["Diff (AI − Human)"]) <= 1.0 + 1e-9)
+                mae_val = sum(abs(row["Diff (AI − Human)"]) for row in paired_rows) / n_p
+                mean_err_pct = sum(row["Error %"] for row in paired_rows) / n_p
+
+                st.subheader("Human vs. AI Auto-Marker Agreement")
+                m1, m2, m3, m4 = st.columns(4)
+                m1.metric("Paired Answers", f"{n_p} / 50")
+                m2.metric("Within 1 Mark", f"{round(100.0 * within1_n / n_p, 1)}%", f"{within1_n}/{n_p}")
+                m3.metric("Exact Match", f"{round(100.0 * exact_n / n_p, 1)}%", f"{exact_n}/{n_p}")
+                m4.metric("Mean Error %", f"{mean_err_pct:.2f}%", f"MAE {mae_val:.3f}")
+
+                st.dataframe(
+                    pd.DataFrame(paired_rows).sort_values("Error %", ascending=False),
+                    use_container_width=True,
+                    hide_index=True,
+                )
 
         if graded_records:
             human_table = []
