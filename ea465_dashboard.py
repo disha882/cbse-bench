@@ -713,37 +713,8 @@ def render(st, splits=("main", "heldout")):
         with _expander(st, "OR-resolved (max(a, b)) Before/After Breakdown (Main & 2026)", expanded=False):
             render_or_resolved_glm_section(st, splits=splits)
 
-    with _expander(st, "Technical & V7 Master-Ledger Coverage Details", expanded=False):
-        st.caption(f"Vercel · spent ${budget['spent_usd']:.5f} · reserved ${budget['reserved_usd']:.5f} · "
-                   f"available ${budget['remaining_usd']:.5f} · {budget['valid_production']} validated · "
-                   f"projected additional cases at observed mean cost: {budget['projected_additional_at_sample_mean'] if budget['projected_additional_at_sample_mean'] is not None else 'awaiting usage'}")
-        st.caption(f"Snapshot {PIN[:12]} plus replay-validated GLM 5.3 Flash grades. "
-                   "Models are listed alphabetically because coverage differs.")
-        for provider in ("nvidia", "beatapi"):
-            route = release.routed(provider)
-            local = route_root(route, LIVE)
-            current, historical = checkpoint_versions(route, "pilot", local)
-            done, rejected = validated_checkpoints(route, "pilot", local, [n for n, _ in current])
-            historical += [(name, "replay") for name in rejected]
-            pilot = pilot_report(route, "pilot", done)
-            st.caption(f"{provider} pilot · {pilot['completed']}/{pilot['expected']} complete · "
-                       f"{len(pilot['mismatches'])} mismatches · excluded from marks")
-            if historical:
-                st.warning(f"{provider} pilot · {len(historical)} incompatible historical "
-                           "checkpoint(s) excluded: " +
-                           ", ".join(f"{n} ({v})" for n, v in historical))
-            if provider == "beatapi":
-                _, legacy = checkpoint_versions(route, "pilot", LIVE / "beatapi")
-                if legacy:
-                    st.warning("BeatAPI pilot · pre-V2 checkpoints excluded from the V2 gate: " +
-                               ", ".join(name for name, _ in legacy))
+    with _expander(st, "Evaluation Coverage & Disclosure", expanded=False):
         for split in splits:
-            stale = [e for e in excluded if e[1] == split]
-            if stale:
-                st.warning(f"{split} · {len(stale)} stale, invalid or duplicate checkpoint(s) "
-                           "excluded from dashboard coverage: " +
-                           ", ".join(f"{provider}:{name} ({version})"
-                                     for provider, _, name, version in stale))
             models = summary["splits"][split]
             total = sum(m["eligible"] for m in models.values())
             valid = sum(m["counts"]["valid"] for m in models.values())
