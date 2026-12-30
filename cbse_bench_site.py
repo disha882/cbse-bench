@@ -741,6 +741,45 @@ def _render_memorization_risk_comparison():
                 st.plotly_chart(fig_delta, use_container_width=True)
 
 
+@st.cache_data(ttl=3600, show_spinner=False)
+def _load_local_phase2_live_stats() -> dict:
+    """Compute live Local Gemma 4 26B answer and grade counts from disk."""
+    ans_path = DATA / "runs" / "local-gemma4-26b" / "full1670_main" / "answers.jsonl"
+    rows = read_jsonl(ans_path)
+    ok_rows = [r for r in rows if r.get("status") == "success"]
+    lats = [float(r["latency_ms"]) / 1000.0 for r in ok_rows if r.get("latency_ms") is not None]
+    avg_s = round(sum(lats) / len(lats), 2) if lats else 0.0
+    total_min = round(sum(lats) / 60.0, 2) if lats else 0.0
+    q_hr = round(3600.0 / avg_s) if avg_s > 0 else 0
+
+    vercel_valid = 0
+    for cp in (DATA / "grades" / "local_phase2_vercel").glob("**/completed/*.json"):
+        rec = load_json(cp)
+        if isinstance(rec, dict) and rec.get("status") == "valid":
+            vercel_valid += 1
+
+    sarvam_valid = sarvam_mr = 0
+    for cp in (DATA / "grades" / "local_phase2_sarvam").glob("**/completed/*.json"):
+        rec = load_json(cp)
+        if not isinstance(rec, dict):
+            continue
+        if rec.get("status") == "valid":
+            sarvam_valid += 1
+        elif rec.get("status") == "manual_review":
+            sarvam_mr += 1
+
+    return {
+        "processed": len(rows),
+        "success": len(ok_rows),
+        "avg_s": avg_s,
+        "total_min": total_min,
+        "q_hr": q_hr,
+        "vercel_valid": vercel_valid,
+        "sarvam_valid": sarvam_valid,
+        "sarvam_mr": sarvam_mr,
+    }
+
+
 def _render_local_phase2_feasibility():
     """Render concluded Phase II Local Model Feasibility & Comparative Evaluation."""
     st.subheader("Phase II: Local Model Feasibility & Comparative Evaluation (Preliminary)")
@@ -755,14 +794,27 @@ def _render_local_phase2_feasibility():
         "Local generation keeps prompts private with $0.00 generation API fees (~$0.15 est. electricity)."
     )
 
+    live_local = _load_local_phase2_live_stats()
     c1, c2, c3 = st.columns(3)
-    c1.metric("Generated Answers", "1,338 / 1,670", "80.1% Main coverage")
-    c2.metric("Valid Local Grades", "1,167", "97.18% (2,516.0 / 2,589.0)")
-    c3.metric("Generation Time", "264.75 min", "11.87 s/Q avg (303 Q/hr)")
+    c1.metric(
+        "Generated Answers (Main)",
+        f"{live_local['success']:,} / 1,670",
+        f"{round(100.0 * live_local['success'] / 1670, 1)}% successful ({live_local['processed']:,} processed)",
+    )
+    c2.metric(
+        "Written AI Grades (Vercel + Sarvam)",
+        f"{live_local['vercel_valid'] + live_local['sarvam_valid']:,}",
+        f"{live_local['vercel_valid']} Vercel · {live_local['sarvam_valid']} Sarvam (+{live_local['sarvam_mr']} review)",
+    )
+    c3.metric(
+        "Generation Time",
+        f"{live_local['total_min']:.2f} min",
+        f"{live_local['avg_s']:.2f} s/Q avg ({live_local['q_hr']} Q/hr)",
+    )
 
-    st.markdown(
-        "**1,338 Generated Answers Reconciliation:** `1,167` valid (`616` automatic key-based + `386` Vercel direct valid + `165` best-of-two OR) "
-        "+ `107` flagged for human review (`22` automatic abstentions + `85` written) + `29` deferred rejections + `35` pending."
+    st.caption(
+        "Counts above are computed live from `data/runs/local-gemma4-26b/full1670_main/answers.jsonl` "
+        "and `data/grades/local_phase2_{vercel,sarvam}`; the tables below show the 5-model screening and 344-question strict common set."
     )
 
     st.markdown("#### 1. Five-Local-Model Screening (126 Objective + 40 Written)")
