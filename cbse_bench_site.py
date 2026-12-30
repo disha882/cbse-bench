@@ -774,9 +774,8 @@ def _load_local_phase2_live_stats() -> dict:
         "avg_s": avg_s,
         "total_min": total_min,
         "q_hr": q_hr,
-        "vercel_valid": vercel_valid,
-        "sarvam_valid": sarvam_valid,
-        "sarvam_mr": sarvam_mr,
+        "written_valid": vercel_valid + sarvam_valid,
+        "written_review": sarvam_mr,
     }
 
 
@@ -802,9 +801,9 @@ def _render_local_phase2_feasibility():
         f"{round(100.0 * live_local['success'] / 1670, 1)}% successful ({live_local['processed']:,} processed)",
     )
     c2.metric(
-        "Written AI Grades (Vercel + Sarvam)",
-        f"{live_local['vercel_valid'] + live_local['sarvam_valid']:,}",
-        f"{live_local['vercel_valid']} Vercel · {live_local['sarvam_valid']} Sarvam (+{live_local['sarvam_mr']} review)",
+        "Written AI Grades",
+        f"{live_local['written_valid']:,}",
+        f"{live_local['written_review']} flagged for manual review",
     )
     c3.metric(
         "Generation Time",
@@ -814,7 +813,7 @@ def _render_local_phase2_feasibility():
 
     st.caption(
         "Counts above are computed live from `data/runs/local-gemma4-26b/full1670_main/answers.jsonl` "
-        "and `data/grades/local_phase2_{vercel,sarvam}`; the tables below show the 5-model screening and 344-question strict common set."
+        "and `data/grades/`; the tables below show the 5-model screening and 344-question strict common set."
     )
 
     st.markdown("#### 1. Five-Local-Model Screening (126 Objective + 40 Written)")
