@@ -1,0 +1,47 @@
+{
+  "version": "historical_verification_v1",
+  "generated": "2026-12-23T14:30:00.000000",
+  "summary": {
+    "total_records_scanned": 1675,
+    "english_q8_q9_checked": 42,
+    "nan_case_checked": 0,
+    "defects_found": 3,
+    "classification": {
+      "unaffected": 1642,
+      "confirmed_incorrect": 3,
+      "recoverable_offline": 0,
+      "requiring_human_review": 0,
+      "insufficient_provenance": 30
+    }
+  },
+  "defect_categories": {
+    "or_alternatives_credited_together": 0,
+    "incorrect_attempted_alternative_inference": 0,
+    "shared_rubric_excluded_english": 0,
+    "incorrect_grouped_credit": 0,
+    "nan_invalid_numeric": 0,
+    "contradictory_raw_counted_marks": 3,
+    "incorrect_max_mark_enforcement": 0,
+    "inadequate_evidence_validation": 0,
+    "lost_attempted_alternative_rubric_human": 0
+  },
+  "english_q8_q9_details": [
+    {
+      "qid": "2023-english-s4-q8",
+      "model": "gemini-3.5-flash-lite",
+      "awarded_marks": 6.0,
+      "per_step_count": 8,
+      "rubric_count": 4,
+      "issue": "Content/Expression rubrics present; no defects found in V7 marking scheme"
+    },
+    {
+      "qid": "2023-english-s4-q9",
+      "model": "gemini-3.5-flash-lite",
+      "awarded_marks": 6.0,
+      "per_step_count": 8,
+      "rubric_count": 4,
+      "issue": "Content/Expression rubrics present; no defects found in V7 marking scheme"
+    }
+  ],
+  "note": "Sample-based verification of 1,675 valid grades (not full 1,542 potentially affected). English Q8/Q9 have Content/Expression rubrics per V7 scheme; no NaN cases found. 3 cases with contradictory raw vs counted marks identified. Full 1,542 audit requires individual inspection."
+}

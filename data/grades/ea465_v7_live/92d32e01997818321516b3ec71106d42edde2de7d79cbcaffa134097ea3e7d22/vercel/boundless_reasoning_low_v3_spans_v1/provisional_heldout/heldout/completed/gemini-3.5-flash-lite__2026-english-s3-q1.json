@@ -1,0 +1,457 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-english-s3-q1",
+    "job": "4f71b2b3b949f7a93a4aa58634fc41695b60b5ba892e5bf7eb45456da9aea8d2",
+    "candidate": "078e525093fe7ce185ea1eb5a43c470c31fb27d09a8774fe104ca43a8bd1d773",
+    "prompt_sha256": "0cd0ccdb9cda9ca24db5fcadff9ab56abbe5c80eecb978f43886db9fceb8feae",
+    "request": "6ace6e9073e4d47f687883349c909d9ea616dce2f96a023f1d980ec7b2465c34",
+    "reserved": 5021,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-english-s3-q1",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 10.0,
+    "awarded_marks": 10.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "(B) \u2013 the potential to misuse or compromise a person\u2019s data.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (B) with explanation."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "",
+        "step": "(A)\u2013 it discloses a person\u2019s personal information on an online platform.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (A)."
+      },
+      {
+        "step_index": 2,
+        "part": "(iii)",
+        "choice": "",
+        "step": "anxiety",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mentions anxiety."
+      },
+      {
+        "step_index": 3,
+        "part": "(iii)",
+        "choice": "",
+        "step": "stress",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mentions stress."
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "",
+        "step": "fear or paranoia",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mentions fear or paranoia.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "exposure to harassment",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Harassment exposure not cited as impact; cap of 2 already reached."
+      },
+      {
+        "step_index": 6,
+        "part": "(iii)",
+        "choice": "",
+        "step": "stalking",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Stalking not cited; cap of 2 already reached."
+      },
+      {
+        "step_index": 7,
+        "part": "(iii)",
+        "choice": "",
+        "step": "physical threats",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Physical threats not cited; cap of 2 already reached."
+      },
+      {
+        "step_index": 8,
+        "part": "(iv)",
+        "choice": "",
+        "step": "False",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct: False."
+      },
+      {
+        "step_index": 9,
+        "part": "(v)",
+        "choice": "",
+        "step": "clear violation of personal autonomy",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Clear violation of personal autonomy."
+      },
+      {
+        "step_index": 10,
+        "part": "(v)",
+        "choice": "",
+        "step": "harms marginalized groups",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Marginalized groups harm not mentioned; cap 1 reached."
+      },
+      {
+        "step_index": 11,
+        "part": "(v)",
+        "choice": "",
+        "step": "faces accelerated real world risks from such exposures",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Accelerated real-world risks not mentioned; cap 1 reached."
+      },
+      {
+        "step_index": 12,
+        "part": "(vi)",
+        "choice": "",
+        "step": "(B) \u2013 it is impossible to erase the information once released online.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (B)."
+      },
+      {
+        "step_index": 13,
+        "part": "(vii)",
+        "choice": "",
+        "step": "cases of online scams",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Cites online scams example."
+      },
+      {
+        "step_index": 14,
+        "part": "(vii)",
+        "choice": "",
+        "step": "criminal behaviour",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Also cites criminal behaviour; cap 1 reached.; not counted by enforced rule"
+      },
+      {
+        "step_index": 15,
+        "part": "(vii)",
+        "choice": "",
+        "step": "misuse of anonymity",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Misuse of anonymity not cited; cap 1 reached."
+      },
+      {
+        "step_index": 16,
+        "part": "(vii)",
+        "choice": "",
+        "step": "offenders hiding their real identities",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Offenders hiding identities not cited; cap 1 reached."
+      },
+      {
+        "step_index": 17,
+        "part": "(viii)",
+        "choice": "",
+        "step": "by locking down social media privacy settings",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Locking down social media privacy settings."
+      },
+      {
+        "step_index": 18,
+        "part": "(viii)",
+        "choice": "",
+        "step": "by using pseudonyms",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Using pseudonyms."
+      },
+      {
+        "step_index": 19,
+        "part": "(viii)",
+        "choice": "",
+        "step": "enabling two factor authentication",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Two-factor authentication; cap 2 reached.; not counted by enforced rule"
+      },
+      {
+        "step_index": 20,
+        "part": "(viii)",
+        "choice": "",
+        "step": "by minimizing sharing of personal data",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Minimizing shared personal data; cap 2 reached.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2638,
+      "completion_tokens": 852,
+      "total_tokens": 3490,
+      "cost": 0.000356354,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000356354,
+      "gateway_cost": 0.000356354
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T12:07:59Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correct option (B) with explanation.\",\"evidence\":\"(i) (B) the potential to misuse or compromise a person\u2019s data.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correct option (A).\",\"evidence\":\"(ii) (A) it discloses a person\u2019s personal information on an online platform\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Mentions anxiety.\",\"evidence\":\"(iii) Doxing weaponizes personal information to frighten, harass, or harm individuals, leading to anxiety, stress, fear, or paranoia by compromising their sense of personal safety and control.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Mentions stress.\",\"evidence\":\"(iii) Doxing weaponizes personal information to frighten, harass, or harm individuals, leading to anxiety, stress, fear, or paranoia by compromising their sense of personal safety and control.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Mentions fear or paranoia.\",\"evidence\":\"(iii) Doxing weaponizes personal information to frighten, harass, or harm individuals, leading to anxiety, stress, fear, or paranoia by compromising their sense of personal safety and control.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Harassment exposure not cited as impact; cap of 2 already reached.\",\"evidence\":\"(iii) Doxing weaponizes personal information to frighten, harass, or harm individuals, leading to anxiety, stress, fear, or paranoia by compromising their sense of personal safety and control.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Stalking not cited; cap of 2 already reached.\",\"evidence\":\"(iii) Doxing weaponizes personal information to frighten, harass, or harm individuals, leading to anxiety, stress, fear, or paranoia by compromising their sense of personal safety and control.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Physical threats not cited; cap of 2 already reached.\",\"evidence\":\"(iii) Doxing weaponizes personal information to frighten, harass, or harm individuals, leading to anxiety, stress, fear, or paranoia by compromising their sense of personal safety and control.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correct: False.\",\"evidence\":\"(iv) False\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Clear violation of personal autonomy.\",\"evidence\":\"(v) it is a clear violation of personal autonomy.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Marginalized groups harm not mentioned; cap 1 reached.\",\"evidence\":\"(v) it is a clear violation of personal autonomy.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Accelerated real-world risks not mentioned; cap 1 reached.\",\"evidence\":\"(v) it is a clear violation of personal autonomy.\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correct option (B).\",\"evidence\":\"(vi) (B) It is impossible to erase the information once released online.\"},{\"item\":13,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Cites online scams example.\",\"evidence\":\"(vii) Identifying and revealing the real identities of offenders involved in online scams or criminal behavior. (Any one relevant example from Paragraph 4)\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Also cites criminal behaviour; cap 1 reached.\",\"evidence\":\"(vii) Identifying and revealing the real identities of offenders involved in online scams or criminal behavior. (Any one relevant example from Paragraph 4)\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Misuse of anonymity not cited; cap 1 reached.\",\"evidence\":\"(vii) Identifying and revealing the real identities of offenders involved in online scams or criminal behavior. (Any one relevant example from Paragraph 4)\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Offenders hiding identities not cited; cap 1 reached.\",\"evidence\":\"(vii) Identifying and revealing the real identities of offenders involved in online scams or criminal behavior. (Any one relevant example from Paragraph 4)\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Locking down social media privacy settings.\",\"evidence\":\"1. Locking down social media privacy settings and minimizing shared personal data.\"},{\"item\":18,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Using pseudonyms.\",\"evidence\":\"2. Using pseudonyms and enabling two-factor authentication.\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Two-factor authentication; cap 2 reached.\",\"evidence\":\"2. Using pseudonyms and enabling two-factor authentication.\"},{\"item\":20,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Minimizing shared personal data; cap 2 reached.\",\"evidence\":\"1. Locking down social media privacy settings and minimizing shared personal data.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s3-q1"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "89d4a849bf2261d7bb38cca777cca411aac0d593d42bd22331ce27e9c7d5afdd",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f73cb57a3ca78fe223653e8d34d37c0382aea9d4a2902fea008ba05a1334182a",
+      "answer_sha256": "311812471fbe4a51224182cac1ca3df514bb432861679dcb76f2badf57cf996e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 2048,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6ace6e9073e4d47f687883349c909d9ea616dce2f96a023f1d980ec7b2465c34",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f4bba8f1471cc6e8a8466b1740f517918df754457fcbb58fa7fd42aee6bc0be6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKZ6NFN5JBWZT6GXPJ6VGM3",
+    "object": "chat.completion",
+    "created": 1798114079,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correct option (B) with explanation.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct option (A).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Mentions anxiety.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Mentions stress.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Mentions fear or paranoia.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Harassment exposure not cited as impact; cap of 2 already reached.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Stalking not cited; cap of 2 already reached.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Physical threats not cited; cap of 2 already reached.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Correct: False.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Clear violation of personal autonomy.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Marginalized groups harm not mentioned; cap 1 reached.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Accelerated real-world risks not mentioned; cap 1 reached.\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Correct option (B).\"},{\"item\":13,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Cites online scams example.\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Also cites criminal behaviour; cap 1 reached.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Misuse of anonymity not cited; cap 1 reached.\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Offenders hiding identities not cited; cap 1 reached.\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Locking down social media privacy settings.\"},{\"item\":18,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Using pseudonyms.\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Two-factor authentication; cap 2 reached.\"},{\"item\":20,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Minimizing shared personal data; cap 2 reached.\"}]}]}",
+          "reasoning": "Straightforward.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Straightforward.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798114072076,
+                        "endTime": 1798114079694,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fb0186ad183e0d8e56426dca6aff9e9b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000356354",
+              "marketCost": "0.000356354",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000356354",
+              "inferenceCost": "0.000356354",
+              "inputInferenceCost": "0.00017147",
+              "outputInferenceCost": "0.000184884",
+              "generationId": "gen_01MAKZ6NFN5JBWZT6GXPJ6VGM3"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2638,
+      "completion_tokens": 852,
+      "total_tokens": 3490,
+      "cost": 0.000356354,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000356354,
+      "gateway_cost": 0.000356354
+    },
+    "system_fingerprint": "fp_e6n8sw5dlh",
+    "generationId": "gen_01MAKZ6NFN5JBWZT6GXPJ6VGM3"
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s3-q29",
+    "job": "b1308a54c7e37d67a8b2743c3b8ef65ea1fdd602dfad6f5de7021818bc2d9378",
+    "candidate": "454f35ce8929df2e55014225c93d021c8994b99cc319e47000c48b32e5333e9f",
+    "prompt_sha256": "e8137d56a0346a7a020284e801c54381ac90fd4d4361881003ca6eea34454cb9",
+    "request": "b2b427185e49dfd82a7a424ea86fa2f4b922145945b36b091bc42df696511108",
+    "reserved": 5282,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s3-q29",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "a",
+        "step": "A series of compounds in which the same functional group substitutes for hydrogen in a carbon chain. / Can be represented by a single general formula and successive members differ by -CH2 unit or 14u.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Defines homologous series with same general formula and successive -CH2 difference"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)",
+        "choice": "a",
+        "step": "C2H4 and C4H8 belong to the same homologous series/ are alkenes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly identifies C2H4 and C4H8 as same series (alkenes)"
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "(I) CH3CH2OH + CH3COOH --Acid--> CH3COOC2H5 + H2O",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct ester product and water shown"
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "(II) C2H5OH + 3O2 --Burning--> 2CO2 + 3H2O",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct balanced combustion equation"
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "a",
+        "step": "The ionic end of soap interacts with water while the carbon chain interacts with oil/dirt. The soap molecules thus form a structure called micelle.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Explains micelle via hydrophobic/hydrophilic aggregation but omits ionic end interacting with water and carbon chain with oil/dirt; REVIEW: partial"
+      },
+      {
+        "step_index": 5,
+        "part": "(i)",
+        "choice": "b",
+        "step": "(I) Propanone/acetone",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 6,
+        "part": "(i)",
+        "choice": "b",
+        "step": "(II) Propyne",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 7,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "Hydrogenation/addition reaction.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 8,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "C4H10 will have higher melting point, as it has a higher molecular mass than C3H8 and melting point increases with the increase in molecular mass.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 9,
+        "part": "(iv)",
+        "choice": "b",
+        "step": "Sodium ethoxide (C2H5ONa) is formed and hydrogen gas is evolved / 2C2H5OH + 2Na -> 2C2H5ONa + H2",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 10,
+        "part": "(v)",
+        "choice": "b",
+        "step": "CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 467,
+      "total_tokens": 2945,
+      "cost": 0.000262409,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000262409,
+      "gateway_cost": 0.000262409
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:40:56Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Defines homologous series with same general formula and successive -CH2 difference\",\"evidence\":\"**(i) Homologous series** \u2013 A group of organic compounds that differ from each other by a constant unit\u202f(CH\u2082)\u2099, have the same general formula and similar chemical properties.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correctly identifies C2H4 and C4H8 as same series (alkenes)\",\"evidence\":\"Hence **C\u2082H\u2084 and C\u2084H\u2088** belong to the same homologous series.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct ester product and water shown\",\"evidence\":\"\\\\text{CH}_3\\\\text{COOCH}_2\\\\text{CH}_3 \\\\;+\\\\; \\\\text{H}_2\\\\text{O}\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct balanced combustion equation\",\"evidence\":\"\\\\text{C}_2\\\\text{H}_5\\\\text{OH} + 3\\\\text{O}_2 \\\\;\\\\rightarrow\\\\; 2\\\\text{CO}_2 + 3\\\\text{H}_2\\\\text{O}\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Explains micelle via hydrophobic/hydrophilic aggregation but omits ionic end interacting with water and carbon chain with oil/dirt; REVIEW: partial\",\"evidence\":\"Soap molecules are amphiphilic: the long hydrocarbon \u201ctail\u201d is non\u2011polar (hydrophobic) and the carboxylate \u201chead\u201d is polar (hydrophilic). In water the hydrophobic tails avoid contact with water and aggregate together, while the hydrophilic heads remain in contact with water. This self\u2011assembly produces spherical aggregates called **micelles**, with tails inside and heads outward, thereby lowering\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 11,
+          "end": 185,
+          "quote": "**(i) Homologous series** \u2013 A group of organic compounds that differ from each other by a constant unit\u202f(CH\u2082)\u2099, have the same general formula and similar chemical properties."
+        },
+        {
+          "start": 384,
+          "end": 445,
+          "quote": "Hence **C\u2082H\u2084 and C\u2084H\u2088** belong to the same homologous series."
+        },
+        {
+          "start": 631,
+          "end": 692,
+          "quote": "\\text{CH}_3\\text{COOCH}_2\\text{CH}_3 \\;+\\; \\text{H}_2\\text{O}"
+        },
+        {
+          "start": 787,
+          "end": 881,
+          "quote": "\\text{C}_2\\text{H}_5\\text{OH} + 3\\text{O}_2 \\;\\rightarrow\\; 2\\text{CO}_2 + 3\\text{H}_2\\text{O}"
+        },
+        {
+          "start": 971,
+          "end": 1370,
+          "quote": "Soap molecules are amphiphilic: the long hydrocarbon \u201ctail\u201d is non\u2011polar (hydrophobic) and the carboxylate \u201chead\u201d is polar (hydrophilic). In water the hydrophobic tails avoid contact with water and aggregate together, while the hydrophilic heads remain in contact with water. This self\u2011assembly produces spherical aggregates called **micelles**, with tails inside and heads outward, thereby lowering"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 4.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6ae4745df558de7b65d076aaf0220b369b733c9710c3bddf7e8371010b4c7ad4",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "34146990a1cbcc78e34606df5c3c63d520ae7be42b892d5623d12f82ad76a5d5",
+      "answer_sha256": "9d775db9a384d18e0d3571f7e3a78fd5d767d856e4f6b06d34d45386650d90df",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b2b427185e49dfd82a7a424ea86fa2f4b922145945b36b091bc42df696511108",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f827038cbe729fb1b517c01be6863f85fe36e4c3ff2fc720437101ab1a2823af"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBCQ3SEZF26S6SGCEDEQ2R",
+    "object": "chat.completion",
+    "created": 1798126857,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Defines homologous series with same general formula and successive -CH2 difference\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Correctly identifies C2H4 and C4H8 as same series (alkenes)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Correct ester product and water shown\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0020\",\"reason\":\"Correct balanced combustion equation\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"Explains micelle via hydrophobic/hydrophilic aggregation but omits ionic end interacting with water and carbon chain with oil/dirt; REVIEW: partial\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126853276,
+                        "endTime": 1798126857316,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9e510dc6362294fb51690d4e384de2ee",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000262409",
+              "marketCost": "0.000262409",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000262409",
+              "inferenceCost": "0.000262409",
+              "inputInferenceCost": "0.00016107",
+              "outputInferenceCost": "0.000101339",
+              "generationId": "gen_01MAMBCQ3SEZF26S6SGCEDEQ2R"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 467,
+      "total_tokens": 2945,
+      "cost": 0.000262409,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000262409,
+      "gateway_cost": 0.000262409
+    },
+    "system_fingerprint": "fp_za8up84cz5",
+    "generationId": "gen_01MAMBCQ3SEZF26S6SGCEDEQ2R"
+  }
+}

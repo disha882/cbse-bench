@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s1-q34",
+    "job": "51d788b7535c70805601bd8cb5674b971421122d0ce00a2468f0735608b5d7b6",
+    "candidate": "b5bd8f8a2571496161bab66384ffec0bf08d0600eb05d163b2073c1f698e18a0",
+    "prompt_sha256": "02ca13192e15bd823ff75e48454c6eb90bcb4ef379e135881f36fcf18fea813b",
+    "request": "234052c80e63fc40eb29107d3492862737aa83fa5421dd0f24990fbbdd99c752",
+    "reserved": 5531,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s1-q34",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "a",
+        "step": "r = 0.01 cm = 1 x 10^-4 m, l = 1 cm = 0.01 m, R = \u03c1 l / A",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "a",
+        "step": "\u03c1 = RA / l = R x \u03c0r^2 / l",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "a",
+        "choice": "a",
+        "step": "\u03c1 = (7 x 22 x 10^-8) / (7 x 0.01) = 22 x 10^-6 \u03a9m = 2.2 x 10^-5 \u03a9m",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 3,
+        "part": "b",
+        "choice": "b",
+        "step": "Resistance of electric heater R = V / I = 220 / 11 = 20 \u03a9",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "R = 220/11 = 20 \u03a9 shown"
+      },
+      {
+        "step_index": 4,
+        "part": "b",
+        "choice": "b",
+        "step": "P = V^2 / R = (200 x 200) / 20 = 2000W / 2 kW",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "P = 200\u00b2/20 = 2000 W shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1451,
+      "completion_tokens": 213,
+      "total_tokens": 1664,
+      "cost": 0.000140536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140536,
+      "gateway_cost": 0.000140536
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:01:09Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"R = 220/11 = 20 \u03a9 shown\",\"evidence\":\"$R = \\\\frac{V_1}{I_1} = \\\\frac{220}{11} = 20\\\\ \\\\Omega$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"P = 200\u00b2/20 = 2000 W shown\",\"evidence\":\"$P = \\\\frac{(200)^2}{20} = \\\\frac{40000}{20} = 2000\\\\text{ W}$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 145,
+          "end": 196,
+          "quote": "$R = \\frac{V_1}{I_1} = \\frac{220}{11} = 20\\ \\Omega$"
+        },
+        {
+          "start": 293,
+          "end": 352,
+          "quote": "$P = \\frac{(200)^2}{20} = \\frac{40000}{20} = 2000\\text{ W}$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4c3786ea61c9b6f7db5c068ace82ed769551fb85d0086379cb15c1034fd24571",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "5569082025b0add6fa23ba50bac981960fded9cdd8d0ced8a324c0e9c1c24ecd",
+      "answer_sha256": "435b6c92eba6cc2c2811603710ac9dec59420a59bd93f0facfdbb4307cae230e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "234052c80e63fc40eb29107d3492862737aa83fa5421dd0f24990fbbdd99c752",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "9d5be25fa494812597a6c8fb0ea854aa65d2f80f2fb2e4592dc669bd15a4365e"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5P29E77NA14QFRQJ5P76W",
+    "object": "chat.completion",
+    "created": 1798120870,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"R = 220/11 = 20 \u03a9 shown\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"P = 200\u00b2/20 = 2000 W shown\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120868211,
+                        "endTime": 1798120870533,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "713526630324f2c567a0325ead8adcb8",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000140536",
+              "marketCost": "0.000140536",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000140536",
+              "inferenceCost": "0.000140536",
+              "inputInferenceCost": "0.000094315",
+              "outputInferenceCost": "0.000046221",
+              "generationId": "gen_01MAM5P29E77NA14QFRQJ5P76W"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1451,
+      "completion_tokens": 213,
+      "total_tokens": 1664,
+      "cost": 0.000140536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140536,
+      "gateway_cost": 0.000140536
+    },
+    "system_fingerprint": "fp_c6524r3zf6",
+    "generationId": "gen_01MAM5P29E77NA14QFRQJ5P76W"
+  }
+}

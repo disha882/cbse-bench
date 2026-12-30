@@ -1,0 +1,364 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-science-s2-q29",
+    "job": "936c92879bdc1984ac70fd4ddb06ddae3300e5033b7c3e739a6bf1016345780b",
+    "candidate": "a3321461539ab2106d0ff058330a11891b98ed010746d59d8efc4773105bbee3",
+    "prompt_sha256": "f08b26ead1d23164f60797ee118fa4120edd9aa8587f0914f72901155173d0e1",
+    "request": "0441a56b01e56543a8df228bfea5e1cd5c2d21b248fd8ff0794ddd7e0ace296c",
+    "reserved": 5932,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q29",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a.i",
+        "choice": "a",
+        "step": "P - Ethanol / $C_2H_5OH$ / $CH_3CH_2OH$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Ethanol identified correctly."
+      },
+      {
+        "step_index": 1,
+        "part": "a.ii.I",
+        "choice": "a",
+        "step": "$CH_3CH_2OH \\xrightarrow{conc. H_2SO_4, 443K} CH_2=CH_2 + H_2O$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct balanced equation for dehydration of ethanol."
+      },
+      {
+        "step_index": 2,
+        "part": "a.ii.II",
+        "choice": "a",
+        "step": "Dehydrating agent / Catalyst",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Dehydrating agent stated."
+      },
+      {
+        "step_index": 3,
+        "part": "a.iii",
+        "choice": "a",
+        "step": "Sweet smelling compound/ester is formed.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sweet-smelling ester stated."
+      },
+      {
+        "step_index": 4,
+        "part": "a.iii",
+        "choice": "a",
+        "step": "$CH_3COOH + C_2H_5OH \\xrightarrow{H^+} CH_3COOC_2H_5 + H_2O$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct esterification equation."
+      },
+      {
+        "step_index": 5,
+        "part": "b.i",
+        "choice": "b",
+        "step": "Structural formula of benzene (hexagon with alternate double bonds).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted."
+      },
+      {
+        "step_index": 6,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Carbon cannot form $C^{4+}$ cation because removal of four electrons is energetically not possible. Carbon cannot form $C^{4-}$ anion because nucleus with six protons cannot hold ten electrons.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted."
+      },
+      {
+        "step_index": 7,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "Covalent bond",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted."
+      },
+      {
+        "step_index": 8,
+        "part": "b.iv",
+        "choice": "b",
+        "step": "Ethanol is converted to Ethanoic Acid by adding Alkaline $KMnO_4$/Acidified $K_2Cr_2O_7$ as oxidising agent.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted."
+      },
+      {
+        "step_index": 9,
+        "part": "b.v",
+        "choice": "b",
+        "step": "$CH_3COOC_2H_5 + NaOH \\rightarrow CH_3COONa + C_2H_5OH$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 387,
+      "total_tokens": 2377,
+      "cost": 0.000213329,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213329,
+      "gateway_cost": 0.000213329
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:04:43Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Ethanol identified correctly.\",\"evidence\":\"(i) Ethanol, $\\\\mathrm{CH_3CH_2OH}$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct balanced equation for dehydration of ethanol.\",\"evidence\":\"(ii) (I) $\\\\mathrm{CH_3CH_2OH \\\\xrightarrow[443\\\\,K]{conc.\\\\,H_2SO_4} CH_2=CH_2 + H_2O}$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Dehydrating agent stated.\",\"evidence\":\"(II) Conc. $\\\\mathrm{H_2SO_4}$ acts as a dehydrating agent.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sweet-smelling ester stated.\",\"evidence\":\"(iii) A sweet-smelling ester is formed.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct esterification equation.\",\"evidence\":\"$\\\\mathrm{CH_3COOH + CH_3CH_2OH \\\\xrightarrow{H^+/heat} CH_3COOCH_2CH_3 + H_2O}$\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted.\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 4,
+          "end": 38,
+          "quote": "(i) Ethanol, $\\mathrm{CH_3CH_2OH}$"
+        },
+        {
+          "start": 40,
+          "end": 124,
+          "quote": "(ii) (I) $\\mathrm{CH_3CH_2OH \\xrightarrow[443\\,K]{conc.\\,H_2SO_4} CH_2=CH_2 + H_2O}$"
+        },
+        {
+          "start": 126,
+          "end": 184,
+          "quote": "(II) Conc. $\\mathrm{H_2SO_4}$ acts as a dehydrating agent."
+        },
+        {
+          "start": 186,
+          "end": 225,
+          "quote": "(iii) A sweet-smelling ester is formed."
+        },
+        {
+          "start": 226,
+          "end": 304,
+          "quote": "$\\mathrm{CH_3COOH + CH_3CH_2OH \\xrightarrow{H^+/heat} CH_3COOCH_2CH_3 + H_2O}$"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c9c71d28e2f2491614252d69e603cddced9a06da7146c7b5e977fd9fe0550a1b",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d2f0ba21371fbaf0c5dabc496ce2d4826ddd79e5944b1bdbb0394402ffd555d9",
+      "answer_sha256": "569b090134a387bb78300ac451304309bf434e6930768895c6419d3757cbb98a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0441a56b01e56543a8df228bfea5e1cd5c2d21b248fd8ff0794ddd7e0ace296c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "9d148f2001448f51b74828772c0d65d144f8ef977d9cdba08ecfce1335f5b3d6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMG65VM54W5NAQYVAR5Q3Q8",
+    "object": "chat.completion",
+    "created": 1798131884,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Ethanol identified correctly.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Correct balanced equation for dehydration of ethanol.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Dehydrating agent stated.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Sweet-smelling ester stated.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Correct esterification equation.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798131881863,
+                        "endTime": 1798131884842,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "35fa42d0be5a3a0ed5458e842ba5a929",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000213329",
+              "marketCost": "0.000213329",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000213329",
+              "inferenceCost": "0.000213329",
+              "inputInferenceCost": "0.00012935",
+              "outputInferenceCost": "0.000083979",
+              "generationId": "gen_01MAMG65VM54W5NAQYVAR5Q3Q8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 387,
+      "total_tokens": 2377,
+      "cost": 0.000213329,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213329,
+      "gateway_cost": 0.000213329
+    },
+    "system_fingerprint": "fp_dc6ft4ohtn",
+    "generationId": "gen_01MAMG65VM54W5NAQYVAR5Q3Q8"
+  }
+}

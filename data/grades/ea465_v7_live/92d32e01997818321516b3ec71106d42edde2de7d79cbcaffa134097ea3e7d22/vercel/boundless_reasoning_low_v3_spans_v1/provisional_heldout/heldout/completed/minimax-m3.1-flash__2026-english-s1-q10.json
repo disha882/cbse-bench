@@ -1,0 +1,366 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-english-s1-q10",
+    "job": "e59b57aac5ec100796543ff670b91c5618c8fd0391a7b99ff657bd4e8aab058b",
+    "candidate": "898b38461412a96f3bea6a3e39b4ead52ba5621f87b4d4c0dcda5aa0712a0806",
+    "prompt_sha256": "405928ee66d5be9db209580aeb3dfddef9a99feb3015886efee6ce721580c618",
+    "request": "8472f266db59adfd848ad6021be6d05469b0254c540c3eb93b6f7dacc54dc62d",
+    "reserved": 5983,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-english-s1-q10",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "I",
+        "choice": "a",
+        "step": "Both are powerful wild creatures / Both evoke fear through their appearance / Both are confined to spaces that aren't their habitats / Both are emotionally isolated- evoking the sympathy of the readers",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid similarities: both creatures judged by appearance, both employ irony; equivalent to scheme's similarity points."
+      },
+      {
+        "step_index": 1,
+        "part": "I",
+        "choice": "a",
+        "step": "Tiger is forcibly confined but Custard chooses a safe cage for himself / Tiger never gets a chance to prove his strength, Custard does",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Difference given is tone/theme, not confinement by force vs choice or chance to prove strength. REVIEW: partial overlap possible."
+      },
+      {
+        "step_index": 2,
+        "part": "I",
+        "choice": "a",
+        "step": "Tiger's situation is tragic whereas Custard's situation is comic/ironic / Tiger brings out the theme \u2013 human control over wildlife and Custard brings out the theme \u2013 Appearances are deceptive",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Tiger's situation poignant/tragic vs Custard's humorous/comic; theme of appearances vs reality stated."
+      },
+      {
+        "step_index": 3,
+        "part": "II",
+        "choice": "b",
+        "step": "Kisa Gotami's love for her son was selfish / Buddha enlightened her by showing that excessive attachment leads to suffering / One must accept life and death to achieve peace",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part II not attempted."
+      },
+      {
+        "step_index": 4,
+        "part": "II",
+        "choice": "b",
+        "step": "Explores the dual nature of love / Physical love \u2013 short lived, spiritual love transcends material world / Youth and beauty are temporary aspects of life",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part II not attempted."
+      },
+      {
+        "step_index": 5,
+        "part": "II",
+        "choice": "b",
+        "step": "Both texts show true peace and love come from spiritual realization. / Clinging to beauty/youth/life leads to suffering / Accepting reality brings peace",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part II not attempted."
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "I",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "I",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "II",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "II",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1750,
+      "completion_tokens": 967,
+      "total_tokens": 2717,
+      "cost": 0.000323589,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 478,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000323589,
+      "gateway_cost": 0.000323589
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:38:44Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid similarities: both creatures judged by appearance, both employ irony; equivalent to scheme's similarity points.\",\"evidence\":\"Both use an unusual creature to explore human concerns, contrasting its true nature with how others judge it, and both employ irony: the tiger's roar goes unheeded, while Custard, who has done nothing, is hailed as a hero.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Difference given is tone/theme, not confinement by force vs choice or chance to prove strength. REVIEW: partial overlap possible.\",\"evidence\":\"The differences lie in tone and theme. The tiger in Norris's poem is dignified, powerful and melancholic. Caged, he ignores the crowds, gazes at the moon and remembers his free jungle life with his mate; his frustration embodies captivity's tragedy. Custard, in Hughes's tale, is comic and cowardly\u2014a greedy dragon, mocked by other animals, who hides when a real dragon appears and is rewarded for\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Tiger's situation poignant/tragic vs Custard's humorous/comic; theme of appearances vs reality stated.\",\"evidence\":\"his timidity. The tiger's story is poignant; Custard's is humorous, mocking appearances against reality.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Coherent, well-organised expression within word limit.\",\"evidence\":\"The differences lie in tone and theme. The tiger in Norris's poem is dignified, powerful and melancholic. Caged, he ignores the crowds, gazes at the moon and remembers his free jungle life with his mate; his frustration embodies captivity's tragedy. Custard, in Hughes's tale, is comic and cowardly\u2014a greedy dragon, mocked by other animals, who hides when a real dragon appears and is rewarded for\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Content largely accurate; minor slip (Custard's poet named Hughes, not Nash) does not negate accuracy.\",\"evidence\":\"The differences lie in tone and theme. The tiger in Norris's poem is dignified, powerful and melancholic. Caged, he ignores the crowds, gazes at the moon and remembers his free jungle life with his mate; his frustration embodies captivity's tragedy. Custard, in Hughes's tale, is comic and cowardly\u2014a greedy dragon, mocked by other animals, who hides when a real dragon appears and is rewarded for\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted.\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted.\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No additional relevant point beyond scheme already credited.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 65,
+          "end": 287,
+          "quote": "Both use an unusual creature to explore human concerns, contrasting its true nature with how others judge it, and both employ irony: the tiger's roar goes unheeded, while Custard, who has done nothing, is hailed as a hero."
+        },
+        {
+          "start": 289,
+          "end": 686,
+          "quote": "The differences lie in tone and theme. The tiger in Norris's poem is dignified, powerful and melancholic. Caged, he ignores the crowds, gazes at the moon and remembers his free jungle life with his mate; his frustration embodies captivity's tragedy. Custard, in Hughes's tale, is comic and cowardly\u2014a greedy dragon, mocked by other animals, who hides when a real dragon appears and is rewarded for"
+        },
+        {
+          "start": 687,
+          "end": 791,
+          "quote": "his timidity. The tiger's story is poignant; Custard's is humorous, mocking appearances against reality."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s1-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "80a2fe162450987352c9d4f34177ef8878c6c9c9d1bf16c15c7ba0a3f91a80d6",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a13e6a07634cfd207ffa6242b33bc13630a91ecc868cd9ca5c4c248964161b52",
+      "answer_sha256": "d78e577dd4468c38e3c549b964882ee8d56851fc687557728fbdcc3e87e01cfc",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8472f266db59adfd848ad6021be6d05469b0254c540c3eb93b6f7dacc54dc62d",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "dcb5cc3e941530469929a39feebebe61a9244bb6460e3cec90918d5668d8efb2"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXH00FMJAY73XDZHBNVBAB",
+    "object": "chat.completion",
+    "created": 1798112324,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Valid similarities: both creatures judged by appearance, both employ irony; equivalent to scheme's similarity points.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Difference given is tone/theme, not confinement by force vs choice or chance to prove strength. REVIEW: partial overlap possible.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Tiger's situation poignant/tragic vs Custard's humorous/comic; theme of appearances vs reality stated.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Coherent, well-organised expression within word limit.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Content largely accurate; minor slip (Custard's poet named Hughes, not Nash) does not negate accuracy.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme already credited.\"}]}]}",
+          "reasoning": "Candidate chose part I. Evaluate items 0-2 (any 3, cap 3), rubric 6-7, items 3-5 not attempted, rubric 8-9 not attempted, item 10 other relevant.\n\nItem 0: similarities \u2014 E0002: both explore human concerns, contrast true nature with judgment, both employ irony. \"Both confined\" not stated but \"both employ irony\" \u2014 is that a similarity? Scheme: powerful wild creatures, evoke fear, confined, emotionally isolated. E0002's points are different but arguably equivalent? \"Both use unusual creature to explore human concerns\" \u2014 not exactly listed. Hmm. Both are powerful wild creatures \u2014 tiger yes, Custard is a dragon (powerful?). Weak. I'd award item 0 as other-relevant similarity? Scheme accepts other relevant. Similarities are present (both employ irony, both judged). I'll award item 0 with REVIEW? Actually \"both employ irony\" is a valid similarity \u2014 award.\n\nItem 1: difference \u2014 tiger forcibly confined vs Custard chooses; tiger never gets chance to prove strength, Custard does. E0003/E0004: tiger's captivity tragedy, Custard comic cowardly rewarded for timidity. Not exactly the scheme point but a valid difference. Award as equivalent? The scheme point 1 is specific. Candidate's difference: tone/theme. That maps to item 2 (tragic vs comic, themes). Item 2: \"tiger's situation tragic, Custard's comic\" \u2014 E0003/E0004 clearly. Award item 2. Item 1: tiger never proves strength vs Custard does \u2014 candidate says Custard hides when real dragon appears, rewarded for timidity \u2014 that's Custard proving... actually Custard did prove (killed pirate) but candidate says hides. Candidate's difference is tone/theme, not the confinement choice. I'd not award item 1, or flag REVIEW. Give not awarded.\n\nRubric Expression 2: well-written, award. Accuracy 1: some factual issues (\"Norris\", \"Hughes\" \u2014 wrong poets; poem is by Leslie Norris actually \u2014 \"A Tiger in the Zoo\" is by Leslie Norris, correct! Custard by Ogden Nash, candidate says Hughes \u2014 wrong). Minor. Award accuracy? Content mostly accurate; award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate chose part I. Evaluate items 0-2 (any 3, cap 3), rubric 6-7, items 3-5 not attempted, rubric 8-9 not attempted, item 10 other relevant.\n\nItem 0: similarities \u2014 E0002: both explore human concerns, contrast true nature with judgment, both employ irony. \"Both confined\" not stated but \"both employ irony\" \u2014 is that a similarity? Scheme: powerful wild creatures, evoke fear, confined, emotionally isolated. E0002's points are different but arguably equivalent? \"Both use unusual creature to explore human concerns\" \u2014 not exactly listed. Hmm. Both are powerful wild creatures \u2014 tiger yes, Custard is a dragon (powerful?). Weak. I'd award item 0 as other-relevant similarity? Scheme accepts other relevant. Similarities are present (both employ irony, both judged). I'll award item 0 with REVIEW? Actually \"both employ irony\" is a valid similarity \u2014 award.\n\nItem 1: difference \u2014 tiger forcibly confined vs Custard chooses; tiger never gets chance to prove strength, Custard does. E0003/E0004: tiger's captivity tragedy, Custard comic cowardly rewarded for timidity. Not exactly the scheme point but a valid difference. Award as equivalent? The scheme point 1 is specific. Candidate's difference: tone/theme. That maps to item 2 (tragic vs comic, themes). Item 2: \"tiger's situation tragic, Custard's comic\" \u2014 E0003/E0004 clearly. Award item 2. Item 1: tiger never proves strength vs Custard does \u2014 candidate says Custard hides when real dragon appears, rewarded for timidity \u2014 that's Custard proving... actually Custard did prove (killed pirate) but candidate says hides. Candidate's difference is tone/theme, not the confinement choice. I'd not award item 1, or flag REVIEW. Give not awarded.\n\nRubric Expression 2: well-written, award. Accuracy 1: some factual issues (\"Norris\", \"Hughes\" \u2014 wrong poets; poem is by Leslie Norris actually \u2014 \"A Tiger in the Zoo\" is by Leslie Norris, correct! Custard by Ogden Nash, candidate says Hughes \u2014 wrong). Minor. Award accuracy? Content mostly accurate; award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112313378,
+                        "endTime": 1798112324826,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "834e6b9fc2c1057292e7a8cea2022503",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000323589",
+              "marketCost": "0.000323589",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000323589",
+              "inferenceCost": "0.000323589",
+              "inputInferenceCost": "0.00011375",
+              "outputInferenceCost": "0.000209839",
+              "generationId": "gen_01MAKXH00FMJAY73XDZHBNVBAB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1750,
+      "completion_tokens": 967,
+      "total_tokens": 2717,
+      "cost": 0.000323589,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 478,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000323589,
+      "gateway_cost": 0.000323589
+    },
+    "system_fingerprint": "fp_bb3k1w7uf9",
+    "generationId": "gen_01MAKXH00FMJAY73XDZHBNVBAB"
+  }
+}

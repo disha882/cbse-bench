@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s1-q25",
+    "job": "26abcdfd041c1e72f401dc083cb89d9ed0e0fdaac1dab2b1445748f25a7e5b13",
+    "candidate": "5002fea63867df0ac7b6b204cccaff359dbec57b99fad311053ce2d03e497bb8",
+    "prompt_sha256": "aa12dd83cf03fc52b80ea3e1cfbac1394745c5696e786175bc1b16fb722eda57",
+    "request": "859e2ccdf0e473493a8fdbacdf9a90c3bfeeb85ae275f3fc8a0c7b3970f7ee19",
+    "reserved": 5494,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s1-q25",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "There is no official religion for the Indian state.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No statement that the state has no official religion."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution provides to all individuals and communities freedom to profess, practice and propagate any religion.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Right to freedom of religion to all citizens stated."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution prohibits discrimination on grounds of religion.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Prohibits discrimination on grounds of religion stated."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution allows the state to intervene in the matters of religion in order to ensure equality within religious communities. For example, it bans untouchability.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of state intervention in religious matters/untouchability."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1137,
+      "completion_tokens": 290,
+      "total_tokens": 1427,
+      "cost": 0.000136835,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000136835,
+      "gateway_cost": 0.000136835
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:09:59Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No statement that the state has no official religion.\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Right to freedom of religion to all citizens stated.\",\"evidence\":\"1.  **Fundamental Rights:** The Constitution guarantees the right to freedom of religion to all citizens, ensuring equality before the law and prohibiting discrimination on grounds of religion.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Prohibits discrimination on grounds of religion stated.\",\"evidence\":\"1.  **Fundamental Rights:** The Constitution guarantees the right to freedom of religion to all citizens, ensuring equality before the law and prohibiting discrimination on grounds of religion.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of state intervention in religious matters/untouchability.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"DPSP point vague, not a valid secular provision; REVIEW: possibly other relevant.\",\"evidence\":\"2.  **Directive Principles of State Policy:** The State is mandated to ensure equal justice and to organize village Panchayats to give people a share in administration, while also promoting a secular spirit.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c822456e8093c9d3474aff37c42854d1b77e4fefa51402f56d215532595e46e1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "786470fec39172f73773bae0b3ccfbb6be3b13c5f3d26a95407c9d9d9674fe3b",
+      "answer_sha256": "73e8c03619616397d6138bc5eeb1d70a24f28c122d0a98a792b4b6d211c452f2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "859e2ccdf0e473493a8fdbacdf9a90c3bfeeb85ae275f3fc8a0c7b3970f7ee19",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "282718227a006012e1cb8ed999173388862a5ed6c74391c7497a82e386fe2a81"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9M31QZS3TR7RHZK357BB8",
+    "object": "chat.completion",
+    "created": 1798125000,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No statement that the state has no official religion.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Right to freedom of religion to all citizens stated.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Prohibits discrimination on grounds of religion stated.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of state intervention in religious matters/untouchability.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"DPSP point vague, not a valid secular provision; REVIEW: possibly other relevant.\"}]}]}",
+          "reasoning": "E0001 covers no official religion? It mentions freedom of religion and non-discrimination \u2014 covers items 1 and 2. Item 0 (no official religion) not stated. E0002 vague. Award items 1 and 2 (1 mark each), cap 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0001 covers no official religion? It mentions freedom of religion and non-discrimination \u2014 covers items 1 and 2. Item 0 (no official religion) not stated. E0002 vague. Award items 1 and 2 (1 mark each), cap 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124997705,
+                        "endTime": 1798125000207,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fc875f64f8892eca7182deea031a638d",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000136835",
+              "marketCost": "0.000136835",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000136835",
+              "inferenceCost": "0.000136835",
+              "inputInferenceCost": "0.000073905",
+              "outputInferenceCost": "0.00006293",
+              "generationId": "gen_01MAM9M31QZS3TR7RHZK357BB8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1137,
+      "completion_tokens": 290,
+      "total_tokens": 1427,
+      "cost": 0.000136835,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000136835,
+      "gateway_cost": 0.000136835
+    },
+    "system_fingerprint": "fp_cvgh7tii4u",
+    "generationId": "gen_01MAM9M31QZS3TR7RHZK357BB8"
+  }
+}

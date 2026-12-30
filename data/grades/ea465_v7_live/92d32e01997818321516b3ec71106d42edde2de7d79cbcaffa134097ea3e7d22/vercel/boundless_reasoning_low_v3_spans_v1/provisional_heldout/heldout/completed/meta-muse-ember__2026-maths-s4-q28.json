@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-maths-s4-q28",
+    "job": "70e3df78c9f9ab14c950248eb4fc1f13ba9098398d09a05c391e100c71e0082d",
+    "candidate": "1e3010332e01645ff9ee13613d956f3c57fe503be70a0e9cac87d7f4f980ab81",
+    "prompt_sha256": "fa80559c7b1f7672e811f0e052d1d7d34ac0a23c66d70337c2377d5742975566",
+    "request": "d7c9e08c7b091d2ccd8fd857dcd21c3a8114b26e634669e4973afedf2b8d0f07",
+    "reserved": 5656,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s4-q28",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.5,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Dividing Numerator and denominator by cos \\theta, we get = \\frac{\\tan \\theta - 1 + \\sec \\theta}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid alternative method: LHS simplified to sec\u03b8+tan\u03b8, achieving the step's objective REVIEW: alternative route"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta) - (\\sec^2 \\theta - \\tan^2 \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Uses sec\u00b2\u03b8\u2212tan\u00b2\u03b8=1 identity, equivalent to scheme's objective"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta)(1 - \\sec \\theta + \\tan \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Factoring step (sec+tan)(1\u2212sec+tan) not demonstrated; candidate's factoring is a different route"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\sec \\theta + \\tan \\theta = (\\sec \\theta + \\tan \\theta) \\times \\frac{\\sec \\theta - \\tan \\theta}{\\sec \\theta - \\tan \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Obtains sec\u03b8+tan\u03b8 and converts using conjugate identity, equivalent to multiplying by (sec\u2212tan)/(sec\u2212tan)"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sec^2 \\theta - \\tan^2 \\theta}{\\sec \\theta - \\tan \\theta} = \\frac{1}{\\sec \\theta - \\tan \\theta} = R.H.S.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Final result 1/(sec\u03b8\u2212tan\u03b8) = RHS shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1618,
+      "completion_tokens": 735,
+      "total_tokens": 2353,
+      "cost": 0.000264665,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 450,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000264665,
+      "gateway_cost": 0.000264665
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:01:22Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid alternative method: LHS simplified to sec\u03b8+tan\u03b8, achieving the step's objective REVIEW: alternative route\",\"evidence\":\"Hence LHS $= \\\\dfrac{2\\\\sin\\\\theta(1+\\\\sin\\\\theta)}{2\\\\sin\\\\theta\\\\cos\\\\theta}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Uses sec\u00b2\u03b8\u2212tan\u00b2\u03b8=1 identity, equivalent to scheme's objective\",\"evidence\":\"Since $(\\\\sec\\\\theta-\\\\tan\\\\theta)(\\\\sec\\\\theta+\\\\tan\\\\theta)=\\\\sec^2\\\\theta-\\\\tan^2\\\\theta=1$,\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Factoring step (sec+tan)(1\u2212sec+tan) not demonstrated; candidate's factoring is a different route\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Obtains sec\u03b8+tan\u03b8 and converts using conjugate identity, equivalent to multiplying by (sec\u2212tan)/(sec\u2212tan)\",\"evidence\":\"Since $(\\\\sec\\\\theta-\\\\tan\\\\theta)(\\\\sec\\\\theta+\\\\tan\\\\theta)=\\\\sec^2\\\\theta-\\\\tan^2\\\\theta=1$,\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Final result 1/(sec\u03b8\u2212tan\u03b8) = RHS shown\",\"evidence\":\"$\\\\sec\\\\theta+\\\\tan\\\\theta = \\\\dfrac{1}{\\\\sec\\\\theta-\\\\tan\\\\theta}$.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6368336a054d000697801656c45943e7bad4dd235e0453c0f55165d01c77cdba",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "3116279738066bb1a7ae5b18b39eabcb1f011a8458781c57be4e1a48fab5a0f5",
+      "answer_sha256": "a1dc291f40cfd61e068765b8dcbbfaa3d29638a9f6e88517ba15f8944afd6aac",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d7c9e08c7b091d2ccd8fd857dcd21c3a8114b26e634669e4973afedf2b8d0f07",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "bab2fa14763e597a01622947ac6c281ddfceca0bacdbf21fc1d8e6471e6a4e55"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMFZXFY714GN13CD44C2G3H",
+    "object": "chat.completion",
+    "created": 1798131683,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Valid alternative method: LHS simplified to sec\u03b8+tan\u03b8, achieving the step's objective REVIEW: alternative route\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Uses sec\u00b2\u03b8\u2212tan\u00b2\u03b8=1 identity, equivalent to scheme's objective\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Factoring step (sec+tan)(1\u2212sec+tan) not demonstrated; candidate's factoring is a different route\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Obtains sec\u03b8+tan\u03b8 and converts using conjugate identity, equivalent to multiplying by (sec\u2212tan)/(sec\u2212tan)\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Final result 1/(sec\u03b8\u2212tan\u03b8) = RHS shown\"}]}]}",
+          "reasoning": "Alternative valid method. Official steps: [0] divide by cos\u03b8 \u2014 candidate doesn't do that, but alternative method. Objectives: [0] transform LHS (1 mark) \u2014 candidate rationalizes and simplifies to sec+tan; that's a valid alternative achieving the objective of reducing LHS. Award [0]? The objective is transforming LHS to tan/sec form; candidate's route is valid alternative. Award [0] (1.0). [1] uses sec\u00b2\u2212tan\u00b2 identity: candidate uses it in E0013. Award [1]? [1] objective: rewriting 1 as sec\u00b2\u2212tan\u00b2. Candidate uses identity at end. Hmm, [1] and [2] are about factoring with sec\u00b2\u2212tan\u00b2 substitution. Candidate's method doesn't do that. [3]: getting sec+tan and multiplying by conjugate (sec\u2212tan)/(sec\u2212tan) \u2014 candidate does equivalent: uses (sec\u2212tan)(sec+tan)=1 to get 1/(sec\u2212tan). [4]: final result = 1/(sec\u2212tan) = RHS. Award [4].\n\n[1]: candidate uses sec\u00b2\u2212tan\u00b2=1 identity (E0013) \u2014 that's the underlying objective of step [1]? Step [1] rewrites numerator using 1=sec\u00b2\u2212tan\u00b2. Candidate demonstrates knowledge of identity but in different context. I'd award [1] as equivalent use of identity? Risky. Step [2] factoring \u2014 not done. [3] \u2014 candidate gets sec+tan and converts to 1/(sec\u2212tan) via conjugate identity \u2014 equivalent to [3]+[4]. Award [3] and [4].\n\n[1]: award (identity use, E0013). [2]: not demonstrated \u2014 no factoring step equivalent. Actually candidate factored numerator/denominator (E0005, E0008) \u2014 but that's different factoring. Not equivalent to [2]'s objective. Deny [2].\n\nTotal: 0:1, 1:0.5, 3:0.5, 4:0.5 = 2.5.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Alternative valid method. Official steps: [0] divide by cos\u03b8 \u2014 candidate doesn't do that, but alternative method. Objectives: [0] transform LHS (1 mark) \u2014 candidate rationalizes and simplifies to sec+tan; that's a valid alternative achieving the objective of reducing LHS. Award [0]? The objective is transforming LHS to tan/sec form; candidate's route is valid alternative. Award [0] (1.0). [1] uses sec\u00b2\u2212tan\u00b2 identity: candidate uses it in E0013. Award [1]? [1] objective: rewriting 1 as sec\u00b2\u2212tan\u00b2. Candidate uses identity at end. Hmm, [1] and [2] are about factoring with sec\u00b2\u2212tan\u00b2 substitution. Candidate's method doesn't do that. [3]: getting sec+tan and multiplying by conjugate (sec\u2212tan)/(sec\u2212tan) \u2014 candidate does equivalent: uses (sec\u2212tan)(sec+tan)=1 to get 1/(sec\u2212tan). [4]: final result = 1/(sec\u2212tan) = RHS. Award [4].\n\n[1]: candidate uses sec\u00b2\u2212tan\u00b2=1 identity (E0013) \u2014 that's the underlying objective of step [1]? Step [1] rewrites numerator using 1=sec\u00b2\u2212tan\u00b2. Candidate demonstrates knowledge of identity but in different context. I'd award [1] as equivalent use of identity? Risky. Step [2] factoring \u2014 not done. [3] \u2014 candidate gets sec+tan and converts to 1/(sec\u2212tan) via conjugate identity \u2014 equivalent to [3]+[4]. Award [3] and [4].\n\n[1]: award (identity use, E0013). [2]: not demonstrated \u2014 no factoring step equivalent. Actually candidate factored numerator/denominator (E0005, E0008) \u2014 but that's different factoring. Not equivalent to [2]'s objective. Deny [2].\n\nTotal: 0:1, 1:0.5, 3:0.5, 4:0.5 = 2.5.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798131676699,
+                        "endTime": 1798131683263,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0a5b43debc03cc7e65736429af9a139b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000264665",
+              "marketCost": "0.000264665",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000264665",
+              "inferenceCost": "0.000264665",
+              "inputInferenceCost": "0.00010517",
+              "outputInferenceCost": "0.000159495",
+              "generationId": "gen_01MAMFZXFY714GN13CD44C2G3H"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1618,
+      "completion_tokens": 735,
+      "total_tokens": 2353,
+      "cost": 0.000264665,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 450,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000264665,
+      "gateway_cost": 0.000264665
+    },
+    "system_fingerprint": "fp_k68juzrmx9",
+    "generationId": "gen_01MAMFZXFY714GN13CD44C2G3H"
+  }
+}

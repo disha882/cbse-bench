@@ -1,0 +1,232 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-maths-s5-q21",
+    "job": "998fa4489ef79acc23c8ff3b6799e0c9620ba7aca52b80f0c52b2d635930f197",
+    "candidate": "06141aff3f5f04b4749502a12d6751440383a1e75ec6da9dd0b1fe0348b70453",
+    "prompt_sha256": "bfd0e05e69e66373973c59a8b4d1b120b43beb4a22f6dce463b173f5b2a45091",
+    "request": "28e0d01bfa58a65787e68e73eccddb031d9a84e56ae2465b710727eb5be9ba89",
+    "reserved": 5445,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q21",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Let 2 - 5\\sqrt{3} be a rational number.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Assumption of rationality stated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore 2 - 5\\sqrt{3} = \\frac{a}{b} \\text{ where a and b are integers and } b \\neq 0. \\implies \\sqrt{3} = \\frac{2b - a}{5b}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equivalent derivation isolating sqrt(3) as rational expression"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "RHS is rational but LHS is an irrational which is a contradiction to our supposition. Hence 2 - 5\\sqrt{3} is an irrational number.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Contradiction with irrationality of sqrt(3) and conclusion stated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1224,
+      "completion_tokens": 147,
+      "total_tokens": 1371,
+      "cost": 0.000111459,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000111459,
+      "gateway_cost": 0.000111459
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:35:48Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Assumption of rationality stated\",\"evidence\":\"Assume, to the contrary, that \\\\(2 - 5\\\\sqrt{3}\\\\) is rational.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equivalent derivation isolating sqrt(3) as rational expression\",\"evidence\":\"Then, \\\\(5\\\\sqrt{3} = 2 - (2 - 5\\\\sqrt{3})\\\\) is the difference of two rational numbers, hence rational.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Contradiction with irrationality of sqrt(3) and conclusion stated\",\"evidence\":\"This contradicts the given fact that \\\\(\\\\sqrt{3}\\\\) is irrational.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f362e3405720dc891de26dceb47ac81a717720c9492815e30ceec50e93ae2c72",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "4c0d29d81904e59596e4baf9fbcdc7a15b56f1b71910541bfcd104ce6359f404",
+      "answer_sha256": "362dc5e90508073fe7168a6982cfad015e3f06af0236a21b15261538516a7929",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "28e0d01bfa58a65787e68e73eccddb031d9a84e56ae2465b710727eb5be9ba89",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "02c6d4b30536aef74f0f4b397621fdcd5a4649df295549a82ae93be23e621046"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNCZHVGJ4CSGCJ4SQFJGMM",
+    "object": "chat.completion",
+    "created": 1798137349,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Assumption of rationality stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Equivalent derivation isolating sqrt(3) as rational expression\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Contradiction with irrationality of sqrt(3) and conclusion stated\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137347674,
+                        "endTime": 1798137349354,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f5f8bcf20938ced641fe4dd60cc8e500",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000111459",
+              "marketCost": "0.000111459",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000111459",
+              "inferenceCost": "0.000111459",
+              "inputInferenceCost": "0.00007956",
+              "outputInferenceCost": "0.000031899",
+              "generationId": "gen_01MAMNCZHVGJ4CSGCJ4SQFJGMM"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1224,
+      "completion_tokens": 147,
+      "total_tokens": 1371,
+      "cost": 0.000111459,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000111459,
+      "gateway_cost": 0.000111459
+    },
+    "system_fingerprint": "fp_6b1isi18be",
+    "generationId": "gen_01MAMNCZHVGJ4CSGCJ4SQFJGMM"
+  }
+}

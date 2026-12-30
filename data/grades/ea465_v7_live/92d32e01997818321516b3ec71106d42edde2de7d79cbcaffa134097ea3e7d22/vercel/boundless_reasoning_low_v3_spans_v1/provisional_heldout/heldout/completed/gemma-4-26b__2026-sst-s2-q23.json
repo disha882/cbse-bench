@@ -1,0 +1,313 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s2-q23",
+    "job": "b48a210942324ff956e1107de5051270fe1d5ffca7a0a68fbadef81ea31ee30a",
+    "candidate": "dfc270b9fbc1c28cc4b0c44be0ed234788d1c88ea2a2990dea3edd5bb260f242",
+    "prompt_sha256": "97c69d8c1e0cb5a19c843bcd6f8d7a2a418e6b7a387d617e4a6162b76ff4125d",
+    "request": "82b26d54d9bb719d8e8c081e6c3add89f30bedab5e4cf94da5a86b18fd086b01",
+    "reserved": 5617,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s2-q23",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Internal democracy should be strengthened.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Regulating internal affairs with mandatory organizational elections = strengthening internal democracy"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "The growing role of money and muscle power should be checked.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Affidavits on property and criminal cases address money and muscle power; REVIEW: could also be seen as other relevant"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The parties should offer meaningful choices to the voters.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The common workers of the party should be given an opportunity to rise to power.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "It should be made mandatory for political parties to give a minimum number of tickets, about one-third, to women candidates.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Citizens, pressure groups and movements and the media can put pressure on political parties to overcome the challenges.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "It should be able to accommodate the social and regional divisions.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "India should strengthen the multiparty system, keeping in mind its social and geographical diversity.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Both points mapped to listed items"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1274,
+      "completion_tokens": 487,
+      "total_tokens": 1761,
+      "cost": 0.000188489,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 111,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000188489,
+      "gateway_cost": 0.000188489
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:38:58Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Regulating internal affairs with mandatory organizational elections = strengthening internal democracy\",\"evidence\":\"2. **Regulation of internal affairs:** There should be strict laws to regulate the internal affairs of political parties, such as making it mandatory to hold regular organizational elections and maintain a register of members.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Affidavits on property and criminal cases address money and muscle power; REVIEW: could also be seen as other relevant\",\"evidence\":\"1. **Mandatory filing of affidavits:** It should be made compulsory for candidates to file an affidavit giving details of their property and criminal cases.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Both points mapped to listed items\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional other-relevant point needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q23"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a9a580063f42b6f3f641c384a3156c063e4dda886360d129634efb8871e74259",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "7e560be1dde6030b8be5f91865b62322aa821a8e4912d465c815f61ce27a99c4",
+      "answer_sha256": "e598f24a33f73eceea155cbb9ee54e960c679ed363c38acfabbf5ccccac29c80",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "82b26d54d9bb719d8e8c081e6c3add89f30bedab5e4cf94da5a86b18fd086b01",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "5acc655d17be707b9f81bcf1d6506e11c46ae685222670e82e16620572cb5886"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7VA8JE08S4FY7YKP5TEQQ",
+    "object": "chat.completion",
+    "created": 1798123139,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Regulating internal affairs with mandatory organizational elections = strengthening internal democracy\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Affidavits on property and criminal cases address money and muscle power; REVIEW: could also be seen as other relevant\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Both points mapped to listed items\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional other-relevant point needed\"}]}]}",
+          "reasoning": "E0002: affidavit \u2014 this is an anti-defection/electoral reform from the chapter (challenges to political parties... actually affidavit is a reform to check money/muscle power? In NCERT, \"It should be made compulsory for political parties to maintain a register of its members, to follow their own constitution...\" and affidavit is listed under election reform. Affidavit relates to checking criminal candidates \u2014 arguably equivalent to checking money and muscle power. E0003: regulating internal affairs = internal democracy. Award [0] and [1].",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0002: affidavit \u2014 this is an anti-defection/electoral reform from the chapter (challenges to political parties... actually affidavit is a reform to check money/muscle power? In NCERT, \"It should be made compulsory for political parties to maintain a register of its members, to follow their own constitution...\" and affidavit is listed under election reform. Affidavit relates to checking criminal candidates \u2014 arguably equivalent to checking money and muscle power. E0003: regulating internal affairs = internal democracy. Award [0] and [1].",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123137328,
+                        "endTime": 1798123139604,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3f19cf92cd9cc2550558076468e394e5",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000188489",
+              "marketCost": "0.000188489",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000188489",
+              "inferenceCost": "0.000188489",
+              "inputInferenceCost": "0.00008281",
+              "outputInferenceCost": "0.000105679",
+              "generationId": "gen_01MAM7VA8JE08S4FY7YKP5TEQQ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1274,
+      "completion_tokens": 487,
+      "total_tokens": 1761,
+      "cost": 0.000188489,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 111,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000188489,
+      "gateway_cost": 0.000188489
+    },
+    "system_fingerprint": "fp_lkpd6n719i",
+    "generationId": "gen_01MAM7VA8JE08S4FY7YKP5TEQQ"
+  }
+}

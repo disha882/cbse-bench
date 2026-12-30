@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-maths-s4-q28",
+    "job": "ecd224e1c3d9c1f48ea05bd583cf79c6c987b1c151bed854625f92c67ce0537a",
+    "candidate": "6f21aaafb377d9f8e5c24097197b53e0a27535deb10f48027822b11f4f28c0db",
+    "prompt_sha256": "86e083b3158a2655614c7a2608435aaa79f0101faab713838b5274016bf57074",
+    "request": "4f4c4f62bf146f2869ba5ce2ea030cabc7c3d592cfec3f94fa70ccf0e0815b08",
+    "reserved": 5965,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q28",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Dividing Numerator and denominator by cos \\theta, we get = \\frac{\\tan \\theta - 1 + \\sec \\theta}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Divides num and denom by cos\u03b8 giving (tan\u03b8-1+sec\u03b8)/(tan\u03b8+1-sec\u03b8)"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta) - (\\sec^2 \\theta - \\tan^2 \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Substitutes 1=sec\u00b2\u03b8-tan\u00b2\u03b8 in numerator, matching scheme step"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta)(1 - \\sec \\theta + \\tan \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Factors out (tan\u03b8+sec\u03b8) to get (sec\u03b8+tan\u03b8)(1-sec\u03b8+tan\u03b8)/denominator"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\sec \\theta + \\tan \\theta = (\\sec \\theta + \\tan \\theta) \\times \\frac{\\sec \\theta - \\tan \\theta}{\\sec \\theta - \\tan \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cancels to sec\u03b8+tan\u03b8 then multiplies/divides by (sec\u03b8-tan\u03b8)"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sec^2 \\theta - \\tan^2 \\theta}{\\sec \\theta - \\tan \\theta} = \\frac{1}{\\sec \\theta - \\tan \\theta} = R.H.S.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Uses sec\u00b2\u03b8-tan\u00b2\u03b8=1 to obtain 1/(sec\u03b8-tan\u03b8)=RHS"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2059,
+      "completion_tokens": 304,
+      "total_tokens": 2363,
+      "cost": 0.000199803,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000199803,
+      "gateway_cost": 0.000199803
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T13:58:57Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Divides num and denom by cos\u03b8 giving (tan\u03b8-1+sec\u03b8)/(tan\u03b8+1-sec\u03b8)\",\"evidence\":\"$$\\\\text{LHS} = \\\\frac{\\\\tan \\\\theta - 1 + \\\\sec \\\\theta}{\\\\tan \\\\theta + 1 - \\\\sec \\\\theta}$$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Substitutes 1=sec\u00b2\u03b8-tan\u00b2\u03b8 in numerator, matching scheme step\",\"evidence\":\"$$\\\\text{LHS} = \\\\frac{(\\\\tan \\\\theta + \\\\sec \\\\theta) - (\\\\sec^2 \\\\theta - \\\\tan^2 \\\\theta)}{(\\\\tan \\\\theta - \\\\sec \\\\theta) + 1}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Factors out (tan\u03b8+sec\u03b8) to get (sec\u03b8+tan\u03b8)(1-sec\u03b8+tan\u03b8)/denominator\",\"evidence\":\"$$\\\\text{LHS} = \\\\frac{(\\\\tan \\\\theta + \\\\sec \\\\theta) [1 - (\\\\sec \\\\theta - \\\\tan \\\\theta)]}{(\\\\tan \\\\theta - \\\\sec \\\\theta + 1)}$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cancels to sec\u03b8+tan\u03b8 then multiplies/divides by (sec\u03b8-tan\u03b8)\",\"evidence\":\"$$\\\\text{LHS} = \\\\frac{(\\\\sec \\\\theta + \\\\tan \\\\theta)(\\\\sec \\\\theta - \\\\tan \\\\theta)}{\\\\sec \\\\theta - \\\\tan \\\\theta}$$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Uses sec\u00b2\u03b8-tan\u00b2\u03b8=1 to obtain 1/(sec\u03b8-tan\u03b8)=RHS\",\"evidence\":\"$$\\\\text{LHS} = \\\\frac{1}{\\\\sec \\\\theta - \\\\tan \\\\theta} = \\\\text{RHS}$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "359d85292821da54d6e82c84ac670a9bae21853a38e43173ae3d283b7c86b4dc",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "3116279738066bb1a7ae5b18b39eabcb1f011a8458781c57be4e1a48fab5a0f5",
+      "answer_sha256": "36e66078973877ea43e7dd83d4904d271dc6395786a6715c6ec916bd5d443ba7",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "4f4c4f62bf146f2869ba5ce2ea030cabc7c3d592cfec3f94fa70ccf0e0815b08",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "8dc0900818363d7a19c7ed8ef2c67133b42f065727e48ec6d3597b80f9bb0e31"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5J1AGFREAFYBAYV8G6RWE",
+    "object": "chat.completion",
+    "created": 1798120738,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Divides num and denom by cos\u03b8 giving (tan\u03b8-1+sec\u03b8)/(tan\u03b8+1-sec\u03b8)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Substitutes 1=sec\u00b2\u03b8-tan\u00b2\u03b8 in numerator, matching scheme step\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Factors out (tan\u03b8+sec\u03b8) to get (sec\u03b8+tan\u03b8)(1-sec\u03b8+tan\u03b8)/denominator\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"Cancels to sec\u03b8+tan\u03b8 then multiplies/divides by (sec\u03b8-tan\u03b8)\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"Uses sec\u00b2\u03b8-tan\u00b2\u03b8=1 to obtain 1/(sec\u03b8-tan\u03b8)=RHS\"}]}]}",
+          "reasoning": "All steps present.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps present.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120736098,
+                        "endTime": 1798120738103,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0a5b43debc03cc7e65736429af9a139b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000199803",
+              "marketCost": "0.000199803",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000199803",
+              "inferenceCost": "0.000199803",
+              "inputInferenceCost": "0.000133835",
+              "outputInferenceCost": "0.000065968",
+              "generationId": "gen_01MAM5J1AGFREAFYBAYV8G6RWE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2059,
+      "completion_tokens": 304,
+      "total_tokens": 2363,
+      "cost": 0.000199803,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000199803,
+      "gateway_cost": 0.000199803
+    },
+    "system_fingerprint": "fp_hbrwfrl9xh",
+    "generationId": "gen_01MAM5J1AGFREAFYBAYV8G6RWE"
+  }
+}

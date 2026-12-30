@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-sst-s1-q16",
+    "job": "8878e11534a87bf2124daf1d40a52f3b3f459a0f6aff2532ca01c934e586f3e5",
+    "candidate": "c5c20be756c2d077db6b46b4d6e19ce2c4d38d1439d5917a71e63ebaa012ed4e",
+    "prompt_sha256": "b9830c6b8f4b30b57f4cf7ebd054a5a22091f18fd74f879493c06a437661dc2c",
+    "request": "52a35c94c1a2f81065c8f012be6f677d9bc21f73eca83a9365608aa75ae7ee0c",
+    "reserved": 5696,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q16",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Use of organic manure and compost improves soil fertility",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Organic manures improve soil fertility stated."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Provides essential nutrients to crops naturally.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Natural inputs provide essential nutrients to plants."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Growing different crops in sequence help to reduce pests.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Crop rotation reduces pests and diseases.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Biological pest control by using natural predators and bio-pesticides protects crops without harmful chemicals.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Biological pest control not mentioned."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Practice crop rotation to increase productivity of soil.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Crop rotation enhances soil fertility/productivity.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Integrating Drip irrigation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Drip irrigation not mentioned."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Mulching.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Mulching not mentioned."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1332,
+      "completion_tokens": 530,
+      "total_tokens": 1862,
+      "cost": 0.00020159,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 211,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00020159,
+      "gateway_cost": 0.00020159
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:43:12Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Organic manures improve soil fertility stated.\",\"evidence\":\"2. **Use of Organic Manures and Biofertilizers**: Utilizing organic manures and biofertilizers can improve soil fertility and structure. These natural inputs provide essential nutrients to plants, promoting healthy growth and development without the use of synthetic chemicals.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Natural inputs provide essential nutrients to plants.\",\"evidence\":\"2. **Use of Organic Manures and Biofertilizers**: Utilizing organic manures and biofertilizers can improve soil fertility and structure. These natural inputs provide essential nutrients to plants, promoting healthy growth and development without the use of synthetic chemicals.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Crop rotation reduces pests and diseases.\",\"evidence\":\"1. **Crop Rotation and Intercropping**: Implementing crop rotation and intercropping can enhance soil fertility, reduce pests and diseases, and increase biodiversity. This approach can lead to better soil health, which is crucial for organic farming.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Biological pest control not mentioned.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Crop rotation enhances soil fertility/productivity.\",\"evidence\":\"1. **Crop Rotation and Intercropping**: Implementing crop rotation and intercropping can enhance soil fertility, reduce pests and diseases, and increase biodiversity. This approach can lead to better soil health, which is crucial for organic farming.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Drip irrigation not mentioned.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Mulching not mentioned.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Intercropping point could be other relevant but cap applies.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "66b19f18f9198169b4e07a489841d66ee4dc7419c70e9cda14e455b62403788c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "cd072ab5b78c682c901922ce302570e8b94bc95760a8535276020e084532255f",
+      "answer_sha256": "cb7f2abeea954ba6b4364bc7546b7a23573695bdc7008c99568ceb92414a5102",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "52a35c94c1a2f81065c8f012be6f677d9bc21f73eca83a9365608aa75ae7ee0c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "bd18881b1d984a83ffbafba1868bf4f1ad61ab79858f09c6c4e1b4e12bdf8620"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEYPX4YWR6363D3TN6812P",
+    "object": "chat.completion",
+    "created": 1798130593,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Organic manures improve soil fertility stated.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Natural inputs provide essential nutrients to plants.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Crop rotation reduces pests and diseases.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Biological pest control not mentioned.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Crop rotation enhances soil fertility/productivity.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Drip irrigation not mentioned.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Mulching not mentioned.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Intercropping point could be other relevant but cap applies.\"}]}]}",
+          "reasoning": "Two measures explained: crop rotation (reduces pests, soil fertility) and organic manure (nutrients). Award 2 points max. Items: award [0] (organic manure improves soil fertility), [1] (essential nutrients), [2] (crop rotation reduces pests), [4] (crop rotation to increase productivity). Cap 2 \u2014 but I evaluate each item; Python enforces cap. Award [0],[1],[2],[4]? Cap any_n=2. I'll award two best: [0] and [2]... but rule says any 2 points. I'll award [0] and [2] true, others false? Better to award items matching evidence: [0] true, [1] true (nutrients), [2] true, [4] true \u2014 Python caps. I'll mark [0] and [2] awarded, [1],[4] also arguably. To be safe, award [0],[1],[2],[4] true with cap enforced by Python.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Two measures explained: crop rotation (reduces pests, soil fertility) and organic manure (nutrients). Award 2 points max. Items: award [0] (organic manure improves soil fertility), [1] (essential nutrients), [2] (crop rotation reduces pests), [4] (crop rotation to increase productivity). Cap 2 \u2014 but I evaluate each item; Python enforces cap. Award [0],[1],[2],[4]? Cap any_n=2. I'll award two best: [0] and [2]... but rule says any 2 points. I'll award [0] and [2] true, others false? Better to award items matching evidence: [0] true, [1] true (nutrients), [2] true, [4] true \u2014 Python caps. I'll mark [0] and [2] awarded, [1],[4] also arguably. To be safe, award [0],[1],[2],[4] true with cap enforced by Python.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130588597,
+                        "endTime": 1798130593511,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "4741bf906ea178c7d3b16a24e56c2736",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00020159",
+              "marketCost": "0.00020159",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00020159",
+              "inferenceCost": "0.00020159",
+              "inputInferenceCost": "0.00008658",
+              "outputInferenceCost": "0.00011501",
+              "generationId": "gen_01MAMEYPX4YWR6363D3TN6812P"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1332,
+      "completion_tokens": 530,
+      "total_tokens": 1862,
+      "cost": 0.00020159,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 211,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00020159,
+      "gateway_cost": 0.00020159
+    },
+    "system_fingerprint": "fp_wlitp50tqv",
+    "generationId": "gen_01MAMEYPX4YWR6363D3TN6812P"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s3-q30",
+    "job": "d7ae071920f360eb9b7674fbf6ec907d68c7e8e3b3e8c9cdd950dca353759d32",
+    "candidate": "57dd9967e86b48e8337aae1a3e4ce8368be21ca5e52b274fcf000f58f64a9ed5",
+    "prompt_sha256": "bca3139a58fece042e417df0ccde5e8dd13c43cfe804021e4ca49fbb7697b7b1",
+    "request": "7ebe048960aabc583666a88e8803616840c576ee566deba962c21e5bfe298022",
+    "reserved": 2037,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "077e985544d50cdc1aacb855354ad3f9c02c23bb71bacde8d35b568db209811c",
+    "candidate_row_sha256": "57dd9967e86b48e8337aae1a3e4ce8368be21ca5e52b274fcf000f58f64a9ed5",
+    "rubric_sha256": "99cd07ae1907c64cedfca94c141f27219e31bb03b44e4d6b14edee6ce6b38292",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-sst-s3-q30",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Not everyone welcomed the printed book, and those who did also had fears about it.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States many opposed the printed book despite its benefits; fears acknowledged."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Many were apprehensive of the effects that easy access to the printed word and wider circulation of books may pollute the minds of the people.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "New ideas questioning beliefs mentioned but not the fear of print polluting minds of people."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "It was feared that if there was no control over what was printed and read then rebellious and irreligious thoughts might spread.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Charles V's laws to control printing of criticism show fear of spread of critical/irreligious content."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "If that happened the authority of 'valuable' literature would be destroyed.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Scribes' resistance mentioned but not destruction of authority of 'valuable' literature."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Expressed by religious authorities and monarchs, as well as many writers and artists, this anxiety was the basis of widespread criticism of the new printed literature that had begun to circulate.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Opposition by Church (religious authority) and monarch (Charles V) with censorship examples."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "By the seventeenth century, as urban culture bloomed in China, the uses of print diversified.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "Print was no longer used just by scholar-officials. Merchants used print in their everyday life, as they collected trade information.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "Reading increasingly became a leisure activity.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "The new readership preferred fictional narratives, poetry, autobiographies, anthologies of literary masterpieces, and romantic plays.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Rich women began to read.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "Many women began publishing their poetry and plays.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "b",
+        "step": "Wives of scholar-officials published their works and courtesans wrote about their lives.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "b",
+        "step": "This new reading culture was accompanied by a new technology.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1745,
+      "completion_tokens": 932,
+      "total_tokens": 2677,
+      "cost": 0.000315669,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 336,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000315669,
+      "gateway_cost": 0.000315669
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:54:12Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States many opposed the printed book despite its benefits; fears acknowledged.\",\"evidence\":\"The printed book was welcomed for spreading knowledge, but many groups opposed it because it challenged traditional authority and made new ideas easy to circulate.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"New ideas questioning beliefs mentioned but not the fear of print polluting minds of people.\",\"evidence\":\"- Printed books on **medicine, science and vernacular literature** spread new ideas that questioned ancient authorities and old beliefs.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Charles V's laws to control printing of criticism show fear of spread of critical/irreligious content.\",\"evidence\":\"- In 1543, **Emperor Charles V** issued laws to control printing and prohibited publications that criticised the Church or the emperor.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Scribes' resistance mentioned but not destruction of authority of 'valuable' literature.\",\"evidence\":\"- Traditional scholars and scribes resisted print because it threatened the importance of handwritten manuscripts and their established methods of interpretation.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Opposition by Church (religious authority) and monarch (Charles V) with censorship examples.\",\"evidence\":\"- The **Catholic Church** initially regarded printed books\u2014especially those supporting Protestantism\u2014as a threat to its authority.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant point beyond scheme credited.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 118,
+          "end": 281,
+          "quote": "The printed book was welcomed for spreading knowledge, but many groups opposed it because it challenged traditional authority and made new ideas easy to circulate."
+        },
+        {
+          "start": 283,
+          "end": 413,
+          "quote": "- The **Catholic Church** initially regarded printed books\u2014especially those supporting Protestantism\u2014as a threat to its authority."
+        },
+        {
+          "start": 617,
+          "end": 752,
+          "quote": "- In 1543, **Emperor Charles V** issued laws to control printing and prohibited publications that criticised the Church or the emperor."
+        },
+        {
+          "start": 755,
+          "end": 917,
+          "quote": "- Traditional scholars and scribes resisted print because it threatened the importance of handwritten manuscripts and their established methods of interpretation."
+        },
+        {
+          "start": 920,
+          "end": 1056,
+          "quote": "- Printed books on **medicine, science and vernacular literature** spread new ideas that questioned ancient authorities and old beliefs."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s3-q30"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "02edffa16d31f6b1e7964f5909d9d9e4b15e28414f40be1823b8ecbd2c9b0b0b",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "99cd07ae1907c64cedfca94c141f27219e31bb03b44e4d6b14edee6ce6b38292",
+      "answer_sha256": "077e985544d50cdc1aacb855354ad3f9c02c23bb71bacde8d35b568db209811c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7ebe048960aabc583666a88e8803616840c576ee566deba962c21e5bfe298022",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7747ade035244ae0b0cc8d1183b89b57f9c36427774f8b740755606bd8d1c156"
+    }
+  },
+  "response": {
+    "id": "gen_01MARRX56295MDBZMJ7ZDJ3DMH",
+    "object": "chat.completion",
+    "created": 1798275252,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States many opposed the printed book despite its benefits; fears acknowledged.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"New ideas questioning beliefs mentioned but not the fear of print polluting minds of people.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Charles V's laws to control printing of criticism show fear of spread of critical/irreligious content.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Scribes' resistance mentioned but not destruction of authority of 'valuable' literature.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Opposition by Church (religious authority) and monarch (Charles V) with censorship examples.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant point beyond scheme credited.\"}]}]}",
+          "reasoning": "Candidate chose (a). Evaluate items 0-4 (any 5, cap 5). Items 0-4: fears about printed book, apprehensive of polluting minds, fear of rebellious/irreligious thoughts spreading, authority of valuable literature destroyed, expressed by religious authorities/monarchs/writers.\n\nE0002: opposition, challenged authority \u2014 item 0 partially. E0003-E0005: Church, censorship, Charles V laws \u2014 item 4 (religious authorities, monarchs) and item 2 (control over printing, fear of criticism spreading). E0002 \"challenged traditional authority\" ~ item 3? Item 2: feared rebellious/irreligious thoughts spread \u2014 E0004/E0005 censorship of criticism. Item 1: pollute minds \u2014 not clearly. Item 3: authority of valuable literature destroyed \u2014 E0006 threatened established methods of interpretation? Weak.\n\nAward: item0 (E0002), item2 (E0004/E0005 censorship to control spread of critical ideas), item4 (E0003/E0005 religious authorities and monarchs). Item1 uncertain \u2014 E0007 new ideas questioned old beliefs ~ polluting minds? Flag REVIEW maybe. Item3: E0006 threatened importance of manuscripts/interpretation \u2014 not \"valuable literature authority destroyed\". I'll award 0,2,4; flag 1 REVIEW awarded? E0007 \"spread new ideas that questioned ancient authorities and old beliefs\" \u2014 close to irreligious/rebellious thoughts (item2) rather than polluting minds. I'll award item1 false, item3 false. Total 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate chose (a). Evaluate items 0-4 (any 5, cap 5). Items 0-4: fears about printed book, apprehensive of polluting minds, fear of rebellious/irreligious thoughts spreading, authority of valuable literature destroyed, expressed by religious authorities/monarchs/writers.\n\nE0002: opposition, challenged authority \u2014 item 0 partially. E0003-E0005: Church, censorship, Charles V laws \u2014 item 4 (religious authorities, monarchs) and item 2 (control over printing, fear of criticism spreading). E0002 \"challenged traditional authority\" ~ item 3? Item 2: feared rebellious/irreligious thoughts spread \u2014 E0004/E0005 censorship of criticism. Item 1: pollute minds \u2014 not clearly. Item 3: authority of valuable literature destroyed \u2014 E0006 threatened established methods of interpretation? Weak.\n\nAward: item0 (E0002), item2 (E0004/E0005 censorship to control spread of critical ideas), item4 (E0003/E0005 religious authorities and monarchs). Item1 uncertain \u2014 E0007 new ideas questioned old beliefs ~ polluting minds? Flag REVIEW maybe. Item3: E0006 threatened importance of manuscripts/interpretation \u2014 not \"valuable literature authority destroyed\". I'll award 0,2,4; flag 1 REVIEW awarded? E0007 \"spread new ideas that questioned ancient authorities and old beliefs\" \u2014 close to irreligious/rebellious thoughts (item2) rather than polluting minds. I'll award item1 false, item3 false. Total 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275241214,
+                        "endTime": 1798275252836,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "781e5a8a226d23616aff5bbb791e467e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000315669",
+              "marketCost": "0.000315669",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000315669",
+              "inferenceCost": "0.000315669",
+              "inputInferenceCost": "0.000113425",
+              "outputInferenceCost": "0.000202244",
+              "generationId": "gen_01MARRX56295MDBZMJ7ZDJ3DMH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1745,
+      "completion_tokens": 932,
+      "total_tokens": 2677,
+      "cost": 0.000315669,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 336,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000315669,
+      "gateway_cost": 0.000315669
+    },
+    "system_fingerprint": "fp_0k6dnhrbi0",
+    "generationId": "gen_01MARRX56295MDBZMJ7ZDJ3DMH"
+  }
+}

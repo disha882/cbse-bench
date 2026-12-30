@@ -1,0 +1,219 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "llama-4-scout__2026-maths-s5-q3",
+    "job": "1a56d70c9ce6454c711e4e98f2409e0c714157c435617342992a1d7bf0f94976",
+    "candidate": "8d079fc25921c46b9e75103cb3ca78a489cdbaa79d7612fa2824e4c6acc9c226",
+    "rubric_sha256": "927838116ef2854d84ddc8b24231044052904eeb12a5d12a68765e3442eb3ff9",
+    "request": "d308df8bc575dd3121a23cdbc62463737bdd316b0c3103b5d6d21e193c1fa5d5",
+    "reserved": 1387620,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q3",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 0.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Sol. (B) (x + 3)(-x + 8)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate chose (C); correct answer is (B). Expansion also contains sign error (x^2-5x-24)."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1552,
+      "completion_tokens": 85,
+      "total_tokens": 1637,
+      "cost": 0.000119325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000119325,
+      "gateway_cost": 0.000119325
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:41:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate chose (C); correct answer is (B). Expansion also contains sign error (x^2-5x-24).\",\"evidence\":\"The best answer is C.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q3"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0174acce74cb5c15650e76c2bada84dbf3a4706c075250e6c0686bb8914e9e08",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "927838116ef2854d84ddc8b24231044052904eeb12a5d12a68765e3442eb3ff9",
+      "answer_sha256": "c0a1ec5b94808d70ccb1a0895f39a75d60f54605ccc809445ed22f4f8446a954",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d308df8bc575dd3121a23cdbc62463737bdd316b0c3103b5d6d21e193c1fa5d5",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "92ea5db76557d2c0d8e973f1c2c159bdef7b41c35e13c95ac33a4f7e7214e430"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPKGGSYD71RD4NM36FS2V26",
+    "object": "chat.completion",
+    "created": 1798202476,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Candidate chose (C); correct answer is (B). Expansion also contains sign error (x^2-5x-24).\"}]}]}",
+          "reasoning": "Candidate answered C, correct is B. No marks.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate answered C, correct is B. No marks.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798202475361,
+                        "endTime": 1798202476580,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6c014d39308f9e6f0350f6fb16f7ae33",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000119325",
+              "marketCost": "0.000119325",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000119325",
+              "inferenceCost": "0.000119325",
+              "inputInferenceCost": "0.00010088",
+              "outputInferenceCost": "0.000018445",
+              "generationId": "gen_01MAPKGGSYD71RD4NM36FS2V26"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1552,
+      "completion_tokens": 85,
+      "total_tokens": 1637,
+      "cost": 0.000119325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000119325,
+      "gateway_cost": 0.000119325
+    },
+    "system_fingerprint": "fp_xqp65avk1t",
+    "generationId": "gen_01MAPKGGSYD71RD4NM36FS2V26"
+  }
+}

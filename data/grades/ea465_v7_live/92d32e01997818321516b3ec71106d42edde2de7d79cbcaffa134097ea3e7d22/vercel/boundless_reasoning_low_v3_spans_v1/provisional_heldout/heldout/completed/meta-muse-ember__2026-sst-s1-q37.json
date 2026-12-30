@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-sst-s1-q37",
+    "job": "0003597a1d6f0ec5195746e8186c30d114bf2f2af74687e988f1145712b210dd",
+    "candidate": "ad5e8b3ed3cddc3596e768d49c5fdfe652687acaebdd5a5f9a165cfab149a1e6",
+    "prompt_sha256": "8e6fe9c5fc3cbd32e6bc8a5089d0828dd6c545541a9ea42762eb527f595f8073",
+    "request": "fa551247430811d729c14590e2fbeb1a672d00fe80e132fa4c46e7a00d086393",
+    "reserved": 5668,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q37",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Sustainable development is environment friendly economic development.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Development harming environment implies environment-friendly development idea"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "It is essential to conserve resources for future generation.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Resources limited, conserved for future generations"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Resources are to be utilized in consonance with their availability.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Indiscriminate use depletes resources; use per availability"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Present requirements are to be managed in sustainable and judicious manner.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 3 reached; judicious present management point present but capped"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Scientists, economists, philosophers and other social scientists are working together for sustainable development.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Groundwater is an example of renewable resources. These resources are replenished by nature as in the case of crops and plants.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Groundwater example present but capped at 3 marks"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Our future is linked with essential resources are getting depleted at a fast rate.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not explicitly stated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1284,
+      "completion_tokens": 419,
+      "total_tokens": 1703,
+      "cost": 0.000174383,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000174383,
+      "gateway_cost": 0.000174383
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:09:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Development harming environment implies environment-friendly development idea\",\"evidence\":\"Sustainable development is essential because resources are limited and their indiscriminate exploitation will exhaust them and harm the environment for future generations.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Resources limited, conserved for future generations\",\"evidence\":\"Sustainable development is essential because resources are limited and their indiscriminate exploitation will exhaust them and harm the environment for future generations.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Indiscriminate use depletes resources; use per availability\",\"evidence\":\"1. **Conservation of resources:** Non-renewable resources like coal and petroleum will finish soon, and renewable resources like groundwater can also deplete if overused, e.g., falling water table in Punjab.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 3 reached; judicious present management point present but capped\",\"evidence\":\"3. **Equity for future:** Development must meet present needs without compromising the needs of future generations.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Groundwater example present but capped at 3 marks\",\"evidence\":\"1. **Conservation of resources:** Non-renewable resources like coal and petroleum will finish soon, and renewable resources like groundwater can also deplete if overused, e.g., falling water table in Punjab.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not explicitly stated\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Other relevant examples present but capped at 3 marks\",\"evidence\":\"**Examples:** Using solar and wind energy instead of fossil fuels, rainwater harvesting in Rajasthan to recharge groundwater, and afforestation to restore forests.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "169fe08d79c6becea9b0b405c25cfc8131cbaff29d99cc77a6f4b73ef79e6e3d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "172fda6ca5310c39033a5883ff1f86a6c21f12ab6039683e5105bafcb3c2f13f",
+      "answer_sha256": "322bca6771268af084afbe25d2da320795a50d7941b729212864a4ccf85fb403",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "fa551247430811d729c14590e2fbeb1a672d00fe80e132fa4c46e7a00d086393",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "fd56ce9979b4c4c1ecbb8217ad0a04ea139c8169ac4a06f45c811f34c8a236ce"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGEM664BXBSSBNR46HN31X",
+    "object": "chat.completion",
+    "created": 1798132161,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Development harming environment implies environment-friendly development idea\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Resources limited, conserved for future generations\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Indiscriminate use depletes resources; use per availability\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Cap of 3 reached; judicious present management point present but capped\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Groundwater example present but capped at 3 marks\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not explicitly stated\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Other relevant examples present but capped at 3 marks\"}]}]}",
+          "reasoning": "Award 3 of: [0] environment friendly development \u2014 E0001 mentions harm environment; [1] conserve for future \u2014 E0001/E0002; [2] resources utilized per availability \u2014 E0002; [3] judicious present management \u2014 E0004; [5] groundwater example \u2014 E0002/E0005. Cap 3. Pick earliest three: [0],[1],[2].",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award 3 of: [0] environment friendly development \u2014 E0001 mentions harm environment; [1] conserve for future \u2014 E0001/E0002; [2] resources utilized per availability \u2014 E0002; [3] judicious present management \u2014 E0004; [5] groundwater example \u2014 E0002/E0005. Cap 3. Pick earliest three: [0],[1],[2].",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132158702,
+                        "endTime": 1798132161797,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "520c2dde264abcda4822009ebb66f7b1",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000174383",
+              "marketCost": "0.000174383",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000174383",
+              "inferenceCost": "0.000174383",
+              "inputInferenceCost": "0.00008346",
+              "outputInferenceCost": "0.000090923",
+              "generationId": "gen_01MAMGEM664BXBSSBNR46HN31X"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1284,
+      "completion_tokens": 419,
+      "total_tokens": 1703,
+      "cost": 0.000174383,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000174383,
+      "gateway_cost": 0.000174383
+    },
+    "system_fingerprint": "fp_99tedg7kbs",
+    "generationId": "gen_01MAMGEM664BXBSSBNR46HN31X"
+  }
+}

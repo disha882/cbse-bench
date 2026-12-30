@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s5-q14",
+    "job": "7867119ea3d8ed049d4a2cd065cbdac3c04a681827c41d312209acec1f0d86f2",
+    "candidate": "3cb55f314bff3cd602e616f06b6fd8c8a8becd941259c016c7ca2775cf64abad",
+    "prompt_sha256": "86f9693aa437fb4492c428240f16b34d5100d636a3dc1f7b9d8f058cb72ff898",
+    "request": "e15f5a2c92c586692cfd5e75bbf1e9d52423169c5209de640b5f8e204c1bb398",
+    "reserved": 5641,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q14",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Plastics being non-biodegradable persist in environment for a long time.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Non-biodegradable plastics persist in environment"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Alternative - Jute or cloth bag",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Jute/cloth bags given"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Pesticides and chemical fertilizers are not biodegradable. They accumulate progressively at each trophic level. As human beings occupy the top level in any food chain the maximum concentration of these chemicals get accumulated in our bodies.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Accumulation at each trophic level reaching humans via food chain"
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "This Phenomenon is biological magnification.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Biological magnification named"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1307,
+      "completion_tokens": 221,
+      "total_tokens": 1528,
+      "cost": 0.000132912,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000132912,
+      "gateway_cost": 0.000132912
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:06:15Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Non-biodegradable plastics persist in environment\",\"evidence\":\"(a) **Harmful effect:** Plastic bags are non-biodegradable, meaning they persist in the environment for hundreds of years, causing soil and water pollution.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Jute/cloth bags given\",\"evidence\":\"**Alternatives:** Jute bags, cloth bags, or paper bags.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Accumulation at each trophic level reaching humans via food chain\",\"evidence\":\"(b) **How chemicals reach our bodies:** These chemicals are absorbed by water plants and crops from the soil and water bodies. When herbivores eat these plants and carnivores eat the herbivores, the concentration of these harmful chemicals increases progressively at each trophic level. Eventually, they enter the human body through the consumption of these contaminated food items.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Biological magnification named\",\"evidence\":\"**Phenomenon:** Biological magnification (or Biomagnification).\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No extra relevant point beyond scheme needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c98af95596e4b6f1fad052ee669584bd27a029b8d23e4e8cb9097a8937437bc7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f698e9d100149098cd60dbb446bf2a5c3efb6be564420b4bca6a03901fd25caf",
+      "answer_sha256": "43175c99cb30e2eb7e9ba5dc5f451f1a2b2fd540569b4e2dfa1f6c6fb3547afd",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "e15f5a2c92c586692cfd5e75bbf1e9d52423169c5209de640b5f8e204c1bb398",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7b4d00715bca2e1a282e137d3e2a949b60eb3a386c2dd77be79a1a3c67bc73a6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5ZDQ73QMATREVPT6G3WPM",
+    "object": "chat.completion",
+    "created": 1798121176,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Non-biodegradable plastics persist in environment\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Jute/cloth bags given\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Accumulation at each trophic level reaching humans via food chain\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Biological magnification named\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme needed\"}]}]}",
+          "reasoning": "All correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121174969,
+                        "endTime": 1798121176547,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bf303890955fd2f249dcd4f0afe0f529",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000132912",
+              "marketCost": "0.000132912",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000132912",
+              "inferenceCost": "0.000132912",
+              "inputInferenceCost": "0.000084955",
+              "outputInferenceCost": "0.000047957",
+              "generationId": "gen_01MAM5ZDQ73QMATREVPT6G3WPM"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1307,
+      "completion_tokens": 221,
+      "total_tokens": 1528,
+      "cost": 0.000132912,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000132912,
+      "gateway_cost": 0.000132912
+    },
+    "system_fingerprint": "fp_ekpjw4ktdj",
+    "generationId": "gen_01MAM5ZDQ73QMATREVPT6G3WPM"
+  }
+}

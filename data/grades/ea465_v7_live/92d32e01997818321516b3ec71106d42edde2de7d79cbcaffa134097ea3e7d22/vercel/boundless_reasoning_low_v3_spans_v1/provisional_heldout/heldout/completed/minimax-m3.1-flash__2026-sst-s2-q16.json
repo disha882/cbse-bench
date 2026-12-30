@@ -1,0 +1,694 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-sst-s2-q16",
+    "job": "10830a734922c1444de0152f3d8670676dc04a183eb6bb25a55e2fc015c9c3e7",
+    "candidate": "8b43e3448fec73c7679133ceb350788b3988bb0337b4093c438da34cdadceae0",
+    "prompt_sha256": "363dcb58b227240564546d7f9e01412f0254528e51a3e58331aeb6dc388f4f02",
+    "request": "e7b5e2135ee4df671facb6f51099baa4c89e0c4317c5f1f19e6b8b14400dec65",
+    "reserved": 5327,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s2-q16",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Proximity of jute producing area.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Raw material proximity to jute producing area stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Inexpensive and well-connected water transport.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "River transport (Ganga-Hugli) mentioned; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Abundant water for processing raw jute.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Abundant water for processing not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Good network of railways and roadways.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Roads and railways network stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Cheap labour.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Cheap labour stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "Kolkata as a large urban centre provides banking, insurance and port facilities for export of jute goods.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Kolkata banking/industrial infrastructure stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Other relevant: perishable bulky raw material; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "Treating hot water and effluents before releasing them in water.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Treat effluents before discharge stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "Primary treatment by mechanical means.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Primary treatment (screening, sedimentation) stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Secondary treatment by biological process.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Secondary biological treatment stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "Tertiary treatment by biological, chemical and physical processes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Tertiary chemical treatment stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "b",
+        "step": "Particulate matter in the air can be reduced by fitting smoke stacks to factories with electrostatic precipitators, fabric filters, scrubbers and inertial separators.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Smokestacks with scrubbers, ESP, filters stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "b",
+        "step": "Smoke can be reduced by using oil and gas instead of coal in factories.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Oil/gas instead of coal not mentioned"
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "b",
+        "step": "Machinery and equipment can be used, and generators should be fitted with silencers.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Silencers for machinery/generators not mentioned"
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "b",
+        "step": "Machinery should be redesigned to increase energy efficiency and reduced noise.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Energy-efficient devices stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "b",
+        "step": "Noise absorbing materials should be used.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Noise absorbing materials not mentioned"
+      },
+      {
+        "step_index": 16,
+        "part": "",
+        "choice": "b",
+        "step": "Minimise waste generation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Waste management/minimise waste stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 17,
+        "part": "",
+        "choice": "b",
+        "step": "Provide green belts for nurturing ecological balance.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Green belts around industries stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 18,
+        "part": "",
+        "choice": "b",
+        "step": "Ecological monitoring and reviews should be ensured.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "REVIEW: regular monitoring by Pollution Control Boards accepted as ecological monitoring; not counted by enforced rule"
+      },
+      {
+        "step_index": 19,
+        "part": "",
+        "choice": "b",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Other relevant: legal acts and enforcement; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2044,
+      "completion_tokens": 1162,
+      "total_tokens": 3206,
+      "cost": 0.000385014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 314,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000385014,
+      "gateway_cost": 0.000385014
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:37:27Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Raw material proximity to jute producing area stated\",\"evidence\":\"1. **Raw material availability:** West Bengal is the largest producer of jute in India, so mills get abundant, cheap raw material locally.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"River transport (Ganga-Hugli) mentioned\",\"evidence\":\"5. **Transport and market facilities:** Well-developed river transport (Ganga\u2013Hugli), roads and railways, and markets such as Kolkata facilitate movement of raw material and finished goods.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Abundant water for processing not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Roads and railways network stated\",\"evidence\":\"5. **Transport and market facilities:** Well-developed river transport (Ganga\u2013Hugli), roads and railways, and markets such as Kolkata facilitate movement of raw material and finished goods.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Cheap labour stated\",\"evidence\":\"4. **Cheap and skilled labour:** The densely populated region provides abundant cheap labour, including skilled weavers.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Kolkata banking/industrial infrastructure stated\",\"evidence\":\"6. **Early industrial tradition and infrastructure:** Jute mills were set up in Bengal in the 19th century, and the region has well-developed power supply, banking and industrial infrastructure.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: perishable bulky raw material\",\"evidence\":\"2. **Perishable, bulky raw material:** Jute deteriorates quickly and is costly to transport over long distances, so processing must be done near the growing areas.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Treat effluents before discharge stated\",\"evidence\":\"2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs).\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Primary treatment (screening, sedimentation) stated\",\"evidence\":\"2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs).\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Secondary biological treatment stated\",\"evidence\":\"2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs).\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Tertiary chemical treatment stated\",\"evidence\":\"2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs).\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Smokestacks with scrubbers, ESP, filters stated\",\"evidence\":\"3. **Control air pollution** by fitting smokestacks with scrubbers, electrostatic precipitators and cyclone separators, and by using filters to trap particulate matter.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Oil/gas instead of coal not mentioned\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Silencers for machinery/generators not mentioned\",\"evidence\":null},{\"item\":14,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Energy-efficient devices stated\",\"evidence\":\"4. **Conserve energy** by using energy-efficient devices and solar energy, thereby reducing fuel consumption and emissions.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Noise absorbing materials not mentioned\",\"evidence\":null},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Waste management/minimise waste stated\",\"evidence\":\"5. **Manage solid waste** by using biodegradable raw materials and packaging, and disposing of hazardous waste safely.\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Green belts around industries stated\",\"evidence\":\"7. **Afforestation and public awareness:** Develop green belts around industrial areas and spread awareness among people about pollution control.\"},{\"item\":18,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"REVIEW: regular monitoring by Pollution Control Boards accepted as ecological monitoring\",\"evidence\":\"6. **Legal and administrative measures:** Strict enforcement of the Water (Prevention and Control of Pollution) Act, 1974, the Air (Prevention and Control of Pollution) Act, 1981 and the Environment Protection Act, 1986, with regular monitoring by the State Pollution Control Boards and penalties for violators.\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: legal acts and enforcement\",\"evidence\":\"6. **Legal and administrative measures:** Strict enforcement of the Water (Prevention and Control of Pollution) Act, 1974, the Air (Prevention and Control of Pollution) Act, 1981 and the Environment Protection Act, 1986, with regular monitoring by the State Pollution Control Boards and penalties for violators.\"},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional other-relevant point beyond those counted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 73,
+          "end": 211,
+          "quote": "1. **Raw material availability:** West Bengal is the largest producer of jute in India, so mills get abundant, cheap raw material locally."
+        },
+        {
+          "start": 212,
+          "end": 375,
+          "quote": "2. **Perishable, bulky raw material:** Jute deteriorates quickly and is costly to transport over long distances, so processing must be done near the growing areas."
+        },
+        {
+          "start": 516,
+          "end": 636,
+          "quote": "4. **Cheap and skilled labour:** The densely populated region provides abundant cheap labour, including skilled weavers."
+        },
+        {
+          "start": 637,
+          "end": 826,
+          "quote": "5. **Transport and market facilities:** Well-developed river transport (Ganga\u2013Hugli), roads and railways, and markets such as Kolkata facilitate movement of raw material and finished goods."
+        },
+        {
+          "start": 827,
+          "end": 1021,
+          "quote": "6. **Early industrial tradition and infrastructure:** Jute mills were set up in Bengal in the 19th century, and the region has well-developed power supply, banking and industrial infrastructure."
+        }
+      ],
+      "b": [
+        {
+          "start": 1170,
+          "end": 1421,
+          "quote": "2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs)."
+        },
+        {
+          "start": 1422,
+          "end": 1590,
+          "quote": "3. **Control air pollution** by fitting smokestacks with scrubbers, electrostatic precipitators and cyclone separators, and by using filters to trap particulate matter."
+        },
+        {
+          "start": 1591,
+          "end": 1714,
+          "quote": "4. **Conserve energy** by using energy-efficient devices and solar energy, thereby reducing fuel consumption and emissions."
+        },
+        {
+          "start": 1715,
+          "end": 1833,
+          "quote": "5. **Manage solid waste** by using biodegradable raw materials and packaging, and disposing of hazardous waste safely."
+        },
+        {
+          "start": 1834,
+          "end": 2145,
+          "quote": "6. **Legal and administrative measures:** Strict enforcement of the Water (Prevention and Control of Pollution) Act, 1974, the Air (Prevention and Control of Pollution) Act, 1981 and the Environment Protection Act, 1986, with regular monitoring by the State Pollution Control Boards and penalties for violators."
+        },
+        {
+          "start": 2146,
+          "end": 2291,
+          "quote": "7. **Afforestation and public awareness:** Develop green belts around industrial areas and spread awareness among people about pollution control."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Raw material proximity to jute producing area stated",
+        "evidence": "1. **Raw material availability:** West Bengal is the largest producer of jute in India, so mills get abundant, cheap raw material locally."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "River transport (Ganga-Hugli) mentioned",
+        "evidence": "5. **Transport and market facilities:** Well-developed river transport (Ganga\u2013Hugli), roads and railways, and markets such as Kolkata facilitate movement of raw material and finished goods."
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Abundant water for processing not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Roads and railways network stated",
+        "evidence": "5. **Transport and market facilities:** Well-developed river transport (Ganga\u2013Hugli), roads and railways, and markets such as Kolkata facilitate movement of raw material and finished goods."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Cheap labour stated",
+        "evidence": "4. **Cheap and skilled labour:** The densely populated region provides abundant cheap labour, including skilled weavers."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Kolkata banking/industrial infrastructure stated",
+        "evidence": "6. **Early industrial tradition and infrastructure:** Jute mills were set up in Bengal in the 19th century, and the region has well-developed power supply, banking and industrial infrastructure."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Other relevant: perishable bulky raw material",
+        "evidence": "2. **Perishable, bulky raw material:** Jute deteriorates quickly and is costly to transport over long distances, so processing must be done near the growing areas."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Treat effluents before discharge stated",
+        "evidence": "2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs)."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Primary treatment (screening, sedimentation) stated",
+        "evidence": "2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs)."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Secondary biological treatment stated",
+        "evidence": "2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs)."
+      },
+      {
+        "item": 10,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Tertiary chemical treatment stated",
+        "evidence": "2. **Treat effluents before discharge** in three stages \u2014 primary (screening, sedimentation), secondary (biological treatment of organic matter) and tertiary (chemical treatment such as chlorination) \u2014 through common effluent treatment plants (CETPs)."
+      },
+      {
+        "item": 11,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Smokestacks with scrubbers, ESP, filters stated",
+        "evidence": "3. **Control air pollution** by fitting smokestacks with scrubbers, electrostatic precipitators and cyclone separators, and by using filters to trap particulate matter."
+      },
+      {
+        "item": 12,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Oil/gas instead of coal not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 13,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Silencers for machinery/generators not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 14,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Energy-efficient devices stated",
+        "evidence": "4. **Conserve energy** by using energy-efficient devices and solar energy, thereby reducing fuel consumption and emissions."
+      },
+      {
+        "item": 15,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Noise absorbing materials not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 16,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Waste management/minimise waste stated",
+        "evidence": "5. **Manage solid waste** by using biodegradable raw materials and packaging, and disposing of hazardous waste safely."
+      },
+      {
+        "item": 17,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Green belts around industries stated",
+        "evidence": "7. **Afforestation and public awareness:** Develop green belts around industrial areas and spread awareness among people about pollution control."
+      },
+      {
+        "item": 18,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "REVIEW: regular monitoring by Pollution Control Boards accepted as ecological monitoring",
+        "evidence": "6. **Legal and administrative measures:** Strict enforcement of the Water (Prevention and Control of Pollution) Act, 1974, the Air (Prevention and Control of Pollution) Act, 1981 and the Environment Protection Act, 1986, with regular monitoring by the State Pollution Control Boards and penalties for violators."
+      },
+      {
+        "item": 19,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Other relevant: legal acts and enforcement",
+        "evidence": "6. **Legal and administrative measures:** Strict enforcement of the Water (Prevention and Control of Pollution) Act, 1974, the Air (Prevention and Control of Pollution) Act, 1981 and the Environment Protection Act, 1986, with regular monitoring by the State Pollution Control Boards and penalties for violators."
+      },
+      {
+        "item": 20,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No additional other-relevant point beyond those counted",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1319456b1d10deb5e99f9cfdd0818f687e719fdb7311cd1f7b316eccbbf219fe",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "eb379557429bcd8d59b2c078f65e2d50414b98d391aca2da701549590f15c3cb",
+      "answer_sha256": "e1adf6a098aae939c0571fb590fca70474c4e3313d59da90fbf20197df848800",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "e7b5e2135ee4df671facb6f51099baa4c89e0c4317c5f1f19e6b8b14400dec65",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "70a8060121f18567769bff4a893b45427fb693550b2c4011ebece1b6dae9bb45"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMJ1VDZFNY8E5P9A9AF63BQ",
+    "object": "chat.completion",
+    "created": 1798133848,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Raw material proximity to jute producing area stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"River transport (Ganga-Hugli) mentioned\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":null,\"reason\":\"Abundant water for processing not mentioned\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Roads and railways network stated\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Cheap labour stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Kolkata banking/industrial infrastructure stated\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Other relevant: perishable bulky raw material\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Treat effluents before discharge stated\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Primary treatment (screening, sedimentation) stated\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Secondary biological treatment stated\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Tertiary chemical treatment stated\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Smokestacks with scrubbers, ESP, filters stated\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":null,\"reason\":\"Oil/gas instead of coal not mentioned\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":null,\"reason\":\"Silencers for machinery/generators not mentioned\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Energy-efficient devices stated\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":null,\"reason\":\"Noise absorbing materials not mentioned\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Waste management/minimise waste stated\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Green belts around industries stated\"},{\"item\":18,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"REVIEW: regular monitoring by Pollution Control Boards accepted as ecological monitoring\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Other relevant: legal acts and enforcement\"},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional other-relevant point beyond those counted\"}]}]}",
+          "reasoning": "Candidate answered both (a) and (b). Rules: any 5 of each, cap 5. Evaluate items 0-6 for (a), 7-19 for (b), 20 other.\n\n(a):\n0: proximity of jute area \u2014 E0002 yes.\n1: water transport \u2014 E0006 river transport yes.\n2: abundant water \u2014 not mentioned. No.\n3: railways/roadways \u2014 E0006 yes.\n4: cheap labour \u2014 E0005 yes.\n5: Kolkata banking/insurance/port \u2014 E0006 mentions Kolkata markets, E0007 banking infrastructure. Award yes (E0007).\n6: other relevant \u2014 E0003 perishable raw material. Yes.\n\n(b):\n7: treating hot water/effluents before release \u2014 E0010 yes.\n8: primary treatment \u2014 E0010 yes.\n9: secondary \u2014 E0010 yes.\n10: tertiary \u2014 E0010 yes.\n11: smoke stacks with ESP, scrubbers, filters \u2014 E0011 yes.\n12: oil/gas instead of coal \u2014 no.\n13: silencers \u2014 no.\n14: energy efficiency \u2014 E0012 yes.\n15: noise absorbing \u2014 no.\n16: minimise waste \u2014 E0013 yes.\n17: green belts \u2014 E0015 yes.\n18: ecological monitoring \u2014 E0014 monitoring by boards? \"regular monitoring by State Pollution Control Boards\" \u2014 arguably yes, REVIEW maybe. Award yes.\n19: other relevant \u2014 E0014 legal acts. Yes.\n\nCap 5 each.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate answered both (a) and (b). Rules: any 5 of each, cap 5. Evaluate items 0-6 for (a), 7-19 for (b), 20 other.\n\n(a):\n0: proximity of jute area \u2014 E0002 yes.\n1: water transport \u2014 E0006 river transport yes.\n2: abundant water \u2014 not mentioned. No.\n3: railways/roadways \u2014 E0006 yes.\n4: cheap labour \u2014 E0005 yes.\n5: Kolkata banking/insurance/port \u2014 E0006 mentions Kolkata markets, E0007 banking infrastructure. Award yes (E0007).\n6: other relevant \u2014 E0003 perishable raw material. Yes.\n\n(b):\n7: treating hot water/effluents before release \u2014 E0010 yes.\n8: primary treatment \u2014 E0010 yes.\n9: secondary \u2014 E0010 yes.\n10: tertiary \u2014 E0010 yes.\n11: smoke stacks with ESP, scrubbers, filters \u2014 E0011 yes.\n12: oil/gas instead of coal \u2014 no.\n13: silencers \u2014 no.\n14: energy efficiency \u2014 E0012 yes.\n15: noise absorbing \u2014 no.\n16: minimise waste \u2014 E0013 yes.\n17: green belts \u2014 E0015 yes.\n18: ecological monitoring \u2014 E0014 monitoring by boards? \"regular monitoring by State Pollution Control Boards\" \u2014 arguably yes, REVIEW maybe. Award yes.\n19: other relevant \u2014 E0014 legal acts. Yes.\n\nCap 5 each.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133837272,
+                        "endTime": 1798133848653,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "34b7cddd5eb92c463cfd2c25a0fc0a77",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000385014",
+              "marketCost": "0.000385014",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000385014",
+              "inferenceCost": "0.000385014",
+              "inputInferenceCost": "0.00013286",
+              "outputInferenceCost": "0.000252154",
+              "generationId": "gen_01MAMJ1VDZFNY8E5P9A9AF63BQ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2044,
+      "completion_tokens": 1162,
+      "total_tokens": 3206,
+      "cost": 0.000385014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 314,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000385014,
+      "gateway_cost": 0.000385014
+    },
+    "system_fingerprint": "fp_ebmaxh3gq3",
+    "generationId": "gen_01MAMJ1VDZFNY8E5P9A9AF63BQ"
+  }
+}

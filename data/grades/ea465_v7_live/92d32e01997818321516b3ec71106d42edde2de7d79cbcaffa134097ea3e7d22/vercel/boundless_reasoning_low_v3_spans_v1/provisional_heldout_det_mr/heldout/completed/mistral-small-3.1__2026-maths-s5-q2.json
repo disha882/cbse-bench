@@ -1,0 +1,210 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "mistral-small-3.1__2026-maths-s5-q2",
+    "job": "36af504b3182707f13906ea618454fb101b699739d17f736bd23153663716a66",
+    "candidate": "d0b9cc578fd9f8a99314e0a4112a5658590ee514f1a04a8c5e0ad5bb85cd9220",
+    "rubric_sha256": "a0d828e9823cae5c7700432a2d53a17f920b30cb84a113a493702a8192686aca",
+    "request": "e516d2204236cff36c0645c24db52787a91be4bf489dd40196a3e7b18e9f0790",
+    "reserved": 1344150,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q2",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Sol. (A) 2:5",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct working via section formula leading to 2:5, option (A)."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1363,
+      "completion_tokens": 66,
+      "total_tokens": 1429,
+      "cost": 0.000102917,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000102917,
+      "gateway_cost": 0.000102917
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T13:04:24Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct working via section formula leading to 2:5, option (A).\",\"evidence\":\"Thus, the ratio is \\\\( \\\\frac{2}{5} : 1 \\\\) or 2 : 5.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q2"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0ae045675e1e920c0b2b377d9e527270eb2e9dd227d3c2e03822f42ea94b3ddf",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a0d828e9823cae5c7700432a2d53a17f920b30cb84a113a493702a8192686aca",
+      "answer_sha256": "7c4c9c3b0705a5630db8b804fadd95c32867b9b6b1f001c59c39da32cc7e8c0f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "e516d2204236cff36c0645c24db52787a91be4bf489dd40196a3e7b18e9f0790",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "9a765a983f8268ec8abdc51905c0c6e0b62694f9db4e992a36675da18a4147da"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPMTWGMYTFF81TET4RQM6VV",
+    "object": "chat.completion",
+    "created": 1798203864,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Correct working via section formula leading to 2:5, option (A).\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798203863599,
+                        "endTime": 1798203864602,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3e0ab3d6215d885ea65fbf6c9b42db6c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000102917",
+              "marketCost": "0.000102917",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000102917",
+              "inferenceCost": "0.000102917",
+              "inputInferenceCost": "0.000088595",
+              "outputInferenceCost": "0.000014322",
+              "generationId": "gen_01MAPMTWGMYTFF81TET4RQM6VV"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1363,
+      "completion_tokens": 66,
+      "total_tokens": 1429,
+      "cost": 0.000102917,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000102917,
+      "gateway_cost": 0.000102917
+    },
+    "system_fingerprint": "fp_37zpnbja14",
+    "generationId": "gen_01MAPMTWGMYTFF81TET4RQM6VV"
+  }
+}

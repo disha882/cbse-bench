@@ -1,0 +1,210 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "minimax-m3.1-flash__2026-maths-s4-q11",
+    "job": "3e3be9f3712b8569bbd2ed6518c3b37ebaa7b767a2a0e3003fc0968bbccdb2fe",
+    "candidate": "6d268f68c5f1c9139e5b7c6ad3aee06766feae5acb0cf0124bd65ca10ffdc3e6",
+    "rubric_sha256": "f40a5721df72162f7a66acf9b83f44b206b9463ba067d1b609b885cad6934ee7",
+    "request": "a1c2904e4e84623b0fdb40f6cac7a234b012dc043315d202c1e8072d02ec5aa5",
+    "reserved": 1280030,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q11",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(B) 2\\sqrt{2}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct working: cot A = cos A/sin A = 2\u221a2, option (B)"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 71,
+      "total_tokens": 1104,
+      "cost": 8.2552e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 8.2552e-05,
+      "gateway_cost": 8.2552e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:54:29Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct working: cot A = cos A/sin A = 2\u221a2, option (B)\",\"evidence\":\"**cot A = cos A / sin A = (2\u221a2/3)/(1/3) = 2\u221a2**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6ca267f9f95e3f6b5c2b75823e3ab61308265225df3cab886bed2758c5de02d7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f40a5721df72162f7a66acf9b83f44b206b9463ba067d1b609b885cad6934ee7",
+      "answer_sha256": "260271ded5ada4e0faeac637ba22a517d00554e1b917515c14764b49177a5f3d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "a1c2904e4e84623b0fdb40f6cac7a234b012dc043315d202c1e8072d02ec5aa5",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "55f751a7ad165e9452bc116ce4b3631fc9e39c972555c9756c43600a6a4f4672"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPM8QNW94N7RKA88PRR7FRF",
+    "object": "chat.completion",
+    "created": 1798203269,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correct working: cot A = cos A/sin A = 2\u221a2, option (B)\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798203268825,
+                        "endTime": 1798203269774,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "aa74820c3de21d508686e292daa4e0cc",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000082552",
+              "marketCost": "0.000082552",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000082552",
+              "inferenceCost": "0.000082552",
+              "inputInferenceCost": "0.000067145",
+              "outputInferenceCost": "0.000015407",
+              "generationId": "gen_01MAPM8QNW94N7RKA88PRR7FRF"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 71,
+      "total_tokens": 1104,
+      "cost": 8.2552e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 8.2552e-05,
+      "gateway_cost": 8.2552e-05
+    },
+    "system_fingerprint": "fp_wqglrhxs7e",
+    "generationId": "gen_01MAPM8QNW94N7RKA88PRR7FRF"
+  }
+}

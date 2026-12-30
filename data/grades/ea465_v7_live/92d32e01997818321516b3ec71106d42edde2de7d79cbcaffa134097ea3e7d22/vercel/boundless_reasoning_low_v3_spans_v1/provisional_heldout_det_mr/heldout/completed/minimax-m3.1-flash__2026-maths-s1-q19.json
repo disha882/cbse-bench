@@ -1,0 +1,210 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "minimax-m3.1-flash__2026-maths-s1-q19",
+    "job": "aae39644900ef865a29459ca611de0f07676b2e333f4bf51ac84549fcade7778",
+    "candidate": "4e80319e47b79116e28a56e13c5a1bc35d9d5fe3d139d4dd5c50b02d96b54c76",
+    "rubric_sha256": "3953f33358b86a77471040b768ffc2e80977283736047fa51bd2a28dd5db10fe",
+    "request": "6fa6154d82ecc3e9a99d7f476f09794f264952a2392d0c19c66ce47e87fd7158",
+    "reserved": 1355210,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s1-q19",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(c) Assertion (A) is true, but Reason (R) is false.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (c) with valid justification for A true and R false."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1303,
+      "completion_tokens": 65,
+      "total_tokens": 1368,
+      "cost": 9.88e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.88e-05,
+      "gateway_cost": 9.88e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:52:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct option (c) with valid justification for A true and R false.\",\"evidence\":\"**Correct option: (c)**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q19"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3494af57a4f63bd871d3eab4bce0e46345d3b80ca58dd84b954fa3e68df87a84",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "3953f33358b86a77471040b768ffc2e80977283736047fa51bd2a28dd5db10fe",
+      "answer_sha256": "8aacb35d98ffbb34580b662465d791b868d5d420ed49957e57c8cecace5499a5",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6fa6154d82ecc3e9a99d7f476f09794f264952a2392d0c19c66ce47e87fd7158",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "867157a3f6bce129428b606768a0cfba97e2b7097ef71884e70efc3795694eef"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPM4M8CDRKXD1B94H3RJATW",
+    "object": "chat.completion",
+    "created": 1798203136,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correct option (c) with valid justification for A true and R false.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798203134239,
+                        "endTime": 1798203136873,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0faf328dbd39246f7fe35f4dafe8fafb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.0000988",
+              "marketCost": "0.0000988",
+              "surchargeCost": "0",
+              "gatewayCost": "0.0000988",
+              "inferenceCost": "0.0000988",
+              "inputInferenceCost": "0.000084695",
+              "outputInferenceCost": "0.000014105",
+              "generationId": "gen_01MAPM4M8CDRKXD1B94H3RJATW"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1303,
+      "completion_tokens": 65,
+      "total_tokens": 1368,
+      "cost": 9.88e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.88e-05,
+      "gateway_cost": 9.88e-05
+    },
+    "system_fingerprint": "fp_i6isht28v0",
+    "generationId": "gen_01MAPM4M8CDRKXD1B94H3RJATW"
+  }
+}

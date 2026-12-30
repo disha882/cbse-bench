@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-science-s1-q35",
+    "job": "7907834ac4c9160e1ba1fbb543e0769b1e43e271c8462764957e701b64862492",
+    "candidate": "2bca1400b8699ca65d672d4694b7ed6405a0b18043e7e6dd9d5828306905d8fe",
+    "prompt_sha256": "325a15c2f8e998a536e4c4facbe78adb0afabafd51631df5881e28a92957eabd",
+    "request": "82e34a715fe66fa5b7ee322cc90915b0eb152cc79a846fb6f612cb230d50b477",
+    "reserved": 5783,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q35",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Hypermetropia/ Far sightedness [identification of the error]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Hypermetropia identified"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Hypermetropia/ Far sightedness [correction]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Corrected by convex lens stated"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Ray diagram for defect [identification of the error]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Defect diagram shows image behind retina (ASCII attempt)"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Ray diagram for defect [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "REVIEW: correction aspect within defect diagram not clearly shown"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Ray diagram for correction [identification of the error]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correction diagram shows image formed on retina"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Ray diagram for correction [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "REVIEW: convex lens not actually drawn in correction diagram, only stated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1508,
+      "completion_tokens": 690,
+      "total_tokens": 2198,
+      "cost": 0.00024775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 424,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00024775,
+      "gateway_cost": 0.00024775
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:03:44Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Hypermetropia identified\",\"evidence\":\"**Defect: Hypermetropia (far-sightedness)**\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Corrected by convex lens stated\",\"evidence\":\"Near point is receded to 1 m. Image of a near object is formed behind the retina. It is caused by shortening of the eyeball or increase in focal length of the eye lens. Corrected by a convex lens.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Defect diagram shows image behind retina (ASCII attempt)\",\"evidence\":\"\u2022                             )               |       \u2022 Image behind retina\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: correction aspect within defect diagram not clearly shown\",\"evidence\":\"**(i) Defective eye**\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correction diagram shows image formed on retina\",\"evidence\":\"\u2022               )                 )               \u2022 Image on retina\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: convex lens not actually drawn in correction diagram, only stated\",\"evidence\":\"Convex lens (spectacle) converges the rays so that the image is formed on the retina.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6686c7cdc1f7717511e919414f7c539ddbd831717ab32374aa44ee6d5ae080d2",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "750871d561f09e0ed7a7fda5d11deaa3896b94705983288b75b3c605350351c9",
+      "answer_sha256": "83b0292ae192a32139cafd8793d974f9eac3cacd2bda8de290425e375054cc3f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "82e34a715fe66fa5b7ee322cc90915b0eb152cc79a846fb6f612cb230d50b477",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c0b82f3129b4fe9072e19c221bb311c54ac8b510477a95195aec9297dd33381b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMG49JS2MQ3RS3SQSGPSSMY",
+    "object": "chat.completion",
+    "created": 1798131825,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Hypermetropia identified\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Corrected by convex lens stated\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Defect diagram shows image behind retina (ASCII attempt)\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"REVIEW: correction aspect within defect diagram not clearly shown\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0026\",\"reason\":\"Correction diagram shows image formed on retina\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0033\",\"reason\":\"REVIEW: convex lens not actually drawn in correction diagram, only stated\"}]}]}",
+          "reasoning": "Ray diagrams are ASCII attempts; they show image behind retina and image on retina. Award diagram marks? The ASCII diagrams are crude but attempt to show defect (image behind retina) and correction (image on retina). Marking scheme items: [0] identification 0.5 \u2014 yes. [1] correction (convex lens) \u2014 yes. [2] ray diagram for defect \u2014 attempted, shows image behind retina; award? It's a rough ASCII but demonstrates. I'll award [2] and [4] (diagram for defect identification... actually items 2/3 = ray diagram for defect (error/correction?), items 4/5 = ray diagram for correction). Interpretation: [2] ray diagram for defect, [3] correction of defect? The bracketed labels: [2] Ray diagram for defect [identification of the error]; [3] Ray diagram for defect [correction]; [4] Ray diagram for correction [identification]; [5] Ray diagram for correction [correction]. Likely [2],[3] = defect diagram (0.5 each?) Hmm 6 items \u00d7 0.5 = 3. Probably [2] defect diagram, [3] correction diagram... but labels say both. I'll treat [2]/[3] as defect diagram components and [4]/[5] as correction diagram components. ASCII diagrams: defect diagram shows image behind retina \u2014 award [2] and [3]? [3] \"correction\" within defect diagram \u2014 unclear. I'll award [2] (defect diagram shows image behind retina), [4] (correction diagram shows convex lens converging to retina \u2014 actually the corrected diagram doesn't clearly show a convex lens; E0033 states convex lens converges rays). The corrected ASCII lacks a lens symbol. Award [5]? Uncertain. I'll award [2], [4] tentatively; [3] and [5] REVIEW? Simpler: award [0],[1],[2],[4]; [3],[5] not clearly shown \u2014 flag REVIEW.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Ray diagrams are ASCII attempts; they show image behind retina and image on retina. Award diagram marks? The ASCII diagrams are crude but attempt to show defect (image behind retina) and correction (image on retina). Marking scheme items: [0] identification 0.5 \u2014 yes. [1] correction (convex lens) \u2014 yes. [2] ray diagram for defect \u2014 attempted, shows image behind retina; award? It's a rough ASCII but demonstrates. I'll award [2] and [4] (diagram for defect identification... actually items 2/3 = ray diagram for defect (error/correction?), items 4/5 = ray diagram for correction). Interpretation: [2] ray diagram for defect, [3] correction of defect? The bracketed labels: [2] Ray diagram for defect [identification of the error]; [3] Ray diagram for defect [correction]; [4] Ray diagram for correction [identification]; [5] Ray diagram for correction [correction]. Likely [2],[3] = defect diagram (0.5 each?) Hmm 6 items \u00d7 0.5 = 3. Probably [2] defect diagram, [3] correction diagram... but labels say both. I'll treat [2]/[3] as defect diagram components and [4]/[5] as correction diagram components. ASCII diagrams: defect diagram shows image behind retina \u2014 award [2] and [3]? [3] \"correction\" within defect diagram \u2014 unclear. I'll award [2] (defect diagram shows image behind retina), [4] (correction diagram shows convex lens converging to retina \u2014 actually the corrected diagram doesn't clearly show a convex lens; E0033 states convex lens converges rays). The corrected ASCII lacks a lens symbol. Award [5]? Uncertain. I'll award [2], [4] tentatively; [3] and [5] REVIEW? Simpler: award [0],[1],[2],[4]; [3],[5] not clearly shown \u2014 flag REVIEW.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798131820154,
+                        "endTime": 1798131825694,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ee69e6628a8c1e081f67fb6ee19fd00f",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00024775",
+              "marketCost": "0.00024775",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00024775",
+              "inferenceCost": "0.00024775",
+              "inputInferenceCost": "0.00009802",
+              "outputInferenceCost": "0.00014973",
+              "generationId": "gen_01MAMG49JS2MQ3RS3SQSGPSSMY"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1508,
+      "completion_tokens": 690,
+      "total_tokens": 2198,
+      "cost": 0.00024775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 424,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00024775,
+      "gateway_cost": 0.00024775
+    },
+    "system_fingerprint": "fp_pcjp5v6hen",
+    "generationId": "gen_01MAMG49JS2MQ3RS3SQSGPSSMY"
+  }
+}

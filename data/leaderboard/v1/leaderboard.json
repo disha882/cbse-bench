@@ -1,0 +1,495 @@
+{
+  "version": "v1",
+  "generated_at": "2026-12-26T10:31:20.295425+00:00",
+  "scope": "non-2026 main questions only (1,670 per model); 2026 held-out excluded",
+  "skipped_v7_records": 0,
+  "models": [
+    {
+      "model": "meta-muse-ember",
+      "name": "Meta Muse Ember",
+      "platform": "OpenRouter",
+      "generation": {
+        "usable": 1669,
+        "failed": 1,
+        "empty": 0,
+        "truncated": 0,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 768,
+          "marks": 923.0,
+          "possible": 947,
+          "pct": 97.47
+        },
+        "authoritative": {
+          "n": 718,
+          "marks": 700.0,
+          "possible": 718,
+          "pct": 97.49
+        },
+        "provisional": {
+          "n": 50,
+          "marks": 223.0,
+          "possible": 229,
+          "pct": 97.38
+        },
+        "manual_review": 115,
+        "pending_glm": 787,
+        "missing_candidate": 0,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 97.47,
+      "available_n": 768,
+      "rank_available": 1
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash Lite",
+      "platform": "Google AI Studio",
+      "generation": {
+        "usable": 1670,
+        "failed": 0,
+        "empty": 0,
+        "truncated": 0,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 670,
+          "marks": 818.0,
+          "possible": 840,
+          "pct": 97.38
+        },
+        "authoritative": {
+          "n": 649,
+          "marks": 628.0,
+          "possible": 649,
+          "pct": 96.76
+        },
+        "provisional": {
+          "n": 21,
+          "marks": 190.0,
+          "possible": 191,
+          "pct": 99.48
+        },
+        "manual_review": 120,
+        "pending_glm": 856,
+        "missing_candidate": 24,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 97.38,
+      "available_n": 670,
+      "rank_available": 2
+    },
+    {
+      "model": "nemotron-lightning",
+      "name": "Nemotron Lightning",
+      "platform": "NVIDIA",
+      "generation": {
+        "usable": 1668,
+        "failed": 1,
+        "empty": 0,
+        "truncated": 1,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 508,
+          "marks": 491.0,
+          "possible": 508,
+          "pct": 96.65
+        },
+        "authoritative": {
+          "n": 508,
+          "marks": 491.0,
+          "possible": 508,
+          "pct": 96.65
+        },
+        "provisional": {
+          "n": 0,
+          "marks": 0,
+          "possible": 0,
+          "pct": 0.0
+        },
+        "manual_review": 261,
+        "pending_glm": 896,
+        "missing_candidate": 5,
+        "judge": null
+      },
+      "available_score_pct": 96.65,
+      "available_n": 508,
+      "rank_available": 3
+    },
+    {
+      "model": "gemma-4-26b",
+      "name": "Gemma 4 26B",
+      "platform": "Google AI Studio",
+      "generation": {
+        "usable": 1667,
+        "failed": 1,
+        "empty": 0,
+        "truncated": 2,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 643,
+          "marks": 635.0,
+          "possible": 662,
+          "pct": 95.92
+        },
+        "authoritative": {
+          "n": 635,
+          "marks": 609.0,
+          "possible": 635,
+          "pct": 95.91
+        },
+        "provisional": {
+          "n": 8,
+          "marks": 26.0,
+          "possible": 27,
+          "pct": 96.3
+        },
+        "manual_review": 122,
+        "pending_glm": 859,
+        "missing_candidate": 46,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 95.92,
+      "available_n": 643,
+      "rank_available": 4
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "platform": "NVIDIA",
+      "generation": {
+        "usable": 1668,
+        "failed": 1,
+        "empty": 0,
+        "truncated": 1,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 619,
+          "marks": 587.0,
+          "possible": 619,
+          "pct": 94.83
+        },
+        "authoritative": {
+          "n": 619,
+          "marks": 587.0,
+          "possible": 619,
+          "pct": 94.83
+        },
+        "provisional": {
+          "n": 0,
+          "marks": 0,
+          "possible": 0,
+          "pct": 0.0
+        },
+        "manual_review": 89,
+        "pending_glm": 772,
+        "missing_candidate": 190,
+        "judge": null
+      },
+      "available_score_pct": 94.83,
+      "available_n": 619,
+      "rank_available": 5
+    },
+    {
+      "model": "glm-4.7-flash",
+      "name": "GLM 4.7 Flash",
+      "platform": "Cloudflare",
+      "generation": {
+        "usable": 1669,
+        "failed": 1,
+        "empty": 0,
+        "truncated": 0,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 687,
+          "marks": 645.0,
+          "possible": 711,
+          "pct": 90.72
+        },
+        "authoritative": {
+          "n": 673,
+          "marks": 612.0,
+          "possible": 673,
+          "pct": 90.94
+        },
+        "provisional": {
+          "n": 14,
+          "marks": 33.0,
+          "possible": 38,
+          "pct": 86.84
+        },
+        "manual_review": 105,
+        "pending_glm": 871,
+        "missing_candidate": 7,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 90.72,
+      "available_n": 687,
+      "rank_available": 6
+    },
+    {
+      "model": "mistral-small-3.1",
+      "name": "Mistral Small 3.1",
+      "platform": "Cloudflare",
+      "generation": {
+        "usable": 1670,
+        "failed": 0,
+        "empty": 0,
+        "truncated": 0,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 609,
+          "marks": 629.0,
+          "possible": 700,
+          "pct": 89.86
+        },
+        "authoritative": {
+          "n": 598,
+          "marks": 535.0,
+          "possible": 598,
+          "pct": 89.46
+        },
+        "provisional": {
+          "n": 11,
+          "marks": 94.0,
+          "possible": 102,
+          "pct": 92.16
+        },
+        "manual_review": 174,
+        "pending_glm": 885,
+        "missing_candidate": 2,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 89.86,
+      "available_n": 609,
+      "rank_available": 7
+    },
+    {
+      "model": "llama-4-scout",
+      "name": "Llama 4 Scout",
+      "platform": "Cloudflare",
+      "generation": {
+        "usable": 1670,
+        "failed": 0,
+        "empty": 0,
+        "truncated": 0,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 450,
+          "marks": 495.0,
+          "possible": 555,
+          "pct": 89.19
+        },
+        "authoritative": {
+          "n": 436,
+          "marks": 391.0,
+          "possible": 436,
+          "pct": 89.68
+        },
+        "provisional": {
+          "n": 14,
+          "marks": 104.0,
+          "possible": 119,
+          "pct": 87.39
+        },
+        "manual_review": 335,
+        "pending_glm": 885,
+        "missing_candidate": 0,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 89.19,
+      "available_n": 450,
+      "rank_available": 8
+    },
+    {
+      "model": "gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "platform": "Groq",
+      "generation": {
+        "usable": 1670,
+        "failed": 0,
+        "empty": 0,
+        "truncated": 0,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 697,
+          "marks": 752.0,
+          "possible": 863,
+          "pct": 87.14
+        },
+        "authoritative": {
+          "n": 677,
+          "marks": 636.0,
+          "possible": 677,
+          "pct": 93.94
+        },
+        "provisional": {
+          "n": 20,
+          "marks": 116.0,
+          "possible": 186,
+          "pct": 62.37
+        },
+        "manual_review": 94,
+        "pending_glm": 876,
+        "missing_candidate": 3,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 87.14,
+      "available_n": 697,
+      "rank_available": 9
+    },
+    {
+      "model": "gpt-oss-20b",
+      "name": "GPT-OSS 20B",
+      "platform": "Groq",
+      "generation": {
+        "usable": 1669,
+        "failed": 0,
+        "empty": 0,
+        "truncated": 1,
+        "missing": 0,
+        "total": 1670
+      },
+      "evaluation": {
+        "valid_total": {
+          "n": 627,
+          "marks": 628.5,
+          "possible": 776,
+          "pct": 80.99
+        },
+        "authoritative": {
+          "n": 608,
+          "marks": 539.0,
+          "possible": 608,
+          "pct": 88.65
+        },
+        "provisional": {
+          "n": 19,
+          "marks": 89.5,
+          "possible": 168,
+          "pct": 53.27
+        },
+        "manual_review": 163,
+        "pending_glm": 875,
+        "missing_candidate": 5,
+        "judge": "z-ai/glm-5.3-flash"
+      },
+      "available_score_pct": 80.99,
+      "available_n": 627,
+      "rank_available": 10
+    }
+  ],
+  "common_questions": {
+    "count": 186,
+    "authoritative_only_count": 186,
+    "rows": [
+      {
+        "model": "gemini-3.5-flash-lite",
+        "n": 186,
+        "marks": 181.0,
+        "possible": 186,
+        "pct": 97.31
+      },
+      {
+        "model": "gemma-4-26b",
+        "n": 186,
+        "marks": 179.0,
+        "possible": 186,
+        "pct": 96.24
+      },
+      {
+        "model": "glm-4.7-flash",
+        "n": 186,
+        "marks": 175.0,
+        "possible": 186,
+        "pct": 94.09
+      },
+      {
+        "model": "gpt-oss-120b",
+        "n": 186,
+        "marks": 178.0,
+        "possible": 186,
+        "pct": 95.7
+      },
+      {
+        "model": "gpt-oss-20b",
+        "n": 186,
+        "marks": 172.0,
+        "possible": 186,
+        "pct": 92.47
+      },
+      {
+        "model": "llama-4-scout",
+        "n": 186,
+        "marks": 180.0,
+        "possible": 186,
+        "pct": 96.77
+      },
+      {
+        "model": "meta-muse-ember",
+        "n": 186,
+        "marks": 182.0,
+        "possible": 186,
+        "pct": 97.85
+      },
+      {
+        "model": "minimax-m3.1-flash",
+        "n": 186,
+        "marks": 179.0,
+        "possible": 186,
+        "pct": 96.24
+      },
+      {
+        "model": "mistral-small-3.1",
+        "n": 186,
+        "marks": 174.0,
+        "possible": 186,
+        "pct": 93.55
+      },
+      {
+        "model": "nemotron-lightning",
+        "n": 186,
+        "marks": 180.0,
+        "possible": 186,
+        "pct": 96.77
+      }
+    ],
+    "note": "Common set = question IDs where all 10 models have a usable numeric grade under displayed inclusion rules."
+  },
+  "first_time_eval_queue": [
+    {
+      "model": "gpt-oss-120b",
+      "question_id": "2023-science-s6-q31"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "question_id": "2022-science-s1-q15"
+    }
+  ]
+}

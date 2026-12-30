@@ -1,0 +1,210 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "gpt-oss-20b__2026-maths-s1-q16",
+    "job": "5fc818fba4d800dbf004e000b17091eb46be1774c9ef6d6e3bbe6286579d1d11",
+    "candidate": "dbfb5ebf8d8d8c714a81f98c065491f392f68b4657d875333c80bd87b3e986bd",
+    "rubric_sha256": "6cb2fbd2d2e3b3045457888592cbdb97f2ddb452e2a87b98bfb6f22191c5baff",
+    "request": "b9d94cadce20048394593a4a29d8dc43cae67bf9b70ceda15531f0a6440cf732",
+    "reserved": 1313210,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s1-q16",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(a) 3 \\pi d^2",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct derivation 2\u03c0d\u00b2+\u03c0d\u00b2=3\u03c0d\u00b2 and answer (a) shown."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1202,
+      "completion_tokens": 73,
+      "total_tokens": 1275,
+      "cost": 9.3971e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.3971e-05,
+      "gateway_cost": 9.3971e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:30:03Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct derivation 2\u03c0d\u00b2+\u03c0d\u00b2=3\u03c0d\u00b2 and answer (a) shown.\",\"evidence\":\"2\\\\pi d^{2} + \\\\pi d^{2} = 3\\\\pi d^{2}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "05ddf4102bc94c7feda408e3eda6cfec4c36b1b1cb5226cad2ea311bc77cf977",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "6cb2fbd2d2e3b3045457888592cbdb97f2ddb452e2a87b98bfb6f22191c5baff",
+      "answer_sha256": "3588c1ca23b0d0538e645d7dc2b7003306f287d8bb2f8b28ae0d0a417209e45d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b9d94cadce20048394593a4a29d8dc43cae67bf9b70ceda15531f0a6440cf732",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "3925f085498fbc30dca3c10fdfb0792fa70aa4379f6be966ca1b9ec1bb6acec3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPJVZRS5T4FE4WRHH696C7R",
+    "object": "chat.completion",
+    "created": 1798201803,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Correct derivation 2\u03c0d\u00b2+\u03c0d\u00b2=3\u03c0d\u00b2 and answer (a) shown.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798201802553,
+                        "endTime": 1798201803476,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "394a1b14d0f1832a1b75af943828784f",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000093971",
+              "marketCost": "0.000093971",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000093971",
+              "inferenceCost": "0.000093971",
+              "inputInferenceCost": "0.00007813",
+              "outputInferenceCost": "0.000015841",
+              "generationId": "gen_01MAPJVZRS5T4FE4WRHH696C7R"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1202,
+      "completion_tokens": 73,
+      "total_tokens": 1275,
+      "cost": 9.3971e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.3971e-05,
+      "gateway_cost": 9.3971e-05
+    },
+    "system_fingerprint": "fp_znq9fcag97",
+    "generationId": "gen_01MAPJVZRS5T4FE4WRHH696C7R"
+  }
+}

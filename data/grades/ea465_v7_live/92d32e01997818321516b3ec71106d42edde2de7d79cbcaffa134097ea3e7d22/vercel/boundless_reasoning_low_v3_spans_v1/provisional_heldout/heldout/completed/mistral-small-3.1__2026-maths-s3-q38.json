@@ -1,0 +1,369 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-maths-s3-q38",
+    "job": "047ee89c7b8ecabca117fbc7bc7a94948d688083b3e5ae4ad8318d0700be70d2",
+    "candidate": "67aefe26c9222c4db32c87dd7a4ee60195c9f10e31777306654d8d532516e585",
+    "prompt_sha256": "27a37476861a142a4a1f4e3a07bb7f470deffc3de9c0969b9a7bbf9b0df349f0",
+    "request": "756c09074326202ae23d3c81b4cc4f7bcc7a1beb226df5499d9e4b43186c0644",
+    "reserved": 5906,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q38",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "i",
+        "choice": "",
+        "step": "Total height of the fountain = 14 + 21 = 35 cm",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Total height 14+21=35 cm correctly shown."
+      },
+      {
+        "step_index": 1,
+        "part": "ii",
+        "choice": "",
+        "step": "Volume of the ball = \\frac{4}{3} \\times \\frac{22}{7} \\times \\frac{21}{2} \\times \\frac{21}{2} \\times \\frac{21}{2} = 4851 cm3",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Volume 4/3 \u03c0(10.5)^3 = 1543.5\u03c0 = 4851 cm\u00b3, equivalent working shown."
+      },
+      {
+        "step_index": 2,
+        "part": "iii",
+        "choice": "a",
+        "step": "Volume of water = Volume of inner upper part \u2013 \\frac{1}{3} \\times Volume of the ball",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only restates sphere volume; no subtraction of 1/3 of ball volume."
+      },
+      {
+        "step_index": 3,
+        "part": "iii",
+        "choice": "a",
+        "step": "= \\frac{22}{7} \\times 20 \\times 20 \\times 7 \u2013 \\frac{1}{3} \\times 4851 = 7183 cm3",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Final water volume 7183 cm\u00b3 not computed; working absent."
+      },
+      {
+        "step_index": 4,
+        "part": "iii",
+        "choice": "b",
+        "step": "Required area = Outer CSA of cylindrical part + Surface area of the ball",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Setup as cylinder surface + sphere surface demonstrated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "b",
+        "step": "= 2 \\times \\frac{22}{7} \\times 25 \\times (14 + 7) + 4 \\times \\frac{22}{7} \\times \\frac{21}{2} \\times \\frac{21}{2} = 4686 cm2",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Computation 1001\u03c0 \u2260 4686 cm\u00b2; uses r=20,h=14 not matching scheme values. REVIEW: possible variant mismatch."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1939,
+      "completion_tokens": 601,
+      "total_tokens": 2540,
+      "cost": 0.000256452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 276,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000256452,
+      "gateway_cost": 0.000256452
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:58:40Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Total height 14+21=35 cm correctly shown.\",\"evidence\":\"- Total height = $14\\\\text{ cm} + 21\\\\text{ cm} = 35\\\\text{ cm}$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Volume 4/3 \u03c0(10.5)^3 = 1543.5\u03c0 = 4851 cm\u00b3, equivalent working shown.\",\"evidence\":\"- Volume = $1543.5 \\\\pi\\\\text{ cm}^3$\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only restates sphere volume; no subtraction of 1/3 of ball volume.\",\"evidence\":\"- Volume of the spherical part = $1543.5 \\\\pi\\\\text{ cm}^3$\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Final water volume 7183 cm\u00b3 not computed; working absent.\",\"evidence\":\"- Volume of the spherical part = $1543.5 \\\\pi\\\\text{ cm}^3$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Setup as cylinder surface + sphere surface demonstrated.\",\"evidence\":\"- Total surface area = Surface area of cylinder + Surface area of sphere\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Computation 1001\u03c0 \u2260 4686 cm\u00b2; uses r=20,h=14 not matching scheme values. REVIEW: possible variant mismatch.\",\"evidence\":\"- Total surface area = $560 \\\\pi + 441 \\\\pi = 1001 \\\\pi\\\\text{ cm}^2$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 703,
+          "end": 760,
+          "quote": "- Volume of the spherical part = $1543.5 \\pi\\text{ cm}^3$"
+        }
+      ],
+      "b": [
+        {
+          "start": 1060,
+          "end": 1132,
+          "quote": "- Total surface area = Surface area of cylinder + Surface area of sphere"
+        },
+        {
+          "start": 1136,
+          "end": 1201,
+          "quote": "- Total surface area = $560 \\pi + 441 \\pi = 1001 \\pi\\text{ cm}^2$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_incorrectly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Total height 14+21=35 cm correctly shown.",
+        "evidence": "- Total height = $14\\text{ cm} + 21\\text{ cm} = 35\\text{ cm}$"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Volume 4/3 \u03c0(10.5)^3 = 1543.5\u03c0 = 4851 cm\u00b3, equivalent working shown.",
+        "evidence": "- Volume = $1543.5 \\pi\\text{ cm}^3$"
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only restates sphere volume; no subtraction of 1/3 of ball volume.",
+        "evidence": "- Volume of the spherical part = $1543.5 \\pi\\text{ cm}^3$"
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Final water volume 7183 cm\u00b3 not computed; working absent.",
+        "evidence": "- Volume of the spherical part = $1543.5 \\pi\\text{ cm}^3$"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Setup as cylinder surface + sphere surface demonstrated.",
+        "evidence": "- Total surface area = Surface area of cylinder + Surface area of sphere"
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Computation 1001\u03c0 \u2260 4686 cm\u00b2; uses r=20,h=14 not matching scheme values. REVIEW: possible variant mismatch.",
+        "evidence": "- Total surface area = $560 \\pi + 441 \\pi = 1001 \\pi\\text{ cm}^2$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q38"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "574b48bf0787a89d6aa9ac9abcbcf3a3eaba3a81ca39d26c15624182002f2198",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "fd436116d0c09dceb8a141e405ebc89ef28cbe9fbf16c89293319e60ebc06729",
+      "answer_sha256": "216390184f2ad67a5c3a8327fb6d411e4180bbd19b5cbe047ee4bc71ffd3e4d3",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "756c09074326202ae23d3c81b4cc4f7bcc7a1beb226df5499d9e4b43186c0644",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7c149d97ddcc119b8e74a987cede19d2e936ed6c4df05b15a3b3fef684d4635d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMK8VXA7RWMSBSMEJSB2RJB",
+    "object": "chat.completion",
+    "created": 1798135121,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Total height 14+21=35 cm correctly shown.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Volume 4/3 \u03c0(10.5)^3 = 1543.5\u03c0 = 4851 cm\u00b3, equivalent working shown.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Only restates sphere volume; no subtraction of 1/3 of ball volume.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Final water volume 7183 cm\u00b3 not computed; working absent.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0020\",\"reason\":\"Setup as cylinder surface + sphere surface demonstrated.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"Computation 1001\u03c0 \u2260 4686 cm\u00b2; uses r=20,h=14 not matching scheme values. REVIEW: possible variant mismatch.\"}]}]}",
+          "reasoning": "Item 0: total height 35 cm shown \u2014 awarded (E0006).\nItem 1: volume of ball \u2014 candidate got 1543.5\u03c0 \u2248 4851 cm\u00b3 (since 1543.5\u00d722/7=4851). Working shown, correct. Awarded (E0012).\nItem 2 (iii a): only restates volume of spherical part; no subtraction of 1/3. Attempted but not correct. Not awarded.\nItem 3: not awarded.\nItem 4 (iii b): setup = CSA of cylinder + SA of sphere \u2014 but official uses cylinder with r=25 and h=21 (hemi... actually scheme uses 2\u03c0\u00d725\u00d721, odd). Candidate uses 2\u03c0r h with r=20,h=14 plus sphere. Official step [4] is \"Outer CSA of cylindrical part + Surface area of the ball\" \u2014 candidate demonstrates that structure (E0020). Award step 4? Candidate's method differs numerically from scheme (scheme seems to be a different problem variant). Candidate's approach is internally consistent but doesn't match scheme's 4686. Step [4] objective: setup of CSA + sphere SA \u2014 candidate shows that. Award [4] (E0020). Step [5] computation differs \u2014 not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: total height 35 cm shown \u2014 awarded (E0006).\nItem 1: volume of ball \u2014 candidate got 1543.5\u03c0 \u2248 4851 cm\u00b3 (since 1543.5\u00d722/7=4851). Working shown, correct. Awarded (E0012).\nItem 2 (iii a): only restates volume of spherical part; no subtraction of 1/3. Attempted but not correct. Not awarded.\nItem 3: not awarded.\nItem 4 (iii b): setup = CSA of cylinder + SA of sphere \u2014 but official uses cylinder with r=25 and h=21 (hemi... actually scheme uses 2\u03c0\u00d725\u00d721, odd). Candidate uses 2\u03c0r h with r=20,h=14 plus sphere. Official step [4] is \"Outer CSA of cylindrical part + Surface area of the ball\" \u2014 candidate demonstrates that structure (E0020). Award step 4? Candidate's method differs numerically from scheme (scheme seems to be a different problem variant). Candidate's approach is internally consistent but doesn't match scheme's 4686. Step [4] objective: setup of CSA + sphere SA \u2014 candidate shows that. Award [4] (E0020). Step [5] computation differs \u2014 not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135115714,
+                        "endTime": 1798135121267,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e4fb848141e5e45f150d3acd06997274",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000256452",
+              "marketCost": "0.000256452",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000256452",
+              "inferenceCost": "0.000256452",
+              "inputInferenceCost": "0.000126035",
+              "outputInferenceCost": "0.000130417",
+              "generationId": "gen_01MAMK8VXA7RWMSBSMEJSB2RJB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1939,
+      "completion_tokens": 601,
+      "total_tokens": 2540,
+      "cost": 0.000256452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 276,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000256452,
+      "gateway_cost": 0.000256452
+    },
+    "system_fingerprint": "fp_jxn08ua8l8",
+    "generationId": "gen_01MAMK8VXA7RWMSBSMEJSB2RJB"
+  }
+}

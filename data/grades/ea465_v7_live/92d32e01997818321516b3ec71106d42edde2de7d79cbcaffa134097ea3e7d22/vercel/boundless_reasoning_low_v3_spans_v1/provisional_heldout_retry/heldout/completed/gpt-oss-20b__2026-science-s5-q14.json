@@ -1,0 +1,249 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_retry",
+    "name": "gpt-oss-20b__2026-science-s5-q14",
+    "candidate": "312fba8fbc2eb012299f685a38aaefbf11d77f2301e7c9a401efae99e1f0552e",
+    "request": "c6475809d371d171dcb9d2981edaae7baa3ca08124615cfc45cda6e12004afab",
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q14",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Plastics being non-biodegradable persist in environment for a long time.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Valid harmful effect of plastic bags (marine pollution harming aquatic life) given; question asks any one."
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Alternative - Jute or cloth bag",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cloth/canvas bags suggested as alternative."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Pesticides and chemical fertilizers are not biodegradable. They accumulate progressively at each trophic level. As human beings occupy the top level in any food chain the maximum concentration of these chemicals get accumulated in our bodies.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Pathway via food chain given, but accumulation at trophic levels and humans at top level not explained."
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "This Phenomenon is biological magnification.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Named 'bio-accumulation' instead of biological magnification."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1313,
+      "completion_tokens": 508,
+      "total_tokens": 1821,
+      "cost": 0.000195581,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 263,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000195581,
+      "gateway_cost": 0.000195581
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T14:32:29Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Valid harmful effect of plastic bags (marine pollution harming aquatic life) given; question asks any one.\",\"evidence\":\"- **Harmful effect:** Plastic bags contribute to marine pollution, harming aquatic life when they are ingested or entangle organisms.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cloth/canvas bags suggested as alternative.\",\"evidence\":\"- **Better alternatives:** Reusable cloth or canvas bags, paper bags, or biodegradable bags made from plant\u2011based polymers.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Pathway via food chain given, but accumulation at trophic levels and humans at top level not explained.\",\"evidence\":\"- **Pathway:** Pesticides and chemical fertilizers leach into soil and groundwater, then enter the food chain through crops, livestock, or drinking water, ultimately reaching human bodies.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Named 'bio-accumulation' instead of biological magnification.\",\"evidence\":\"- **Phenomenon:** This is known as **bio\u2011accumulation** (or more broadly, **environmental contamination leading to human exposure**).\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3f3a18324096af4da4c36cef1e94858258598f58421d50bc89297dfe514cb067",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f698e9d100149098cd60dbb446bf2a5c3efb6be564420b4bca6a03901fd25caf",
+      "answer_sha256": "762db4677795379bc51c96c8ec0a46c23d8082af5dff0871b24914615f8d4552",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c6475809d371d171dcb9d2981edaae7baa3ca08124615cfc45cda6e12004afab",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7ec50f903a3ab1efa7e633b6a52c0286fd0ebdc246d4af304e54096549f9c192"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPSVZ5X4FM4CPX9NZQSY50C",
+    "object": "chat.completion",
+    "created": 1798209149,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Valid harmful effect of plastic bags (marine pollution harming aquatic life) given; question asks any one.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cloth/canvas bags suggested as alternative.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Pathway via food chain given, but accumulation at trophic levels and humans at top level not explained.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Named 'bio-accumulation' instead of biological magnification.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme.\"}]}]}",
+          "reasoning": "Item 0: harmful effect \u2014 marine pollution harming aquatic life; scheme says non-biodegradable persistence. Alternative harmful effect? Scheme specifies non-biodegradable persist. Candidate gives different harmful effect. Strictly, scheme point is persistence. But \"any one harmful effect\" \u2014 question asks any one; scheme lists one. Marine pollution harming aquatic life is a valid harmful effect. Award? Marking scheme step 0 is specific. I'd award as other relevant? Item 4 is other relevant 1.0. Hmm. I'll award item 0 as equivalent valid harmful effect (question says \"any one\"). Actually safer: award item 0 true (valid harmful effect), item 1 true (cloth bags), item 2: pathway via food chain \u2014 but missing accumulation at trophic levels / top level. Candidate says enter food chain reaching human bodies \u2014 partial. Scheme step 2 requires accumulation at trophic levels and humans at top. Not fully demonstrated; award false? Partial credit not per-step; step is 1 mark. I'd not award, or REVIEW. Award false with reason missing biomagnification reasoning. Item 3: phenomenon \"bio-accumulation\" \u2014 incorrect (should be biological magnification). False. Item 4 other relevant: no extra. False.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: harmful effect \u2014 marine pollution harming aquatic life; scheme says non-biodegradable persistence. Alternative harmful effect? Scheme specifies non-biodegradable persist. Candidate gives different harmful effect. Strictly, scheme point is persistence. But \"any one harmful effect\" \u2014 question asks any one; scheme lists one. Marine pollution harming aquatic life is a valid harmful effect. Award? Marking scheme step 0 is specific. I'd award as other relevant? Item 4 is other relevant 1.0. Hmm. I'll award item 0 as equivalent valid harmful effect (question says \"any one\"). Actually safer: award item 0 true (valid harmful effect), item 1 true (cloth bags), item 2: pathway via food chain \u2014 but missing accumulation at trophic levels / top level. Candidate says enter food chain reaching human bodies \u2014 partial. Scheme step 2 requires accumulation at trophic levels and humans at top. Not fully demonstrated; award false? Partial credit not per-step; step is 1 mark. I'd not award, or REVIEW. Award false with reason missing biomagnification reasoning. Item 3: phenomenon \"bio-accumulation\" \u2014 incorrect (should be biological magnification). False. Item 4 other relevant: no extra. False.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798209141979,
+                        "endTime": 1798209149133,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bf303890955fd2f249dcd4f0afe0f529",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000195581",
+              "marketCost": "0.000195581",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000195581",
+              "inferenceCost": "0.000195581",
+              "inputInferenceCost": "0.000085345",
+              "outputInferenceCost": "0.000110236",
+              "generationId": "gen_01MAPSVZ5X4FM4CPX9NZQSY50C"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1313,
+      "completion_tokens": 508,
+      "total_tokens": 1821,
+      "cost": 0.000195581,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 263,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000195581,
+      "gateway_cost": 0.000195581
+    },
+    "system_fingerprint": "fp_pd9byzuvv1",
+    "generationId": "gen_01MAPSVZ5X4FM4CPX9NZQSY50C"
+  }
+}

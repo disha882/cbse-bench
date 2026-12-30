@@ -1,0 +1,246 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-maths-s1-q23",
+    "job": "25ef7db7f2945b03d59fd80084141b449e5673f68ab1c794d029b26e4c0de73a",
+    "candidate": "962cff5d223d93c1ea5a1c3aca13c885abf438217eabfa4ebfc050c2aefa32f3",
+    "prompt_sha256": "d1764c4c7dd94ac8e1df92942ee21a2c8616e2d80c62b47c2cd2f5cd09ae4acf",
+    "request": "895e85707ba4d1113d8f99215d3823d1ebcb5ebd6228448e21b935d899b6dc31",
+    "reserved": 5433,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s1-q23",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "\\sqrt{(x - 7 + 9)^2 + (2x - 11)^2} = 5\\sqrt{2}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Distance equation set up correctly"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\implies (x + 2)^2 + (2x - 11)^2 = 50",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Simplified to (x+2)^2+(2x-11)^2=50"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "\\implies 5x^2 - 40x + 75 = 0 \\text{ or } x^2 - 8x + 15 = 0 \\implies (x - 5)(x - 3) = 0",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Expanded to 5x^2-40x+75=0 and factored"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore x = 3, 5",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "x=3, 5 stated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1325,
+      "completion_tokens": 196,
+      "total_tokens": 1521,
+      "cost": 0.000128657,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000128657,
+      "gateway_cost": 0.000128657
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:42:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Distance equation set up correctly\",\"evidence\":\"The circle passes through (\u22129, 11), so the distance from the centre (x \u2212 7, 2x) to (\u22129, 11) equals the radius 5\u221a2:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Simplified to (x+2)^2+(2x-11)^2=50\",\"evidence\":\"(x + 2)\u00b2 + (2x \u2212 11)\u00b2 = 50\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Expanded to 5x^2-40x+75=0 and factored\",\"evidence\":\"5x\u00b2 \u2212 40x + 75 = 0\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"x=3, 5 stated\",\"evidence\":\"**x = 3 or x = 5**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q23"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a133de1b765c84fc41695529a490eac73f8a0808919c4288425f10e8562b7460",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "10a70aa1368323781bdbcc59cb106aa77625b99809079578c699cb1e665ba490",
+      "answer_sha256": "79fcb3734992b947266c8af3e4ac8aa599fb5370b7ffadb5653b4bd7118be68a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "895e85707ba4d1113d8f99215d3823d1ebcb5ebd6228448e21b935d899b6dc31",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1b2b3f55874c392ee023ace4ad07395e23be07020334c60567f41c13b1a1b4df"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXQRDAJRZACW21PC2Q4AGV",
+    "object": "chat.completion",
+    "created": 1798112536,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Distance equation set up correctly\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Simplified to (x+2)^2+(2x-11)^2=50\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Expanded to 5x^2-40x+75=0 and factored\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"x=3, 5 stated\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112534975,
+                        "endTime": 1798112536989,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3dd74021cc30fd935f1ee9249fcdb174",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000128657",
+              "marketCost": "0.000128657",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000128657",
+              "inferenceCost": "0.000128657",
+              "inputInferenceCost": "0.000086125",
+              "outputInferenceCost": "0.000042532",
+              "generationId": "gen_01MAKXQRDAJRZACW21PC2Q4AGV"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1325,
+      "completion_tokens": 196,
+      "total_tokens": 1521,
+      "cost": 0.000128657,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000128657,
+      "gateway_cost": 0.000128657
+    },
+    "system_fingerprint": "fp_kbfqohtdlu",
+    "generationId": "gen_01MAKXQRDAJRZACW21PC2Q4AGV"
+  }
+}

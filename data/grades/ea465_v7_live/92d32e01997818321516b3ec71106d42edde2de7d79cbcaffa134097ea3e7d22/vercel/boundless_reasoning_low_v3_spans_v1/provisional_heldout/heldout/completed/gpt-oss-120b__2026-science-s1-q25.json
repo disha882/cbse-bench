@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s1-q25",
+    "job": "502254546651db229a09cb5da74413246a992e2393f5e2368e053a87ffe6a85d",
+    "candidate": "2d8bf84821ca02c3647ad215f83b0ed19300bef72638e1da43b5a3df0efa5723",
+    "prompt_sha256": "5f9343a4d50d258f506ba4563575fa244c32082a8f9a877d120344fa5d92b176",
+    "request": "52fa61496b8c1f1a8bbbb571dc5ce4826b2a490cc7206591c2049dbebf94d9ac",
+    "reserved": 5394,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s1-q25",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Metal oxides which can react with both acids as well as bases to produce salt and water.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Definition matches: react with both acids and bases to form salt and water."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "ZnO \u2013 Amphoteric oxide, Na2O \u2013 Basic oxide, CO2 \u2013 Acidic oxide",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "All three oxides correctly categorised (E0003-E0005)."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1121,
+      "completion_tokens": 113,
+      "total_tokens": 1234,
+      "cost": 9.7386e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.7386e-05,
+      "gateway_cost": 9.7386e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:37:38Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Definition matches: react with both acids and bases to form salt and water.\",\"evidence\":\"**(a)** Amphoteric oxides are oxides that can react both as acids and as bases. They dissolve in acids to form salts and in bases to form complex salts or hydroxides.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"All three oxides correctly categorised (E0003-E0005).\",\"evidence\":\"- **ZnO** \u2013 amphoteric (reacts with both acids and bases)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "aa7c841173d17a66e0628cb1b90f090df003a4402fb6bb166d86173dc36c229f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c9d3563f0682cfa4d460b25081f18008f4268fd25078525b815a6401a7a15b97",
+      "answer_sha256": "6c66034e06e0f4ccab5b938070f00f90d5612f704ac16e56193aa44b65277121",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "52fa61496b8c1f1a8bbbb571dc5ce4826b2a490cc7206591c2049dbebf94d9ac",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f3d3881eff2127f83e3c68788cf48972aaf827927a03edf6ef1ce28bc84e1821"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMB6QA8F3PP044REQRAM73J",
+    "object": "chat.completion",
+    "created": 1798126659,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Definition matches: react with both acids and bases to form salt and water.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"All three oxides correctly categorised (E0003-E0005).\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126656915,
+                        "endTime": 1798126659058,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8bfaf3489592fa7e3d423d1fec465ed2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000097386",
+              "marketCost": "0.000097386",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000097386",
+              "inferenceCost": "0.000097386",
+              "inputInferenceCost": "0.000072865",
+              "outputInferenceCost": "0.000024521",
+              "generationId": "gen_01MAMB6QA8F3PP044REQRAM73J"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1121,
+      "completion_tokens": 113,
+      "total_tokens": 1234,
+      "cost": 9.7386e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.7386e-05,
+      "gateway_cost": 9.7386e-05
+    },
+    "system_fingerprint": "fp_3kchks2nu3",
+    "generationId": "gen_01MAMB6QA8F3PP044REQRAM73J"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s5-q25",
+    "job": "2a96e3f00aebc9164cab67efd86b10626c766b131f30feeab14ee42937361cc7",
+    "candidate": "58bad766717d0677c13da806c817493cbe21950c11ac6e27961669f002036b9e",
+    "prompt_sha256": "28b6ead827eab8052974c8232bb880e3986e14dca07903ae39bef1b006ddda6b",
+    "request": "d2f173544b33dc252cdd4270b509e22aea91b1eaa3de79a3606fc2f24af6a616",
+    "reserved": 5372,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q25",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "The substances whose odour changes in acidic or basic media.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Matches scheme definition"
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "",
+        "step": "The fixed number of water molecules present in one formula unit of a salt.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equivalent wording of fixed water molecules in one formula unit of salt"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 98,
+      "total_tokens": 1163,
+      "cost": 9.0491e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.0491e-05,
+      "gateway_cost": 9.0491e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:06:35Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Matches scheme definition\",\"evidence\":\"(i) **Olfactory indicator:** Substances whose odour changes in acidic or basic media.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equivalent wording of fixed water molecules in one formula unit of salt\",\"evidence\":\"(ii) **Water of crystallization:** The fixed number of water molecules chemically attached to one formula unit of a salt in its crystalline form.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f8cc708f54e3634b669c4e0f8f53bb91d17d6467d5fac346bc213c358c50bfb9",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a0a81127c7c0a5a64e37f767677afb79f2f3daf8cc28a8b4a4ac69f1afcbb378",
+      "answer_sha256": "cc0e01276376fd0c90b69723dc75e7fc08f54d3de949bab1ca3384b77746353d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d2f173544b33dc252cdd4270b509e22aea91b1eaa3de79a3606fc2f24af6a616",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "09bdbc2a685f8283e6c061b9544a6db5c688ce1183fa361b40ea6f353308075a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM6021KH48C85VVPRD52XHK",
+    "object": "chat.completion",
+    "created": 1798121196,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Matches scheme definition\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Equivalent wording of fixed water molecules in one formula unit of salt\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121195635,
+                        "endTime": 1798121196499,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "499b61be1de2e84a96c2b8bfbbcf2bf4",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000090491",
+              "marketCost": "0.000090491",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000090491",
+              "inferenceCost": "0.000090491",
+              "inputInferenceCost": "0.000069225",
+              "outputInferenceCost": "0.000021266",
+              "generationId": "gen_01MAM6021KH48C85VVPRD52XHK"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 98,
+      "total_tokens": 1163,
+      "cost": 9.0491e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.0491e-05,
+      "gateway_cost": 9.0491e-05
+    },
+    "system_fingerprint": "fp_8xmh9x9e6i",
+    "generationId": "gen_01MAM6021KH48C85VVPRD52XHK"
+  }
+}

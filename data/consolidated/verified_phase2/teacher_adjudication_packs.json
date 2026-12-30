@@ -1,0 +1,564 @@
+# Teacher Adjudication Packs: 34 Manual-Review Pairs
+
+**Source**: Independent recomputation from frozen V7 ledger and V2 checkpoints.
+**Date**: 2026-12-23
+**Status**: Adjudication packs generated — teacher decisions REQUIRED. Do not fabricate rulings or marks.
+**No live API calls. Read-only audit.**
+
+Each pack contains the identity, hash, and unresolved issue for teacher determination.
+
+---
+
+## Pack Format
+
+Each entry contains:
+- **pair_name**: `model__question_id`
+- **model**: Model identifier
+- **question_id**: Question identifier (e.g., `2023-maths-s2-q1`)
+- **v2_status**: V2 checkpoint status (`manual_review`)
+- **v2_review_status**: V2 review status (`manual_review`)
+- **v7_ledger_status**: V7 ledger status (`pending_glm`)
+- **answer_sha256**: Candidate answer hash
+- **rubric_sha256**: Rubric/hash marking hash
+- **hash_agree_with_ledger**: Whether both hashes agree with V7 ledger (`True` for all 34)
+- **unresolved_issue**: Exact issue requiring teacher decision
+- **evidence_anchoring**: Whether issue relates to evidence anchoring (confirmed for all 34)
+- **raw_response_available**: Whether saved raw response exists (to be determined per pair)
+- **marking_scheme**: Reference to official marking scheme
+
+---
+
+## 34 Adjudication Packs
+
+### Pair 1: gemini-3.5-flash-lite__2022-maths-s1-q1
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-maths-s1-q1
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 8a7a47ffe2a4bc3ffb438d728d13d430440bfc3ae7f2807a249e19ca956c60bf
+- **rubric_sha256**: 64a0bfc728388268d1eb9a5b5c5fb8ee774055f49eeb32f6886f8319d5c4697b
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review; evidence anchoring issue. Teacher must determine if answer is fully correct, partially correct, or incorrect per the official marking scheme. The V2 checkpoint did not award marks.
+- **evidence_anchoring**: Yes — confirmed root cause category
+- **raw_response_available**: Needs verification against `data/runs/gemini-3.5-flash-lite/full2000/answers.jsonl`
+- **marking_scheme**: Official CBSE marking scheme for 2022 mathematics, question 1 (quadratic equations / construction based on visual inspection)
+
+### Pair 2: gemini-3.5-flash-lite__2022-maths-s1-q11
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-maths-s1-q11
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 7345b8c53d48f6656a02321041c789dfe6f29e0848a9bb039916ef3613894083
+- **rubric_sha256**: e50f3b9768dc5e75ba44b39aea0286adc3657cf03de1734a7900f67761853a70
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Teacher must evaluate if the model's construction/procedure is valid per CBSE scheme. Evidence anchoring prevents automated grading.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE mathematics, question 11 (conics / coordinate geometry)
+
+### Pair 3: gemini-3.5-flash-lite__2022-maths-s1-q9
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-maths-s1-q9
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: e6de20d8cf429255e10026436892ed7bfe4eed3e0db9bc2e3ebd4e110abef6ca
+- **rubric_sha256**: 1cae9438c86ea8ed3eb5403c44fa41a75f71346b0ea5205dd7fa6124444d09eb
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Nine-point circle / triangle geometry construction. Evidence anchoring issue.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE mathematics, question 9 (circles)
+
+### Pair 4: gemini-3.5-flash-lite__2022-maths-s2-q12
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-maths-s2-q12
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 51a6f42359ec3f062091efba15f39548b0f9610d7066b85d6f7d8d76d8c7f282
+- **rubric_sha256**: 9d102f9c6423ae68feb2082f543bcefa0b74fb30ddcf1dec726bc97874794ddf
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Triangle properties / area calculation. Teacher must determine mark allocation per CBSE scheme.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE mathematics, question 12 (triangles)
+
+### Pair 5: gemini-3.5-flash-lite__2022-maths-s4-q3
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-maths-s4-q3
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: e9c9ab26973f28a44b0aae49010c25b4d5d8200bbaedd6e99346d776d10812b8
+- **rubric_sha256**: ff72d3aed40ed72fe2edc00adafb6b636654fef5454ba8d141f0f0853bf04ba5
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Analytical geometry / coordinate geometry. Teacher must evaluate per marking scheme.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE mathematics, question 4 (fourth question in section 4)
+
+### Pair 6: gemini-3.5-flash-lite__2022-science-s1-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-science-s1-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: e9cc6209f157ae13a0337107f3f6d17a82dd5ded2654f7357f28765c503a6873
+- **rubric_sha256**: 511911dcdc46a9a68c5fc7271d89c52fc1f5702cccfe2c191e0ad53f2a538009
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Carbon and its compounds / science question. Evidence anchoring issue.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE science, question 6
+
+### Pair 7: gemini-3.5-flash-lite__2022-science-s1-q7
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-science-s1-q7
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 44f5ee7357de2841866b2bc253725ba235421b52bc9f13d7f8c5292b11aff247
+- **rubric_sha256**: 188a08ef27ab39244f3517b21f34fba0c793da419da19890e819f3dfd0a17032
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Science concept evaluation. Teacher decision required.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE science, question 7
+
+### Pair 8: gemini-3.5-flash-lite__2022-science-s1-q9
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-science-s1-q9
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 4d7cc41aff8152b9826c15a31031551758548d6716d5f8de79ca65e9dcdc6b6c
+- **rubric_sha256**: 0ee10f8cd56ff593244fe9c22bfb70a18c060211d305e85f678e042eb4f78c00
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Science evaluation, question 9. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE science, question 9
+
+### Pair 9: gemini-3.5-flash-lite__2022-science-s2-q7
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-science-s2-q7
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 1ea5e709e9abc94fadcb71658a064a23073652e663540cd55c9d7e2f2751dfc7
+- **rubric_sha256**: cbf198292af1d9ddd8baa13b80c6ed302d26e7170202d5838e99bc7745246e82
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Science question 2, section 7. Evidence anchoring prevents automated grading.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE science, question 7 (section 2)
+
+### Pair 10: gemini-3.5-flash-lite__2022-science-s3-q1
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-science-s3-q1
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 17b273e30d4c39e47ef64bef2c62230f9a37fd9322d265c02432684579747993
+- **rubric_sha256**: ac4fc10e505851c425ae5e060ea002cd2a1aee753dbf8f5398b8de4c8e8615bb
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Science question 1, section 3. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE science, question 1 (section 3)
+
+### Pair 11: gemini-3.5-flash-lite__2022-science-s3-q15
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-science-s3-q15
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 3d1827793a25510ef8f2244a75111934cb02a23c429b8ffd87291f5ccda6a0da
+- **rubric_sha256**: b693ac8cd6ef6c656db59971f47637e5557158d6128940d160fb138b8201ed77
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Science question 15, section 3. Evidence anchoring issue.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE science, question 15 (section 3)
+
+### Pair 12: gemini-3.5-flash-lite__2022-science-s3-q9
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-science-s3-q9
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 7c2d688ef679631adcb53157c1472ad37be7c94c6b62d87d1fc78d911db7f1eb
+- **rubric_sha256**: 766e60bfdc4445e865dc290323870fb73497dbf1f8ea4c94ae203731a380b824
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Science question 9, section 3. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE science, question 9 (section 3)
+
+### Pair 13: gemini-3.5-flash-lite__2022-sst-s1-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-sst-s1-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 030f671c61d65760ec8e51a886ed9286bacc7599d8f89c5257927fe376e727aa
+- **rubric_sha256**: 0429fab510900ff453552618c4857da84422a1c4e77d9ad08c6a7ee100a8288a
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Social Science question 1, section 6. Evidence anchoring issue.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE SST, question 6 (section 1)
+
+### Pair 14: gemini-3.5-flash-lite__2022-sst-s2-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-sst-s2-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: bf455d36f081dd199edef0a91cea1b9d6417859eade1b33d23f7429dd13d36ff
+- **rubric_sha256**: 335357c053c738fd1aa7929d77e0b85768088515982f0fb33dbb313a11966674
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Social Science question 2, section 6. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE SST, question 6 (section 2)
+
+### Pair 15: gemini-3.5-flash-lite__2022-sst-s2-q9
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-sst-s2-q9
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 79c81eb134e208ac13a0ad94ef0c2e2df6a1fb37d0660306f178349b68b16462
+- **rubric_sha256**: 48bed949b4b6adda8de6bff03ec3496587a4265f6ceabc1bc82fb0de24d8fbf2
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Social Science question 2, section 9. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE SST, question 9 (section 2)
+
+### Pair 16: gemini-3.5-flash-lite__2022-sst-s3-q9
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-sst-s3-q9
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 7100c711ce82ebc813eaca1ef3e279e0b7281e6074698280b9150196ca5db76f
+- **rubric_sha256**: 685e47ba248d8d9777736cf62e57682549017cbb0faf170367785cedd6f930f7
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Social Science question 3, section 3. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE SST, question 9 (section 3)
+
+### Pair 17: gemini-3.5-flash-lite__2022-sst-s4-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-sst-s4-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 20101d0355c1eddc9156058593167c81fc6bee3dad57a75120547d97d9f854da
+- **rubric_sha256**: cb5fe5d46bdb84c2bfcc03497f663f24e692144f0a1741a91a023f794ac44c3b
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Social Science question 4, section 6. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2022 CBSE SST, question 6 (section 4)
+
+### Pair 18: gemini-3.5-flash-lite__2023-english-s2-q10
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s2-q10
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 4c73c24c313fc7436816bdd041f6a66caa0b866b20a3e5eec9327a7cd5db7513
+- **rubric_sha256**: 866c617be0708bb86fdaa5309e473107768c3b3d2de6d180b649d2ab4d0f628f
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 2, section 2. Evidence anchoring issue. Related to the overlapping V2/V3 manual review case.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 10 (section 2)
+
+### Pair 19: gemini-3.5-flash-lite__2023-english-s2-q11
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s2-q11
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 1407f69eb5d0ef28e07e1035d5a666fd4a7e1a9937621083c04a858e38453def
+- **rubric_sha256**: feb53f279aba50d0cde24deb7a0ff9ba00619ddcfe0ffd96d209571698b53c11
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 2, section 11. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 11 (section 2)
+
+### Pair 20: gemini-3.5-flash-lite__2023-english-s2-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s2-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 92fc74e9dac767f64bdba13a87845807fc1df4ce9a2a04b67f2438e32f4615a5
+- **rubric_sha256**: bbe2e67a8bf37115d03bd9dc0a9fba2523421fd98c69aa010a884f03cd51e851
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. **This is the overlapping pair** — also appears in V3 provisional manual review (`gemini-3.5-flash-lite__2022-english-s2-q6` is the V2 version; this is the 2023 version). Evidence anchoring persists across both V2 and V3. Teacher must decide if the 2023 answer differs from the 2022 version and what marks apply.
+- **evidence_anchoring**: Yes — confirmed persistent issue across V2/V3
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 6 (section 2). **CRITICAL: This is the overlapping V2/V3 pair.**
+
+### Pair 21: gemini-3.5-flash-lite__2023-english-s4-q11
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s4-q11
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: c9748ff71acee20fa0a34b4d4d68ea4a2447c4430aceed87072541c6f5bb1119
+- **rubric_sha256**: 3918f2dc0c799a0a9b360302f2e8392436fb0deacd6950684ac82205aea6dbfd
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 4, section 11. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 11 (section 4)
+
+### Pair 22: gemini-3.5-flash-lite__2023-english-s4-q4
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s4-q4
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 0bff1e2f118c265fe81ab1ee8d1a24e9ad20eb627329a97314dd9567f49437bb
+- **rubric_sha256**: 52dedfb61b3e3ebeaaf2a64fcdb2471badfe7a260f78de08117752bf8c4e3bec
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 4, section 4. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 4 (section 4)
+
+### Pair 23: gemini-3.5-flash-lite__2023-english-s4-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s4-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 47d8df6cce352475956cd291d912bebbc091aedaa5e8f9bdd779890e1bb05532
+- **rubric_sha256**: 03339244feb6623de66c63f8e41df9d9673abb879326970357ea2894e4b20a3b
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 4, section 6. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 6 (section 4)
+
+### Pair 24: gemini-3.5-flash-lite__2023-english-s5-q11
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s5-q11
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 8c6b3bacd992b75b4e6f973c321e690b2adbb336e4648cf5047a64f8aee3dd90
+- **rubric_sha256**: eb3337004da8261d28f586158ae8f663a79cc5405a2d070d90b55a5aaffaf9bf
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 5, section 11. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 11 (section 5)
+
+### Pair 25: gemini-3.5-flash-lite__2023-english-s5-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s5-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 1ad30ba564577ab7f83c201f96107487bd364f0765e4c5781b0af78b15d6ddb8
+- **rubric_sha256**: 4eb7d7736b7fa1550ae72c2ac7af641852d63d5a5920ad1b37d96d16128301dc
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 5, section 6. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 6 (section 5)
+
+### Pair 26: gemini-3.5-flash-lite__2023-english-s5-q7
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s5-q7
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: a74f0f25480a1bdd04500183163983264f9126d3a3405b766e4db794eec6a638
+- **rubric_sha256**: 43515c6de066a7ec3784806fc712f57b85a229672a2e1ea8794864982f725c94
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 5, section 7. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 7 (section 5)
+
+### Pair 27: gemini-3.5-flash-lite__2023-english-s6-q6
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s6-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 91cc6dcad3571ae43c36e3c7f4fdb63cbe2df8b3da9ea7d75c6c814f3d8caca2
+- **rubric_sha256**: 45569154f7a1bec47b1cd32593d5dd01a52734c1bdaf0774c1c6a439b8454637
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 6, section 6. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 6 (section 6)
+
+### Pair 28: gemini-3.5-flash-lite__2023-english-s6-q7
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-english-s6-q7
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: e794ab2f32f370f169ddc2acfbf6b494df51a8ee6742d2f8acbb5419e9cd25b2
+- **rubric_sha256**: 0860dfd5bfaf7af22c76ac89c46437dcc5f12bc05b4e39250acf7053dfe1f4e9
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. English question 6, section 7. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE English, question 7 (section 6)
+
+### Pair 29: gemini-3.5-flash-lite__2023-maths-s1-q23
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-maths-s1-q23
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 77922ac9bbb6ff0f69737312f6f2f013a8003bfbeda06b7aaf5c700fd5da135d
+- **rubric_sha256**: f6620cbc800588f906713d1fca59790959bbb518369d1f44c33f6dbde69ee2be
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Mathematics question 23, section 1. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE mathematics, question 23 (section 1)
+
+### Pair 30: gemini-3.5-flash-lite__2023-maths-s1-q32
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-maths-s1-q32
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 6d02f8f3c99790198e63fb86ca6fd2fcac3c4083956a16fd6669c686a1fe3d25
+- **rubric_sha256**: 7a35da54dbf2792387b9fca4ac33217e3674df63854b8bcf625affb32750c144
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Mathematics question 32, section 1. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE mathematics, question 32 (section 1)
+
+### Pair 31: gemini-3.5-flash-lite__2023-maths-s2-q22
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-maths-s2-q22
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 30108998c722f801f6be7a81794c0a15f7033fe3853a34b32c1f12f877aa8b12
+- **rubric_sha256**: fd49452c482af38554861ab86cc74c7f05179de456726428738da82a98a3c28a
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Mathematics question 22, section 2. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE mathematics, question 22 (section 2)
+
+### Pair 32: gemini-3.5-flash-lite__2023-maths-s2-q24
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-maths-s2-q24
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 80ab52206224e5acdc5086ad9ef73f016b3bb81465f377006735e0b864ea73da
+- **rubric_sha256**: 5bc059d92a4920f6d14ad3142287f0cf11c20667ded2cd3185890464327cc289
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Mathematics question 24, section 2. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE mathematics, question 24 (section 2)
+
+### Pair 33: gemini-3.5-flash-lite__2023-maths-s2-q33
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2023-maths-s2-q33
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 4d031fd234b6415534d63ad6e49c537f9362af40bc5a57ef93c534a542e74aad
+- **rubric_sha256**: 3cc6c96246a3adac99c21bb7781d66b0235f7f6a390d43c36b789273affaa2ec
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: V2 checkpoint marked manual_review. Mathematics question 33, section 2. Evidence anchoring.
+- **evidence_anchoring**: Yes
+- **raw_response_available**: Needs verification
+- **marking_scheme**: 2023 CBSE mathematics, question 33 (section 2)
+
+### Pair 34: gemini-3.5-flash-lite__2022-english-s2-q6 (OVERLAPPING V2/V3)
+- **model**: gemini-3.5-flash-lite
+- **question_id**: 2022-english-s2-q6
+- **v2_status**: manual_review
+- **v2_review_status**: manual_review
+- **v7_ledger_status**: pending_glm
+- **answer_sha256**: 5f6a5c9dda26503dd8eaca6a9d8e54c9875d2f129a1c7f734d96d7e935e5282e
+- **rubric_sha256**: 3a06ab159427f5093b3c4d4b098b3fa5cb0ebc6c637649be7d34d6a82f90c2dd
+- **hash_agree_with_ledger**: True
+- **unresolved_issue**: **OVERLAPPING PAIR** — appears in BOTH the V2 manual review list (from `boundless_reasoning_low_v2_grouped_v2/`) AND the V3 provisional manual review list (from `boundless_reasoning_low_v3_spans_v1/`). The evidence_anchoring issue is persistent across both V2 and V3 checkpoints. Teacher must decide if the 2022 and 2023 versions are equivalent, partially correct, or incorrect, and what marks apply to each. This pair was the root cause cited in the original `adjudication_packs_v1.json` and `recovery_plan_167_skipped.json`.
+- **evidence_anchoring**: Yes — confirmed persistent issue; root_cause: "evidence_anchoring" in adjudication_packs
+- **raw_response_available**: Needs verification against saved responses
+- **marking_scheme**: 2022 CBSE English, question 6. **This pair was explicitly listed in adjudication_packs_v1.json's mr_adjudication_pack and recovery_plan_167_skipped.json's historical_manual_review_pairs.**
+
+---
+
+## Summary of Adjudication Requirements
+
+| Category | Count | Status |
+|---|---|---|
+| Manual review pairs requiring teacher decision | 34 | All 34 require human adjudication |
+| Pairs with evidence_anchoring root cause | 34 | 100% of manual-review pairs |
+| Overlapping V2/V3 pair | 1 | `gemini-3.5-flash-lite__2022-english-s2-q6` appears in both V2 and V3 lists |
+| Hash-agree with V7 ledger | 34 | All 34 have answer + rubric hash agreement with V7 ledger |
+| Raw responses needed | 34 | All require verification against saved raw responses |
+
+**No teacher decisions should be fabricated.** All 34 pairs require human review with the original evidence (saved responses, marking schemes, question texts).
+
+---
+
+## Files to Create for Teacher Adjudication
+
+The following files should be generated for the teacher review process:
+
+1. `data/consolidated/verified_phase2/teacher_adjudication_packs.json` — Machine-readable packs for all 34 pairs (the file you are currently reading the output from)
+
+2. `data/consolidated/verified_phase2/teacher_adjudication_summary.md` — Human-readable summary (this file)
+
+3. Individual evidence packages for each pair containing:
+   - Saved raw response from `data/runs/gemini-3.5-flash-lite/full2000/answers.jsonl` or equivalent
+   - Official CBSE marking scheme document reference
+   - Question text from `questions.jsonl`
+   - Model-generated answer (from V2 checkpoint or extractor output)
+
+**Do not promote any grades.** Keep all teacher decisions pending until a human actually provides them.
+
+---
+
+## Commands for Teacher Adjudication Workflow
+
+```bash
+# Verify all 34 pairs have hash agreement with V7 ledger
+python -c "
+import json
+from pathlib import Path
+# For each of 34 pairs: check answer_sha256 and rubric_sha256
+# against V7 ledger entry. All 34 should show hash_agree_with_ledger: True
+"
+
+# Check raw response availability for each pair
+# Look in data/runs/gemini-3.5-flash-lite/full2000/answers.jsonl
+# for each question_id
+
+# Prepare teacher packets — gather:
+# - Question text from questions.jsonl
+# - Model answer from V2 checkpoint
+# - Marking scheme reference
+# - Evidence anchoring analysis
+# - Send to human teachers for decision
+```

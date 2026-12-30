@@ -1,0 +1,210 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "mistral-small-3.1__2026-maths-s4-q9",
+    "job": "28c0e06a1f326ae4b2f0cabd49c6f0280add43a4e69b253b69625930bc3a9898",
+    "candidate": "1fcf6d247c289e5b047bbebdf7a0feb55d0bc99bc8595e8c565cd9ad69650ccb",
+    "rubric_sha256": "a92a8688a42c9e46912ed3085fc4199b71a5939225c3960936072ea5ee70aa0a",
+    "request": "1e3ef6acbb0cbbc61c2db887c457c16c683eb4f74a213d9ea5247765e126a1b5",
+    "reserved": 1323780,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q9",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(D) \\frac{77}{8} cm^2",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct working gives 77/8 cm\u00b2, option (D)."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1250,
+      "completion_tokens": 64,
+      "total_tokens": 1314,
+      "cost": 9.5138e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.5138e-05,
+      "gateway_cost": 9.5138e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T13:03:35Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct working gives 77/8 cm\u00b2, option (D).\",\"evidence\":\"\\\\[ \\\\text{Area of each sector} = \\\\frac{49 \\\\times \\\\frac{22}{7}}{16} = \\\\frac{49 \\\\times 22}{7 \\\\times 16} = \\\\frac{77}{8} \\\\text{ cm}^2 \\\\]\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q9"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "469de11c68166786aed2516cc203f98a794040604223e88e7b39720e5f03e232",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a92a8688a42c9e46912ed3085fc4199b71a5939225c3960936072ea5ee70aa0a",
+      "answer_sha256": "3fef3c7c0d9301c79f0108697995a4a8f6c058d0bad398896d02181b9aa62328",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1e3ef6acbb0cbbc61c2db887c457c16c683eb4f74a213d9ea5247765e126a1b5",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7459b9f64179fcd4a433281109c07302daf53f07703bb0fc23664c6102e528af"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPMSC6ZFDXW9XN7B03H7G5E",
+    "object": "chat.completion",
+    "created": 1798203815,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Correct working gives 77/8 cm\u00b2, option (D).\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798203814148,
+                        "endTime": 1798203815357,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "b3aadeca85fc1f7889798ac543ddff23",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000095138",
+              "marketCost": "0.000095138",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000095138",
+              "inferenceCost": "0.000095138",
+              "inputInferenceCost": "0.00008125",
+              "outputInferenceCost": "0.000013888",
+              "generationId": "gen_01MAPMSC6ZFDXW9XN7B03H7G5E"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1250,
+      "completion_tokens": 64,
+      "total_tokens": 1314,
+      "cost": 9.5138e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.5138e-05,
+      "gateway_cost": 9.5138e-05
+    },
+    "system_fingerprint": "fp_j2mpefboi6",
+    "generationId": "gen_01MAPMSC6ZFDXW9XN7B03H7G5E"
+  }
+}

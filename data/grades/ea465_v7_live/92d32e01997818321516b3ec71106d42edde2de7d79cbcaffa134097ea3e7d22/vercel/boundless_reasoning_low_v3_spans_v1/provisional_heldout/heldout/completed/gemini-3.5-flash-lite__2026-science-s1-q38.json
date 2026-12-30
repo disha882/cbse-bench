@@ -1,0 +1,360 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s1-q38",
+    "job": "be6adeef704ed8d4b218315966dd7027b580427865d0e30d16768405fe896d6e",
+    "candidate": "f0d7461e060550fb2a850f70f0e61056253fb9e064c1319a9e8754a3365d0987",
+    "prompt_sha256": "d93ab08d192ffb72457a300f5617945311f0d98d97f3a9d2fceb8e9267cc3a4f",
+    "request": "8c232dbefe8e09a5a87d6af05daa4fa562b65c5744820424a58ecccd57c3abba",
+    "reserved": 5207,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q38",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Position - Image will form at 40 cm / 2F /C",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "v = +40 cm shown via lens formula"
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "",
+        "step": "Nature - Real and inverted",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Nature: real, inverted stated"
+      },
+      {
+        "step_index": 2,
+        "part": "b",
+        "choice": "",
+        "step": "Ray diagram",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only a description given, no actual ray diagram drawn; REVIEW: text description may be accepted"
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "a",
+        "step": "(i) f1 = 30 cm = 0.3 m, f2 = -15cm = -0.15 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "f1=+0.3 m, f2=-0.15 m correct"
+      },
+      {
+        "step_index": 4,
+        "part": "c",
+        "choice": "a",
+        "step": "P1 = +1/0.3 D, P2 = -1/0.15 D",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "P1=+3.33 D, P2=-6.67 D computed"
+      },
+      {
+        "step_index": 5,
+        "part": "c",
+        "choice": "a",
+        "step": "Equivalent power, P = P1 + P2 = - 3.33D",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "P = -3.34 D \u2248 -3.33 D"
+      },
+      {
+        "step_index": 6,
+        "part": "c",
+        "choice": "a",
+        "step": "Equivalent focal length, f = 1/P = - 0.3 m = - 30 cm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "f = -0.3 m = -30 cm"
+      },
+      {
+        "step_index": 7,
+        "part": "c",
+        "choice": "b",
+        "step": "(ii) Combination Lens will behave like convex lens",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (ii) not attempted"
+      },
+      {
+        "step_index": 8,
+        "part": "c",
+        "choice": "b",
+        "step": "f1 = - 2 m, f2 = 1.5 m => P1 = -1/2 D, P2 = +1/1.5 D => P = +1/6 D => f = + 6m",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (ii) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2319,
+      "completion_tokens": 483,
+      "total_tokens": 2802,
+      "cost": 0.000255546,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000255546,
+      "gateway_cost": 0.000255546
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:01:28Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"v = +40 cm shown via lens formula\",\"evidence\":\"$v = +40\\\\text{ cm}$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Nature: real, inverted stated\",\"evidence\":\"* **Nature of image:** Real, inverted, and of the same size as the object.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only a description given, no actual ray diagram drawn; REVIEW: text description may be accepted\",\"evidence\":\"*(Description for ray diagram:* Draw a concave lens with optical centre $O$ and principal focus $F$. Place the object between $O$ and $F$. A ray parallel to the principal axis diverges appearing to come from $F$. A ray passing through $O$ goes straight. Back-extrapolating the divergent ray meets the second ray to form a virtual, erect, and diminished image on the same side as the object.*)*\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"f1=+0.3 m, f2=-0.15 m correct\",\"evidence\":\"Focal length of concave lens, $f_2 = -15\\\\text{ cm} = -0.15\\\\text{ m}$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"P1=+3.33 D, P2=-6.67 D computed\",\"evidence\":\"$P_2 = \\\\frac{1}{f_2} = \\\\frac{1}{-0.15} = -\\\\frac{100}{15} = -6.67\\\\text{ D}$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"P = -3.34 D \u2248 -3.33 D\",\"evidence\":\"$P = P_1 + P_2 = +3.33\\\\text{ D} - 6.67\\\\text{ D} = -3.34\\\\text{ D}$\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"f = -0.3 m = -30 cm\",\"evidence\":\"$F = \\\\frac{1}{P} = \\\\frac{1}{-3.34\\\\text{ m}^{-1}} \\\\approx -0.3\\\\text{ m}$ or $-30\\\\text{ cm}$\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (ii) not attempted\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (ii) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 973,
+          "end": 1041,
+          "quote": "Focal length of concave lens, $f_2 = -15\\text{ cm} = -0.15\\text{ m}$"
+        },
+        {
+          "start": 1159,
+          "end": 1233,
+          "quote": "$P_2 = \\frac{1}{f_2} = \\frac{1}{-0.15} = -\\frac{100}{15} = -6.67\\text{ D}$"
+        },
+        {
+          "start": 1257,
+          "end": 1322,
+          "quote": "$P = P_1 + P_2 = +3.33\\text{ D} - 6.67\\text{ D} = -3.34\\text{ D}$"
+        },
+        {
+          "start": 1355,
+          "end": 1445,
+          "quote": "$F = \\frac{1}{P} = \\frac{1}{-3.34\\text{ m}^{-1}} \\approx -0.3\\text{ m}$ or $-30\\text{ cm}$"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2
+    ],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q38"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cd535214e589dacf3dee92efedf1b6ebbcc100ae287c553dd89e0927d7a83849",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "eac32a6784f90a53cc61b040a8c4aaeea99e011f12dd5367d0884b6c3016fb38",
+      "answer_sha256": "481c4196b578a9e8a1fb7e5b37d4266646f403c8e970923c4eacf948ec0f08c3",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8c232dbefe8e09a5a87d6af05daa4fa562b65c5744820424a58ecccd57c3abba",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "5d9cff35733f7dec789ed92f31c8d3c40f0b9214c735c41701179d59bc9a154b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5PKA9TEM16Z6BRDMB06ZY",
+    "object": "chat.completion",
+    "created": 1798120889,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"v = +40 cm shown via lens formula\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Nature: real, inverted stated\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Only a description given, no actual ray diagram drawn; REVIEW: text description may be accepted\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0018\",\"reason\":\"f1=+0.3 m, f2=-0.15 m correct\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"P1=+3.33 D, P2=-6.67 D computed\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"P = -3.34 D \u2248 -3.33 D\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"f = -0.3 m = -30 cm\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (ii) not attempted\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (ii) not attempted\"}]}]}",
+          "reasoning": "Case 1: (a) both correct. (b) only description, no actual diagram \u2014 policy says don't award drawing mark unless figure provided. Description only \u2192 not awarded? The scheme says \"Ray diagram\" 1 mark. Candidate only describes. Per policy, not awarded. (c)(i) all steps correct. (c)(ii) not attempted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1: (a) both correct. (b) only description, no actual diagram \u2014 policy says don't award drawing mark unless figure provided. Description only \u2192 not awarded? The scheme says \"Ray diagram\" 1 mark. Candidate only describes. Per policy, not awarded. (c)(i) all steps correct. (c)(ii) not attempted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120885604,
+                        "endTime": 1798120889694,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fab73e07aabd6ce512c1579cb96fe72a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000255546",
+              "marketCost": "0.000255546",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000255546",
+              "inferenceCost": "0.000255546",
+              "inputInferenceCost": "0.000150735",
+              "outputInferenceCost": "0.000104811",
+              "generationId": "gen_01MAM5PKA9TEM16Z6BRDMB06ZY"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2319,
+      "completion_tokens": 483,
+      "total_tokens": 2802,
+      "cost": 0.000255546,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000255546,
+      "gateway_cost": 0.000255546
+    },
+    "system_fingerprint": "fp_6y99sbq1h9",
+    "generationId": "gen_01MAM5PKA9TEM16Z6BRDMB06ZY"
+  }
+}

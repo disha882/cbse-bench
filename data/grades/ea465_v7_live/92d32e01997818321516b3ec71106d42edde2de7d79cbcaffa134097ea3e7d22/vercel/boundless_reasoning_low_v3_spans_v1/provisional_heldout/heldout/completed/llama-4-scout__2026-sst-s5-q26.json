@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-sst-s5-q26",
+    "job": "2e8090f03e1b5e623a2ad324d9b9aa6adda6c8a93a945326e339456d3c099940",
+    "candidate": "50d0e1a29db4446cc4ee776188d127b6ace939f8f296b17923bce0202d104b8e",
+    "prompt_sha256": "db3e2bccbf8ed902f25583a19a226526815bcb5e2fc8e256fb863b4e537d535f",
+    "request": "42a73ba0ba94194b13fcb22b88ab0ba9174ab7b203948ad51893108c136fedb9",
+    "reserved": 5991,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s5-q26",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution clearly provided a three-fold distribution of legislative powers between the Union Government and the State Governments. It contains three lists- Union List, State List and Concurrent List.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Three-fold distribution of powers between Centre and States with three lists explained"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Union List includes subjects of national importance, such as defence of the country, foreign affairs, banking, communications and currency.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Union List: national importance subjects, defence, foreign affairs, currency"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "They are included in Union List because we need a uniform policy on these matters throughout the country. The Union Government alone can make laws relating to the subjects mentioned in the Union List.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Centre has exclusive powers over Union List subjects"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "State List contains subjects of State and local importance, such as police, trade, commerce, agriculture and irrigation. The State Governments alone can make laws relating to the subjects mentioned in the State List.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "State List: local importance, States exclusive; police (law and order) valid example; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Concurrent List includes subjects of common interest to both the Union Government as well as the State Governments, such as education, forest, trade unions, marriage, adoption and succession.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Concurrent List idea correct but examples wrong (taxation not concurrent); REVIEW: partial"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Both the Union as well as the State Governments can make laws on the subjects mentioned in this list. If their laws conflict with each other, the law made by the Union Government will prevail.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Conflict case: Centre's law prevails on Concurrent List; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Apart from the above three lists, there is a separate provision related to the residuary subjects that are not specifically mentioned in the three lists. It includes subjects like computer software, cyber laws, information technology. According to our constitution, the Union Government has the power to legislate on these \u2018residuary\u2019 subjects.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Residuary subjects not mentioned"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1577,
+      "completion_tokens": 511,
+      "total_tokens": 2088,
+      "cost": 0.000213392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 149,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213392,
+      "gateway_cost": 0.000213392
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:50:41Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Three-fold distribution of powers between Centre and States with three lists explained\",\"evidence\":\"The 'system of three lists' is a key feature of Indian federalism, which divides powers between the Centre and the States. The three lists are:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Union List: national importance subjects, defence, foreign affairs, currency\",\"evidence\":\"1. **Union List**: Includes subjects of national importance, such as defence, foreign affairs, and currency, over which the Centre has exclusive powers.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Centre has exclusive powers over Union List subjects\",\"evidence\":\"1. **Union List**: Includes subjects of national importance, such as defence, foreign affairs, and currency, over which the Centre has exclusive powers.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"State List: local importance, States exclusive; police (law and order) valid example\",\"evidence\":\"2. **State List**: Includes subjects of local importance, such as law and order, education, and healthcare, over which the States have exclusive powers.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Concurrent List idea correct but examples wrong (taxation not concurrent); REVIEW: partial\",\"evidence\":\"3. **Concurrent List**: Includes subjects of common interest, such as taxation, trade, and commerce, over which both the Centre and the States have powers.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Conflict case: Centre's law prevails on Concurrent List\",\"evidence\":\"* Both the Centre and the States have the power to make laws on taxation (Concurrent List), but in case of a conflict, the Centre's law prevails.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Residuary subjects not mentioned\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "84f253e0c4112b52771281938b7b81d3f0c3f310dfa6c2f96cd887f8a50f598f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2428cb9b74ff36285fea824e22b38e2eb44b94cc2a668a37393d826454591514",
+      "answer_sha256": "beba991682b2ac7abc03112912817269834b04b55d886863c0f2ade7a8bc7bf2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "42a73ba0ba94194b13fcb22b88ab0ba9174ab7b203948ad51893108c136fedb9",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "bccfad9044b70ce8ff3933f429c93374005a2c3a91f3e760b5bd8fda10e9b58a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMFCEEJDNG0YE2H4MZ678JE",
+    "object": "chat.completion",
+    "created": 1798131042,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Three-fold distribution of powers between Centre and States with three lists explained\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Union List: national importance subjects, defence, foreign affairs, currency\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Centre has exclusive powers over Union List subjects\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"State List: local importance, States exclusive; police (law and order) valid example\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Concurrent List idea correct but examples wrong (taxation not concurrent); REVIEW: partial\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Conflict case: Centre's law prevails on Concurrent List\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Residuary subjects not mentioned\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme\"}]}]}",
+          "reasoning": "Award items 0,1,2,3,5 (cap 3). Item 4: Concurrent examples wrong (taxation not in concurrent list; education missing) \u2014 but \"common interest... both have powers\" correct; examples incorrect. Partial \u2014 award? Scheme point includes examples; taxation is wrong. I'll not award item 4 (incorrect examples). Item 2: \"Centre has exclusive powers\" \u2014 uniform policy not stated but exclusive law-making stated \u2192 award. Item 3: State List local importance, exclusive powers \u2014 examples law and order (police ok), education/healthcare wrong but police ok \u2192 award. Item 5: conflict \u2192 Union prevails \u2192 award. Cap 3, any 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award items 0,1,2,3,5 (cap 3). Item 4: Concurrent examples wrong (taxation not in concurrent list; education missing) \u2014 but \"common interest... both have powers\" correct; examples incorrect. Partial \u2014 award? Scheme point includes examples; taxation is wrong. I'll not award item 4 (incorrect examples). Item 2: \"Centre has exclusive powers\" \u2014 uniform policy not stated but exclusive law-making stated \u2192 award. Item 3: State List local importance, exclusive powers \u2014 examples law and order (police ok), education/healthcare wrong but police ok \u2192 award. Item 5: conflict \u2192 Union prevails \u2192 award. Cap 3, any 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798131038691,
+                        "endTime": 1798131042746,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2b352e7412e13d0f5085da874037e36e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000213392",
+              "marketCost": "0.000213392",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000213392",
+              "inferenceCost": "0.000213392",
+              "inputInferenceCost": "0.000102505",
+              "outputInferenceCost": "0.000110887",
+              "generationId": "gen_01MAMFCEEJDNG0YE2H4MZ678JE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1577,
+      "completion_tokens": 511,
+      "total_tokens": 2088,
+      "cost": 0.000213392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 149,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213392,
+      "gateway_cost": 0.000213392
+    },
+    "system_fingerprint": "fp_hce9q15iix",
+    "generationId": "gen_01MAMFCEEJDNG0YE2H4MZ678JE"
+  }
+}

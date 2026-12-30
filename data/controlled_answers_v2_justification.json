@@ -1,0 +1,43 @@
+{
+  "source": "data\\controlled_answers.json",
+  "source_sha256": "aac10a4932a1f5c1160d2d46aa1fa4637b62b998e5e3be9d68ef934782656de8",
+  "corrected": "data\\controlled_answers_v2.json",
+  "corrected_sha256": "b644a8e72eb2acc7a493a89a234c2b04bb6d6a4f342fa462c7cda8fcedf6de9a",
+  "corrections": [
+    {
+      "case_id": "2026-maths-s1-q27__full_correct",
+      "old_expected_marks": 3.0,
+      "new_expected_marks": 1.0,
+      "new_variant": "final_answer_only",
+      "justification": "Candidate states only the final ratio and intersection point; official scheme awards 1.0 for the final result, while full 3.0 requires the derivation steps."
+    },
+    {
+      "case_id": "2024-maths-s2-q35__full_correct",
+      "old_expected_marks": 5.0,
+      "new_expected_marks": 1.0,
+      "new_variant": "final_answer_only",
+      "justification": "Candidate states only the final area; official scheme awards 1.0 for the final result, while full 5.0 requires all derivation steps."
+    },
+    {
+      "case_id": "2024-science-s4-q27__full_correct",
+      "old_expected_marks": 3.0,
+      "new_expected_marks": 2.0,
+      "new_variant": "partial_two_steps",
+      "justification": "Candidate provides name and preparation (2 steps) but omits the reaction equation; official scheme awards 2.0."
+    },
+    {
+      "case_id": "2024-english-s4-q1__full_correct",
+      "old_expected_marks": 10.0,
+      "new_expected_marks": 1.0,
+      "new_variant": "partial_part_i_only",
+      "justification": "Candidate answers only part (i); official scheme awards 1.0 for part (i), not full 10.0."
+    },
+    {
+      "case_id": "2026-english-s2-q3__incorrect",
+      "old_expected_marks": 0.0,
+      "new_expected_marks": 1.0,
+      "new_variant": "contains_correct_subanswer",
+      "justification": "Candidate includes the correct sub-answer 'Several' for part (ii); official scheme awards 1.0."
+    }
+  ]
+}

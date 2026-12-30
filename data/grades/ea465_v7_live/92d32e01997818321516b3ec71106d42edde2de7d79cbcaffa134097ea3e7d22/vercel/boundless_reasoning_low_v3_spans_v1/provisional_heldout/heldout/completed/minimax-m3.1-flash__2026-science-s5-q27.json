@@ -1,0 +1,438 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s5-q27",
+    "job": "c13ad2fa2e9b19939f505a813e497f25a7d4859e1c0ebf36bab70993bf1a89a3",
+    "candidate": "4d4ef8f168b037f9929d2b97b733250ea2d0acc5220e7799ee16236600a77c49",
+    "prompt_sha256": "496faf8b335e767a1917aafedfd7c5ac3a985d3642494229a47c4c54b1fbd4c0",
+    "request": "2b739d09bff525a9a943898859a76dec72c5fd30526189ae6a7cfdf73d9065bd",
+    "reserved": 5875,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q27",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "a",
+        "step": "Calcium sulphate hemihydrate",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct name given; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "a",
+        "step": "$\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct formula CaSO4\u00b7\u00bdH2O; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "a",
+        "step": "$\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O} \\xrightarrow{373\\text{K}} \\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + \\frac{3}{2}\\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct balanced equation; temperature stated 393 K instead of 373 K, REVIEW: minor condition error; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "making toys",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Making moulds/statues equivalent to making toys; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "to support fractured bones in right position.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Fractured bone casts; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(a)",
+        "choice": "b",
+        "step": "Methanoic acid/ Formic acid/ HCOOH.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Formic acid HCOOH; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(b)(i)",
+        "choice": "b",
+        "step": "When acid is added to water, it does not cause excessive local heating/ does not cause splash out and burns.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Exothermic heating, splashing/burns explained; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "(b)(ii)",
+        "choice": "b",
+        "step": "Baking soda, being alkaline in nature, neutralises excess acid in stomach and provides relief.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mild base neutralises excess stomach acid; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1829,
+      "completion_tokens": 487,
+      "total_tokens": 2316,
+      "cost": 0.000224564,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 96,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000224564,
+      "gateway_cost": 0.000224564
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:33:14Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct name given\",\"evidence\":\"**(a)** Plaster of Paris \u2014 Calcium sulphate hemihydrate, **CaSO\u2084\u00b7\u00bdH\u2082O**\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct formula CaSO4\u00b7\u00bdH2O\",\"evidence\":\"**(a)** Plaster of Paris \u2014 Calcium sulphate hemihydrate, **CaSO\u2084\u00b7\u00bdH\u2082O**\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct balanced equation; temperature stated 393 K instead of 373 K, REVIEW: minor condition error\",\"evidence\":\"CaSO\u2084\u00b72H\u2082O \u2192(393 K) CaSO\u2084\u00b7\u00bdH\u2082O + 1\u00bdH\u2082O\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Making moulds/statues equivalent to making toys\",\"evidence\":\"2. In making moulds for casting statues and other decorative articles.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Fractured bone casts\",\"evidence\":\"1. In making plaster casts and bandages for fractured bones.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Formic acid HCOOH\",\"evidence\":\"**(a)** The acid present in ant's sting is **formic acid (HCOOH)**.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Exothermic heating, splashing/burns explained\",\"evidence\":\"**(b)(i)** Diluting an acid is an **exothermic process** (heat is evolved). When acid is added to water, the heat released is absorbed by the large amount of water, so the temperature rises slowly and no splashing occurs. If water is added to acid, the small amount of acid gets heated suddenly and may splatter, causing burns.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mild base neutralises excess stomach acid\",\"evidence\":\"**(b)(ii)** Baking soda (sodium hydrogen carbonate, NaHCO\u2083) is a **mild base**. It neutralises the excess hydrochloric acid present in the stomach, thereby reducing acidity:\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No extra relevant point beyond scheme needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 8,
+          "end": 79,
+          "quote": "**(a)** Plaster of Paris \u2014 Calcium sulphate hemihydrate, **CaSO\u2084\u00b7\u00bdH\u2082O**"
+        },
+        {
+          "start": 197,
+          "end": 235,
+          "quote": "CaSO\u2084\u00b72H\u2082O \u2192(393 K) CaSO\u2084\u00b7\u00bdH\u2082O + 1\u00bdH\u2082O"
+        },
+        {
+          "start": 251,
+          "end": 311,
+          "quote": "1. In making plaster casts and bandages for fractured bones."
+        },
+        {
+          "start": 312,
+          "end": 382,
+          "quote": "2. In making moulds for casting statues and other decorative articles."
+        }
+      ],
+      "b": [
+        {
+          "start": 392,
+          "end": 459,
+          "quote": "**(a)** The acid present in ant's sting is **formic acid (HCOOH)**."
+        },
+        {
+          "start": 461,
+          "end": 788,
+          "quote": "**(b)(i)** Diluting an acid is an **exothermic process** (heat is evolved). When acid is added to water, the heat released is absorbed by the large amount of water, so the temperature rises slowly and no splashing occurs. If water is added to acid, the small amount of acid gets heated suddenly and may splatter, causing burns."
+        },
+        {
+          "start": 790,
+          "end": 963,
+          "quote": "**(b)(ii)** Baking soda (sodium hydrogen carbonate, NaHCO\u2083) is a **mild base**. It neutralises the excess hydrochloric acid present in the stomach, thereby reducing acidity:"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 3.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct name given",
+        "evidence": "**(a)** Plaster of Paris \u2014 Calcium sulphate hemihydrate, **CaSO\u2084\u00b7\u00bdH\u2082O**"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct formula CaSO4\u00b7\u00bdH2O",
+        "evidence": "**(a)** Plaster of Paris \u2014 Calcium sulphate hemihydrate, **CaSO\u2084\u00b7\u00bdH\u2082O**"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct balanced equation; temperature stated 393 K instead of 373 K, REVIEW: minor condition error",
+        "evidence": "CaSO\u2084\u00b72H\u2082O \u2192(393 K) CaSO\u2084\u00b7\u00bdH\u2082O + 1\u00bdH\u2082O"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Making moulds/statues equivalent to making toys",
+        "evidence": "2. In making moulds for casting statues and other decorative articles."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Fractured bone casts",
+        "evidence": "1. In making plaster casts and bandages for fractured bones."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Formic acid HCOOH",
+        "evidence": "**(a)** The acid present in ant's sting is **formic acid (HCOOH)**."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Exothermic heating, splashing/burns explained",
+        "evidence": "**(b)(i)** Diluting an acid is an **exothermic process** (heat is evolved). When acid is added to water, the heat released is absorbed by the large amount of water, so the temperature rises slowly and no splashing occurs. If water is added to acid, the small amount of acid gets heated suddenly and may splatter, causing burns."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Mild base neutralises excess stomach acid",
+        "evidence": "**(b)(ii)** Baking soda (sodium hydrogen carbonate, NaHCO\u2083) is a **mild base**. It neutralises the excess hydrochloric acid present in the stomach, thereby reducing acidity:"
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": null,
+        "reason": "No extra relevant point beyond scheme needed",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cecb11df258847e253534951be61e39ca011e5f96927169445f3226bb64cc518",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2f291063596f3004e1037337237250b2cba9f37259868975f1da3c5258c7b0ec",
+      "answer_sha256": "0b650d26708a13e9db6313444063b61058eff49f9a63bdfb804b990eb52ebd62",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2b739d09bff525a9a943898859a76dec72c5fd30526189ae6a7cfdf73d9065bd",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c1dbaa891f7f1756015aaa72387db6f923f752e55f00af78fc92c93f844479e0"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHS2T1ZMW1HJTVQF3EEJG2",
+    "object": "chat.completion",
+    "created": 1798133595,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct name given\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct formula CaSO4\u00b7\u00bdH2O\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Correct balanced equation; temperature stated 393 K instead of 373 K, REVIEW: minor condition error\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Making moulds/statues equivalent to making toys\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Fractured bone casts\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Formic acid HCOOH\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Exothermic heating, splashing/burns explained\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Mild base neutralises excess stomach acid\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme needed\"}]}]}",
+          "reasoning": "All correct. Note E0003 says 393 K vs 373 K \u2014 scheme says 373 K; standard is 373 K. Candidate wrote 393 K. Equation otherwise correct. Temperature is a condition; typically equation mark awarded if equation correct; temperature error may still get credit? Marking scheme includes 373K in equation. I'll award with REVIEW? Common practice: equation correct, temperature minor. I'll award but flag REVIEW.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All correct. Note E0003 says 393 K vs 373 K \u2014 scheme says 373 K; standard is 373 K. Candidate wrote 393 K. Equation otherwise correct. Temperature is a condition; typically equation mark awarded if equation correct; temperature error may still get credit? Marking scheme includes 373K in equation. I'll award with REVIEW? Common practice: equation correct, temperature minor. I'll award but flag REVIEW.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133549909,
+                        "endTime": 1798133595395,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "66fc7a67618b38864f509eebeb180252",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000224564",
+              "marketCost": "0.000224564",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000224564",
+              "inferenceCost": "0.000224564",
+              "inputInferenceCost": "0.000118885",
+              "outputInferenceCost": "0.000105679",
+              "generationId": "gen_01MAMHS2T1ZMW1HJTVQF3EEJG2"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1829,
+      "completion_tokens": 487,
+      "total_tokens": 2316,
+      "cost": 0.000224564,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 96,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000224564,
+      "gateway_cost": 0.000224564
+    },
+    "system_fingerprint": "fp_1d408qksce",
+    "generationId": "gen_01MAMHS2T1ZMW1HJTVQF3EEJG2"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-science-s3-q13",
+    "job": "a4fbba944d385d7c3bd3b87eb47a942536420c38bdef4de910aba5a66c7135b8",
+    "candidate": "872e1cddfcc656a48335862bcf0204c00c2b9e779b41c89f09b34dc3c8fa6af2",
+    "prompt_sha256": "298a1e924606bb0f58ed6ab6b08436debc107f163a0aff12cc87809c69603f39",
+    "request": "cfa4a73dbab3fc3307e35ad619d1f49815c7f71887e5feb6d103f0263db4d5d1",
+    "reserved": 5808,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q13",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 0.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Root pressure: Cells in the contact of the soil actively take up ions and creates a difference in concentration between roots and soil, water moves from soil to root to eliminate this difference.",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of root pressure, ion uptake, or water movement into roots."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Transpirational pull: Water lost through transpiration from aerial parts of plants, creates a suction which pulls water column from xylem cells of roots.",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of transpiration or suction pull; only structural continuity described."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1465,
+      "completion_tokens": 104,
+      "total_tokens": 1569,
+      "cost": 0.000117793,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000117793,
+      "gateway_cost": 0.000117793
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:39:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of root pressure, ion uptake, or water movement into roots.\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of transpiration or suction pull; only structural continuity described.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q13"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "22051fd724eb5bef2e6d108e5fdc12a3e3affe850ab03a65e5b0f9c5aacd9236",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "ce17e40d125031f4c21ee233d4c06da656578169ef19870dc4c24e8bcc8c9729",
+      "answer_sha256": "47833f0d391f6a9ff7c129e48fb78c66dbb3020bfe4055db233d48cb9d0843b2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cfa4a73dbab3fc3307e35ad619d1f49815c7f71887e5feb6d103f0263db4d5d1",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c7d15e3dcdbcf5b02f332f90d6a862165801cb64ca56371c9233e8aa7f28ed3e"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEQQGZ6M485Q36PHQ5SCKY",
+    "object": "chat.completion",
+    "created": 1798130361,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of root pressure, ion uptake, or water movement into roots.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of transpiration or suction pull; only structural continuity described.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130359872,
+                        "endTime": 1798130361000,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0bb471581fda8f725d2c5e2131a0f8ef",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000117793",
+              "marketCost": "0.000117793",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000117793",
+              "inferenceCost": "0.000117793",
+              "inputInferenceCost": "0.000095225",
+              "outputInferenceCost": "0.000022568",
+              "generationId": "gen_01MAMEQQGZ6M485Q36PHQ5SCKY"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1465,
+      "completion_tokens": 104,
+      "total_tokens": 1569,
+      "cost": 0.000117793,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000117793,
+      "gateway_cost": 0.000117793
+    },
+    "system_fingerprint": "fp_8xlfp0d689",
+    "generationId": "gen_01MAMEQQGZ6M485Q36PHQ5SCKY"
+  }
+}

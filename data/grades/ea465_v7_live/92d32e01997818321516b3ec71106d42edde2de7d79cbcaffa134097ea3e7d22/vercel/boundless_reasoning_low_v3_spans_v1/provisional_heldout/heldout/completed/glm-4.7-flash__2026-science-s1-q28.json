@@ -1,0 +1,377 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s1-q28",
+    "job": "bb624683123094f51594d6bca3867694d83af5932a4db1e694b8b1869079bb92",
+    "candidate": "ead83b20be8a3c38d8ce6788282baa2b6160a1d086f323a32081be45950ac039",
+    "prompt_sha256": "665f0b7bb33b5dab26799d27dc403a7c74d770c36e45ab382d8b7d8e5d68a5a5",
+    "request": "725a5a5a3212830e9f2f669a95d9c52aa41473f2e18fcaaddbf26e2e5fd23255",
+    "reserved": 5972,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q28",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Because it is easier to obtain metal from its oxide. / Because it is easier to reduce metal oxide to metal",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States oxides react more readily with reducing agents to give free metal \u2014 equivalent to easier reduction."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Fe2O3(s) + 2Al(s) \u2192 2Fe(l) + Al2O3(s) + Heat / 3MnO2(s) + 4Al(s) \u2192 3Mn(l) + 2Al2O3(s) + Heat",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct thermite equation 2Al + Fe2O3 \u2192 Al2O3 + 2Fe (heat omitted, acceptable)."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "(i) 2Cu2S + 3O2(g) Heat \u2192 2Cu2O(s) + 2SO2(g)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct roasting equation for Cu2S.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "a",
+        "step": "2Cu2O + Cu2S Heat \u2192 6Cu(s) + SO2(g)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct reduction equation 2Cu2O + Cu2S \u2192 6Cu + SO2.; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "c",
+        "choice": "b",
+        "step": "(ii) (I) Because highly reactive metals have more affinity for oxygen than carbon.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly states greater affinity for oxygen than carbon.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "c",
+        "choice": "b",
+        "step": "(ii) (II) Because of its low melting point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly states low melting point of solder.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1812,
+      "completion_tokens": 312,
+      "total_tokens": 2124,
+      "cost": 0.000185484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185484,
+      "gateway_cost": 0.000185484
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:03:52Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States oxides react more readily with reducing agents to give free metal \u2014 equivalent to easier reduction.\",\"evidence\":\"(a) Carbonate and sulphide ores are converted into oxides because oxides are more stable and react more readily with reducing agents (like carbon) to produce the free metal compared to their carbonate or sulphide counterparts.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct thermite equation 2Al + Fe2O3 \u2192 Al2O3 + 2Fe (heat omitted, acceptable).\",\"evidence\":\"(b) $2Al + Fe_2O_3 \\\\rightarrow Al_2O_3 + 2Fe$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct roasting equation for Cu2S.\",\"evidence\":\"1.  **Roasting:** $2Cu_2S + 3O_2 \\\\xrightarrow{\\\\text{Heat}} 2Cu_2O + 2SO_2$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct reduction equation 2Cu2O + Cu2S \u2192 6Cu + SO2.\",\"evidence\":\"2.  **Smelting:** $2Cu_2O + Cu_2S \\\\xrightarrow{\\\\text{Heat}} 6Cu + SO_2$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correctly states greater affinity for oxygen than carbon.\",\"evidence\":\"(I) Highly reactive metals (like Na, K, Mg) have a greater affinity for oxygen than carbon. Therefore, carbon cannot reduce their oxides as the metal would rather recombine with oxygen from the oxide.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correctly states low melting point of solder.\",\"evidence\":\"(II) Solder is used for welding electrical wires because it has a lower melting point than the pure metals (lead and tin), allowing it to melt and join the wires without damaging them, and it is a good conductor of electricity.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 346,
+          "end": 420,
+          "quote": "1.  **Roasting:** $2Cu_2S + 3O_2 \\xrightarrow{\\text{Heat}} 2Cu_2O + 2SO_2$"
+        },
+        {
+          "start": 421,
+          "end": 492,
+          "quote": "2.  **Smelting:** $2Cu_2O + Cu_2S \\xrightarrow{\\text{Heat}} 6Cu + SO_2$"
+        }
+      ],
+      "b": [
+        {
+          "start": 507,
+          "end": 707,
+          "quote": "(I) Highly reactive metals (like Na, K, Mg) have a greater affinity for oxygen than carbon. Therefore, carbon cannot reduce their oxides as the metal would rather recombine with oxygen from the oxide."
+        },
+        {
+          "start": 709,
+          "end": 936,
+          "quote": "(II) Solder is used for welding electrical wires because it has a lower melting point than the pure metals (lead and tin), allowing it to melt and join the wires without damaging them, and it is a good conductor of electricity."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "States oxides react more readily with reducing agents to give free metal \u2014 equivalent to easier reduction.",
+        "evidence": "(a) Carbonate and sulphide ores are converted into oxides because oxides are more stable and react more readily with reducing agents (like carbon) to produce the free metal compared to their carbonate or sulphide counterparts."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct thermite equation 2Al + Fe2O3 \u2192 Al2O3 + 2Fe (heat omitted, acceptable).",
+        "evidence": "(b) $2Al + Fe_2O_3 \\rightarrow Al_2O_3 + 2Fe$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct roasting equation for Cu2S.",
+        "evidence": "1.  **Roasting:** $2Cu_2S + 3O_2 \\xrightarrow{\\text{Heat}} 2Cu_2O + 2SO_2$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct reduction equation 2Cu2O + Cu2S \u2192 6Cu + SO2.",
+        "evidence": "2.  **Smelting:** $2Cu_2O + Cu_2S \\xrightarrow{\\text{Heat}} 6Cu + SO_2$"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correctly states greater affinity for oxygen than carbon.",
+        "evidence": "(I) Highly reactive metals (like Na, K, Mg) have a greater affinity for oxygen than carbon. Therefore, carbon cannot reduce their oxides as the metal would rather recombine with oxygen from the oxide."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correctly states low melting point of solder.",
+        "evidence": "(II) Solder is used for welding electrical wires because it has a lower melting point than the pure metals (lead and tin), allowing it to melt and join the wires without damaging them, and it is a good conductor of electricity."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "86a8d9e32873de1491ad80dcc097b0c6306ee5ae05486c9f5d87386b20ba789f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c8b8c7d8acddef18dd94505ed9d0b25a97375530ba7ebd99d6114e84d99ee209",
+      "answer_sha256": "43cf4047ceace4c1d11fe2451b20303ec2536a5a2cf85a8b68d161b170613616",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "725a5a5a3212830e9f2f669a95d9c52aa41473f2e18fcaaddbf26e2e5fd23255",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a48d8baa0e807931b3cec9b756cca4b17bb9e32da209cae392bfd0998e584041"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM98TYENTYW1J9GP19N7606",
+    "object": "chat.completion",
+    "created": 1798124633,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States oxides react more readily with reducing agents to give free metal \u2014 equivalent to easier reduction.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct thermite equation 2Al + Fe2O3 \u2192 Al2O3 + 2Fe (heat omitted, acceptable).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Correct roasting equation for Cu2S.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Correct reduction equation 2Cu2O + Cu2S \u2192 6Cu + SO2.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Correctly states greater affinity for oxygen than carbon.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Correctly states low melting point of solder.\"}]}]}",
+          "reasoning": "All correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124628975,
+                        "endTime": 1798124633062,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8df0f100b2dc13ae71f535dad246b5bc",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000185484",
+              "marketCost": "0.000185484",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000185484",
+              "inferenceCost": "0.000185484",
+              "inputInferenceCost": "0.00011778",
+              "outputInferenceCost": "0.000067704",
+              "generationId": "gen_01MAM98TYENTYW1J9GP19N7606"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1812,
+      "completion_tokens": 312,
+      "total_tokens": 2124,
+      "cost": 0.000185484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185484,
+      "gateway_cost": 0.000185484
+    },
+    "system_fingerprint": "fp_t3ywltrnqf",
+    "generationId": "gen_01MAM98TYENTYW1J9GP19N7606"
+  }
+}

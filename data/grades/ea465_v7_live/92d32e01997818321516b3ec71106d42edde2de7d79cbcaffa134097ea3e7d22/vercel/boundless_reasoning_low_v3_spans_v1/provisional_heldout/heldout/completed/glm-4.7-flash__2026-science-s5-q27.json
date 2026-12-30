@@ -1,0 +1,427 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s5-q27",
+    "job": "89187bdd2e8c9b16e75badcbbfaf40405f73d0235c962cd84f92abcab03f4057",
+    "candidate": "0f5bc546a9df92806076784daf8224f1f859be242cd988fefd29131518652f85",
+    "prompt_sha256": "32c558b2b77e7cfb25e84a59b2576512274671dd7fa40e621d7f0c8fa7521b4a",
+    "request": "d5e29e0efc1969d45e1d533fce48404e140199a67a32f32296d25e106ecb814a",
+    "reserved": 5794,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q27",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "a",
+        "step": "Calcium sulphate hemihydrate",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Calcium sulphate hemihydrate stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "a",
+        "step": "$\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Formula CaSO4\u00b7\u00bdH2O given; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "a",
+        "step": "$\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O} \\xrightarrow{373\\text{K}} \\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + \\frac{3}{2}\\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct equation; temperature not shown but equation objective met REVIEW: 373K omitted; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "making toys",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Making toys stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "to support fractured bones in right position.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Setting fractured bones stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(a)",
+        "choice": "b",
+        "step": "Methanoic acid/ Formic acid/ HCOOH.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Formic acid/HCOOH given; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(b)(i)",
+        "choice": "b",
+        "step": "When acid is added to water, it does not cause excessive local heating/ does not cause splash out and burns.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explains splash/heat hazard of adding water to acid; acid to water safe; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "(b)(ii)",
+        "choice": "b",
+        "step": "Baking soda, being alkaline in nature, neutralises excess acid in stomach and provides relief.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mild base neutralises excess stomach acid; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1731,
+      "completion_tokens": 421,
+      "total_tokens": 2152,
+      "cost": 0.000203872,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000203872,
+      "gateway_cost": 0.000203872
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:09:08Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Calcium sulphate hemihydrate stated\",\"evidence\":\"(A) (a) **Calcium sulfate hemihydrate**; **CaSO\u2084\u00b7\u00bdH\u2082O**\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Formula CaSO4\u00b7\u00bdH2O given\",\"evidence\":\"(A) (a) **Calcium sulfate hemihydrate**; **CaSO\u2084\u00b7\u00bdH\u2082O**\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct equation; temperature not shown but equation objective met REVIEW: 373K omitted\",\"evidence\":\"(b) **CaSO\u2084\u00b72H\u2082O (Gypsum) \u2192 CaSO\u2084\u00b7\u00bdH\u2082O + 1\u00bd H\u2082O**\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Making toys stated\",\"evidence\":\"2.  Used in making toys, blackboard chalk, and statues.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Setting fractured bones stated\",\"evidence\":\"1.  Used in hospitals for setting fractured bones.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Formic acid/HCOOH given\",\"evidence\":\"(B) (a) **Formic acid**; **HCOOH**\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explains splash/heat hazard of adding water to acid; acid to water safe\",\"evidence\":\"(b) (i) **Reason:** When water is added to concentrated acid, a large amount of heat is generated. If water is added to acid, the heat may cause the acid to splash out of the container, causing burns. Adding acid to water allows the heat to be dissipated safely.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mild base neutralises excess stomach acid\",\"evidence\":\"(ii) **Reason:** Baking soda (Sodium bicarbonate) is a mild base. It neutralizes the excess acid in the stomach, providing relief from acidity and indigestion.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No extra relevant point beyond scheme needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 0,
+          "end": 55,
+          "quote": "(A) (a) **Calcium sulfate hemihydrate**; **CaSO\u2084\u00b7\u00bdH\u2082O**"
+        },
+        {
+          "start": 120,
+          "end": 170,
+          "quote": "1.  Used in hospitals for setting fractured bones."
+        },
+        {
+          "start": 171,
+          "end": 226,
+          "quote": "2.  Used in making toys, blackboard chalk, and statues."
+        }
+      ],
+      "b": [
+        {
+          "start": 236,
+          "end": 270,
+          "quote": "(B) (a) **Formic acid**; **HCOOH**"
+        },
+        {
+          "start": 271,
+          "end": 533,
+          "quote": "(b) (i) **Reason:** When water is added to concentrated acid, a large amount of heat is generated. If water is added to acid, the heat may cause the acid to splash out of the container, causing burns. Adding acid to water allows the heat to be dissipated safely."
+        },
+        {
+          "start": 534,
+          "end": 693,
+          "quote": "(ii) **Reason:** Baking soda (Sodium bicarbonate) is a mild base. It neutralizes the excess acid in the stomach, providing relief from acidity and indigestion."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "ambiguous",
+    "alternative_states": {
+      "a": "ambiguous",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "insufficient_attempt_evidence",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 3.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Calcium sulphate hemihydrate stated",
+        "evidence": "(A) (a) **Calcium sulfate hemihydrate**; **CaSO\u2084\u00b7\u00bdH\u2082O**"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Formula CaSO4\u00b7\u00bdH2O given",
+        "evidence": "(A) (a) **Calcium sulfate hemihydrate**; **CaSO\u2084\u00b7\u00bdH\u2082O**"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct equation; temperature not shown but equation objective met REVIEW: 373K omitted",
+        "evidence": "(b) **CaSO\u2084\u00b72H\u2082O (Gypsum) \u2192 CaSO\u2084\u00b7\u00bdH\u2082O + 1\u00bd H\u2082O**"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Making toys stated",
+        "evidence": "2.  Used in making toys, blackboard chalk, and statues."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Setting fractured bones stated",
+        "evidence": "1.  Used in hospitals for setting fractured bones."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Formic acid/HCOOH given",
+        "evidence": "(B) (a) **Formic acid**; **HCOOH**"
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Explains splash/heat hazard of adding water to acid; acid to water safe",
+        "evidence": "(b) (i) **Reason:** When water is added to concentrated acid, a large amount of heat is generated. If water is added to acid, the heat may cause the acid to splash out of the container, causing burns. Adding acid to water allows the heat to be dissipated safely."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Mild base neutralises excess stomach acid",
+        "evidence": "(ii) **Reason:** Baking soda (Sodium bicarbonate) is a mild base. It neutralizes the excess acid in the stomach, providing relief from acidity and indigestion."
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": null,
+        "reason": "No extra relevant point beyond scheme needed",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "16a48e1bdd401122040cf3eaa710c49f12deab5e40a9164a4bca623a61f5f25c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2f291063596f3004e1037337237250b2cba9f37259868975f1da3c5258c7b0ec",
+      "answer_sha256": "d7d4a9484e1ee388f42312a34c442125710224b096fb6082a93bd9dbbec70796",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d5e29e0efc1969d45e1d533fce48404e140199a67a32f32296d25e106ecb814a",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "70e9acec0e489d261801592df1b000921dced518eaad892394f04a9de4e58f4b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9JH53GJ3C79PHXEZ41W2V",
+    "object": "chat.completion",
+    "created": 1798124949,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Calcium sulphate hemihydrate stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Formula CaSO4\u00b7\u00bdH2O given\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct equation; temperature not shown but equation objective met REVIEW: 373K omitted\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Making toys stated\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Setting fractured bones stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Formic acid/HCOOH given\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Explains splash/heat hazard of adding water to acid; acid to water safe\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Mild base neutralises excess stomach acid\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme needed\"}]}]}",
+          "reasoning": "Both OR branches answered; evaluate all items. E0002 lacks 373K but equation correct \u2014 award. E0008 explains correctly.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both OR branches answered; evaluate all items. E0002 lacks 373K but equation correct \u2014 award. E0008 explains correctly.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124946627,
+                        "endTime": 1798124949423,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "66fc7a67618b38864f509eebeb180252",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000203872",
+              "marketCost": "0.000203872",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000203872",
+              "inferenceCost": "0.000203872",
+              "inputInferenceCost": "0.000112515",
+              "outputInferenceCost": "0.000091357",
+              "generationId": "gen_01MAM9JH53GJ3C79PHXEZ41W2V"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1731,
+      "completion_tokens": 421,
+      "total_tokens": 2152,
+      "cost": 0.000203872,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000203872,
+      "gateway_cost": 0.000203872
+    },
+    "system_fingerprint": "fp_l1o61i93fi",
+    "generationId": "gen_01MAM9JH53GJ3C79PHXEZ41W2V"
+  }
+}

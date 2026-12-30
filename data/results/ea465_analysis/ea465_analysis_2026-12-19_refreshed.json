@@ -1,0 +1,1983 @@
+{
+  "status": "PRELIMINARY",
+  "as_of": "2026-12-19",
+  "dataset": "v6_verified_1",
+  "judge": "z-ai/glm-5.3-flash",
+  "hashes": {
+    "benchmark.jsonl": "a29aeb051ae07f8af1e170cd45ec01eadd4bf68a90732299bbb0268436ef1730",
+    "marking_schemes.jsonl": "de8f525d439a0870818e7fd5cb6bc6ae712ed63c1d69cea8396dca930db7d189"
+  },
+  "eligible_subject": {
+    "english": 101,
+    "maths": 133,
+    "science": 120,
+    "sst": 133
+  },
+  "eligible_type": {
+    "short": 106,
+    "very_short": 78,
+    "long": 86,
+    "case_based": 79,
+    "mcq": 74,
+    "assertion_reason": 64
+  },
+  "coverage": {
+    "gemini-3.5-flash-lite": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 287,
+      "excluded": 200,
+      "missing": 0,
+      "coverage_pct": 58.93,
+      "marks": 899.0,
+      "max_marks": 924.0,
+      "score_pct": 97.29
+    },
+    "gpt-oss-120b": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 292,
+      "excluded": 195,
+      "missing": 0,
+      "coverage_pct": 59.96,
+      "marks": 769.5,
+      "max_marks": 900.0,
+      "score_pct": 85.5
+    },
+    "gpt-oss-20b": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 288,
+      "excluded": 199,
+      "missing": 0,
+      "coverage_pct": 59.14,
+      "marks": 704.5,
+      "max_marks": 879.0,
+      "score_pct": 80.15
+    },
+    "mistral-small-3.1": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 288,
+      "excluded": 199,
+      "missing": 0,
+      "coverage_pct": 59.14,
+      "marks": 827.5,
+      "max_marks": 936.0,
+      "score_pct": 88.41
+    },
+    "llama-4-scout": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 232,
+      "excluded": 255,
+      "missing": 0,
+      "coverage_pct": 47.64,
+      "marks": 782.0,
+      "max_marks": 856.0,
+      "score_pct": 91.36
+    },
+    "meta-muse-ember": {
+      "eligible": 487,
+      "processed": 338,
+      "valid": 233,
+      "excluded": 105,
+      "missing": 149,
+      "coverage_pct": 47.84,
+      "marks": 638.5,
+      "max_marks": 658.0,
+      "score_pct": 97.04
+    },
+    "gemma-4-26b": {
+      "eligible": 487,
+      "processed": 36,
+      "valid": 21,
+      "excluded": 15,
+      "missing": 451,
+      "coverage_pct": 4.31,
+      "marks": 74.0,
+      "max_marks": 75.0,
+      "score_pct": 98.67
+    },
+    "glm-4.7-flash": {
+      "eligible": 487,
+      "processed": 54,
+      "valid": 34,
+      "excluded": 20,
+      "missing": 433,
+      "coverage_pct": 6.98,
+      "marks": 91.0,
+      "max_marks": 104.0,
+      "score_pct": 87.5
+    },
+    "nemotron-lightning": {
+      "eligible": 487,
+      "processed": 0,
+      "valid": 0,
+      "excluded": 0,
+      "missing": 487,
+      "coverage_pct": 0.0,
+      "marks": 0,
+      "max_marks": 0,
+      "score_pct": null
+    },
+    "minimax-m3.1-flash": {
+      "eligible": 487,
+      "processed": 0,
+      "valid": 0,
+      "excluded": 0,
+      "missing": 487,
+      "coverage_pct": 0.0,
+      "marks": 0,
+      "max_marks": 0,
+      "score_pct": null
+    }
+  },
+  "paired_cohort": {
+    "models": [
+      "gemini-3.5-flash-lite",
+      "gpt-oss-120b",
+      "gpt-oss-20b",
+      "mistral-small-3.1",
+      "llama-4-scout"
+    ],
+    "common_valid_questions": 180,
+    "all_evaluated_models": [
+      "gemini-3.5-flash-lite",
+      "gpt-oss-120b",
+      "gpt-oss-20b",
+      "mistral-small-3.1",
+      "llama-4-scout",
+      "meta-muse-ember",
+      "gemma-4-26b",
+      "glm-4.7-flash"
+    ],
+    "common_valid_across_evaluated_models": 14,
+    "common_valid_across_all_10": 0
+  },
+  "subject_leaderboard_common_subset": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "english",
+      "n": 33,
+      "marks": 267.0,
+      "max_marks": 272.0,
+      "score_pct": 98.16,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "english",
+      "n": 33,
+      "marks": 247.5,
+      "max_marks": 272.0,
+      "score_pct": 90.99,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "english",
+      "n": 33,
+      "marks": 244.0,
+      "max_marks": 272.0,
+      "score_pct": 89.71,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "english",
+      "n": 33,
+      "marks": 216.5,
+      "max_marks": 272.0,
+      "score_pct": 79.6,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "english",
+      "n": 33,
+      "marks": 202.5,
+      "max_marks": 272.0,
+      "score_pct": 74.45,
+      "rank": 5,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "maths",
+      "n": 59,
+      "marks": 138.0,
+      "max_marks": 142.0,
+      "score_pct": 97.18,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "maths",
+      "n": 59,
+      "marks": 134.5,
+      "max_marks": 142.0,
+      "score_pct": 94.72,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "maths",
+      "n": 59,
+      "marks": 134.0,
+      "max_marks": 142.0,
+      "score_pct": 94.37,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "maths",
+      "n": 59,
+      "marks": 127.5,
+      "max_marks": 142.0,
+      "score_pct": 89.79,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "maths",
+      "n": 59,
+      "marks": 117.0,
+      "max_marks": 142.0,
+      "score_pct": 82.39,
+      "rank": 5,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "science",
+      "n": 33,
+      "marks": 54.0,
+      "max_marks": 55.0,
+      "score_pct": 98.18,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "science",
+      "n": 33,
+      "marks": 53.5,
+      "max_marks": 55.0,
+      "score_pct": 97.27,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "science",
+      "n": 33,
+      "marks": 52.5,
+      "max_marks": 55.0,
+      "score_pct": 95.45,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "science",
+      "n": 33,
+      "marks": 51.0,
+      "max_marks": 55.0,
+      "score_pct": 92.73,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "science",
+      "n": 33,
+      "marks": 50.0,
+      "max_marks": 55.0,
+      "score_pct": 90.91,
+      "rank": 5,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "sst",
+      "n": 55,
+      "marks": 134.5,
+      "max_marks": 137.0,
+      "score_pct": 98.18,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "sst",
+      "n": 55,
+      "marks": 134.0,
+      "max_marks": 137.0,
+      "score_pct": 97.81,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "sst",
+      "n": 55,
+      "marks": 133.0,
+      "max_marks": 137.0,
+      "score_pct": 97.08,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "sst",
+      "n": 55,
+      "marks": 131.0,
+      "max_marks": 137.0,
+      "score_pct": 95.62,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "sst",
+      "n": 55,
+      "marks": 128.5,
+      "max_marks": 137.0,
+      "score_pct": 93.8,
+      "rank": 5,
+      "inference_floor_met": true
+    }
+  ],
+  "question_type_leaderboard_common_subset": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "assertion_reason",
+      "n": 9,
+      "marks": 9.0,
+      "max_marks": 9.0,
+      "score_pct": 100.0,
+      "rank": 1,
+      "inference_floor_met": false
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "assertion_reason",
+      "n": 9,
+      "marks": 9.0,
+      "max_marks": 9.0,
+      "score_pct": 100.0,
+      "rank": 2,
+      "inference_floor_met": false
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "assertion_reason",
+      "n": 9,
+      "marks": 8.0,
+      "max_marks": 9.0,
+      "score_pct": 88.89,
+      "rank": 3,
+      "inference_floor_met": false
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "assertion_reason",
+      "n": 9,
+      "marks": 8.0,
+      "max_marks": 9.0,
+      "score_pct": 88.89,
+      "rank": 4,
+      "inference_floor_met": false
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "assertion_reason",
+      "n": 9,
+      "marks": 7.0,
+      "max_marks": 9.0,
+      "score_pct": 77.78,
+      "rank": 5,
+      "inference_floor_met": false
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "case_based",
+      "n": 25,
+      "marks": 143.0,
+      "max_marks": 150.0,
+      "score_pct": 95.33,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "case_based",
+      "n": 25,
+      "marks": 141.0,
+      "max_marks": 150.0,
+      "score_pct": 94.0,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "case_based",
+      "n": 25,
+      "marks": 140.5,
+      "max_marks": 150.0,
+      "score_pct": 93.67,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "case_based",
+      "n": 25,
+      "marks": 140.5,
+      "max_marks": 150.0,
+      "score_pct": 93.67,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "case_based",
+      "n": 25,
+      "marks": 140.0,
+      "max_marks": 150.0,
+      "score_pct": 93.33,
+      "rank": 5,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "long",
+      "n": 11,
+      "marks": 59.0,
+      "max_marks": 60.0,
+      "score_pct": 98.33,
+      "rank": 1,
+      "inference_floor_met": false
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "long",
+      "n": 11,
+      "marks": 54.5,
+      "max_marks": 60.0,
+      "score_pct": 90.83,
+      "rank": 2,
+      "inference_floor_met": false
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "long",
+      "n": 11,
+      "marks": 52.0,
+      "max_marks": 60.0,
+      "score_pct": 86.67,
+      "rank": 3,
+      "inference_floor_met": false
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "long",
+      "n": 11,
+      "marks": 49.5,
+      "max_marks": 60.0,
+      "score_pct": 82.5,
+      "rank": 4,
+      "inference_floor_met": false
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "long",
+      "n": 11,
+      "marks": 48.0,
+      "max_marks": 60.0,
+      "score_pct": 80.0,
+      "rank": 5,
+      "inference_floor_met": false
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "mcq",
+      "n": 38,
+      "marks": 46.0,
+      "max_marks": 47.0,
+      "score_pct": 97.87,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "mcq",
+      "n": 38,
+      "marks": 46.0,
+      "max_marks": 47.0,
+      "score_pct": 97.87,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "mcq",
+      "n": 38,
+      "marks": 44.0,
+      "max_marks": 47.0,
+      "score_pct": 93.62,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "mcq",
+      "n": 38,
+      "marks": 41.0,
+      "max_marks": 47.0,
+      "score_pct": 87.23,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "mcq",
+      "n": 38,
+      "marks": 39.0,
+      "max_marks": 47.0,
+      "score_pct": 82.98,
+      "rank": 5,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "short",
+      "n": 51,
+      "marks": 238.0,
+      "max_marks": 238.0,
+      "score_pct": 100.0,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "short",
+      "n": 51,
+      "marks": 216.0,
+      "max_marks": 238.0,
+      "score_pct": 90.76,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "short",
+      "n": 51,
+      "marks": 211.5,
+      "max_marks": 238.0,
+      "score_pct": 88.87,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "short",
+      "n": 51,
+      "marks": 198.5,
+      "max_marks": 238.0,
+      "score_pct": 83.4,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "short",
+      "n": 51,
+      "marks": 184.5,
+      "max_marks": 238.0,
+      "score_pct": 77.52,
+      "rank": 5,
+      "inference_floor_met": true
+    },
+    {
+      "model": "llama-4-scout",
+      "group": "very_short",
+      "n": 46,
+      "marks": 99.5,
+      "max_marks": 102.0,
+      "score_pct": 97.55,
+      "rank": 1,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "group": "very_short",
+      "n": 46,
+      "marks": 98.5,
+      "max_marks": 102.0,
+      "score_pct": 96.57,
+      "rank": 2,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-120b",
+      "group": "very_short",
+      "n": 46,
+      "marks": 95.0,
+      "max_marks": 102.0,
+      "score_pct": 93.14,
+      "rank": 3,
+      "inference_floor_met": true
+    },
+    {
+      "model": "mistral-small-3.1",
+      "group": "very_short",
+      "n": 46,
+      "marks": 92.5,
+      "max_marks": 102.0,
+      "score_pct": 90.69,
+      "rank": 4,
+      "inference_floor_met": true
+    },
+    {
+      "model": "gpt-oss-20b",
+      "group": "very_short",
+      "n": 46,
+      "marks": 91.5,
+      "max_marks": 102.0,
+      "score_pct": 89.71,
+      "rank": 5,
+      "inference_floor_met": true
+    }
+  ],
+  "subject_by_model_descriptive": {
+    "gemini-3.5-flash-lite": [
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "english",
+        "n": 56,
+        "marks": 449.5,
+        "max_marks": 461.0,
+        "score_pct": 97.51
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "maths",
+        "n": 74,
+        "marks": 156.0,
+        "max_marks": 163.0,
+        "score_pct": 95.71
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "science",
+        "n": 65,
+        "marks": 96.0,
+        "max_marks": 99.0,
+        "score_pct": 96.97
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "sst",
+        "n": 92,
+        "marks": 197.5,
+        "max_marks": 201.0,
+        "score_pct": 98.26
+      }
+    ],
+    "gpt-oss-120b": [
+      {
+        "model": "gpt-oss-120b",
+        "group": "english",
+        "n": 51,
+        "marks": 327.0,
+        "max_marks": 426.0,
+        "score_pct": 76.76
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "maths",
+        "n": 83,
+        "marks": 167.5,
+        "max_marks": 178.0,
+        "score_pct": 94.1
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "science",
+        "n": 65,
+        "marks": 83.5,
+        "max_marks": 95.0,
+        "score_pct": 87.89
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "sst",
+        "n": 93,
+        "marks": 191.5,
+        "max_marks": 201.0,
+        "score_pct": 95.27
+      }
+    ],
+    "gpt-oss-20b": [
+      {
+        "model": "gpt-oss-20b",
+        "group": "english",
+        "n": 49,
+        "marks": 282.0,
+        "max_marks": 398.0,
+        "score_pct": 70.85
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "maths",
+        "n": 83,
+        "marks": 158.0,
+        "max_marks": 182.0,
+        "score_pct": 86.81
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "science",
+        "n": 65,
+        "marks": 77.5,
+        "max_marks": 96.0,
+        "score_pct": 80.73
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "sst",
+        "n": 91,
+        "marks": 187.0,
+        "max_marks": 203.0,
+        "score_pct": 92.12
+      }
+    ],
+    "mistral-small-3.1": [
+      {
+        "model": "mistral-small-3.1",
+        "group": "english",
+        "n": 55,
+        "marks": 412.5,
+        "max_marks": 464.0,
+        "score_pct": 88.9
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "maths",
+        "n": 75,
+        "marks": 138.0,
+        "max_marks": 170.0,
+        "score_pct": 81.18
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "science",
+        "n": 68,
+        "marks": 88.5,
+        "max_marks": 101.0,
+        "score_pct": 87.62
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "sst",
+        "n": 90,
+        "marks": 188.5,
+        "max_marks": 201.0,
+        "score_pct": 93.78
+      }
+    ],
+    "llama-4-scout": [
+      {
+        "model": "llama-4-scout",
+        "group": "english",
+        "n": 52,
+        "marks": 385.5,
+        "max_marks": 436.0,
+        "score_pct": 88.42
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "maths",
+        "n": 70,
+        "marks": 155.5,
+        "max_marks": 167.0,
+        "score_pct": 93.11
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "science",
+        "n": 40,
+        "marks": 66.5,
+        "max_marks": 72.0,
+        "score_pct": 92.36
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "sst",
+        "n": 70,
+        "marks": 174.5,
+        "max_marks": 181.0,
+        "score_pct": 96.41
+      }
+    ],
+    "meta-muse-ember": [
+      {
+        "model": "meta-muse-ember",
+        "group": "english",
+        "n": 35,
+        "marks": 246.5,
+        "max_marks": 259.0,
+        "score_pct": 95.17
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "maths",
+        "n": 66,
+        "marks": 136.0,
+        "max_marks": 138.0,
+        "score_pct": 98.55
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "science",
+        "n": 55,
+        "marks": 83.0,
+        "max_marks": 85.0,
+        "score_pct": 97.65
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "sst",
+        "n": 77,
+        "marks": 173.0,
+        "max_marks": 176.0,
+        "score_pct": 98.3
+      }
+    ],
+    "gemma-4-26b": [
+      {
+        "model": "gemma-4-26b",
+        "group": "english",
+        "n": 12,
+        "marks": 53.0,
+        "max_marks": 54.0,
+        "score_pct": 98.15
+      },
+      {
+        "model": "gemma-4-26b",
+        "group": "maths",
+        "n": 9,
+        "marks": 21.0,
+        "max_marks": 21.0,
+        "score_pct": 100.0
+      }
+    ],
+    "glm-4.7-flash": [
+      {
+        "model": "glm-4.7-flash",
+        "group": "english",
+        "n": 14,
+        "marks": 48.5,
+        "max_marks": 56.0,
+        "score_pct": 86.61
+      },
+      {
+        "model": "glm-4.7-flash",
+        "group": "maths",
+        "n": 15,
+        "marks": 31.5,
+        "max_marks": 36.0,
+        "score_pct": 87.5
+      },
+      {
+        "model": "glm-4.7-flash",
+        "group": "science",
+        "n": 5,
+        "marks": 11.0,
+        "max_marks": 12.0,
+        "score_pct": 91.67
+      }
+    ],
+    "nemotron-lightning": [],
+    "minimax-m3.1-flash": []
+  },
+  "question_type_by_model_descriptive": {
+    "gemini-3.5-flash-lite": [
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "assertion_reason",
+        "n": 39,
+        "marks": 35.0,
+        "max_marks": 39.0,
+        "score_pct": 89.74
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "case_based",
+        "n": 37,
+        "marks": 228.0,
+        "max_marks": 240.0,
+        "score_pct": 95.0
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "long",
+        "n": 14,
+        "marks": 75.0,
+        "max_marks": 78.0,
+        "score_pct": 96.15
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "mcq",
+        "n": 69,
+        "marks": 77.0,
+        "max_marks": 78.0,
+        "score_pct": 98.72
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "short",
+        "n": 71,
+        "marks": 347.5,
+        "max_marks": 349.0,
+        "score_pct": 99.57
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "group": "very_short",
+        "n": 57,
+        "marks": 136.5,
+        "max_marks": 140.0,
+        "score_pct": 97.5
+      }
+    ],
+    "gpt-oss-120b": [
+      {
+        "model": "gpt-oss-120b",
+        "group": "assertion_reason",
+        "n": 47,
+        "marks": 37.0,
+        "max_marks": 47.0,
+        "score_pct": 78.72
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "case_based",
+        "n": 34,
+        "marks": 199.0,
+        "max_marks": 216.0,
+        "score_pct": 92.13
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "long",
+        "n": 15,
+        "marks": 72.0,
+        "max_marks": 83.0,
+        "score_pct": 86.75
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "mcq",
+        "n": 72,
+        "marks": 73.0,
+        "max_marks": 81.0,
+        "score_pct": 90.12
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "short",
+        "n": 70,
+        "marks": 273.5,
+        "max_marks": 347.0,
+        "score_pct": 78.82
+      },
+      {
+        "model": "gpt-oss-120b",
+        "group": "very_short",
+        "n": 54,
+        "marks": 115.0,
+        "max_marks": 126.0,
+        "score_pct": 91.27
+      }
+    ],
+    "gpt-oss-20b": [
+      {
+        "model": "gpt-oss-20b",
+        "group": "assertion_reason",
+        "n": 43,
+        "marks": 29.0,
+        "max_marks": 43.0,
+        "score_pct": 67.44
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "case_based",
+        "n": 35,
+        "marks": 193.5,
+        "max_marks": 208.0,
+        "score_pct": 93.03
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "long",
+        "n": 16,
+        "marks": 69.0,
+        "max_marks": 88.0,
+        "score_pct": 78.41
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "mcq",
+        "n": 72,
+        "marks": 68.0,
+        "max_marks": 81.0,
+        "score_pct": 83.95
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "short",
+        "n": 69,
+        "marks": 237.5,
+        "max_marks": 335.0,
+        "score_pct": 70.9
+      },
+      {
+        "model": "gpt-oss-20b",
+        "group": "very_short",
+        "n": 53,
+        "marks": 107.5,
+        "max_marks": 124.0,
+        "score_pct": 86.69
+      }
+    ],
+    "mistral-small-3.1": [
+      {
+        "model": "mistral-small-3.1",
+        "group": "assertion_reason",
+        "n": 42,
+        "marks": 30.0,
+        "max_marks": 42.0,
+        "score_pct": 71.43
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "case_based",
+        "n": 40,
+        "marks": 236.0,
+        "max_marks": 258.0,
+        "score_pct": 91.47
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "long",
+        "n": 15,
+        "marks": 67.0,
+        "max_marks": 83.0,
+        "score_pct": 80.72
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "mcq",
+        "n": 68,
+        "marks": 71.0,
+        "max_marks": 77.0,
+        "score_pct": 92.21
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "short",
+        "n": 68,
+        "marks": 298.0,
+        "max_marks": 340.0,
+        "score_pct": 87.65
+      },
+      {
+        "model": "mistral-small-3.1",
+        "group": "very_short",
+        "n": 55,
+        "marks": 125.5,
+        "max_marks": 136.0,
+        "score_pct": 92.28
+      }
+    ],
+    "llama-4-scout": [
+      {
+        "model": "llama-4-scout",
+        "group": "assertion_reason",
+        "n": 14,
+        "marks": 13.0,
+        "max_marks": 14.0,
+        "score_pct": 92.86
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "case_based",
+        "n": 37,
+        "marks": 208.5,
+        "max_marks": 234.0,
+        "score_pct": 89.1
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "long",
+        "n": 15,
+        "marks": 72.0,
+        "max_marks": 80.0,
+        "score_pct": 90.0
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "mcq",
+        "n": 43,
+        "marks": 51.0,
+        "max_marks": 52.0,
+        "score_pct": 98.08
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "short",
+        "n": 70,
+        "marks": 309.0,
+        "max_marks": 344.0,
+        "score_pct": 89.83
+      },
+      {
+        "model": "llama-4-scout",
+        "group": "very_short",
+        "n": 53,
+        "marks": 128.5,
+        "max_marks": 132.0,
+        "score_pct": 97.35
+      }
+    ],
+    "meta-muse-ember": [
+      {
+        "model": "meta-muse-ember",
+        "group": "assertion_reason",
+        "n": 15,
+        "marks": 14.0,
+        "max_marks": 15.0,
+        "score_pct": 93.33
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "case_based",
+        "n": 21,
+        "marks": 124.5,
+        "max_marks": 129.0,
+        "score_pct": 96.51
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "long",
+        "n": 11,
+        "marks": 59.0,
+        "max_marks": 60.0,
+        "score_pct": 98.33
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "mcq",
+        "n": 73,
+        "marks": 80.0,
+        "max_marks": 82.0,
+        "score_pct": 97.56
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "short",
+        "n": 62,
+        "marks": 244.0,
+        "max_marks": 252.0,
+        "score_pct": 96.83
+      },
+      {
+        "model": "meta-muse-ember",
+        "group": "very_short",
+        "n": 51,
+        "marks": 117.0,
+        "max_marks": 120.0,
+        "score_pct": 97.5
+      }
+    ],
+    "gemma-4-26b": [
+      {
+        "model": "gemma-4-26b",
+        "group": "case_based",
+        "n": 1,
+        "marks": 4.5,
+        "max_marks": 5.0,
+        "score_pct": 90.0
+      },
+      {
+        "model": "gemma-4-26b",
+        "group": "long",
+        "n": 3,
+        "marks": 24.0,
+        "max_marks": 24.0,
+        "score_pct": 100.0
+      },
+      {
+        "model": "gemma-4-26b",
+        "group": "short",
+        "n": 6,
+        "marks": 21.5,
+        "max_marks": 22.0,
+        "score_pct": 97.73
+      },
+      {
+        "model": "gemma-4-26b",
+        "group": "very_short",
+        "n": 11,
+        "marks": 24.0,
+        "max_marks": 24.0,
+        "score_pct": 100.0
+      }
+    ],
+    "glm-4.7-flash": [
+      {
+        "model": "glm-4.7-flash",
+        "group": "case_based",
+        "n": 2,
+        "marks": 9.0,
+        "max_marks": 10.0,
+        "score_pct": 90.0
+      },
+      {
+        "model": "glm-4.7-flash",
+        "group": "long",
+        "n": 3,
+        "marks": 19.0,
+        "max_marks": 20.0,
+        "score_pct": 95.0
+      },
+      {
+        "model": "glm-4.7-flash",
+        "group": "short",
+        "n": 14,
+        "marks": 39.5,
+        "max_marks": 42.0,
+        "score_pct": 94.05
+      },
+      {
+        "model": "glm-4.7-flash",
+        "group": "very_short",
+        "n": 15,
+        "marks": 23.5,
+        "max_marks": 32.0,
+        "score_pct": 73.44
+      }
+    ],
+    "nemotron-lightning": [],
+    "minimax-m3.1-flash": []
+  },
+  "top_10_excluded_grade_questions": [
+    {
+      "question_id": "2022-maths-s1-q1",
+      "subject": "maths",
+      "type": "very_short",
+      "year": 2022,
+      "models_with_grade": 8,
+      "models_excluded": 8,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 2
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 2
+      }
+    },
+    {
+      "question_id": "2022-maths-s1-q11",
+      "subject": "maths",
+      "type": "long",
+      "year": 2022,
+      "models_with_grade": 8,
+      "models_excluded": 8,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 2
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 2
+      }
+    },
+    {
+      "question_id": "2022-maths-s1-q3",
+      "subject": "maths",
+      "type": "very_short",
+      "year": 2022,
+      "models_with_grade": 8,
+      "models_excluded": 8,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 2
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 2
+      }
+    },
+    {
+      "question_id": "2022-maths-s1-q9",
+      "subject": "maths",
+      "type": "short",
+      "year": 2022,
+      "models_with_grade": 8,
+      "models_excluded": 8,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 1,
+        "judge_error": 1
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 2
+      }
+    },
+    {
+      "question_id": "2022-maths-s2-q12",
+      "subject": "maths",
+      "type": "long",
+      "year": 2022,
+      "models_with_grade": 8,
+      "models_excluded": 8,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 1,
+        "failed_request": 1
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 2
+      }
+    },
+    {
+      "question_id": "2022-maths-s2-q2",
+      "subject": "maths",
+      "type": "very_short",
+      "year": 2022,
+      "models_with_grade": 8,
+      "models_excluded": 8,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 2
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 2
+      }
+    },
+    {
+      "question_id": "2022-english-s3-q1",
+      "subject": "english",
+      "type": "case_based",
+      "year": 2022,
+      "models_with_grade": 8,
+      "models_excluded": 7,
+      "status_counts": {
+        "manual_review": 6,
+        "judge_error": 1
+      },
+      "top_exclusion_reason": "Not a validated grade",
+      "reason_counts": {
+        "Not a validated grade": 7
+      }
+    },
+    {
+      "question_id": "2022-maths-s2-q9",
+      "subject": "maths",
+      "type": "short",
+      "year": 2022,
+      "models_with_grade": 7,
+      "models_excluded": 7,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 1
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 1
+      }
+    },
+    {
+      "question_id": "2022-maths-s3-q1",
+      "subject": "maths",
+      "type": "very_short",
+      "year": 2022,
+      "models_with_grade": 7,
+      "models_excluded": 7,
+      "status_counts": {
+        "ok": 6,
+        "manual_review": 1
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 1
+      }
+    },
+    {
+      "question_id": "2022-science-s1-q12",
+      "subject": "science",
+      "type": "short",
+      "year": 2022,
+      "models_with_grade": 7,
+      "models_excluded": 7,
+      "status_counts": {
+        "manual_review": 2,
+        "ok": 5
+      },
+      "top_exclusion_reason": "Missing validated OR attempt evidence",
+      "reason_counts": {
+        "Missing validated OR attempt evidence": 6,
+        "Not a validated grade": 1
+      }
+    }
+  ],
+  "top_10_exclusion_patterns": [
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "english",
+      "type": "long",
+      "grade_status": "ok",
+      "excluded_records": 106,
+      "distinct_questions": 22,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "sst",
+      "type": "long",
+      "grade_status": "ok",
+      "excluded_records": 104,
+      "distinct_questions": 23,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "science",
+      "type": "case_based",
+      "grade_status": "ok",
+      "excluded_records": 75,
+      "distinct_questions": 18,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "maths",
+      "type": "long",
+      "grade_status": "ok",
+      "excluded_records": 68,
+      "distinct_questions": 14,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Not a validated grade",
+      "subject": "science",
+      "type": "assertion_reason",
+      "grade_status": "manual_review",
+      "excluded_records": 56,
+      "distinct_questions": 22,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "maths",
+      "type": "very_short",
+      "grade_status": "ok",
+      "excluded_records": 53,
+      "distinct_questions": 9,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Not a validated grade",
+      "subject": "maths",
+      "type": "assertion_reason",
+      "grade_status": "manual_review",
+      "excluded_records": 53,
+      "distinct_questions": 17,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "maths",
+      "type": "short",
+      "grade_status": "ok",
+      "excluded_records": 44,
+      "distinct_questions": 8,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "science",
+      "type": "short",
+      "grade_status": "ok",
+      "excluded_records": 43,
+      "distinct_questions": 8,
+      "models_affected": 6
+    },
+    {
+      "pattern": "Missing validated OR attempt evidence",
+      "subject": "english",
+      "type": "case_based",
+      "grade_status": "ok",
+      "excluded_records": 41,
+      "distinct_questions": 9,
+      "models_affected": 6
+    }
+  ],
+  "top_10_validated_mark_loss_patterns": [
+    {
+      "subject": "english",
+      "type": "short",
+      "common_questions": 16,
+      "question_model_pairs_with_mark_loss": 39,
+      "distinct_questions_with_mark_loss": 13,
+      "models_affected": 4,
+      "mean_mark_loss_pct": 16.34
+    },
+    {
+      "subject": "english",
+      "type": "case_based",
+      "common_questions": 10,
+      "question_model_pairs_with_mark_loss": 21,
+      "distinct_questions_with_mark_loss": 5,
+      "models_affected": 5,
+      "mean_mark_loss_pct": 7.2
+    },
+    {
+      "subject": "maths",
+      "type": "long",
+      "common_questions": 9,
+      "question_model_pairs_with_mark_loss": 19,
+      "distinct_questions_with_mark_loss": 8,
+      "models_affected": 5,
+      "mean_mark_loss_pct": 12.11
+    },
+    {
+      "subject": "maths",
+      "type": "short",
+      "common_questions": 16,
+      "question_model_pairs_with_mark_loss": 14,
+      "distinct_questions_with_mark_loss": 8,
+      "models_affected": 4,
+      "mean_mark_loss_pct": 9.38
+    },
+    {
+      "subject": "maths",
+      "type": "very_short",
+      "common_questions": 16,
+      "question_model_pairs_with_mark_loss": 11,
+      "distinct_questions_with_mark_loss": 7,
+      "models_affected": 4,
+      "mean_mark_loss_pct": 5.94
+    },
+    {
+      "subject": "english",
+      "type": "very_short",
+      "common_questions": 4,
+      "question_model_pairs_with_mark_loss": 11,
+      "distinct_questions_with_mark_loss": 4,
+      "models_affected": 4,
+      "mean_mark_loss_pct": 21.17
+    },
+    {
+      "subject": "sst",
+      "type": "case_based",
+      "common_questions": 15,
+      "question_model_pairs_with_mark_loss": 11,
+      "distinct_questions_with_mark_loss": 4,
+      "models_affected": 5,
+      "mean_mark_loss_pct": 3.67
+    },
+    {
+      "subject": "science",
+      "type": "mcq",
+      "common_questions": 12,
+      "question_model_pairs_with_mark_loss": 9,
+      "distinct_questions_with_mark_loss": 3,
+      "models_affected": 5,
+      "mean_mark_loss_pct": 15.0
+    },
+    {
+      "subject": "english",
+      "type": "long",
+      "common_questions": 2,
+      "question_model_pairs_with_mark_loss": 6,
+      "distinct_questions_with_mark_loss": 2,
+      "models_affected": 3,
+      "mean_mark_loss_pct": 13.75
+    },
+    {
+      "subject": "sst",
+      "type": "short",
+      "common_questions": 11,
+      "question_model_pairs_with_mark_loss": 5,
+      "distinct_questions_with_mark_loss": 4,
+      "models_affected": 3,
+      "mean_mark_loss_pct": 3.64
+    }
+  ],
+  "top_10_validated_mark_loss_questions": [
+    {
+      "question_id": "2023-science-s4-q10",
+      "year": 2023,
+      "subject": "science",
+      "type": "mcq",
+      "models_with_mark_loss": 5,
+      "paired_models": 5,
+      "mean_awarded_pct": 0.0,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2025-english-s3-q2",
+      "year": 2025,
+      "subject": "english",
+      "type": "case_based",
+      "models_with_mark_loss": 5,
+      "paired_models": 5,
+      "mean_awarded_pct": 72.0,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2022-maths-s3-q12",
+      "year": 2022,
+      "subject": "maths",
+      "type": "long",
+      "models_with_mark_loss": 5,
+      "paired_models": 5,
+      "mean_awarded_pct": 75.0,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2025-english-s2-q2",
+      "year": 2025,
+      "subject": "english",
+      "type": "case_based",
+      "models_with_mark_loss": 5,
+      "paired_models": 5,
+      "mean_awarded_pct": 78.0,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2023-english-s5-q9",
+      "year": 2023,
+      "subject": "english",
+      "type": "short",
+      "models_with_mark_loss": 4,
+      "paired_models": 5,
+      "mean_awarded_pct": 51.67,
+      "models": [
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2022-english-s1-q4",
+      "year": 2022,
+      "subject": "english",
+      "type": "very_short",
+      "models_with_mark_loss": 4,
+      "paired_models": 5,
+      "mean_awarded_pct": 60.0,
+      "models": [
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2023-english-s2-q9",
+      "year": 2023,
+      "subject": "english",
+      "type": "short",
+      "models_with_mark_loss": 4,
+      "paired_models": 5,
+      "mean_awarded_pct": 66.67,
+      "models": [
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2023-sst-s4-q23",
+      "year": 2023,
+      "subject": "sst",
+      "type": "very_short",
+      "models_with_mark_loss": 4,
+      "paired_models": 5,
+      "mean_awarded_pct": 70.0,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1"
+      ]
+    },
+    {
+      "question_id": "2022-english-s3-q6",
+      "year": 2022,
+      "subject": "english",
+      "type": "short",
+      "models_with_mark_loss": 4,
+      "paired_models": 5,
+      "mean_awarded_pct": 72.5,
+      "models": [
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    },
+    {
+      "question_id": "2024-english-s5-q8",
+      "year": 2024,
+      "subject": "english",
+      "type": "short",
+      "models_with_mark_loss": 4,
+      "paired_models": 5,
+      "mean_awarded_pct": 76.67,
+      "models": [
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "mistral-small-3.1",
+        "llama-4-scout"
+      ]
+    }
+  ],
+  "invalid_status_counts": {
+    "manual_review": 448,
+    "ok": 717,
+    "truncated_answer": 3,
+    "judge_error": 18,
+    "failed_request": 2
+  },
+  "older_vs_2026": {
+    "older_phase": {
+      "gemini-3.5-flash-lite": {
+        "eligible": 487,
+        "processed": 487,
+        "valid": 287,
+        "score_pct": 97.29
+      },
+      "gpt-oss-120b": {
+        "eligible": 487,
+        "processed": 487,
+        "valid": 292,
+        "score_pct": 85.5
+      },
+      "gpt-oss-20b": {
+        "eligible": 487,
+        "processed": 487,
+        "valid": 288,
+        "score_pct": 80.15
+      },
+      "mistral-small-3.1": {
+        "eligible": 487,
+        "processed": 487,
+        "valid": 288,
+        "score_pct": 88.41
+      },
+      "llama-4-scout": {
+        "eligible": 487,
+        "processed": 487,
+        "valid": 232,
+        "score_pct": 91.36
+      },
+      "meta-muse-ember": {
+        "eligible": 487,
+        "processed": 338,
+        "valid": 233,
+        "score_pct": 97.04
+      },
+      "gemma-4-26b": {
+        "eligible": 487,
+        "processed": 36,
+        "valid": 21,
+        "score_pct": 98.67
+      },
+      "glm-4.7-flash": {
+        "eligible": 487,
+        "processed": 54,
+        "valid": 34,
+        "score_pct": 87.5
+      },
+      "nemotron-lightning": {
+        "eligible": 487,
+        "processed": 0,
+        "valid": 0,
+        "score_pct": null
+      },
+      "minimax-m3.1-flash": {
+        "eligible": 487,
+        "processed": 0,
+        "valid": 0,
+        "score_pct": null
+      }
+    },
+    "heldout_phase": {
+      "gemini-3.5-flash-lite": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "gpt-oss-120b": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "gpt-oss-20b": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "mistral-small-3.1": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "llama-4-scout": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "meta-muse-ember": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "gemma-4-26b": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "glm-4.7-flash": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "nemotron-lightning": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      },
+      "minimax-m3.1-flash": {
+        "eligible": 330,
+        "processed": 0,
+        "valid": 0,
+        "excluded": 0,
+        "missing": 330,
+        "score_pct": null
+      }
+    },
+    "heldout_eligible_total": 330,
+    "heldout_dataset_hashes": {
+      "benchmark.jsonl": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_schemes.jsonl": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737"
+    },
+    "historical_heldout_quarantined": 35,
+    "paired_valid_questions_per_model": {
+      "gemini-3.5-flash-lite": 0,
+      "gpt-oss-120b": 0,
+      "gpt-oss-20b": 0,
+      "mistral-small-3.1": 0,
+      "llama-4-scout": 0,
+      "meta-muse-ember": 0,
+      "gemma-4-26b": 0,
+      "glm-4.7-flash": 0,
+      "nemotron-lightning": 0,
+      "minimax-m3.1-flash": 0
+    },
+    "score_differences_estimable": false,
+    "comparison_status": "NOT_ESTIMABLE_NO_VALIDATED_HELDOUT_GRADES"
+  },
+  "methodology": [
+    "Only production_v6 validated grades are scored; invalid and missing grades are not zero marks.",
+    "The paired subject/type leaderboards use the same question IDs valid for every fully processed model.",
+    "Common mark-loss patterns use validated grades only and the same paired question/model outcomes as the leaderboards.",
+    "A mark loss means awarded marks are below the recorded maximum; it is not a semantic error diagnosis.",
+    "Model-specific profiles and coverage are descriptive because valid question subsets differ.",
+    "Subgroups with n < 15 are descriptive only; no significance tests or causal claims are made.",
+    "2026 held-out scores are unavailable, so older-versus-held-out score differences are not estimable.",
+    "Score differences alone cannot establish memorisation."
+  ],
+  "artifact_stem": "ea465_analysis_2026-12-19_refreshed"
+}

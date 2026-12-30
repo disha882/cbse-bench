@@ -1,0 +1,232 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s3-q26",
+    "job": "f4e881ccbc603710f6c7a7b2784d85136ac62b896456d28015dd91c7697153b4",
+    "candidate": "918348077f18e735a2ff6ac34a935f2b5635efe377b6159b86896ca1107f3a17",
+    "prompt_sha256": "f1899c29a83783beaa6144aaf31ed55bbc6ddd5c6ce5253a43a5d417405b6136",
+    "request": "6b4203293554cc19fd05c84bf19fe2cab9d2d3326dfeb511ef65bacfce4455d2",
+    "reserved": 5426,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q26",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Thermal decomposition reaction",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Says dehydration/decomposition, not thermal decomposition of FeSO4; wrong reaction identified"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "2FeSO4(s) --heat--> Fe2O3(s) + SO2(g) + SO3(g)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Equation for dehydration of hydrated salt, not decomposition of FeSO4"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Endothermic reaction",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly states endothermic"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1162,
+      "completion_tokens": 149,
+      "total_tokens": 1311,
+      "cost": 0.000107863,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000107863,
+      "gateway_cost": 0.000107863
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:10:41Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Says dehydration/decomposition, not thermal decomposition of FeSO4; wrong reaction identified\",\"evidence\":\"**Type of reaction:** Dehydration (a decomposition reaction).\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Equation for dehydration of hydrated salt, not decomposition of FeSO4\",\"evidence\":\"\\\\text{FeSO}_4\\\\cdot 7\\\\text{H}_2\\\\text{O(s)} \\\\;\\\\longrightarrow\\\\; \\\\text{FeSO}_4\\\\text{(s)} + 7\\\\text{H}_2\\\\text{O(g)}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correctly states endothermic\",\"evidence\":\"The reaction is **endothermic** (heat is absorbed to break the water\u2011of\u2011crystallisation bonds).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f850036b943e2c6ec129a9bc98bd9d3c71629f343ae19d4dbdf0de1a7d307cbe",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "e5f48856a61a46759cd2d8b0520664c62cc69873c73b64ac14abaac80064e8cc",
+      "answer_sha256": "c81d48c9848b3c2485016ca4de9e2b881de399fe79d4a335d6d4686018669722",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6b4203293554cc19fd05c84bf19fe2cab9d2d3326dfeb511ef65bacfce4455d2",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7c401ce9c1a1d292e3ad56e6cb0cb26a909d77f71c0b842deb34d84aa87ff3c8"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD38EQJ55RYV0CY4DTNBB5",
+    "object": "chat.completion",
+    "created": 1798128642,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Says dehydration/decomposition, not thermal decomposition of FeSO4; wrong reaction identified\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Equation for dehydration of hydrated salt, not decomposition of FeSO4\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Correctly states endothermic\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128640493,
+                        "endTime": 1798128642584,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "cad1f79cb212023be88fa063679ebc27",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000107863",
+              "marketCost": "0.000107863",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000107863",
+              "inferenceCost": "0.000107863",
+              "inputInferenceCost": "0.00007553",
+              "outputInferenceCost": "0.000032333",
+              "generationId": "gen_01MAMD38EQJ55RYV0CY4DTNBB5"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1162,
+      "completion_tokens": 149,
+      "total_tokens": 1311,
+      "cost": 0.000107863,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000107863,
+      "gateway_cost": 0.000107863
+    },
+    "system_fingerprint": "fp_ou8j1sj4z9",
+    "generationId": "gen_01MAMD38EQJ55RYV0CY4DTNBB5"
+  }
+}

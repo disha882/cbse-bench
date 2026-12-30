@@ -1,0 +1,219 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "gemma-4-26b__2026-maths-s3-q14",
+    "job": "a22463767dddade6d01612e4d35e2d47abf5e38b9b69fbb96c785c64d8c8f2ef",
+    "candidate": "23449d49347e822075b1f713cf97fd10fff1c33bd05c68cd766b43a1a97e88a7",
+    "rubric_sha256": "8b00ee9247acd8973540c3f717435cd73d9972e5cd7542591b8113614818050f",
+    "request": "448d0818d3dab890b64850f6ee6f996b49a1a587c2868214c0e84869c15ba247",
+    "reserved": 1314120,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q14",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(D) \u2013 3x2 \u2013 x \u2013 6",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (D) with valid working deriving -3x^2 - x - 6"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1239,
+      "completion_tokens": 79,
+      "total_tokens": 1318,
+      "cost": 9.7678e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.7678e-05,
+      "gateway_cost": 9.7678e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:09:29Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correct option (D) with valid working deriving -3x^2 - x - 6\",\"evidence\":\"Correct option: **(D)**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "890b254b1a25e315a2c35fb11731d87a6800d79ebe4f1011d8c1e6ebc9e37cd5",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "8b00ee9247acd8973540c3f717435cd73d9972e5cd7542591b8113614818050f",
+      "answer_sha256": "92915a6f39101516714a7eae9644fb699a0a6454f0a701af4452b0a550d4f8a3",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "448d0818d3dab890b64850f6ee6f996b49a1a587c2868214c0e84869c15ba247",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1a07ee990d131ef09bf00fedec61688e81668f95a698a970f3bda2798c8deca1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPHP9AH6KP1799AT5MH5KJY",
+    "object": "chat.completion",
+    "created": 1798200569,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Correct option (D) with valid working deriving -3x^2 - x - 6\"}]}]}",
+          "reasoning": "Correct: D with valid working. Award item 0.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Correct: D with valid working. Award item 0.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798200567141,
+                        "endTime": 1798200569735,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ddd4fad45bdbe9356c226f1f6d1700b7",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000097678",
+              "marketCost": "0.000097678",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000097678",
+              "inferenceCost": "0.000097678",
+              "inputInferenceCost": "0.000080535",
+              "outputInferenceCost": "0.000017143",
+              "generationId": "gen_01MAPHP9AH6KP1799AT5MH5KJY"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1239,
+      "completion_tokens": 79,
+      "total_tokens": 1318,
+      "cost": 9.7678e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.7678e-05,
+      "gateway_cost": 9.7678e-05
+    },
+    "system_fingerprint": "fp_uapr9bxvrv",
+    "generationId": "gen_01MAPHP9AH6KP1799AT5MH5KJY"
+  }
+}

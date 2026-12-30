@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-sst-s2-q15",
+    "job": "97f9e32950aa3657b6f04c644e9d596c1c63d56754d06b74939855798fb3993b",
+    "candidate": "08d5d7d12b021d587691e95bc1e89d2306e4fc10486182d3e07dcb14cdad2578",
+    "prompt_sha256": "ee25f1d82cd59654dfc8bb04c07f8ffe886e5cbbb08a0584c8f5dfc9ff19c376",
+    "request": "52558984ac6b1ffd9a5debc9269d64a5034f1eb7d6e21100aaf20d0ae35bff2a",
+    "reserved": 5646,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s2-q15",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Mining sites are abandoned after excavation work is complete leaving deep scars and traces of over-burdening.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mining leaves deep pits and waste dumps making land barren; matches abandoned mining sites leaving deep scars."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Deforestation due to mining has caused severe land degradation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Deforestation due to mining specifically not stated; candidate's deforestation is general, not linked to mining."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Overgrazing is one of the main reasons for land degradation in many parts of the country.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Overgrazing beyond carrying capacity destroys vegetation and loosens top soil; matches scheme point."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Over irrigation is responsible for land degradation due to water logging leading to increase in salinity and alkalinity in the soil.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Over irrigation/water logging not mentioned."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "The mineral processing like grinding of limestone generates huge quantity of dust in the atmosphere which retards the process of infiltration of water into the soil after it settles down on the land.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Mineral processing dust retarding infiltration not mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "General deforestation causing erosion and loss of fertility is a valid other relevant point."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1291,
+      "completion_tokens": 488,
+      "total_tokens": 1779,
+      "cost": 0.000189811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189811,
+      "gateway_cost": 0.000189811
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:10:21Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mining leaves deep pits and waste dumps making land barren; matches abandoned mining sites leaving deep scars.\",\"evidence\":\"Mining strips the top soil, leaves deep pits and waste dumps, making land barren. Industrial effluents and urban waste pollute the soil and reduce its fertility.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Deforestation due to mining specifically not stated; candidate's deforestation is general, not linked to mining.\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Overgrazing beyond carrying capacity destroys vegetation and loosens top soil; matches scheme point.\",\"evidence\":\"Grazing of livestock beyond the carrying capacity of land destroys grasses and vegetation. This loosens the top soil and accelerates soil erosion and desertification.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Over irrigation/water logging not mentioned.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Mineral processing dust retarding infiltration not mentioned.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"General deforestation causing erosion and loss of fertility is a valid other relevant point.\",\"evidence\":\"Large-scale clearing of forests for agriculture, fuelwood, industrialisation and urbanisation removes the protective vegetation cover. The exposed soil is easily eroded by wind and water, leading to loss of fertility.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional distinct relevant point beyond the three credited; industrial effluents in E0007 is part of same mining/industry point, REVIEW: possible extra point.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3753d9c4d3187e2421d5e407e2e92422cd67321de8f5247f442eb246a94d97ab",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "fb95016c46b0181548415930c11cc15acecb3fba13bc14ad18b3d50267d98dea",
+      "answer_sha256": "65102c4af006001f5dee4c019cb35b2b25de6537fedc23b28f3ebb93799ebe45",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "52558984ac6b1ffd9a5debc9269d64a5034f1eb7d6e21100aaf20d0ae35bff2a",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "16b84dc4ceb8158eb7c8b7603cb226e6102a74c4ffef8d263cf4553a9c4e8da1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGGEJFKGN1XDGAD0SC01R6",
+    "object": "chat.completion",
+    "created": 1798132222,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Mining leaves deep pits and waste dumps making land barren; matches abandoned mining sites leaving deep scars.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Deforestation due to mining specifically not stated; candidate's deforestation is general, not linked to mining.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Overgrazing beyond carrying capacity destroys vegetation and loosens top soil; matches scheme point.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Over irrigation/water logging not mentioned.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Mineral processing dust retarding infiltration not mentioned.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"General deforestation causing erosion and loss of fertility is a valid other relevant point.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional distinct relevant point beyond the three credited; industrial effluents in E0007 is part of same mining/industry point, REVIEW: possible extra point.\"}]}]}",
+          "reasoning": "Three points: deforestation (not in scheme list but equivalent? Scheme items: mining scars, deforestation due to mining, overgrazing, over irrigation, mineral processing dust, other relevant). Deforestation as general factor \u2014 could map to item[1]? Item[1] is deforestation due to mining. Candidate's deforestation is general \u2014 could be \"other relevant\". Overgrazing matches item[2]. Mining matches item[0] (abandoned sites leaving deep scars). Third: deforestation general \u2192 other relevant [5]/[6]. Award 3 total: items 0, 2, and 5 (other relevant).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Three points: deforestation (not in scheme list but equivalent? Scheme items: mining scars, deforestation due to mining, overgrazing, over irrigation, mineral processing dust, other relevant). Deforestation as general factor \u2014 could map to item[1]? Item[1] is deforestation due to mining. Candidate's deforestation is general \u2014 could be \"other relevant\". Overgrazing matches item[2]. Mining matches item[0] (abandoned sites leaving deep scars). Third: deforestation general \u2192 other relevant [5]/[6]. Award 3 total: items 0, 2, and 5 (other relevant).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132218471,
+                        "endTime": 1798132222733,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3cb1fb6ad7b81137cd73c4a3d9953e9b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000189811",
+              "marketCost": "0.000189811",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000189811",
+              "inferenceCost": "0.000189811",
+              "inputInferenceCost": "0.000083915",
+              "outputInferenceCost": "0.000105896",
+              "generationId": "gen_01MAMGGEJFKGN1XDGAD0SC01R6"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1291,
+      "completion_tokens": 488,
+      "total_tokens": 1779,
+      "cost": 0.000189811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189811,
+      "gateway_cost": 0.000189811
+    },
+    "system_fingerprint": "fp_bas6vbg44j",
+    "generationId": "gen_01MAMGGEJFKGN1XDGAD0SC01R6"
+  }
+}

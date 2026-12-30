@@ -1,0 +1,368 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-maths-s5-q27",
+    "job": "c2081ce7d6557d541919325a48e817788dd61d00939b3b8984cabdf89e40686e",
+    "candidate": "d5a86e043384c80daca7841c4948ff26b9217097dd679f343fba539c4a00c073",
+    "prompt_sha256": "8dd4952cd3602cdb0f6a49d87cbe65be2470039b0abd047147c1ef8f3469712a",
+    "request": "97cbfcfb94179387713b5000773ae77a855a425e8b411aa4236a596eab71765b",
+    "reserved": 5515,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s5-q27",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "(a + 14d) = (a + 7d) + 21",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies d = 3",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "S_{10} = 55 = \\frac{10}{2} [2a + 9 \\times 3]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies a = -8",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "\\therefore A.P. is -8, -5, -2, \\dots",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "S_n = 2n^2 + 13n",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "S_n = 2n^2 + 13n stated with setup of method"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "S_1 = a_1 = 15",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "REVIEW: a_1 = S_1 = 15 not explicitly shown; alternative S_n - S_{n-1} method used"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "S_2 = a_1 + a_2 = 34 \\implies a_2 = 19",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "REVIEW: a_2 = 19 not shown; alternative method bypasses this step"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "\\implies d = 19 - 15 = 4 \\therefore a_n = 15 + (n - 1) \\times 4 = 4n + 11",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid alternative derivation gives a_n = 4n + 11"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Hence a_{10} = 4 \\times 10 + 11 = 51",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "a_10 = 51 correctly computed"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1497,
+      "completion_tokens": 1020,
+      "total_tokens": 2517,
+      "cost": 0.000318645,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 582,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000318645,
+      "gateway_cost": 0.000318645
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:36:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"S_n = 2n^2 + 13n stated with setup of method\",\"evidence\":\"Given $S_n = 2n^2 + 13n$, the nth term is $a_n = S_n - S_{n-1}$.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: a_1 = S_1 = 15 not explicitly shown; alternative S_n - S_{n-1} method used\",\"evidence\":\"Given $S_n = 2n^2 + 13n$, the nth term is $a_n = S_n - S_{n-1}$.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: a_2 = 19 not shown; alternative method bypasses this step\",\"evidence\":\"$S_{n-1} = 2(n-1)^2 + 13(n-1) = 2n^2 + 9n - 11$.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid alternative derivation gives a_n = 4n + 11\",\"evidence\":\"$a_n = (2n^2 + 13n) - (2n^2 + 9n - 11) = 4n + 11$.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"a_10 = 51 correctly computed\",\"evidence\":\"For $n = 10$, $a_{10} = 4(10) + 11 = 51$.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 9,
+          "end": 73,
+          "quote": "Given $S_n = 2n^2 + 13n$, the nth term is $a_n = S_n - S_{n-1}$."
+        },
+        {
+          "start": 74,
+          "end": 122,
+          "quote": "$S_{n-1} = 2(n-1)^2 + 13(n-1) = 2n^2 + 9n - 11$."
+        },
+        {
+          "start": 123,
+          "end": 173,
+          "quote": "$a_n = (2n^2 + 13n) - (2n^2 + 9n - 11) = 4n + 11$."
+        },
+        {
+          "start": 174,
+          "end": 215,
+          "quote": "For $n = 10$, $a_{10} = 4(10) + 11 = 51$."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "33ba6db85d576c9205f44cde4402a3646a77fbcf084b2537f9d44005d357690c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c7c79d9e0a532931ffc1b8958c626edae65b5227c35ab85e7a82833b5b3fdcd8",
+      "answer_sha256": "c6246a7c8ad9136fb72e6b123aacfa08259f71a3b09149a5fed8baea58bc3cea",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "97cbfcfb94179387713b5000773ae77a855a425e8b411aa4236a596eab71765b",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "62492bc3370f3dd5ee2254bc9848733e94dc6781864c2f22494b4316df874b84"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNDRJ2JH51QC3859891C86",
+    "object": "chat.completion",
+    "created": 1798137380,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"S_n = 2n^2 + 13n stated with setup of method\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"REVIEW: a_1 = S_1 = 15 not explicitly shown; alternative S_n - S_{n-1} method used\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"REVIEW: a_2 = 19 not shown; alternative method bypasses this step\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Valid alternative derivation gives a_n = 4n + 11\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"a_10 = 51 correctly computed\"}]}]}",
+          "reasoning": "Candidate did (b) via S_n - S_{n-1}. Steps 5-9. Step 5: given S_n \u2014 restates question? E0002 states given S_n = 2n^2+13n... that's restatement but with method. Step 5 is just writing S_n = 2n^2+13n \u2014 arguably restatement; but it's the starting point. Award? It's a restatement of question \u2014 policy says restatement alone isn't evidence. But E0002 includes it plus method. I'll award step 5 (0.5) since it's the setup... Actually step 5 objective is just stating S_n; candidate does state it in E0002. Award.\n\nStep 6: S_1 = a_1 = 15 \u2014 candidate didn't compute; alternative method avoids it. Step 8 (d=4, a_n = 4n+11): candidate derived a_n = 4n+11 via valid alternative. Award step 8 (1.0). Steps 6,7: alternative method legitimately avoids them \u2014 but do their objectives get demonstrated? The objective is finding a_1 and a_2/d. Candidate's method doesn't compute a_1 or d separately. Policy: \"Do not require unnecessary intermediate calculations when a valid alternative method legitimately avoids them; award the steps whose objectives are still demonstrated.\" The objective of 6/7 is building toward a_n; candidate's route demonstrates a_n directly. Hmm, but steps 6 and 7 have their own marks. I'd say the alternative method (S_n - S_{n-1}) legitimately bypasses; award 6 and 7? The objectives (a_1=15, a_2=19) aren't demonstrated. I think not award 6,7 \u2014 their specific results aren't shown. But then candidate loses 1 mark despite valid method. Common practice: award full for valid alternative. The a_n derivation (step 8) covers the main 1.0. Steps 6,7 are intermediate scaffolding; the alternative avoids them. I'll award 6 and 7 as covered by equivalent route? Risky. The instruction: \"award the steps whose objectives are still demonstrated.\" Objective of step 6: a_1=15. Not demonstrated. I'll not award, but flag REVIEW? Actually the derivation a_n = S_n - S_{n-1} implicitly uses a_1 = S_1. Not shown. I'll mark 6 and 7 not awarded with REVIEW note... Keep simple: not awarded, reason alternative method doesn't show these values. Hmm but that penalizes. I'll award step 8 and 9, 5; not 6,7. Total 2.0.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate did (b) via S_n - S_{n-1}. Steps 5-9. Step 5: given S_n \u2014 restates question? E0002 states given S_n = 2n^2+13n... that's restatement but with method. Step 5 is just writing S_n = 2n^2+13n \u2014 arguably restatement; but it's the starting point. Award? It's a restatement of question \u2014 policy says restatement alone isn't evidence. But E0002 includes it plus method. I'll award step 5 (0.5) since it's the setup... Actually step 5 objective is just stating S_n; candidate does state it in E0002. Award.\n\nStep 6: S_1 = a_1 = 15 \u2014 candidate didn't compute; alternative method avoids it. Step 8 (d=4, a_n = 4n+11): candidate derived a_n = 4n+11 via valid alternative. Award step 8 (1.0). Steps 6,7: alternative method legitimately avoids them \u2014 but do their objectives get demonstrated? The objective is finding a_1 and a_2/d. Candidate's method doesn't compute a_1 or d separately. Policy: \"Do not require unnecessary intermediate calculations when a valid alternative method legitimately avoids them; award the steps whose objectives are still demonstrated.\" The objective of 6/7 is building toward a_n; candidate's route demonstrates a_n directly. Hmm, but steps 6 and 7 have their own marks. I'd say the alternative method (S_n - S_{n-1}) legitimately bypasses; award 6 and 7? The objectives (a_1=15, a_2=19) aren't demonstrated. I think not award 6,7 \u2014 their specific results aren't shown. But then candidate loses 1 mark despite valid method. Common practice: award full for valid alternative. The a_n derivation (step 8) covers the main 1.0. Steps 6,7 are intermediate scaffolding; the alternative avoids them. I'll award 6 and 7 as covered by equivalent route? Risky. The instruction: \"award the steps whose objectives are still demonstrated.\" Objective of step 6: a_1=15. Not demonstrated. I'll not award, but flag REVIEW? Actually the derivation a_n = S_n - S_{n-1} implicitly uses a_1 = S_1. Not shown. I'll mark 6 and 7 not awarded with REVIEW note... Keep simple: not awarded, reason alternative method doesn't show these values. Hmm but that penalizes. I'll award step 8 and 9, 5; not 6,7. Total 2.0.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137373282,
+                        "endTime": 1798137380010,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "89806228894478aedfda1a971ccc5194",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000318645",
+              "marketCost": "0.000318645",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000318645",
+              "inferenceCost": "0.000318645",
+              "inputInferenceCost": "0.000097305",
+              "outputInferenceCost": "0.00022134",
+              "generationId": "gen_01MAMNDRJ2JH51QC3859891C86"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1497,
+      "completion_tokens": 1020,
+      "total_tokens": 2517,
+      "cost": 0.000318645,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 582,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000318645,
+      "gateway_cost": 0.000318645
+    },
+    "system_fingerprint": "fp_usgpuq7ta3",
+    "generationId": "gen_01MAMNDRJ2JH51QC3859891C86"
+  }
+}

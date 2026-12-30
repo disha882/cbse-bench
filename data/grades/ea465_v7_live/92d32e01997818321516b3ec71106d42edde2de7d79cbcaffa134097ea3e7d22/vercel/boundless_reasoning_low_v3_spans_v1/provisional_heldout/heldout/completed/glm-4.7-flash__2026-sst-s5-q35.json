@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s5-q35",
+    "job": "149464b8e1693b89b30ccabed0ab8a1f474bdaa7fa10bb2deaea2ecfff8969ba",
+    "candidate": "512975c5ffdc77e300c1ecaba6a2b2691a2dbbae88130a5a6308c613a083f389",
+    "prompt_sha256": "f41428c93a71faa86781b8f18e0c8528289dac4664ae9e2afb63c521b2f55ef1",
+    "request": "104440f920b8b856169dc18f3a0a800cb21870dd65e91f52305ec0bc11b024ca",
+    "reserved": 5742,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s5-q35",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rapid improvement in technology has stimulated the globalisation process. For instance, the past fifty years have seen several improvements in transportation technology. This has made much faster delivery of goods across long distances possible at lower costs.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Transportation advancements make movement of goods faster and cheaper, matching scheme point."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Telecommunication facilities (tele graph, telephone including mobile phones, fax) are used to contact one another around the world, to access information instantly, and to communicate from remote areas.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mobile/internet communication allows real-time interaction regardless of location; matches telecom point. REVIEW: same span also used for internet point."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Support by satellite communication devices has further facilitated information and communication technology.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Satellite communication not mentioned."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The internet has transformed the way we obtain and share information. The Internet also allows us to send instant electronic mail (e-mail) and talk (voice-mail) across the world at negligible costs.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Internet revolutionized communication with instant messaging; matches internet point. REVIEW: same span as item 1, but distinct objectives covered."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1311,
+      "completion_tokens": 558,
+      "total_tokens": 1869,
+      "cost": 0.000206301,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 295,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000206301,
+      "gateway_cost": 0.000206301
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:20:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Transportation advancements make movement of goods faster and cheaper, matching scheme point.\",\"evidence\":\"2.  **Transportation:** Advancements in aviation and shipping have made the movement of goods, services, and people faster and cheaper. This facilitates global trade and tourism.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mobile/internet communication allows real-time interaction regardless of location; matches telecom point. REVIEW: same span also used for internet point.\",\"evidence\":\"1.  **Communication:** The advent of the internet and mobile technology has revolutionized communication. Instant messaging, video conferencing, and social media platforms allow businesses and individuals to interact and collaborate in real-time, regardless of location.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Satellite communication not mentioned.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Internet revolutionized communication with instant messaging; matches internet point. REVIEW: same span as item 1, but distinct objectives covered.\",\"evidence\":\"1.  **Communication:** The advent of the internet and mobile technology has revolutionized communication. Instant messaging, video conferencing, and social media platforms allow businesses and individuals to interact and collaborate in real-time, regardless of location.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"IT enabling financial market integration is a valid other relevant point.\",\"evidence\":\"3.  **Information Technology:** IT has enabled the integration of financial markets and the flow of capital across borders, making the global economy more interconnected and efficient.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "aa30ffa8627cdaf7a04a7d047870bb350229b4513373e15e3e615e6f11d5460f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bf1d0e14bc340ea7e1f3b20b558006de29760783b50dc758ed8dfa46816e93eb",
+      "answer_sha256": "8c7e7160e4e1308dc2808494f712ae42a251cbf07193b7879a9ea1839709f5cc",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "104440f920b8b856169dc18f3a0a800cb21870dd65e91f52305ec0bc11b024ca",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "d9cb46038a9512a3d18e3a9c2ff2ab443c85f64ecfac4e9a2d2521be0555e524"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMA6XW3B8J3CQ4YYCY5M0SH",
+    "object": "chat.completion",
+    "created": 1798125621,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Transportation advancements make movement of goods faster and cheaper, matching scheme point.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Mobile/internet communication allows real-time interaction regardless of location; matches telecom point. REVIEW: same span also used for internet point.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Satellite communication not mentioned.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Internet revolutionized communication with instant messaging; matches internet point. REVIEW: same span as item 1, but distinct objectives covered.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"IT enabling financial market integration is a valid other relevant point.\"}]}]}",
+          "reasoning": "Item 0: transportation \u2014 E0004 covers faster/cheaper movement of goods. Award.\nItem 1: telecommunication \u2014 E0003 covers communication via internet/mobile; scheme mentions telegraph/telephone/mobile to contact around world. E0003 is internet/mobile communication \u2014 arguably covers item 1 or 3. Internet point is item 3. E0003 mentions internet and mobile communication \u2014 could credit item 3 (internet transformed sharing info) and item 1 (mobile phones contact). But no double-counting same evidence. E0003 covers both communication and internet. Hmm. Item 1 objective: telecommunication facilities used to contact around the world \u2014 E0003 demonstrates. Item 3: internet transformed obtaining/sharing info, email \u2014 E0003 mentions internet, instant messaging. I'll award both but flag? Policy: don't double-count same evidence across multiple steps. E0003 substantively covers both distinct objectives. I'll award item 1 via E0003 and item 3 via E0003 with REVIEW note? Safer: award item 3 (internet) via E0003, item 1 via E0003 too since mobile phones contacting around world is explicit. I'll award both, reason notes overlap. Item 2: satellite \u2014 not present, not attempted. Item 4 other relevant: E0005 IT/financial markets \u2014 other relevant point, award. Total 4 awarded but cap 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: transportation \u2014 E0004 covers faster/cheaper movement of goods. Award.\nItem 1: telecommunication \u2014 E0003 covers communication via internet/mobile; scheme mentions telegraph/telephone/mobile to contact around world. E0003 is internet/mobile communication \u2014 arguably covers item 1 or 3. Internet point is item 3. E0003 mentions internet and mobile communication \u2014 could credit item 3 (internet transformed sharing info) and item 1 (mobile phones contact). But no double-counting same evidence. E0003 covers both communication and internet. Hmm. Item 1 objective: telecommunication facilities used to contact around the world \u2014 E0003 demonstrates. Item 3: internet transformed obtaining/sharing info, email \u2014 E0003 mentions internet, instant messaging. I'll award both but flag? Policy: don't double-count same evidence across multiple steps. E0003 substantively covers both distinct objectives. I'll award item 1 via E0003 and item 3 via E0003 with REVIEW note? Safer: award item 3 (internet) via E0003, item 1 via E0003 too since mobile phones contacting around world is explicit. I'll award both, reason notes overlap. Item 2: satellite \u2014 not present, not attempted. Item 4 other relevant: E0005 IT/financial markets \u2014 other relevant point, award. Total 4 awarded but cap 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798125615039,
+                        "endTime": 1798125621509,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "91b8e9ac904a06b38c57b528bfb13a83",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000206301",
+              "marketCost": "0.000206301",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000206301",
+              "inferenceCost": "0.000206301",
+              "inputInferenceCost": "0.000085215",
+              "outputInferenceCost": "0.000121086",
+              "generationId": "gen_01MAMA6XW3B8J3CQ4YYCY5M0SH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1311,
+      "completion_tokens": 558,
+      "total_tokens": 1869,
+      "cost": 0.000206301,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 295,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000206301,
+      "gateway_cost": 0.000206301
+    },
+    "system_fingerprint": "fp_olknzn4bon",
+    "generationId": "gen_01MAMA6XW3B8J3CQ4YYCY5M0SH"
+  }
+}

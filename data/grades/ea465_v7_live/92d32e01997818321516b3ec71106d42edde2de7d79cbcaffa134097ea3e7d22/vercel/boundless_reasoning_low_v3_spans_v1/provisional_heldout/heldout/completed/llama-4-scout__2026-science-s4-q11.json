@@ -1,0 +1,229 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-science-s4-q11",
+    "job": "06f8e1eba133cd68c60f9dd1487af2f05904c2b20c66237c36e78a473bf888e0",
+    "candidate": "51bc93b26b6176c0551ad7424261da42ebadde4e98d6dff03b6544f262e31a9b",
+    "prompt_sha256": "2ebc31783059d7761ee8a8e1672002750cbb6e97f99ff036879d7b5f8cb469eb",
+    "request": "3ad71429a1f00865a435a5369f5bd6c76d4ed943a1fd776f7173e5b19bbe4afb",
+    "reserved": 5515,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q11",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Only 10% of the energy from one trophic level is transferred to the next level. Most of the energy is lost as heat.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States 10% energy transfer and loss as heat"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "So very little usable energy will remain after four trophic levels./ Grass (Producer 1000k Cal.) -> Grasshopper (Primary consumer 100k Cal.) -> Frog (Secondary consumer 10k Cal.) (Any other suitable food chain)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explains very little energy remains after 3-4 levels"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1184,
+      "completion_tokens": 109,
+      "total_tokens": 1293,
+      "cost": 0.000100613,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000100613,
+      "gateway_cost": 0.000100613
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:40:29Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States 10% energy transfer and loss as heat\",\"evidence\":\"Only about 10% of the energy from one trophic level is transferred to the next level, as the rest is lost as heat, respiration, etc.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explains very little energy remains after 3-4 levels\",\"evidence\":\"Due to this low efficiency of energy transfer, the energy available at higher trophic levels decreases rapidly. As a result, food chains generally do not extend beyond 3-4 steps because there is not enough energy to support a larger number of trophic levels.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a096fa0abcdaadfa4e41ae45cecef213ad86313402c59e2fb9dd37f7303bca6d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "681debb45e4be9ab021a97a7a550aea8ae43749ebd7f25dc496ed61b7f63ab36",
+      "answer_sha256": "2f12ba1675ff53506ea69ded074b6f9edff202b4bbf3b919fefc82e191b7a36e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3ad71429a1f00865a435a5369f5bd6c76d4ed943a1fd776f7173e5b19bbe4afb",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7092b4998a3dab1a6baf74187d86c30581f4a2940ac7c86e14dbddbf166e5baa"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMESVTRNBV0GPYG6V6EFVBX",
+    "object": "chat.completion",
+    "created": 1798130430,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States 10% energy transfer and loss as heat\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Explains very little energy remains after 3-4 levels\"}]}]}",
+          "reasoning": "Both points covered.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both points covered.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130429836,
+                        "endTime": 1798130430924,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "93720832d6bed74902c6331fa415b337",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000100613",
+              "marketCost": "0.000100613",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000100613",
+              "inferenceCost": "0.000100613",
+              "inputInferenceCost": "0.00007696",
+              "outputInferenceCost": "0.000023653",
+              "generationId": "gen_01MAMESVTRNBV0GPYG6V6EFVBX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1184,
+      "completion_tokens": 109,
+      "total_tokens": 1293,
+      "cost": 0.000100613,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000100613,
+      "gateway_cost": 0.000100613
+    },
+    "system_fingerprint": "fp_33f9x497hx",
+    "generationId": "gen_01MAMESVTRNBV0GPYG6V6EFVBX"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Proposed safe recovery/replay plan for 167 V3 pending pairs skipped by V2 checkpoints",
+  "status": "proposed_only_no_live_dispatch_change",
+  "counts": {
+    "total_skipped_pairs": 167,
+    "historical_compatible_valid": 134,
+    "historical_manual_review": 33,
+    "official_conflicts": 0,
+    "ambiguous_provenance": 0
+  },
+  "root_cause": "live.merged() iterates every Vercel config directory, including boundless_reasoning_low_v2_grouped_v2, and treats any completed V2 checkpoint for a V3 pending pair as already done. Thus 134 hash-compatible V2 valid grades and 33 V2 manual-review cases suppress V3 dispatch for those pairs.",
+  "constraints": [
+    "No live API calls, regrading, checkpoint deletion, credential access, or Git operations.",
+    "No change to live dispatch behaviour without explicit approval.",
+    "Full evaluator configuration compatibility is not yet established; only answer and rubric hashes were checked.",
+    "All 134 historical grades remain non-authoritative until approved replay or configuration verification."
+  ],
+  "proposed_steps": [
+    "1. Freeze a V3 end snapshot after the worker stops; record checkpoint file counts and hashes.",
+    "2. Export the 167 skipped pair names with their V2 checkpoint paths and V7 ledger entries.",
+    "3. For each of the 134 hash-compatible pairs, replay against the pinned V7 candidate manifest, rubric, judge configuration, and scoring engine; promote only pairs that pass exact replay.",
+    "4. For the 33 historical manual-review pairs, route to teacher adjudication with original labels, raw responses, and approval hashes preserved.",
+    "5. For any pair where replay fails or hashes mismatch, keep it pending for V3 or mark as conflict; do not silently promote.",
+    "6. If promotion is approved, create an explicit approved overlay or ledger update; never overwrite V7 authoritative grades by ID alone.",
+    "7. Recompute consolidated progress and compare against the V7 ledger after replay.",
+    "8. Only after approval, consider scoping live.merged() so unapproved V2 checkpoints cannot skip V3 pending pairs."
+  ],
+  "approval_required": [
+    "Teacher decisions for manual-review pairs.",
+    "Configuration-compatibility determination or successful approved replay for the 134 compatible pairs.",
+    "Explicit approval before any change to live.merged() dispatch behaviour."
+  ]
+}

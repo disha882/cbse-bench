@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-sst-s1-q35",
+    "job": "be37c8febdbc9eb3fb2002c8bcfbd349a8eea03e35c8df3ceca13682e5b416ba",
+    "candidate": "68a4c79a46e42a3fc8ffd205f38b0d14a8cf99944c6a6e5faf848a70f356f466",
+    "prompt_sha256": "f55edc39d18c12fa81919ce868ea0e9550187c4748e9990f29c2df641fe64b91",
+    "request": "cea23ce8ac59f7a2da30abfa32f07c66c266cf459fb349c5c13d062cc44550b8",
+    "reserved": 5666,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q35",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rapid improvement in technology has stimulated the globalisation process.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Information technology linking markets and people worldwide reflects technology stimulating globalisation."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Improvements in transportation technology made much faster delivery of goods across long distances possible at lower costs.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Faster aeroplanes, ships, trains reducing travel time matches faster transport of goods/people."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Developments in information and communication technology especially in telecommunications, computers, and the Internet help to access information instantly.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Internet, mobile phones, e-mail, video conferencing enabling instant communication matches ICT development point."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "It is used to contact one another around the world, to access information and to communicate from remote areas.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Same span already credited for item 2; no separate distinct evidence."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Satellite communication devices have facilitated global communication and information sharing.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Satellite communication not mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Computers have now entered almost every field of activity, making information management and communication easier.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Computers entering every field not mentioned."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "The Internet allows us to obtain and share information on almost anything, send instant electronic mail (e-mail) and talk (voice-mail) across the world at negligible costs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Internet e-mail/voice-mail at negligible cost not distinctly covered beyond E0002."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1275,
+      "completion_tokens": 486,
+      "total_tokens": 1761,
+      "cost": 0.000188337,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 112,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000188337,
+      "gateway_cost": 0.000188337
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:09:08Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Information technology linking markets and people worldwide reflects technology stimulating globalisation.\",\"evidence\":\"3. **Business and Information:** Information technology enables global trade, e-commerce, outsourcing and online services, linking markets and people worldwide.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Faster aeroplanes, ships, trains reducing travel time matches faster transport of goods/people.\",\"evidence\":\"2. **Transport:** Faster aeroplanes, ships and high-speed trains have reduced travel time and distance between different parts of the world.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Internet, mobile phones, e-mail, video conferencing enabling instant communication matches ICT development point.\",\"evidence\":\"1. **Communication:** Internet, mobile phones, e-mail and video conferencing allow instant communication across countries at low cost.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Same span already credited for item 2; no separate distinct evidence.\",\"evidence\":\"1. **Communication:** Internet, mobile phones, e-mail and video conferencing allow instant communication across countries at low cost.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Satellite communication not mentioned.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Computers entering every field not mentioned.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Internet e-mail/voice-mail at negligible cost not distinctly covered beyond E0002.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap of 3 reached; no additional distinct other-relevant point needed.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8057064940726f35bfa528d58dd47298a4e108ea10a1e8daa6e329d3afffcad0",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "48515ee5148e110281589ee6b7d9f1ed2bff115847810d36e334fcea74448d0a",
+      "answer_sha256": "bb43a14b2976b8b56a12387fad8f0bb2850353d20cec65adadfe68547e992576",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cea23ce8ac59f7a2da30abfa32f07c66c266cf459fb349c5c13d062cc44550b8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "9d0c9a6fa245bf09474d0d888ac513e243600b4c1810d5a1cf2eeaa5154c5485"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGE7PFV608WRZ6DE2P7QNN",
+    "object": "chat.completion",
+    "created": 1798132149,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Information technology linking markets and people worldwide reflects technology stimulating globalisation.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Faster aeroplanes, ships, trains reducing travel time matches faster transport of goods/people.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Internet, mobile phones, e-mail, video conferencing enabling instant communication matches ICT development point.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Same span already credited for item 2; no separate distinct evidence.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Satellite communication not mentioned.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Computers entering every field not mentioned.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Internet e-mail/voice-mail at negligible cost not distinctly covered beyond E0002.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap of 3 reached; no additional distinct other-relevant point needed.\"}]}]}",
+          "reasoning": "Item 0: technology stimulated globalisation \u2014 E0004 mentions linking markets/people, arguably globalisation. Item 1: transport \u2014 E0003 yes. Item 2: ICT \u2014 E0002 yes. Item 3: contact around world \u2014 E0002 yes but don't double count; E0002 covers both 2 and 3. Cap 3. Award 0 (E0004 globalisation), 1 (E0003), 2 (E0002). Items 3-7 not awarded (no double count).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: technology stimulated globalisation \u2014 E0004 mentions linking markets/people, arguably globalisation. Item 1: transport \u2014 E0003 yes. Item 2: ICT \u2014 E0002 yes. Item 3: contact around world \u2014 E0002 yes but don't double count; E0002 covers both 2 and 3. Cap 3. Award 0 (E0004 globalisation), 1 (E0003), 2 (E0002). Items 3-7 not awarded (no double count).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132145892,
+                        "endTime": 1798132149432,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9c0a5b875fc5d90a359e539c7feb62c0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000188337",
+              "marketCost": "0.000188337",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000188337",
+              "inferenceCost": "0.000188337",
+              "inputInferenceCost": "0.000082875",
+              "outputInferenceCost": "0.000105462",
+              "generationId": "gen_01MAMGE7PFV608WRZ6DE2P7QNN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1275,
+      "completion_tokens": 486,
+      "total_tokens": 1761,
+      "cost": 0.000188337,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 112,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000188337,
+      "gateway_cost": 0.000188337
+    },
+    "system_fingerprint": "fp_7q80maq3tx",
+    "generationId": "gen_01MAMGE7PFV608WRZ6DE2P7QNN"
+  }
+}

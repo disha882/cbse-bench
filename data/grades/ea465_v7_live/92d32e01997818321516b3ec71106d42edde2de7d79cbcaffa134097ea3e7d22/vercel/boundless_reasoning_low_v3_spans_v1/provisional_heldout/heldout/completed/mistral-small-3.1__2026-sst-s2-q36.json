@@ -1,0 +1,313 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s2-q36",
+    "job": "9be7d16e0be2d79def5689f16e567888c058a8395572ea16a3dcce81a8ea0fd0",
+    "candidate": "9ec16ed4e59e410d5cb178b8b16bdd628bf7ff557694e785e93b2b8e5a5213cb",
+    "prompt_sha256": "0db2cc76f583f8cb3cf269676b203bf46159d504ec37e8b96caa82e36ecdc87a",
+    "request": "b85ffea1ce8723d849827f70378c03fbfa501db135562562c38cf4d977eea0eb",
+    "reserved": 5636,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q36",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "There should be implementation of fair and minimum wages law for their work done.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of fair/minimum wages law."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "There should be provision of health insurance, pension and maternity benefits.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of insurance, pension or maternity benefits."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Employers should provide safe working conditions with proper equipment.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Provision of PPE/safety equipment matches safe working conditions with proper equipment."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "There should be regular inspections to ensure that labour laws are followed.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of inspections to ensure labour laws are followed."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Workers should have access to affordable medical treatment and emergency aid.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Health check-ups with medical support matches access to medical treatment/health care."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Workers should be educated and made aware about the labour rights/ laws.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Awareness is about safety protocols, not labour rights/laws specifically."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Workers should be provided with skill development and training programmes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Training programs for workers matches skill development/training point."
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "Legal action should be taken against employers in case of exploitation of workers.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of legal action against exploiting employers."
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No additional relevant point beyond the three credited."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1285,
+      "completion_tokens": 488,
+      "total_tokens": 1773,
+      "cost": 0.000189421,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189421,
+      "gateway_cost": 0.000189421
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:14:10Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of fair/minimum wages law.\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of insurance, pension or maternity benefits.\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Provision of PPE/safety equipment matches safe working conditions with proper equipment.\",\"evidence\":\"1. **Provision of Safety Equipment**: Ensure that workers have access to and use personal protective equipment (PPE) such as helmets, gloves, and safety shoes.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of inspections to ensure labour laws are followed.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Health check-ups with medical support matches access to medical treatment/health care.\",\"evidence\":\"2. **Regular Health Check-ups**: Implement mandatory health check-ups to monitor the health of workers and provide necessary medical support.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Awareness is about safety protocols, not labour rights/laws specifically.\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Training programs for workers matches skill development/training point.\",\"evidence\":\"3. **Training and Awareness Programs**: Conduct regular training sessions to educate workers about safety protocols, emergency procedures, and the proper use of equipment.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of legal action against exploiting employers.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond the three credited.\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant point beyond credited items.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "517ccad66b43b691e975f637f640197f18a7fedd9041e9abc9521323b8d698d3",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a45d21fe6c11e1b6b3f089ad5403b035cade238b889a4bec59b9e0e0550dd766",
+      "answer_sha256": "110ff40f8aa74b66a2667f8d55976d5792ae3967b3803352724d051f6cbb8b7f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b85ffea1ce8723d849827f70378c03fbfa501db135562562c38cf4d977eea0eb",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "41c84f9baba9460590f8d85856ea66e54325df3eb38df6690a19f3611799f5e5"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMM5A807ATC85SK66EJX3XM",
+    "object": "chat.completion",
+    "created": 1798136051,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of fair/minimum wages law.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of insurance, pension or maternity benefits.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Provision of PPE/safety equipment matches safe working conditions with proper equipment.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of inspections to ensure labour laws are followed.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Health check-ups with medical support matches access to medical treatment/health care.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Awareness is about safety protocols, not labour rights/laws specifically.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Training programs for workers matches skill development/training point.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of legal action against exploiting employers.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond the three credited.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant point beyond credited items.\"}]}]}",
+          "reasoning": "Three points: safety equipment (matches [2]), health check-ups (matches [4] affordable medical treatment? partially \u2014 health check-ups/medical support ~ [4]), training/awareness (matches [6] skill development/training or [5] awareness). Award 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Three points: safety equipment (matches [2]), health check-ups (matches [4] affordable medical treatment? partially \u2014 health check-ups/medical support ~ [4]), training/awareness (matches [6] skill development/training or [5] awareness). Award 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798136047905,
+                        "endTime": 1798136051484,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3b7c852798f3dd76bf6c182efe9f84f9",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000189421",
+              "marketCost": "0.000189421",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000189421",
+              "inferenceCost": "0.000189421",
+              "inputInferenceCost": "0.000083525",
+              "outputInferenceCost": "0.000105896",
+              "generationId": "gen_01MAMM5A807ATC85SK66EJX3XM"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1285,
+      "completion_tokens": 488,
+      "total_tokens": 1773,
+      "cost": 0.000189421,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189421,
+      "gateway_cost": 0.000189421
+    },
+    "system_fingerprint": "fp_ti0xgesea9",
+    "generationId": "gen_01MAMM5A807ATC85SK66EJX3XM"
+  }
+}

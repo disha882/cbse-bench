@@ -1,0 +1,458 @@
+{
+  "version": "heldout_2026_glm_v1",
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "includes_deterministic": true,
+  "includes_or_resolved": true,
+  "includes_mcq_recovery": true,
+  "teacher_validation_required_for_display": false,
+  "judge_model": "z-ai/glm-5.3-flash",
+  "status_label": "GLM-evaluated (AI-graded) + OR-resolved + Deterministic \u2014 2026 held-out kept strictly separate from 2022-2025 main; not teacher-validated",
+  "generated_at": "2026-12-28T09:17:00.057449+00:00",
+  "scope": "2026 held-out split ONLY (330 per model, 3,300 total); strictly separate from 2022-2025 main.",
+  "common_questions": {
+    "count": 195,
+    "strict_count": 145,
+    "grace_period": true,
+    "rows": [
+      {
+        "model": "gemma-4-26b",
+        "n": 193,
+        "common_pool_n": 195,
+        "na_count": 2,
+        "marks": 458.0,
+        "possible": 468.0,
+        "pct": 97.86
+      },
+      {
+        "model": "minimax-m3.1-flash",
+        "n": 191,
+        "common_pool_n": 195,
+        "na_count": 4,
+        "marks": 454.0,
+        "possible": 465.0,
+        "pct": 97.63
+      },
+      {
+        "model": "meta-muse-ember",
+        "n": 194,
+        "common_pool_n": 195,
+        "na_count": 1,
+        "marks": 453.0,
+        "possible": 466.0,
+        "pct": 97.21
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "n": 192,
+        "common_pool_n": 195,
+        "na_count": 3,
+        "marks": 455.5,
+        "possible": 472.0,
+        "pct": 96.5
+      },
+      {
+        "model": "nemotron-lightning",
+        "n": 191,
+        "common_pool_n": 195,
+        "na_count": 4,
+        "marks": 438.0,
+        "possible": 454.0,
+        "pct": 96.48
+      },
+      {
+        "model": "gpt-oss-120b",
+        "n": 191,
+        "common_pool_n": 195,
+        "na_count": 4,
+        "marks": 439.5,
+        "possible": 461.0,
+        "pct": 95.34
+      },
+      {
+        "model": "llama-4-scout",
+        "n": 186,
+        "common_pool_n": 195,
+        "na_count": 9,
+        "marks": 418.5,
+        "possible": 443.0,
+        "pct": 94.47
+      },
+      {
+        "model": "mistral-small-3.1",
+        "n": 186,
+        "common_pool_n": 195,
+        "na_count": 9,
+        "marks": 419.0,
+        "possible": 449.0,
+        "pct": 93.32
+      },
+      {
+        "model": "glm-4.7-flash",
+        "n": 190,
+        "common_pool_n": 195,
+        "na_count": 5,
+        "marks": 431.5,
+        "possible": 467.0,
+        "pct": 92.4
+      },
+      {
+        "model": "gpt-oss-20b",
+        "n": 186,
+        "common_pool_n": 195,
+        "na_count": 9,
+        "marks": 403.0,
+        "possible": 448.0,
+        "pct": 89.96
+      }
+    ]
+  },
+  "comparison_exclusions": {
+    "version": "comparison_exclusions_v1",
+    "excluded_question_ids": [
+      "2026-english-s1-q1"
+    ],
+    "excluded_grades_count": 10
+  },
+  "models": [
+    {
+      "model": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "eligible": 330,
+      "scored_n": 274,
+      "glm_valid_n": 228,
+      "det_added_n": 4,
+      "or_resolved_valid_n": 42,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 2,
+      "glm_manual_review_n": 46,
+      "glm_failed_n": 9,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 4,
+        "or_resolved": 42,
+        "vercel": 228
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 228,
+        "or_max_verified_v1": 42,
+        "v7_deterministic": 4
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 761.0,
+      "possible": 780.0,
+      "pct": 97.56,
+      "deterministic_valid_n": 74,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 16,
+      "missing_candidate_n": 2,
+      "rank": 1
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash Lite",
+      "eligible": 330,
+      "scored_n": 279,
+      "glm_valid_n": 246,
+      "det_added_n": 7,
+      "or_resolved_valid_n": 26,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 2,
+      "glm_manual_review_n": 39,
+      "glm_failed_n": 11,
+      "glm_uncertain_n": 3,
+      "by_provider": {
+        "deterministic": 7,
+        "or_resolved": 26,
+        "vercel": 246
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 246,
+        "or_max_verified_v1": 26,
+        "v7_deterministic": 7
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 793.5,
+      "possible": 819.0,
+      "pct": 96.89,
+      "deterministic_valid_n": 73,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 17,
+      "missing_candidate_n": 0,
+      "rank": 2
+    },
+    {
+      "model": "meta-muse-ember",
+      "name": "Meta Muse Ember",
+      "eligible": 330,
+      "scored_n": 282,
+      "glm_valid_n": 242,
+      "det_added_n": 25,
+      "or_resolved_valid_n": 15,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 3,
+      "glm_manual_review_n": 36,
+      "glm_failed_n": 32,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 25,
+        "or_resolved": 15,
+        "vercel": 242
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 242,
+        "or_max_verified_v1": 15,
+        "v7_deterministic": 25
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 787.5,
+      "possible": 814.0,
+      "pct": 96.74,
+      "deterministic_valid_n": 89,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 1,
+      "missing_candidate_n": 0,
+      "rank": 3
+    },
+    {
+      "model": "gemma-4-26b",
+      "name": "Gemma 4 26B",
+      "eligible": 330,
+      "scored_n": 288,
+      "glm_valid_n": 208,
+      "det_added_n": 17,
+      "or_resolved_valid_n": 63,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 2,
+      "glm_manual_review_n": 32,
+      "glm_failed_n": 20,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 17,
+        "or_resolved": 63,
+        "vercel": 208
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 208,
+        "or_max_verified_v1": 63,
+        "v7_deterministic": 17
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 832.5,
+      "possible": 865.0,
+      "pct": 96.24,
+      "deterministic_valid_n": 85,
+      "pending_glm_n": 3,
+      "deferred_n": 0,
+      "manual_review_n": 5,
+      "missing_candidate_n": 3,
+      "rank": 4
+    },
+    {
+      "model": "nemotron-lightning",
+      "name": "Nemotron Lightning",
+      "eligible": 330,
+      "scored_n": 272,
+      "glm_valid_n": 215,
+      "det_added_n": 32,
+      "or_resolved_valid_n": 25,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 2,
+      "glm_manual_review_n": 47,
+      "glm_failed_n": 37,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 32,
+        "or_resolved": 25,
+        "vercel": 215
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 215,
+        "or_max_verified_v1": 25,
+        "v7_deterministic": 32
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 719.0,
+      "possible": 762.0,
+      "pct": 94.36,
+      "deterministic_valid_n": 89,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 1,
+      "missing_candidate_n": 1,
+      "rank": 5
+    },
+    {
+      "model": "gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "eligible": 330,
+      "scored_n": 266,
+      "glm_valid_n": 232,
+      "det_added_n": 1,
+      "or_resolved_valid_n": 33,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 2,
+      "glm_manual_review_n": 53,
+      "glm_failed_n": 7,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 1,
+        "or_resolved": 33,
+        "vercel": 232
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 232,
+        "or_max_verified_v1": 33,
+        "v7_deterministic": 1
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 704.5,
+      "possible": 748.0,
+      "pct": 94.18,
+      "deterministic_valid_n": 79,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 11,
+      "missing_candidate_n": 0,
+      "rank": 6
+    },
+    {
+      "model": "mistral-small-3.1",
+      "name": "Mistral Small 3.1",
+      "eligible": 330,
+      "scored_n": 260,
+      "glm_valid_n": 195,
+      "det_added_n": 3,
+      "or_resolved_valid_n": 62,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 2,
+      "glm_manual_review_n": 63,
+      "glm_failed_n": 2,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 3,
+        "or_resolved": 62,
+        "vercel": 195
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 195,
+        "or_max_verified_v1": 62,
+        "v7_deterministic": 3
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 705.0,
+      "possible": 763.0,
+      "pct": 92.4,
+      "deterministic_valid_n": 60,
+      "pending_glm_n": 5,
+      "deferred_n": 0,
+      "manual_review_n": 30,
+      "missing_candidate_n": 2,
+      "rank": 7
+    },
+    {
+      "model": "llama-4-scout",
+      "name": "Llama 4 Scout",
+      "eligible": 330,
+      "scored_n": 253,
+      "glm_valid_n": 214,
+      "det_added_n": 8,
+      "or_resolved_valid_n": 31,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 3,
+      "glm_manual_review_n": 72,
+      "glm_failed_n": 8,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 8,
+        "or_resolved": 31,
+        "vercel": 214
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 214,
+        "or_max_verified_v1": 31,
+        "v7_deterministic": 8
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 647.0,
+      "possible": 711.0,
+      "pct": 91.0,
+      "deterministic_valid_n": 73,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 17,
+      "missing_candidate_n": 0,
+      "rank": 8
+    },
+    {
+      "model": "glm-4.7-flash",
+      "name": "GLM 4.7 Flash",
+      "eligible": 330,
+      "scored_n": 268,
+      "glm_valid_n": 191,
+      "det_added_n": 12,
+      "or_resolved_valid_n": 65,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 3,
+      "glm_manual_review_n": 56,
+      "glm_failed_n": 13,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 12,
+        "or_resolved": 65,
+        "vercel": 191
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 191,
+        "or_max_verified_v1": 65,
+        "v7_deterministic": 12
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 715.0,
+      "possible": 786.0,
+      "pct": 90.97,
+      "deterministic_valid_n": 74,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 16,
+      "missing_candidate_n": 0,
+      "rank": 9
+    },
+    {
+      "model": "gpt-oss-20b",
+      "name": "GPT-OSS 20B",
+      "eligible": 330,
+      "scored_n": 245,
+      "glm_valid_n": 223,
+      "det_added_n": 4,
+      "or_resolved_valid_n": 18,
+      "glm_flagged_invalid_n": 1,
+      "glm_exposed_valid_n": 2,
+      "glm_manual_review_n": 77,
+      "glm_failed_n": 6,
+      "glm_uncertain_n": 0,
+      "by_provider": {
+        "deterministic": 4,
+        "or_resolved": 18,
+        "vercel": 223
+      },
+      "by_config": {
+        "boundless_reasoning_low_v3_spans_v1": 223,
+        "or_max_verified_v1": 18,
+        "v7_deterministic": 4
+      },
+      "judge_model": "z-ai/glm-5.3-flash",
+      "marks": 604.5,
+      "possible": 673.0,
+      "pct": 89.82,
+      "deterministic_valid_n": 67,
+      "pending_glm_n": 4,
+      "deferred_n": 0,
+      "manual_review_n": 23,
+      "missing_candidate_n": 1,
+      "rank": 10
+    }
+  ]
+}

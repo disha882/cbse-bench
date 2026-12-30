@@ -1,0 +1,297 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s3-q36",
+    "job": "3c2a039787b546cec892804b3bc6fdfa7947106ec6c2fcbd39691a90ac8ad14e",
+    "candidate": "12a3d1383b807105e193f6eed55e4250878954b1473d941d29aeb18d416929fc",
+    "prompt_sha256": "4916d58a4290d6c2600999305f7ede85758c0b1e2784e56612699b5b6c34393e",
+    "request": "b733035e93e0b20cd50ef6ca73ff8431e5ae3cb53d9f21bec91ea582c4ee118c",
+    "reserved": 1678,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "f142014e55237acd23fb66a00c06e02bdf7f799671645046c55528d9ff0e6a18",
+    "candidate_row_sha256": "12a3d1383b807105e193f6eed55e4250878954b1473d941d29aeb18d416929fc",
+    "rubric_sha256": "8db58dd47ddfd027770e0a403361844352c91cc73398414314c789c64a149067",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-sst-s3-q36",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "36.1",
+        "choice": "",
+        "step": "Regular term of employment.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Regular employment stated"
+      },
+      {
+        "step_index": 1,
+        "part": "36.1",
+        "choice": "",
+        "step": "Fixed working hours.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Fixed working hours not mentioned; cap 1 reached"
+      },
+      {
+        "step_index": 2,
+        "part": "36.1",
+        "choice": "",
+        "step": "People have assured work.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap 1 for 36.1 reached"
+      },
+      {
+        "step_index": 3,
+        "part": "36.2",
+        "choice": "",
+        "step": "In the organised sector, employees get paid leaves.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Paid leave explained"
+      },
+      {
+        "step_index": 4,
+        "part": "36.2",
+        "choice": "",
+        "step": "In this sector, employees get minimum wages.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap 1 for 36.2 reached"
+      },
+      {
+        "step_index": 5,
+        "part": "36.3",
+        "choice": "",
+        "step": "For people who are engaged in self-employment to comply with the rules and regulations set by the government.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Compliance with government rules stated"
+      },
+      {
+        "step_index": 6,
+        "part": "36.3",
+        "choice": "",
+        "step": "It helped the government to create a data base.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Database point not given"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1469,
+      "completion_tokens": 321,
+      "total_tokens": 1790,
+      "cost": 0.000165142,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000165142,
+      "gateway_cost": 0.000165142
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:55:32Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Regular employment stated\",\"evidence\":\"**(36.1)** Workers have regular employment and assured work.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Fixed working hours not mentioned; cap 1 reached\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap 1 for 36.1 reached\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Paid leave explained\",\"evidence\":\"**(36.2)** Employers provide paid leave, allowing employees to take leave without loss of wages.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap 1 for 36.2 reached\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Compliance with government rules stated\",\"evidence\":\"**(36.3)** Self-employed people must register with the government so that its labour laws and regulations can be applied to them. Registration enables them to receive protection and benefits such as minimum wages, social security, insurance and pension.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Database point not given\",\"evidence\":null},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: protection/benefits like social security, pension\",\"evidence\":\"**(36.3)** Self-employed people must register with the government so that its labour laws and regulations can be applied to them. Registration enables them to receive protection and benefits such as minimum wages, social security, insurance and pension.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s3-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "9b930b8d99faaa06cdc70c6d6f577beb0eda6040ad63e173a261461735255133",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "8db58dd47ddfd027770e0a403361844352c91cc73398414314c789c64a149067",
+      "answer_sha256": "f142014e55237acd23fb66a00c06e02bdf7f799671645046c55528d9ff0e6a18",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b733035e93e0b20cd50ef6ca73ff8431e5ae3cb53d9f21bec91ea582c4ee118c",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "17d768af67e9fe2156c2fe7b3a1e586e5fe5a11e488b0c3107fd472273a58e3d"
+    }
+  },
+  "response": {
+    "id": "gen_01MARRZPPTJP0H18TFMFB1AC9G",
+    "object": "chat.completion",
+    "created": 1798275332,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Regular employment stated\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Fixed working hours not mentioned; cap 1 reached\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap 1 for 36.1 reached\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Paid leave explained\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap 1 for 36.2 reached\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Compliance with government rules stated\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Database point not given\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Other relevant: protection/benefits like social security, pension\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275324658,
+                        "endTime": 1798275332995,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8c553826ca7872bc5dd8e26e36a3da52",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000165142",
+              "marketCost": "0.000165142",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000165142",
+              "inferenceCost": "0.000165142",
+              "inputInferenceCost": "0.000095485",
+              "outputInferenceCost": "0.000069657",
+              "generationId": "gen_01MARRZPPTJP0H18TFMFB1AC9G"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1469,
+      "completion_tokens": 321,
+      "total_tokens": 1790,
+      "cost": 0.000165142,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000165142,
+      "gateway_cost": 0.000165142
+    },
+    "system_fingerprint": "fp_vjg402wnjn",
+    "generationId": "gen_01MARRZPPTJP0H18TFMFB1AC9G"
+  }
+}

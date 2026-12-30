@@ -1,0 +1,327 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-maths-s5-q22",
+    "job": "9234019bdea2ab2cb5261e0bc838c16c5ef214e1e8ffb4ff820fdb9ac41d0455",
+    "candidate": "634d6d5bf34015376fa2f340bea5b064fc8d56fb20b29a48dd58596b8ecc9ff2",
+    "prompt_sha256": "d20238fd34244d7bd3e555c77dfe75461e99da9c5a40724cc99ebcf82af0560f",
+    "request": "a027ab54f409822d13b4812da00d12610a088c71d610589b778820d72e0d7908",
+    "reserved": 5643,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s5-q22",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 1.5,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "BC = \\sqrt{(-8-1)^2 + (7-1)^2} = \\sqrt{117} = 3\\sqrt{13}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate computed AC=\u221a130 via vector method, not BC=3\u221a13; BC length never found. REVIEW: alternative method avoids this step"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "AB = \\sqrt{(3-1)^2 + (4-1)^2} = \\sqrt{13}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "AB=\u221a13 correctly computed"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "\\tan A = \\frac{BC}{AB} = \\frac{3\\sqrt{13}}{\\sqrt{13}} = 3",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "tan A=3 obtained via valid vector/dot-product method with working"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "AB = \\sqrt{(-7-2)^2 + (0-3)^2} = \\sqrt{90} = 3\\sqrt{10}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "BC = \\sqrt{(-1+7)^2 + (2-0)^2} = \\sqrt{40} = 2\\sqrt{10}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "AC = \\sqrt{(-1-2)^2 + (2-3)^2} = \\sqrt{10}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "AC + BC = AB \\therefore A, B, C are collinear.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1717,
+      "completion_tokens": 464,
+      "total_tokens": 2181,
+      "cost": 0.000212293,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 157,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000212293,
+      "gateway_cost": 0.000212293
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:07:22Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate computed AC=\u221a130 via vector method, not BC=3\u221a13; BC length never found. REVIEW: alternative method avoids this step\",\"evidence\":\"\\\\(|AC|=\\\\sqrt{(-11)^2+3^2}= \\\\sqrt{130}\\\\)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"AB=\u221a13 correctly computed\",\"evidence\":\"\\\\(|AB|=\\\\sqrt{(-2)^2+(-3)^2}= \\\\sqrt{13}\\\\)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"tan A=3 obtained via valid vector/dot-product method with working\",\"evidence\":\"=3\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 161,
+          "end": 201,
+          "quote": "\\(|AB|=\\sqrt{(-2)^2+(-3)^2}= \\sqrt{13}\\)"
+        },
+        {
+          "start": 204,
+          "end": 243,
+          "quote": "\\(|AC|=\\sqrt{(-11)^2+3^2}= \\sqrt{130}\\)"
+        },
+        {
+          "start": 647,
+          "end": 649,
+          "quote": "=3"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 1.5,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q22"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "077ce85d50c397fb258d32a7e8ef88bf183aa017fb73789a8365c569bfa70d74",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "338c63bea11acef0fde2d0a8ab2f648d6748a6c6ce3ac01884a7d20bdb1ca153",
+      "answer_sha256": "c1a83459589782da3c74ed3ebc7d748281d2002d422863842382cf628b82999c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "a027ab54f409822d13b4812da00d12610a088c71d610589b778820d72e0d7908",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "022ebe208be63f722d3da79cf0b7d1d64f09e302cea260948da26b49db23fbd3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMCX4MHW1KECNA58QMBTDQQ",
+    "object": "chat.completion",
+    "created": 1798128442,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Candidate computed AC=\u221a130 via vector method, not BC=3\u221a13; BC length never found. REVIEW: alternative method avoids this step\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"AB=\u221a13 correctly computed\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"tan A=3 obtained via valid vector/dot-product method with working\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"}]}]}",
+          "reasoning": "Candidate did part (a) via vectors, valid alternative. AB=\u221a13 matches step [1]. BC not computed but tan A = 3 shown with valid working \u2014 step [2] objective (tan A = 3) demonstrated. Step [0] BC=3\u221a13 not shown; but alternative method avoids it? The marking objective of [0] is computing BC. Candidate computed AC instead. Hmm \u2014 tan A = BC/AB; candidate used dot product route. Step [0]'s objective is side BC length; not demonstrated. But policy: don't require unnecessary intermediates when valid alternative avoids them. Step [0] is a specific computation though. I'd award [1] and [2], not [0]. Total 1.5.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate did part (a) via vectors, valid alternative. AB=\u221a13 matches step [1]. BC not computed but tan A = 3 shown with valid working \u2014 step [2] objective (tan A = 3) demonstrated. Step [0] BC=3\u221a13 not shown; but alternative method avoids it? The marking objective of [0] is computing BC. Candidate computed AC instead. Hmm \u2014 tan A = BC/AB; candidate used dot product route. Step [0]'s objective is side BC length; not demonstrated. But policy: don't require unnecessary intermediates when valid alternative avoids them. Step [0] is a specific computation though. I'd award [1] and [2], not [0]. Total 1.5.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128439977,
+                        "endTime": 1798128442983,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "972608a127cec7bc357421367c238972",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000212293",
+              "marketCost": "0.000212293",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000212293",
+              "inferenceCost": "0.000212293",
+              "inputInferenceCost": "0.000111605",
+              "outputInferenceCost": "0.000100688",
+              "generationId": "gen_01MAMCX4MHW1KECNA58QMBTDQQ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1717,
+      "completion_tokens": 464,
+      "total_tokens": 2181,
+      "cost": 0.000212293,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 157,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000212293,
+      "gateway_cost": 0.000212293
+    },
+    "system_fingerprint": "fp_w3n5nopn67",
+    "generationId": "gen_01MAMCX4MHW1KECNA58QMBTDQQ"
+  }
+}

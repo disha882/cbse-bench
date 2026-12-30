@@ -1,0 +1,402 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s5-q38",
+    "job": "cff0a8b35205a4ccdc184efabf0955d6a570133e2087c954fadc377ade88a682",
+    "candidate": "e6148db8fd41e83bc5f6675d044317314c3a382518c18ba0be9110285f3792d5",
+    "prompt_sha256": "d6ede2d74077ef8d6db7364822c5f152800b46425558fceae4e12a4a8427e086",
+    "request": "0e92478145bbd5a400e1ff2c101e6adcabbcd135defd07c5e6b1138676d67c6f",
+    "reserved": 5006,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q38",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Ammeter reading becomes $X/2$ / halved",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct: X/2 with valid reasoning"
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Ammeter reading becomes $2X$ / doubled",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct: 2X with valid reasoning"
+      },
+      {
+        "step_index": 2,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Resistivity is equal to electrical resistance of a conductor of unit length and unit area of cross section.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct definition of resistivity; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "SI unit = $\\Omega\\text{ m}$ / ohm metre",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "SI unit ohm-metre given; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Resistivity of an alloy is higher than its constituent metals.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Alloy resistivity higher than constituents; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)(i)",
+        "choice": "b",
+        "step": "It has high melting point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "High melting point stated (OR branch); not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)(ii)",
+        "choice": "b",
+        "step": "The resistivity of an alloy is generally higher than that of its constituent metals. / Alloys do not oxidise (burn) readily at high temperatures.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Higher resistivity and no oxidation stated (OR branch); not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1800,
+      "completion_tokens": 305,
+      "total_tokens": 2105,
+      "cost": 0.000183185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000183185,
+      "gateway_cost": 0.000183185
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:07:17Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct: X/2 with valid reasoning\",\"evidence\":\"(a) **$\\\\frac{X}{2}$ ampere** (Since resistance is directly proportional to length, doubling the length doubles the resistance, which halves the current).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct: 2X with valid reasoning\",\"evidence\":\"(b) **The ammeter reading becomes twice ($2X$ ampere)** (Since resistance is inversely proportional to the area of cross-section, doubling the area halves the resistance, which doubles the current).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct definition of resistivity\",\"evidence\":\"* **Definition of Resistivity:** The resistance offered by a wire of unit length and unit cross-sectional area. Or, the resistance of a conductor of unit dimensions ($\\\\rho = \\\\frac{RA}{l}$).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"SI unit ohm-metre given\",\"evidence\":\"* **SI unit:** Ohm-meter ($\\\\Omega\\\\text{-m}$).\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Alloy resistivity higher than constituents\",\"evidence\":\"* **Comparison:** The resistivity of an alloy is generally much higher than that of its constituent metals.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"High melting point stated (OR branch)\",\"evidence\":\"(i) Tungsten has a very high melting point and does not oxidize (or burn) readily at high temperatures.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Higher resistivity and no oxidation stated (OR branch)\",\"evidence\":\"(ii) Alloys have a higher resistivity than pure metals and do not oxidize (burn) at high temperatures.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 360,
+          "end": 549,
+          "quote": "* **Definition of Resistivity:** The resistance offered by a wire of unit length and unit cross-sectional area. Or, the resistance of a conductor of unit dimensions ($\\rho = \\frac{RA}{l}$)."
+        },
+        {
+          "start": 550,
+          "end": 595,
+          "quote": "* **SI unit:** Ohm-meter ($\\Omega\\text{-m}$)."
+        },
+        {
+          "start": 596,
+          "end": 703,
+          "quote": "* **Comparison:** The resistivity of an alloy is generally much higher than that of its constituent metals."
+        }
+      ],
+      "b": [
+        {
+          "start": 718,
+          "end": 821,
+          "quote": "(i) Tungsten has a very high melting point and does not oxidize (or burn) readily at high temperatures."
+        },
+        {
+          "start": 822,
+          "end": 924,
+          "quote": "(ii) Alloys have a higher resistivity than pure metals and do not oxidize (burn) at high temperatures."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct: X/2 with valid reasoning",
+        "evidence": "(a) **$\\frac{X}{2}$ ampere** (Since resistance is directly proportional to length, doubling the length doubles the resistance, which halves the current)."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct: 2X with valid reasoning",
+        "evidence": "(b) **The ammeter reading becomes twice ($2X$ ampere)** (Since resistance is inversely proportional to the area of cross-section, doubling the area halves the resistance, which doubles the current)."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct definition of resistivity",
+        "evidence": "* **Definition of Resistivity:** The resistance offered by a wire of unit length and unit cross-sectional area. Or, the resistance of a conductor of unit dimensions ($\\rho = \\frac{RA}{l}$)."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "SI unit ohm-metre given",
+        "evidence": "* **SI unit:** Ohm-meter ($\\Omega\\text{-m}$)."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Alloy resistivity higher than constituents",
+        "evidence": "* **Comparison:** The resistivity of an alloy is generally much higher than that of its constituent metals."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "High melting point stated (OR branch)",
+        "evidence": "(i) Tungsten has a very high melting point and does not oxidize (or burn) readily at high temperatures."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Higher resistivity and no oxidation stated (OR branch)",
+        "evidence": "(ii) Alloys have a higher resistivity than pure metals and do not oxidize (burn) at high temperatures."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q38"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e181640e4db59817e04448c960da52d3864369450fe4b8c9167e3f6b3086dc03",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "246ff8e6ab70ec1e4ae6b181f371567d9c74685aaa5c2288523f6855efaf2495",
+      "answer_sha256": "3288cf56d310c09a89a635b1e3b933c7d16c49ef424066f339962c4780fee2cb",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0e92478145bbd5a400e1ff2c101e6adcabbcd135defd07c5e6b1138676d67c6f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "141fe9dd99c2c194b56e6869a855b57dbfb2c69f5322440f6f85fd57fbdb724a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM619GTZHSMY2ZGG8ZBZVY2",
+    "object": "chat.completion",
+    "created": 1798121237,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correct: X/2 with valid reasoning\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct: 2X with valid reasoning\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Correct definition of resistivity\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"SI unit ohm-metre given\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Alloy resistivity higher than constituents\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"High melting point stated (OR branch)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Higher resistivity and no oxidation stated (OR branch)\"}]}]}",
+          "reasoning": "Straightforward.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Straightforward.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121236059,
+                        "endTime": 1798121237938,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "70226d765c9c88ec43189ef9321151fa",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000183185",
+              "marketCost": "0.000183185",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000183185",
+              "inferenceCost": "0.000183185",
+              "inputInferenceCost": "0.000117",
+              "outputInferenceCost": "0.000066185",
+              "generationId": "gen_01MAM619GTZHSMY2ZGG8ZBZVY2"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1800,
+      "completion_tokens": 305,
+      "total_tokens": 2105,
+      "cost": 0.000183185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000183185,
+      "gateway_cost": 0.000183185
+    },
+    "system_fingerprint": "fp_uoevjuboxp",
+    "generationId": "gen_01MAM619GTZHSMY2ZGG8ZBZVY2"
+  }
+}

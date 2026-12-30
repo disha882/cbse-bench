@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-sst-s3-q9",
+    "job": "869e4fc6f56e22c059bd34c1664f733de4485d498252ea441aaa40892bea5c7a",
+    "candidate": "e027992ef852c45783911fa9e6c92a1e4139596bc0124705f9f8609b33caa0bb",
+    "prompt_sha256": "e67d728684ad6caaf2a8da06c30364bc1086199e07033992da88e747de26136c",
+    "request": "45e339acd8c60029a810d8035587f535b90fba369b716844150836188f9cca3f",
+    "reserved": 5893,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q9",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "9.1",
+        "choice": "",
+        "step": "Independence of India.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Complete withdrawal of British = independence/quit India aim"
+      },
+      {
+        "step_index": 1,
+        "part": "9.2",
+        "choice": "",
+        "step": "Bombay /Mumbai.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Bombay correctly stated"
+      },
+      {
+        "step_index": 2,
+        "part": "9.3",
+        "choice": "",
+        "step": "People voluntarily threw themselves into the thick of the movement.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "'Voluntarily threw themselves' not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "9.3",
+        "choice": "",
+        "step": "People observed hartals and demonstrations.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Hartals observed"
+      },
+      {
+        "step_index": 4,
+        "part": "9.3",
+        "choice": "",
+        "step": "Processions were accompanied by national songs and slogans.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Processions with national songs and slogans"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1586,
+      "completion_tokens": 372,
+      "total_tokens": 1958,
+      "cost": 0.000183814,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 115,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000183814,
+      "gateway_cost": 0.000183814
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:13:32Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Complete withdrawal of British = independence/quit India aim\",\"evidence\":\"**(9.1)** The main aim was the complete withdrawal of the British from India and the immediate transfer of power to Indians.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Bombay correctly stated\",\"evidence\":\"**(9.2)** Gandhiji delivered the 'Do or Die' speech in Bombay on 8 August 1942.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"'Voluntarily threw themselves' not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Hartals observed\",\"evidence\":\"* Hartals were observed.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Processions with national songs and slogans\",\"evidence\":\"* Processions were taken out accompanied by national songs and slogans.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap of 2 for 9.3 already reached; no extra point needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q9"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "471f3c8c568b3564619c419f2cfce26fc60b831023185724ebc86ab04f83f1a1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "dea3000f6f99921362f8d5ddc9f76852e10fe603f8d6cfad7b61161c10b1ce56",
+      "answer_sha256": "3159168ee18f1f05b4e18512646a935297d7380cbbe8c85285979cb6640fbd6a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "45e339acd8c60029a810d8035587f535b90fba369b716844150836188f9cca3f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ce320c58e5a4fbbedf50bb89495a45fb27b51b078bb9d43f1a7be61d1beca016"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGP9YK1BSBYDR31JNQYH4R",
+    "object": "chat.completion",
+    "created": 1798132413,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Complete withdrawal of British = independence/quit India aim\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Bombay correctly stated\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"'Voluntarily threw themselves' not mentioned\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Hartals observed\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Processions with national songs and slogans\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap of 2 for 9.3 already reached; no extra point needed\"}]}]}",
+          "reasoning": "9.1: aim = complete withdrawal of British \u2014 equivalent to independence. Award. 9.2 Bombay. 9.3: hartals, demonstrations, processions+slogans \u2014 any two, cap 2. Award items 3 and 4 (hartals, processions). Item 2 (voluntarily threw themselves) not present. Item 5 other relevant \u2014 no extra beyond scheme? accepts_other_relevant true, but cap 2 for 9.3; demonstrations could be other relevant but cap reached. Mark item 5 false.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "9.1: aim = complete withdrawal of British \u2014 equivalent to independence. Award. 9.2 Bombay. 9.3: hartals, demonstrations, processions+slogans \u2014 any two, cap 2. Award items 3 and 4 (hartals, processions). Item 2 (voluntarily threw themselves) not present. Item 5 other relevant \u2014 no extra beyond scheme? accepts_other_relevant true, but cap 2 for 9.3; demonstrations could be other relevant but cap reached. Mark item 5 false.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132410344,
+                        "endTime": 1798132413311,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "d4264f720472cb1d5e3a0c080d68b84e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000183814",
+              "marketCost": "0.000183814",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000183814",
+              "inferenceCost": "0.000183814",
+              "inputInferenceCost": "0.00010309",
+              "outputInferenceCost": "0.000080724",
+              "generationId": "gen_01MAMGP9YK1BSBYDR31JNQYH4R"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1586,
+      "completion_tokens": 372,
+      "total_tokens": 1958,
+      "cost": 0.000183814,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 115,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000183814,
+      "gateway_cost": 0.000183814
+    },
+    "system_fingerprint": "fp_9978rzwuis",
+    "generationId": "gen_01MAMGP9YK1BSBYDR31JNQYH4R"
+  }
+}

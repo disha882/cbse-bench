@@ -1,0 +1,374 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-english-s1-q10",
+    "job": "a8f1a5d47a052696992bbfe98fb40d26f47a34c577f701f1296ae71bc0d67e2d",
+    "candidate": "c9ad0bf51fd376750dc4ee8131e0fe08174e512b18384a82aa37e14e337895d4",
+    "prompt_sha256": "c8ee6bac48587119bb6f104c2c163e36355416f421be1d110b394c8b155b8192",
+    "request": "4b6c53f7f1143dc485ccdc6008cfda0b9cf57977adb66cf24c582c7aaa6409fc",
+    "reserved": 4989,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-english-s1-q10",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "I",
+        "choice": "a",
+        "step": "Both are powerful wild creatures / Both evoke fear through their appearance / Both are confined to spaces that aren't their habitats / Both are emotionally isolated- evoking the sympathy of the readers",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both possess inherent strength - matches 'both are powerful creatures' similarity"
+      },
+      {
+        "step_index": 1,
+        "part": "I",
+        "choice": "a",
+        "step": "Tiger is forcibly confined but Custard chooses a safe cage for himself / Tiger never gets a chance to prove his strength, Custard does",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Difference given (real vs mythical, suppressed vs demonstrated power) but not the scheme point (forced confinement vs choice, or chance to prove strength)"
+      },
+      {
+        "step_index": 2,
+        "part": "I",
+        "choice": "a",
+        "step": "Tiger's situation is tragic whereas Custard's situation is comic/ironic / Tiger brings out the theme \u2013 human control over wildlife and Custard brings out the theme \u2013 Appearances are deceptive",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Tragic vs comic/ironic or theme contrast not stated"
+      },
+      {
+        "step_index": 3,
+        "part": "II",
+        "choice": "b",
+        "step": "Kisa Gotami's love for her son was selfish / Buddha enlightened her by showing that excessive attachment leads to suffering / One must accept life and death to achieve peace",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part II not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "II",
+        "choice": "b",
+        "step": "Explores the dual nature of love / Physical love \u2013 short lived, spiritual love transcends material world / Youth and beauty are temporary aspects of life",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part II not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "II",
+        "choice": "b",
+        "step": "Both texts show true peace and love come from spiritual realization. / Clinging to beauty/youth/life leads to suffering / Accepting reality brings peace",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part II not attempted"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "I",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "I",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "II",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "II",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1760,
+      "completion_tokens": 633,
+      "total_tokens": 2393,
+      "cost": 0.000251761,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 181,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000251761,
+      "gateway_cost": 0.000251761
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:37:30Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Both possess inherent strength - matches 'both are powerful creatures' similarity\",\"evidence\":\"The tiger in 'A Tiger in the Zoo' and the dragon in 'The Tale of Custard the Dragon' both possess inherent strength, yet they exist in contrasting realities.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Difference given (real vs mythical, suppressed vs demonstrated power) but not the scheme point (forced confinement vs choice, or chance to prove strength)\",\"evidence\":\"Their differences lie in their nature and settings. The tiger is a real animal experiencing the agony of confinement and loss of freedom. Conversely, the dragon is a mythical creature in a whimsical setting who acts as a protector. While the tiger's power is suppressed by captivity, the dragon's power is demonstrated through action.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Tragic vs comic/ironic or theme contrast not stated\",\"evidence\":\"Their differences lie in their nature and settings. The tiger is a real animal experiencing the agony of confinement and loss of freedom. Conversely, the dragon is a mythical creature in a whimsical setting who acts as a protector. While the tiger's power is suppressed by captivity, the dragon's power is demonstrated through action.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Clear, well-organised expression\",\"evidence\":\"A key similarity is the contrast between perception and reality. The tiger is a majestic predator, but in the zoo, he is a helpless, frustrated captive. Similarly, Custard is perceived as a coward by his companions, yet he reveals his true bravery during the pirate attack.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Content largely accurate for chosen part\",\"evidence\":\"A key similarity is the contrast between perception and reality. The tiger is a majestic predator, but in the zoo, he is a helpless, frustrated captive. Similarly, Custard is perceived as a coward by his companions, yet he reveals his true bravery during the pirate attack.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part II not attempted\",\"evidence\":null},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant point: contrast between perception and reality\",\"evidence\":\"A key similarity is the contrast between perception and reality. The tiger is a majestic predator, but in the zoo, he is a helpless, frustrated captive. Similarly, Custard is perceived as a coward by his companions, yet he reveals his true bravery during the pirate attack.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 143,
+          "end": 300,
+          "quote": "The tiger in 'A Tiger in the Zoo' and the dragon in 'The Tale of Custard the Dragon' both possess inherent strength, yet they exist in contrasting realities."
+        },
+        {
+          "start": 302,
+          "end": 575,
+          "quote": "A key similarity is the contrast between perception and reality. The tiger is a majestic predator, but in the zoo, he is a helpless, frustrated captive. Similarly, Custard is perceived as a coward by his companions, yet he reveals his true bravery during the pirate attack."
+        },
+        {
+          "start": 577,
+          "end": 911,
+          "quote": "Their differences lie in their nature and settings. The tiger is a real animal experiencing the agony of confinement and loss of freedom. Conversely, the dragon is a mythical creature in a whimsical setting who acts as a protector. While the tiger's power is suppressed by captivity, the dragon's power is demonstrated through action."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 4.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s1-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "287c3e73265811c0aeff7c987a322235f6d06358617008d4af65399d3c9c3a28",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a13e6a07634cfd207ffa6242b33bc13630a91ecc868cd9ca5c4c248964161b52",
+      "answer_sha256": "4a93fdfd97184c02342022117f8bb998a55594a79e9b9a2a7177670419018c40",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "4b6c53f7f1143dc485ccdc6008cfda0b9cf57977adb66cf24c582c7aaa6409fc",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "94d353eae5a04a20f578f3c9e78eb248705fa98bbc674b4d9ae2f681cfd3807e"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXETXVDQWB0AWAA9R3PN9X",
+    "object": "chat.completion",
+    "created": 1798112250,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Both possess inherent strength - matches 'both are powerful creatures' similarity\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Difference given (real vs mythical, suppressed vs demonstrated power) but not the scheme point (forced confinement vs choice, or chance to prove strength)\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Tragic vs comic/ironic or theme contrast not stated\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Clear, well-organised expression\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Content largely accurate for chosen part\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part II not attempted\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Other relevant point: contrast between perception and reality\"}]}]}",
+          "reasoning": "Answer chose part I. Evaluate items 0-2, rubric 6-7, item 10. Items 3-5 (part II) not attempted.\n\nItem 0: similarity \u2014 both powerful wild creatures? E0002 \"both possess inherent strength\" \u2014 arguably matches \"both are powerful wild creatures\"? Tiger is wild; Custard is a pet dragon... \"inherent strength\" ~ powerful creatures. Award. Item 1: difference \u2014 tiger forcibly confined vs Custard chooses? Not stated. Tiger's power suppressed vs dragon's demonstrated \u2014 not the scheme point. Not awarded. Item 2: tragic vs comic/ironic, or themes \u2014 not stated. Not awarded. Rubric Expression 2: decent expression, award. Accuracy 1: award. Item 10 other relevant: E0003 perception vs reality \u2014 could be other relevant point, award 1.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Answer chose part I. Evaluate items 0-2, rubric 6-7, item 10. Items 3-5 (part II) not attempted.\n\nItem 0: similarity \u2014 both powerful wild creatures? E0002 \"both possess inherent strength\" \u2014 arguably matches \"both are powerful wild creatures\"? Tiger is wild; Custard is a pet dragon... \"inherent strength\" ~ powerful creatures. Award. Item 1: difference \u2014 tiger forcibly confined vs Custard chooses? Not stated. Tiger's power suppressed vs dragon's demonstrated \u2014 not the scheme point. Not awarded. Item 2: tragic vs comic/ironic, or themes \u2014 not stated. Not awarded. Rubric Expression 2: decent expression, award. Accuracy 1: award. Item 10 other relevant: E0003 perception vs reality \u2014 could be other relevant point, award 1.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112242641,
+                        "endTime": 1798112250236,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "834e6b9fc2c1057292e7a8cea2022503",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000251761",
+              "marketCost": "0.000251761",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000251761",
+              "inferenceCost": "0.000251761",
+              "inputInferenceCost": "0.0001144",
+              "outputInferenceCost": "0.000137361",
+              "generationId": "gen_01MAKXETXVDQWB0AWAA9R3PN9X"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1760,
+      "completion_tokens": 633,
+      "total_tokens": 2393,
+      "cost": 0.000251761,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 181,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000251761,
+      "gateway_cost": 0.000251761
+    },
+    "system_fingerprint": "fp_vunshqyocn",
+    "generationId": "gen_01MAKXETXVDQWB0AWAA9R3PN9X"
+  }
+}

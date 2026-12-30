@@ -1,0 +1,139 @@
+{
+  "by_model": {
+    "@cf/google/gemma-4-26b-a4b-it": {
+      "blank_answer": 2,
+      "ok": 86
+    },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": {
+      "manual_review": 117,
+      "ok": 661
+    },
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+      "manual_review": 73,
+      "ok": 1104
+    },
+    "@cf/zai-org/glm-4.7-flash": {
+      "blank_answer": 3,
+      "failed_request": 1,
+      "judge_error": 7,
+      "manual_review": 12,
+      "ok": 879
+    },
+    "controlled_alternative_method": {
+      "ok": 5
+    },
+    "controlled_blank": {
+      "blank_answer": 47
+    },
+    "controlled_contradictory_mcq": {
+      "ok": 4
+    },
+    "controlled_final_answer_only": {
+      "ok": 3
+    },
+    "controlled_full_correct": {
+      "ok": 44
+    },
+    "controlled_incorrect": {
+      "ok": 46
+    },
+    "controlled_internal_choice": {
+      "ok": 4
+    },
+    "controlled_irrelevant": {
+      "ok": 15
+    },
+    "controlled_multi_part": {
+      "ok": 4
+    },
+    "controlled_partial": {
+      "manual_review": 1,
+      "ok": 28
+    },
+    "controlled_partial_part_i_only": {
+      "ok": 3
+    },
+    "controlled_partial_two_steps": {
+      "ok": 1
+    },
+    "gemini-3.5-flash-lite": {
+      "invalid_judge_response": 2,
+      "judge_error": 20,
+      "manual_review": 254,
+      "ok": 1274,
+      "valid": 479
+    },
+    "gemma-4-26b": {
+      "manual_review": 329,
+      "valid": 491
+    },
+    "gemma-4-26b-a4b-it": {
+      "blank_answer": 11,
+      "failed_request": 1,
+      "judge_error": 9,
+      "manual_review": 8,
+      "ok": 793
+    },
+    "glm-4.7-flash": {
+      "manual_review": 317,
+      "valid": 518
+    },
+    "gpt-oss-120b": {
+      "manual_review": 396,
+      "valid": 431
+    },
+    "gpt-oss-20b": {
+      "manual_review": 299,
+      "valid": 513
+    },
+    "llama-4-scout": {
+      "manual_review": 333,
+      "valid": 508
+    },
+    "meta-muse-ember": {
+      "manual_review": 226,
+      "valid": 521
+    },
+    "meta/muse-ember-1.1:free": {
+      "blank_answer": 1,
+      "judge_error": 8,
+      "manual_review": 71,
+      "ok": 1129
+    },
+    "minimax-m3.1-flash": {
+      "manual_review": 331,
+      "valid": 400
+    },
+    "minimaxai/minimax-m3.1-flash": {
+      "ok": 806
+    },
+    "mistral-small-3.1": {
+      "manual_review": 423,
+      "valid": 422
+    },
+    "nemotron-lightning": {
+      "manual_review": 318,
+      "valid": 538
+    },
+    "nvidia/nemotron-3.5-lightning-30b-a3b": {
+      "blank_answer": 4,
+      "ok": 767
+    },
+    "openai/gpt-oss-120b": {
+      "invalid_judge_response": 1,
+      "judge_error": 53,
+      "manual_review": 63,
+      "ok": 1532,
+      "truncated_answer": 1
+    },
+    "openai/gpt-oss-20b": {
+      "invalid_judge_response": 1,
+      "judge_error": 131,
+      "manual_review": 71,
+      "ok": 1330,
+      "truncated_answer": 2
+    }
+  },
+  "total_deduped": 19286,
+  "total_raw": 19496
+}

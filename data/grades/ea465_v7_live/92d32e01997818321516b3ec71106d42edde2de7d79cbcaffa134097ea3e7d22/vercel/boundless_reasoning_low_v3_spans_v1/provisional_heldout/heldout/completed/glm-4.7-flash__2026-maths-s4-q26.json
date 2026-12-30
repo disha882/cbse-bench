@@ -1,0 +1,315 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s4-q26",
+    "job": "c68d68d89c9aca8b12663c33cd79305a30a6ad9de7fb6f43f79c8218a5b8472b",
+    "candidate": "985848e57acc87ce4af9c4ad52641ea8eda236e907b47b92b2286e3cae74130b",
+    "prompt_sha256": "00a2e8fe99323a9717e13fc12bfbf21c0321646eff58214371ffdb1f9fb08aea",
+    "request": "8b2c3e384492c80db54e346cc5b9cf310223c851e66a366157260afbb56650e0",
+    "reserved": 5593,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q26",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let the marks obtained by Veer and Kevin be V and K respectively. According to the question, V = 2K + 6 .... (i)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sets variables and writes y = 2x + 6, equivalent to V = 2K + 6."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "V + K + 4 = 40 .... (ii)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "x + y = 36 is mathematically equivalent to V + K + 4 = 40."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Solving (i) and (ii) we get, V = 26 and K = 10. \\therefore Veer obtained 26 marks and Kevin obtained 10 marks.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Solves to get Veer 26, Kevin 10 with working shown."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "Correct graph of 3x + y = 14",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Correct graph of y = 2",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Correct solution: x = 4, y = 2",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1461,
+      "completion_tokens": 383,
+      "total_tokens": 1844,
+      "cost": 0.000178076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 94,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000178076,
+      "gateway_cost": 0.000178076
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:00:36Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sets variables and writes y = 2x + 6, equivalent to V = 2K + 6.\",\"evidence\":\"1.  $y = 2x + 6$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"x + y = 36 is mathematically equivalent to V + K + 4 = 40.\",\"evidence\":\"$x + y = 36$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Solves to get Veer 26, Kevin 10 with working shown.\",\"evidence\":\"Veer scored 26 marks and Kevin scored 10 marks.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 120,
+          "end": 136,
+          "quote": "1.  $y = 2x + 6$"
+        },
+        {
+          "start": 259,
+          "end": 271,
+          "quote": "$x + y = 36$"
+        },
+        {
+          "start": 451,
+          "end": 498,
+          "quote": "Veer scored 26 marks and Kevin scored 10 marks."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a4a413ccef5f36abc7579d243f8a32c369631a47f0abbeac1e868a79bca54312",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "82d53971c582425c7de06408c1e4e412bf59374c9d8b3a58a813aade8605c297",
+      "answer_sha256": "b9bde71d3b2d34d118ada6eac580751c0bcf75d951bf1cc08d58d9c2cd16cc8b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8b2c3e384492c80db54e346cc5b9cf310223c851e66a366157260afbb56650e0",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ad4b9446ef5ae959e4347c0705840cdc06d85a763f6d2eed224e4d3d97c89334"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM92W06SE1BQECP0GYP4SPX",
+    "object": "chat.completion",
+    "created": 1798124437,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Sets variables and writes y = 2x + 6, equivalent to V = 2K + 6.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"x + y = 36 is mathematically equivalent to V + K + 4 = 40.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Solves to get Veer 26, Kevin 10 with working shown.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"}]}]}",
+          "reasoning": "Candidate did (a). Items 3-5 (choice b) not attempted. Item 0: y=2x+6 \u2713. Item 1: official V+K+4=40; candidate used x+y=36 \u2014 equivalent? The official step is the equation with +4. Candidate's reasoning \"sum of current marks is 36\" is equivalent to V+K+4=40. Award. Item 2: correct answers \u2713.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate did (a). Items 3-5 (choice b) not attempted. Item 0: y=2x+6 \u2713. Item 1: official V+K+4=40; candidate used x+y=36 \u2014 equivalent? The official step is the equation with +4. Candidate's reasoning \"sum of current marks is 36\" is equivalent to V+K+4=40. Award. Item 2: correct answers \u2713.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124433451,
+                        "endTime": 1798124437027,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "968f98f5cbea1b5dc22584b478b9ee08",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000178076",
+              "marketCost": "0.000178076",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000178076",
+              "inferenceCost": "0.000178076",
+              "inputInferenceCost": "0.000094965",
+              "outputInferenceCost": "0.000083111",
+              "generationId": "gen_01MAM92W06SE1BQECP0GYP4SPX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1461,
+      "completion_tokens": 383,
+      "total_tokens": 1844,
+      "cost": 0.000178076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 94,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000178076,
+      "gateway_cost": 0.000178076
+    },
+    "system_fingerprint": "fp_lsuzgv5863",
+    "generationId": "gen_01MAM92W06SE1BQECP0GYP4SPX"
+  }
+}

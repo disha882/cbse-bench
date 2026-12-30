@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-maths-s4-q21",
+    "job": "baefec098571344b3330ea270374ce8375e880175cf9f6a4805841b6a71ec3ba",
+    "candidate": "10c5ecef7c1c8984e9d656b6904b3943b26c8f85b60ace5e2c0e2dd52837dd83",
+    "prompt_sha256": "7fe7af0c5a15a50e2e20134e99d88806ff0a3c0e26b9dac52955a072397de47e",
+    "request": "400cfc38173f99b7804c2b1c5d385ff2e610cfa55f9ced3472cc56048dfc42a6",
+    "reserved": 5768,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q21",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Discriminant (D) = (q \u2212 r)^2 \u2013 4 (p \u2212 q) (r \u2212 p)",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Writes D = (q\u2212r)\u00b2 \u2212 4(p\u2212q)(r\u2212p) = 0"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "= (q + r \u2013 2p)^2",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Expansion reduces to (q+r)\u00b2 \u2212 4p(q+r) + 4p\u00b2, equivalent to (q+r\u22122p)\u00b2"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Substituting, q + r = 2p \\implies D = (2p \u2013 2p)^2 = 0",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Substitutes q+r=2p and simplifies to 0"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore Roots of the given equation are equal.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Concludes roots are equal when q+r=2p"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1791,
+      "completion_tokens": 393,
+      "total_tokens": 2184,
+      "cost": 0.000201696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 165,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000201696,
+      "gateway_cost": 0.000201696
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:34:15Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Writes D = (q\u2212r)\u00b2 \u2212 4(p\u2212q)(r\u2212p) = 0\",\"evidence\":\"For equal roots, we must have $b^2 - 4ac = 0$. Substituting $a$, $b$, and $c$ into this equation gives $(q \u2013 r)^2 - 4(p \u2013 q)(r \u2013 p) = 0$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Expansion reduces to (q+r)\u00b2 \u2212 4p(q+r) + 4p\u00b2, equivalent to (q+r\u22122p)\u00b2\",\"evidence\":\"Noticing that $q^2 + 2qr + r^2 = (q + r)^2$, the equation becomes $(q + r)^2 - 4pr + 4p^2 - 4pq = 0$.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Substitutes q+r=2p and simplifies to 0\",\"evidence\":\"Substituting $q + r = 2p$ into the equation gives $8p^2 - 4p(2p) = 0$.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Concludes roots are equal when q+r=2p\",\"evidence\":\"This simplifies to $8p^2 - 8p^2 = 0$, which is $0 = 0$. This confirms that the roots are equal when $q + r = 2p$.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a6998c3de7a375343c585bc6012c4b6913df28bbd16709aceb342b4720814f40",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "64027d304beb74cb96eecf3c8a8c0376f29c85860b3a9557f467755d89f9d31c",
+      "answer_sha256": "75c33450fa4dffb1c45f92a9f63b6ef3ceb3f78b79565ba3e57e91205b465c45",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "400cfc38173f99b7804c2b1c5d385ff2e610cfa55f9ced3472cc56048dfc42a6",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f4cc66557330972e5990416025f66aaf5caf2620995b192182b59f7194548ff3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEECHFSYP33QAQ67FH1M93",
+    "object": "chat.completion",
+    "created": 1798130056,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Writes D = (q\u2212r)\u00b2 \u2212 4(p\u2212q)(r\u2212p) = 0\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Expansion reduces to (q+r)\u00b2 \u2212 4p(q+r) + 4p\u00b2, equivalent to (q+r\u22122p)\u00b2\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"Substitutes q+r=2p and simplifies to 0\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"Concludes roots are equal when q+r=2p\"}]}]}",
+          "reasoning": "Candidate writes D = (q\u2212r)\u00b2 \u2212 4(p\u2212q)(r\u2212p) = 0 \u2014 step [0] awarded (E0008). Step [1] = (q+r\u22122p)\u00b2: candidate expands to (q+r)\u00b2 \u22124p(r+q)+4p\u00b2 = (q+r\u22122p)\u00b2? They got (q+r)\u00b2 \u22124pr+4p\u00b2\u22124pq, which equals (q+r\u22122p)\u00b2. They didn't explicitly state it but expansion is equivalent \u2014 award [1] (E0016). Step [2]: substituting q+r=2p gives 0 \u2014 E0018/E0022, yes. Step [3]: conclusion roots equal \u2014 E0024. All awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate writes D = (q\u2212r)\u00b2 \u2212 4(p\u2212q)(r\u2212p) = 0 \u2014 step [0] awarded (E0008). Step [1] = (q+r\u22122p)\u00b2: candidate expands to (q+r)\u00b2 \u22124p(r+q)+4p\u00b2 = (q+r\u22122p)\u00b2? They got (q+r)\u00b2 \u22124pr+4p\u00b2\u22124pq, which equals (q+r\u22122p)\u00b2. They didn't explicitly state it but expansion is equivalent \u2014 award [1] (E0016). Step [2]: substituting q+r=2p gives 0 \u2014 E0018/E0022, yes. Step [3]: conclusion roots equal \u2014 E0024. All awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130053703,
+                        "endTime": 1798130056831,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3e30ad456254cab8ca1ef86361000dc9",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000201696",
+              "marketCost": "0.000201696",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000201696",
+              "inferenceCost": "0.000201696",
+              "inputInferenceCost": "0.000116415",
+              "outputInferenceCost": "0.000085281",
+              "generationId": "gen_01MAMEECHFSYP33QAQ67FH1M93"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1791,
+      "completion_tokens": 393,
+      "total_tokens": 2184,
+      "cost": 0.000201696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 165,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000201696,
+      "gateway_cost": 0.000201696
+    },
+    "system_fingerprint": "fp_9bdew6zydq",
+    "generationId": "gen_01MAMEECHFSYP33QAQ67FH1M93"
+  }
+}

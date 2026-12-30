@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-maths-s1-q25",
+    "job": "fc66cce6b604a2860b8f6fc25fc4863cbc534a772735bcd5121db433dc72dd32",
+    "candidate": "4c59533c9fe7ee2193f24d7a4bfd41e716e830e7c49410e6e9fd5a1bbf67cfe0",
+    "prompt_sha256": "f6b4847cc4e21902211b5d8f7f6de7303775eabf834865f86882308b100f75b1",
+    "request": "07121c219f904611c6813f3abfd3f1657e9aa1b47fc3a9b04336c0562f8f8253",
+    "reserved": 5538,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s1-q25",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 1.5,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Correct Figure",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only a verbal description of the figure; no actual figure/diagram provided. REVIEW: borderline"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "OM \\bot AB, AM = \\sqrt{5^2 - 4^2} = 3\\text{ cm}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "OP\u22a5AB, OM=4, OA=5, Pythagoras gives AM=3 cm"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "AB = 2 \\times 3 = 6\\text{ cm}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "AB = 2 \u00d7 3 = 6 cm shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1388,
+      "completion_tokens": 194,
+      "total_tokens": 1582,
+      "cost": 0.000132318,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000132318,
+      "gateway_cost": 0.000132318
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:56:34Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only a verbal description of the figure; no actual figure/diagram provided. REVIEW: borderline\",\"evidence\":\"Let the center of the concentric circles be $O$. Let $AB$ be the chord of the larger circle that touches the smaller circle at point $P$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"OP\u22a5AB, OM=4, OA=5, Pythagoras gives AM=3 cm\",\"evidence\":\"5^2 = 4^2 + AM^2\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"AB = 2 \u00d7 3 = 6 cm shown\",\"evidence\":\"AB = 2 \\\\times AM = 2 \\\\times 3 = 6\\\\text{ cm}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "aa8481700093c541f9d4269687fa38465345cb104c236f1d9a224d1263a7b578",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d2fc7aaa874183abf258af1c9807ba085b3a4be1809f70dd1f20d05ddd2a5449",
+      "answer_sha256": "ab020cf51134178b623a9c22d0ccec9c01cfd4cc9497231f10604fdcb90d209f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "07121c219f904611c6813f3abfd3f1657e9aa1b47fc3a9b04336c0562f8f8253",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "0612d7a3479a741a2c97845055cf778db70cdf0ae235c909b50ecb5b2e9acf06"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMK54SRYY940R37ADP80A5G",
+    "object": "chat.completion",
+    "created": 1798134995,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Only a verbal description of the figure; no actual figure/diagram provided. REVIEW: borderline\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"OP\u22a5AB, OM=4, OA=5, Pythagoras gives AM=3 cm\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"AB = 2 \u00d7 3 = 6 cm shown\"}]}]}",
+          "reasoning": "No figure drawn; E0001 describes but no diagram. Step 0: not awarded (description only). Steps 1,2 awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "No figure drawn; E0001 describes but no diagram. Step 0: not awarded (description only). Steps 1,2 awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798134993762,
+                        "endTime": 1798134995338,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "08ce9457ea164a49506364f079a09c2f",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000132318",
+              "marketCost": "0.000132318",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000132318",
+              "inferenceCost": "0.000132318",
+              "inputInferenceCost": "0.00009022",
+              "outputInferenceCost": "0.000042098",
+              "generationId": "gen_01MAMK54SRYY940R37ADP80A5G"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1388,
+      "completion_tokens": 194,
+      "total_tokens": 1582,
+      "cost": 0.000132318,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000132318,
+      "gateway_cost": 0.000132318
+    },
+    "system_fingerprint": "fp_4upxebaanc",
+    "generationId": "gen_01MAMK54SRYY940R37ADP80A5G"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s5-q15",
+    "job": "0ebceb6be344fad18979260fc93d2f8c042f484d877b50892803ca0946b9e0c6",
+    "candidate": "b28757167603d8893aa41bbac89f8778f702f3278025353663afc97314622e84",
+    "prompt_sha256": "859ddde7190479e09a348af1ccdfe6e08f1d49c9fdbe091126920b915b5b163e",
+    "request": "8d8ca201a320fb9eea02559e13ef434b79255475f630db0d085c02a73aa8da21",
+    "reserved": 4998,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q15",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Structure $\\rightarrow$ Bowman\u2019s capsule is a cup shaped end of a coiled tube (nephron)",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cup-shaped end of nephron stated"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Function $\\rightarrow$ Bowman\u2019s capsule collects the filtrate from the blood.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Collects filtrate stated"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Most of the water, salt, glucose, amino acids are selectively reabsorbed from the filtrate into the blood as the urine flows along the tubular part of nephron.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Selective reabsorption of water, glucose, amino acids, salts explained"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Excretion is the process of removal of metabolic wastes/ nitrogenous waste/ urea/uric acid from the body.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Removal of metabolic nitrogenous wastes defined; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "It is essential for survival of a living organism as the excretory products are toxic and harmful to the organism.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Toxic wastes harmful, necessary stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Both lungs and kidneys remove metabolic waste / Lungs remove carbon dioxide gas ($CO_2$) from the blood while kidneys remove nitrogenous wastes like urea from the blood.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both remove waste; CO2 vs urea given; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Both lungs and kidneys have thin-walled blood capillaries involved in exchange of gases and filtration of blood respectively.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Homeostasis point does not match thin-walled capillaries similarity"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1720,
+      "completion_tokens": 314,
+      "total_tokens": 2034,
+      "cost": 0.000179938,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000179938,
+      "gateway_cost": 0.000179938
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:06:21Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cup-shaped end of nephron stated\",\"evidence\":\"(a) **Structure:** Bowman\u2019s capsule is a cup-shaped, double-walled end of a nephron containing a dense network of capillaries called the glomerulus.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Collects filtrate stated\",\"evidence\":\"**Function:** It receives the blood under pressure and performs the initial filtration of blood, collecting the filtered fluid (glomerular filtrate).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Selective reabsorption of water, glucose, amino acids, salts explained\",\"evidence\":\"(b) As the filtrate flows along the tubular part of the nephron (tubular reabsorption), useful substances such as glucose, amino acids, salts, and a major portion of water are selectively reabsorbed into the blood, leaving behind only a small volume of concentrated urine (about 1 to 2 litres daily).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Removal of metabolic nitrogenous wastes defined\",\"evidence\":\"(c) **Excretion:** It is the biological process by which an organism removes harmful metabolic nitrogenous wastes from its body.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Toxic wastes harmful, necessary stated\",\"evidence\":\"**Necessity:** It is necessary because accumulation of toxic metabolic wastes beyond a threshold level within the body can be poisonous and fatal to living organisms.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Both remove waste; CO2 vs urea given\",\"evidence\":\"1. Both are vital excretory organs that help in eliminating waste products from the body (lungs remove carbon dioxide, kidneys remove urea/nitrogenous wastes).\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Homeostasis point does not match thin-walled capillaries similarity\",\"evidence\":\"2. Both help in maintaining the internal balance (homeostasis) of the body, such as regulating pH and fluid balance.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 602,
+          "end": 730,
+          "quote": "(c) **Excretion:** It is the biological process by which an organism removes harmful metabolic nitrogenous wastes from its body."
+        },
+        {
+          "start": 731,
+          "end": 897,
+          "quote": "**Necessity:** It is necessary because accumulation of toxic metabolic wastes beyond a threshold level within the body can be poisonous and fatal to living organisms."
+        }
+      ],
+      "b": [
+        {
+          "start": 960,
+          "end": 1119,
+          "quote": "1. Both are vital excretory organs that help in eliminating waste products from the body (lungs remove carbon dioxide, kidneys remove urea/nitrogenous wastes)."
+        },
+        {
+          "start": 1120,
+          "end": 1236,
+          "quote": "2. Both help in maintaining the internal balance (homeostasis) of the body, such as regulating pH and fluid balance."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Cup-shaped end of nephron stated",
+        "evidence": "(a) **Structure:** Bowman\u2019s capsule is a cup-shaped, double-walled end of a nephron containing a dense network of capillaries called the glomerulus."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Collects filtrate stated",
+        "evidence": "**Function:** It receives the blood under pressure and performs the initial filtration of blood, collecting the filtered fluid (glomerular filtrate)."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Selective reabsorption of water, glucose, amino acids, salts explained",
+        "evidence": "(b) As the filtrate flows along the tubular part of the nephron (tubular reabsorption), useful substances such as glucose, amino acids, salts, and a major portion of water are selectively reabsorbed into the blood, leaving behind only a small volume of concentrated urine (about 1 to 2 litres daily)."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Removal of metabolic nitrogenous wastes defined",
+        "evidence": "(c) **Excretion:** It is the biological process by which an organism removes harmful metabolic nitrogenous wastes from its body."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Toxic wastes harmful, necessary stated",
+        "evidence": "**Necessity:** It is necessary because accumulation of toxic metabolic wastes beyond a threshold level within the body can be poisonous and fatal to living organisms."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Both remove waste; CO2 vs urea given",
+        "evidence": "1. Both are vital excretory organs that help in eliminating waste products from the body (lungs remove carbon dioxide, kidneys remove urea/nitrogenous wastes)."
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "attempted": true,
+        "reason": "Homeostasis point does not match thin-walled capillaries similarity",
+        "evidence": "2. Both help in maintaining the internal balance (homeostasis) of the body, such as regulating pH and fluid balance."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "914198ac763e094d07894c88548900e8418e580d836df28c9bc14e3ca8dfca38",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "8c07e56ee3461bd6b3c109c20a2ce22cb356a23e129b3cea06640e8c3849fc8c",
+      "answer_sha256": "e5e23c0c0f18f1123cb756ef1e84abc3d718f43d1f16507e79d9df31b90fc63e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8d8ca201a320fb9eea02559e13ef434b79255475f630db0d085c02a73aa8da21",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "321d08f42b0a59eb09c2bd0f06d3088cf40709ed54442a5c29d14fa32bf2d375"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5ZK9GY9PAYQ52DQT3R8W7",
+    "object": "chat.completion",
+    "created": 1798121182,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Cup-shaped end of nephron stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Collects filtrate stated\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Selective reabsorption of water, glucose, amino acids, salts explained\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Removal of metabolic nitrogenous wastes defined\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Toxic wastes harmful, necessary stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Both remove waste; CO2 vs urea given\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Homeostasis point does not match thin-walled capillaries similarity\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121180500,
+                        "endTime": 1798121182741,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2472e35dff7c176d2fdf5f70fe90fad6",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000179938",
+              "marketCost": "0.000179938",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000179938",
+              "inferenceCost": "0.000179938",
+              "inputInferenceCost": "0.0001118",
+              "outputInferenceCost": "0.000068138",
+              "generationId": "gen_01MAM5ZK9GY9PAYQ52DQT3R8W7"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1720,
+      "completion_tokens": 314,
+      "total_tokens": 2034,
+      "cost": 0.000179938,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000179938,
+      "gateway_cost": 0.000179938
+    },
+    "system_fingerprint": "fp_g3gebboky",
+    "generationId": "gen_01MAM5ZK9GY9PAYQ52DQT3R8W7"
+  }
+}

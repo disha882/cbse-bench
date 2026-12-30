@@ -1,0 +1,232 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-maths-s1-q21",
+    "job": "7adbf1b71f81450afbcda05db59d661a15f78f65dee1f66c539e16e890e02b94",
+    "candidate": "4ebef15836ffb2e4d7fc59d32c2f7d92f4091bcc5dcc4ac43203900816dd55d6",
+    "prompt_sha256": "0dfa15996a455bd9090e94949c2a81c852a8e2c531b6c0a31eae03be79d999e5",
+    "request": "ceb372c7986e785f51f3945938b1191e45481af3b109be507eef2dfb6286d320",
+    "reserved": 5416,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s1-q21",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Here, \\alpha + \\beta = 3, \\alpha\\beta = -1",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct sum and product stated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{3}{-1}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Combines fractions to (\u03b1+\u03b2)/\u03b1\u03b2 = 3/(-1)"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= -3",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Final answer -3 shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1244,
+      "completion_tokens": 144,
+      "total_tokens": 1388,
+      "cost": 0.000112108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000112108,
+      "gateway_cost": 0.000112108
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:41:02Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct sum and product stated\",\"evidence\":\"\\\\alpha+\\\\beta = 3,\\\\qquad \\\\alpha\\\\beta = -1.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Combines fractions to (\u03b1+\u03b2)/\u03b1\u03b2 = 3/(-1)\",\"evidence\":\"\\\\frac{1}{\\\\alpha}+\\\\frac{1}{\\\\beta}= \\\\frac{\\\\beta+\\\\alpha}{\\\\alpha\\\\beta}= \\\\frac{3}{-1}= -3.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Final answer -3 shown\",\"evidence\":\"\\\\frac{1}{\\\\alpha}+\\\\frac{1}{\\\\beta}= \\\\frac{\\\\beta+\\\\alpha}{\\\\alpha\\\\beta}= \\\\frac{3}{-1}= -3.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "94847cfd3d25b06adee9e6f84522264bd6b8eb59378090dc7dba4d7b9e30fdc7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "ca79928d647bb3b229f83e116d26b241f9d5cbb17f3909ff790acc2fc3e10f19",
+      "answer_sha256": "354331b89d9f5831e8577a100408b61271376edd4148a528ccddef7384402cb1",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ceb372c7986e785f51f3945938b1191e45481af3b109be507eef2dfb6286d320",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e1754afb5df5818e3863621d0d2161c9be90fef2575c729287cd8d514ead7772"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXNG1VHQN8EVCE2EDPY742",
+    "object": "chat.completion",
+    "created": 1798112462,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Correct sum and product stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Combines fractions to (\u03b1+\u03b2)/\u03b1\u03b2 = 3/(-1)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Final answer -3 shown\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112460920,
+                        "endTime": 1798112462367,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ba2b22abb911e2abcf7ae531caa15fe0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000112108",
+              "marketCost": "0.000112108",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000112108",
+              "inferenceCost": "0.000112108",
+              "inputInferenceCost": "0.00008086",
+              "outputInferenceCost": "0.000031248",
+              "generationId": "gen_01MAKXNG1VHQN8EVCE2EDPY742"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1244,
+      "completion_tokens": 144,
+      "total_tokens": 1388,
+      "cost": 0.000112108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000112108,
+      "gateway_cost": 0.000112108
+    },
+    "system_fingerprint": "fp_8cgahwsrp7",
+    "generationId": "gen_01MAKXNG1VHQN8EVCE2EDPY742"
+  }
+}

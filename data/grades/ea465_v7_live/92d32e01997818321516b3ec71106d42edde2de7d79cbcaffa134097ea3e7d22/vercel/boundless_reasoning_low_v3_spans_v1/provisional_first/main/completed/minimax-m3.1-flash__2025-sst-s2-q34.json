@@ -1,0 +1,308 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s2-q34",
+    "job": "2c091ad1f93bf8e40964dcd91fcf6b81fb18127c6cbd55e6163c0000201158de",
+    "candidate": "b42cd26b7c8cea19f8bf149eb745b5233643f880b04034f484c9fa337e6f1642",
+    "prompt_sha256": "340835810fb9e724e030fd234ae7c41bc69c8272cef5f60f88dfd2dd59e6076b",
+    "request": "f2502630b5d23d4eb5cb56617cbd6b06709971bee0e9ee8369e756e5c2476acd",
+    "reserved": 1973,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "852eacf6aa52090343fdd6a5b916ad7ada73310f99d9443a1da54c232dd44cf6",
+    "candidate_row_sha256": "b42cd26b7c8cea19f8bf149eb745b5233643f880b04034f484c9fa337e6f1642",
+    "rubric_sha256": "9c766620aab4d9af954fe3c6be6a2dd9e957423a0825b8211261f4608d5b1e4d",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-sst-s2-q34",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "34.1",
+        "choice": "",
+        "step": "The writings of enlightened thinkers provided a critical commentary on tradition, superstition and despotism.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Critical commentary on tradition, superstition and despotism stated."
+      },
+      {
+        "step_index": 1,
+        "part": "34.1",
+        "choice": "",
+        "step": "They argued for the rule of reason rather than custom.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Rule of reason not explicitly stated; cap of 1 for 34.1 already met."
+      },
+      {
+        "step_index": 2,
+        "part": "34.1",
+        "choice": "",
+        "step": "The writings of enlightened thinkers encouraged people to judge everything through the application of reason and rationality.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Reason/rationality judging mentioned but cap of 1 for 34.1 already met."
+      },
+      {
+        "step_index": 3,
+        "part": "34.2",
+        "choice": "",
+        "step": "The enlightened writers attacked the sacred authority of the Church.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Attack on sacred authority of the Church clearly stated."
+      },
+      {
+        "step_index": 4,
+        "part": "34.2",
+        "choice": "",
+        "step": "They inspired the people to see the world through new eyes, eyes that were questioning, critical and rational.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "New eyes point not given; cap of 1 for 34.2 met."
+      },
+      {
+        "step_index": 5,
+        "part": "34.3",
+        "choice": "",
+        "step": "Print created a new culture of dialogue and debate.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Culture of dialogue and debate stated."
+      },
+      {
+        "step_index": 6,
+        "part": "34.3",
+        "choice": "",
+        "step": "All values, norms and institutions were re-evaluated and discussed by a public that had become aware of the power of reason.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Values, norms and institutions re-evaluated by aware public stated."
+      },
+      {
+        "step_index": 7,
+        "part": "34.3",
+        "choice": "",
+        "step": "People recognised the need to question existing ideas and beliefs and new ideas of social revolution came into being.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "New ideas of social revolution present but cap of 2 for 34.3 already met."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1689,
+      "completion_tokens": 532,
+      "total_tokens": 2221,
+      "cost": 0.000225229,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 103,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000225229,
+      "gateway_cost": 0.000225229
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:51:27Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Critical commentary on tradition, superstition and despotism stated.\",\"evidence\":\"**(34.1)** Enlightenment ideas challenged tradition, superstition and despotism. They promoted reason and rationality, questioned existing beliefs, and weakened the legitimacy of the old social order.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Rule of reason not explicitly stated; cap of 1 for 34.1 already met.\",\"evidence\":\"**(34.1)** Enlightenment ideas challenged tradition, superstition and despotism. They promoted reason and rationality, questioned existing beliefs, and weakened the legitimacy of the old social order.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Reason/rationality judging mentioned but cap of 1 for 34.1 already met.\",\"evidence\":\"**(34.1)** Enlightenment ideas challenged tradition, superstition and despotism. They promoted reason and rationality, questioned existing beliefs, and weakened the legitimacy of the old social order.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Attack on sacred authority of the Church clearly stated.\",\"evidence\":\"**(34.2)** Print culture spread ideas attacking the sacred authority of the Church, thereby reducing the Church\u2019s influence and undermining the religious legitimacy of the existing order.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"New eyes point not given; cap of 1 for 34.2 met.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Culture of dialogue and debate stated.\",\"evidence\":\"**(34.3)** Print culture created a culture of public dialogue and debate. People discussed and re-evaluated values, norms and institutions, developed a rational and questioning spirit, and formed new ideas of social revolution.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Values, norms and institutions re-evaluated by aware public stated.\",\"evidence\":\"**(34.3)** Print culture created a culture of public dialogue and debate. People discussed and re-evaluated values, norms and institutions, developed a rational and questioning spirit, and formed new ideas of social revolution.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"New ideas of social revolution present but cap of 2 for 34.3 already met.\",\"evidence\":\"**(34.3)** Print culture created a culture of public dialogue and debate. People discussed and re-evaluated values, norms and institutions, developed a rational and questioning spirit, and formed new ideas of social revolution.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional other-relevant point beyond capped scheme points.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s2-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cd9a2a6613a89b6537cfb6bbb60db242e4c7be338c451100eb95d99e168e2c5a",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "9c766620aab4d9af954fe3c6be6a2dd9e957423a0825b8211261f4608d5b1e4d",
+      "answer_sha256": "852eacf6aa52090343fdd6a5b916ad7ada73310f99d9443a1da54c232dd44cf6",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "f2502630b5d23d4eb5cb56617cbd6b06709971bee0e9ee8369e756e5c2476acd",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4f0c43466affb0e19468931b65aabdee4c7284321290bf9e2b4f09654305461f"
+    }
+  },
+  "response": {
+    "id": "gen_01MARRR8DQGR87XCTF9B8XS9M2",
+    "object": "chat.completion",
+    "created": 1798275087,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Critical commentary on tradition, superstition and despotism stated.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Rule of reason not explicitly stated; cap of 1 for 34.1 already met.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Reason/rationality judging mentioned but cap of 1 for 34.1 already met.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Attack on sacred authority of the Church clearly stated.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"New eyes point not given; cap of 1 for 34.2 met.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Culture of dialogue and debate stated.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Values, norms and institutions re-evaluated by aware public stated.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"New ideas of social revolution present but cap of 2 for 34.3 already met.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional other-relevant point beyond capped scheme points.\"}]}]}",
+          "reasoning": "34.1: E0001 covers items 0,1,2 \u2014 any one, cap 1. Award item 0 (or 1). 34.2: E0002 covers item 3 (attacked Church authority). Award item 3. 34.3: E0003 covers items 5,6,7 \u2014 any two, cap 2. Award 5 and 6. Item 8 other relevant: not needed since caps met; attempted? Not attempted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "34.1: E0001 covers items 0,1,2 \u2014 any one, cap 1. Award item 0 (or 1). 34.2: E0002 covers item 3 (attacked Church authority). Award item 3. 34.3: E0003 covers items 5,6,7 \u2014 any two, cap 2. Award 5 and 6. Item 8 other relevant: not needed since caps met; attempted? Not attempted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275080670,
+                        "endTime": 1798275087679,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "add6149571851dbf1c7f802e82ad7e80",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000225229",
+              "marketCost": "0.000225229",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000225229",
+              "inferenceCost": "0.000225229",
+              "inputInferenceCost": "0.000109785",
+              "outputInferenceCost": "0.000115444",
+              "generationId": "gen_01MARRR8DQGR87XCTF9B8XS9M2"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1689,
+      "completion_tokens": 532,
+      "total_tokens": 2221,
+      "cost": 0.000225229,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 103,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000225229,
+      "gateway_cost": 0.000225229
+    },
+    "system_fingerprint": "fp_1h6l4ijp34",
+    "generationId": "gen_01MARRR8DQGR87XCTF9B8XS9M2"
+  }
+}

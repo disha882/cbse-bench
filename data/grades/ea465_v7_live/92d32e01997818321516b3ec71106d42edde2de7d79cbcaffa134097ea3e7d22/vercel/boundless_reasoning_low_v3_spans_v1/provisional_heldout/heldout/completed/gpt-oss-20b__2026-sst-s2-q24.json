@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-sst-s2-q24",
+    "job": "8f665af693b62ed3804ce404a86186de9f624a8d8a9858a7bfeabf33ebff4c10",
+    "candidate": "4c1734da9d395a03a01f8cc8094ef2444adc266570c7ebdd30f50820afde08bd",
+    "prompt_sha256": "b45e28c22528f8e6b4db6cced49b5aacc73aab41733d0c94f8bc699f99be9146",
+    "request": "6756c3e794e8d6500e87bf28c7f99f548f7c1e6d2788d46a135da95afa712f01",
+    "reserved": 5742,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q24",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "In a democracy, people have more expectations and many complaints.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Discusses grievances/accountability but not the point that people have more expectations and many complaints"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "They ask for more and want to make democracy even better.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of asking for more to make democracy better"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "It shows that people have developed awareness about their rights and the system.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Citizens have the right and means to express grievances shows awareness of rights"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "It indicates that people have developed ability to look critically at the power holders and the influential.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Holding government accountable reflects critical look at power holders"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "The public expression transforms people from the status of subjects into that of citizens.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Subjects-to-citizens transformation not stated"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Most individuals now believe that their vote impacts how the government is run.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No point about votes impacting government"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No additional distinct relevant point beyond credited items"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1358,
+      "completion_tokens": 390,
+      "total_tokens": 1748,
+      "cost": 0.0001729,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.0001729,
+      "gateway_cost": 0.0001729
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:16:29Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Discusses grievances/accountability but not the point that people have more expectations and many complaints\",\"evidence\":\"Complaints are the testimony to the success of Democracy because they show that citizens have the right and the means to express grievances, hold the government accountable, and seek redress. In a democratic system, the existence of a free press, independent judiciary, and active civil society ensures that complaints are heard and acted upon.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of asking for more to make democracy better\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Citizens have the right and means to express grievances shows awareness of rights\",\"evidence\":\"Complaints are the testimony to the success of Democracy because they show that citizens have the right and the means to express grievances, hold the government accountable, and seek redress. In a democratic system, the existence of a free press, independent judiciary, and active civil society ensures that complaints are heard and acted upon.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Holding government accountable reflects critical look at power holders\",\"evidence\":\"Complaints are the testimony to the success of Democracy because they show that citizens have the right and the means to express grievances, hold the government accountable, and seek redress. In a democratic system, the existence of a free press, independent judiciary, and active civil society ensures that complaints are heard and acted upon.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Subjects-to-citizens transformation not stated\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No point about votes impacting government\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional distinct relevant point beyond credited items\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No further other-relevant point needed; cap reached\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f56adc46a5a6fbe58ae0f3e464e2164d1bd47181046ce63c3b2b855416197030",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "0b9a267c37e5fbef47b2dd93a126d0a03564cf14556cc4f0c7f974c389a33574",
+      "answer_sha256": "572e456b6949470ce060d6f9554259d42514d05e81d24e3e591228b1a8c9716b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6756c3e794e8d6500e87bf28c7f99f548f7c1e6d2788d46a135da95afa712f01",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c53bf9655b52eb31cb1b5be7e76bd79335513744e19f9fcc9a0aacd8ba1876e9"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMDDW49C0SXJ4XZZQ4G6ZTS",
+    "object": "chat.completion",
+    "created": 1798128990,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Discusses grievances/accountability but not the point that people have more expectations and many complaints\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of asking for more to make democracy better\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Citizens have the right and means to express grievances shows awareness of rights\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Holding government accountable reflects critical look at power holders\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Subjects-to-citizens transformation not stated\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No point about votes impacting government\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional distinct relevant point beyond credited items\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No further other-relevant point needed; cap reached\"}]}]}",
+          "reasoning": "Answer covers accountability, rights awareness, examples. Points: [0] complaints show expectations \u2014 partially; [2] awareness of rights \u2014 yes (E0002). [3] critical look at power holders \u2014 accountability, yes. Award 2 points max.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Answer covers accountability, rights awareness, examples. Points: [0] complaints show expectations \u2014 partially; [2] awareness of rights \u2014 yes (E0002). [3] critical look at power holders \u2014 accountability, yes. Award 2 points max.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128988322,
+                        "endTime": 1798128990739,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e6f5f265c501354e576f9d732fa94c86",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.0001729",
+              "marketCost": "0.0001729",
+              "surchargeCost": "0",
+              "gatewayCost": "0.0001729",
+              "inferenceCost": "0.0001729",
+              "inputInferenceCost": "0.00008827",
+              "outputInferenceCost": "0.00008463",
+              "generationId": "gen_01MAMDDW49C0SXJ4XZZQ4G6ZTS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1358,
+      "completion_tokens": 390,
+      "total_tokens": 1748,
+      "cost": 0.0001729,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.0001729,
+      "gateway_cost": 0.0001729
+    },
+    "system_fingerprint": "fp_iqzk0h00i0",
+    "generationId": "gen_01MAMDDW49C0SXJ4XZZQ4G6ZTS"
+  }
+}

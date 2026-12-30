@@ -1,0 +1,303 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-sst-s4-q35",
+    "job": "b332660160aead6db03466da6e40a3489258ce545c1d8e21c2c4bd40a2cb7664",
+    "candidate": "f30623dd8c0f5c7a8c28bdee8dedba68f2f56af068838682ec819f56335f0b23",
+    "prompt_sha256": "6bff687481511eda0209a3fac580c38bb5e7dee0652ee21c9f140a154d0332d0",
+    "request": "f8d4b44b7b9803f4ba002664a3749d758c82f7444f686107d827cd3f655aff0d",
+    "reserved": 5792,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q35",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(i) Several improvements in transportation technology has made much faster delivery of goods across long distances possible at lower costs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of transportation technology or faster delivery of goods."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "(ii) Containers have led to huge reduction in port handling costs and increased the speed with which exports can reach markets.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of containers or port handling costs."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(iii) The cost of air transport has fallen which enabled much greater volumes of goods being transported by airlines.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of air transport costs."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "(iv) Rapid changes in telecommunications, computers and internet has resulted in greater interaction of the countries.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Instant communication via mobiles, internet, e-mail breaking barriers matches telecom/internet point."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "(v) Telecommunication facilities (telegraph, telephone including mobile phones, fax) are used to contact one another around the world, to access information instantly, and to communicate from remote areas.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Access to services even in remote areas matches telecommunication facilities point."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "(vi) Satellite communication devices have made communication much faster.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Satellite communication devices not specifically mentioned."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "(vii) Internet allows us to send instant electronic mail (e-mail) and talk (voice -mail) across the world at negligible cost.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "E-mail mentioned but as part of already-credited communication point; no separate negligible-cost e-mail/voice-mail point."
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "(viii) Information and communication technology have played a major role in spreading out production of services across countries.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Digital platforms promoting international trade/collaboration matches ICT spreading production of services."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1396,
+      "completion_tokens": 479,
+      "total_tokens": 1875,
+      "cost": 0.000194683,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 71,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000194683,
+      "gateway_cost": 0.000194683
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:42:15Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of transportation technology or faster delivery of goods.\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of containers or port handling costs.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of air transport costs.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Instant communication via mobiles, internet, e-mail breaking barriers matches telecom/internet point.\",\"evidence\":\"1. **Instant communication:** Mobile phones, the Internet, e-mail, social media and video conferencing allow people in different countries to communicate instantly, breaking geographical barriers.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Access to services even in remote areas matches telecommunication facilities point.\",\"evidence\":\"2. **Access to information and services:** Online education, telemedicine, e-banking, e-commerce and e-governance enable people, even in remote areas, to access knowledge and essential services.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Satellite communication devices not specifically mentioned.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"E-mail mentioned but as part of already-credited communication point; no separate negligible-cost e-mail/voice-mail point.\",\"evidence\":null},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Digital platforms promoting international trade/collaboration matches ICT spreading production of services.\",\"evidence\":\"3. **Economic and social integration:** Digital platforms connect businesses, professionals, students and families, promoting international trade, collaboration and cultural exchange at a lower cost.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Other relevant points already covered by credited items; cap reached.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "74fc3b08c853247408f016337c262342a0ac35da9000bec1e1f2043191e9a4d1",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "83bc71b8396d8b96ea566ef0a4d7b382d038cbf91dd285cb0cf19b6e13b833e9",
+      "answer_sha256": "434a81e666eb4ce0a5a4f5ba5cd1b73daa811cfbd797bb1de7ee8a3ee594539f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "f8d4b44b7b9803f4ba002664a3749d758c82f7444f686107d827cd3f655aff0d",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "0bef037a466ad3596ab0be07cddfc522e62745bfc1e1c06b971098dfe9c0082c"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMJAW39QNERBVV18H0FRN5R",
+    "object": "chat.completion",
+    "created": 1798134136,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of transportation technology or faster delivery of goods.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of containers or port handling costs.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of air transport costs.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Instant communication via mobiles, internet, e-mail breaking barriers matches telecom/internet point.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Access to services even in remote areas matches telecommunication facilities point.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Satellite communication devices not specifically mentioned.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"E-mail mentioned but as part of already-credited communication point; no separate negligible-cost e-mail/voice-mail point.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Digital platforms promoting international trade/collaboration matches ICT spreading production of services.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Other relevant points already covered by credited items; cap reached.\"}]}]}",
+          "reasoning": "Points: E0002 covers telecommunication/internet (items 4,5,6,7 partially). E0003 remote areas access \u2014 item 5 partially. E0004 ICT spreading production of services \u2014 item 8. Award 3: items 4 (or 6/7), 5, 8. Cap 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Points: E0002 covers telecommunication/internet (items 4,5,6,7 partially). E0003 remote areas access \u2014 item 5 partially. E0004 ICT spreading production of services \u2014 item 8. Award 3: items 4 (or 6/7), 5, 8. Cap 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798134132862,
+                        "endTime": 1798134136723,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "781e29514ec0943c1637503b5cccbda1",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000194683",
+              "marketCost": "0.000194683",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000194683",
+              "inferenceCost": "0.000194683",
+              "inputInferenceCost": "0.00009074",
+              "outputInferenceCost": "0.000103943",
+              "generationId": "gen_01MAMJAW39QNERBVV18H0FRN5R"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1396,
+      "completion_tokens": 479,
+      "total_tokens": 1875,
+      "cost": 0.000194683,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 71,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000194683,
+      "gateway_cost": 0.000194683
+    },
+    "system_fingerprint": "fp_vu7crb7gl1",
+    "generationId": "gen_01MAMJAW39QNERBVV18H0FRN5R"
+  }
+}

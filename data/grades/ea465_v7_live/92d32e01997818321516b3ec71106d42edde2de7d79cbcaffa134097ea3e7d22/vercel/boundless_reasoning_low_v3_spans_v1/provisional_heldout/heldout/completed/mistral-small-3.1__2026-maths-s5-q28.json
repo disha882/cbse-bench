@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-maths-s5-q28",
+    "job": "b241eed4d7d76dc1e80f984057df37d972243558fa82e14fdc4b12c4234f11a8",
+    "candidate": "f4b61ba5af5e1ad1db3df03217ee7eb0ef8e5353527a5f99e5f567d86af6945d",
+    "prompt_sha256": "d66ee6b5950650a63a90f252daae8cd88c794c6063853b9d7ddc69c3fe4583cc",
+    "request": "0659b9004d7b1a0a968307dfb3d75cc69a86f368a9613bcc77d149ba7c8a3e22",
+    "reserved": 5986,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q28",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "LHS = \\left[ \\frac{\\frac{\\sin \\theta}{\\cos \\theta}}{1 - \\frac{\\cos \\theta}{\\sin \\theta}} \\right] + \\left[ \\frac{\\frac{\\cos \\theta}{\\sin \\theta}}{1 - \\frac{\\sin \\theta}{\\cos \\theta}} \\right]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "LHS rewritten with cot = 1/tan, equivalent to scheme's conversion step"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sin^2 \\theta}{\\cos \\theta (\\sin \\theta - \\cos \\theta)} + \\frac{\\cos^2 \\theta}{\\sin \\theta (\\cos \\theta - \\sin \\theta)}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Each term simplified correctly, equivalent to scheme step"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sin^3 \\theta - \\cos^3 \\theta}{\\sin \\theta \\cos \\theta (\\sin \\theta - \\cos \\theta)}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Fractions combined over common denominator correctly"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sin \\theta - \\cos \\theta)(\\sin^2 \\theta + \\cos^2 \\theta + \\sin \\theta \\cos \\theta)}{\\sin \\theta \\cos \\theta(\\sin \\theta - \\cos \\theta)}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Numerator factored as difference of cubes, equivalent to scheme step"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sin^2 \\theta}{\\sin \\theta \\cos \\theta} + \\frac{\\cos^2 \\theta}{\\sin \\theta \\cos \\theta} + \\frac{\\sin \\theta \\cos \\theta}{\\sin \\theta \\cos \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Fraction split into three terms after cancellation"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "= \\tan \\theta + \\cot \\theta + 1 = RHS",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Simplified to tan + 1 + cot = RHS, proof complete"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2168,
+      "completion_tokens": 386,
+      "total_tokens": 2554,
+      "cost": 0.000224682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 100,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000224682,
+      "gateway_cost": 0.000224682
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:01:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"LHS rewritten with cot = 1/tan, equivalent to scheme's conversion step\",\"evidence\":\"\\\\frac{\\\\tan \\\\theta}{1 - \\\\frac{1}{\\\\tan \\\\theta}} + \\\\frac{\\\\frac{1}{\\\\tan \\\\theta}}{1 - \\\\tan \\\\theta}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Each term simplified correctly, equivalent to scheme step\",\"evidence\":\"\\\\frac{\\\\tan \\\\theta}{1 - \\\\frac{1}{\\\\tan \\\\theta}} = \\\\frac{\\\\tan \\\\theta}{\\\\frac{\\\\tan \\\\theta - 1}{\\\\tan \\\\theta}} = \\\\frac{\\\\tan^2 \\\\theta}{\\\\tan \\\\theta - 1}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Fractions combined over common denominator correctly\",\"evidence\":\"\\\\frac{\\\\tan^3 \\\\theta - 1}{\\\\tan \\\\theta (\\\\tan \\\\theta - 1)}\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Numerator factored as difference of cubes, equivalent to scheme step\",\"evidence\":\"\\\\frac{(\\\\tan \\\\theta - 1)(\\\\tan^2 \\\\theta + \\\\tan \\\\theta + 1)}{\\\\tan \\\\theta (\\\\tan \\\\theta - 1)}\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Fraction split into three terms after cancellation\",\"evidence\":\"\\\\frac{\\\\tan^2 \\\\theta}{\\\\tan \\\\theta} + \\\\frac{\\\\tan \\\\theta}{\\\\tan \\\\theta} + \\\\frac{1}{\\\\tan \\\\theta}\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Simplified to tan + 1 + cot = RHS, proof complete\",\"evidence\":\"\\\\tan \\\\theta + 1 + \\\\cot \\\\theta\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b334ea79cd15361f266cae281b281bbaed12017df6a8f4055f576853c80d0b5c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "4b62f1a43f5172de16359860445a817786518c8236e4f26b4446f9bd2d7bad9c",
+      "answer_sha256": "d626ee00a98701965b1d125afd8ced38b8d667b4d3dff25e22dab1ef809cab8f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0659b9004d7b1a0a968307dfb3d75cc69a86f368a9613bcc77d149ba7c8a3e22",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1c7dbcb145c1b7005c8fb0849df7258166858763fa2d5dc48afb114cb8e3333f"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKDNTEX82B1BEC1GJ22FZ4",
+    "object": "chat.completion",
+    "created": 1798135280,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"LHS rewritten with cot = 1/tan, equivalent to scheme's conversion step\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Each term simplified correctly, equivalent to scheme step\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0030\",\"reason\":\"Fractions combined over common denominator correctly\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0034\",\"reason\":\"Numerator factored as difference of cubes, equivalent to scheme step\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0042\",\"reason\":\"Fraction split into three terms after cancellation\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0046\",\"reason\":\"Simplified to tan + 1 + cot = RHS, proof complete\"}]}]}",
+          "reasoning": "Alternative valid method using tan only. Map steps:\n[0] expressing in terms of tan: E0007/E0011 \u2014 equivalent to converting to sin/cos? Objective: rewrite LHS. Award.\n[1] simplifying each term: E0015/E0018 \u2014 equivalent.\n[2] combining: E0030.\n[3] factoring: E0034.\n[4] splitting: E0042.\n[5] final: E0046.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Alternative valid method using tan only. Map steps:\n[0] expressing in terms of tan: E0007/E0011 \u2014 equivalent to converting to sin/cos? Objective: rewrite LHS. Award.\n[1] simplifying each term: E0015/E0018 \u2014 equivalent.\n[2] combining: E0030.\n[3] factoring: E0034.\n[4] splitting: E0042.\n[5] final: E0046.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135273347,
+                        "endTime": 1798135280519,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "97859b4da9043413261198c89f3e5b84",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000224682",
+              "marketCost": "0.000224682",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000224682",
+              "inferenceCost": "0.000224682",
+              "inputInferenceCost": "0.00014092",
+              "outputInferenceCost": "0.000083762",
+              "generationId": "gen_01MAMKDNTEX82B1BEC1GJ22FZ4"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2168,
+      "completion_tokens": 386,
+      "total_tokens": 2554,
+      "cost": 0.000224682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 100,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000224682,
+      "gateway_cost": 0.000224682
+    },
+    "system_fingerprint": "fp_dcevbjndg1",
+    "generationId": "gen_01MAMKDNTEX82B1BEC1GJ22FZ4"
+  }
+}

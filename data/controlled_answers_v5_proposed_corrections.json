@@ -1,0 +1,124 @@
+[
+  {
+    "case_id": "2022-maths-s3-q12__alternative_method",
+    "question_id": "2022-maths-s3-q12",
+    "variant": "alternative_method",
+    "model_answer": "Let t be the required time; speed is constant, so x/y = 10/t. From the angles, x = 2y, hence 10/t = 2 and t = 5 s.",
+    "expected_marks": 4.0,
+    "method": "ai_judge",
+    "reason": "Valid alternative using the same geometric relation; full credit.",
+    "question_type": "long",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Correct Figure}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 30^\\circ = \\frac{h}{x + y} = \\frac{1}{\\sqrt{3}} \\implies x + y = \\sqrt{3}h \\dots (i)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 60^\\circ = \\frac{h}{y} = \\sqrt{3} \\implies h = \\sqrt{3}y \\dots (ii)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Using (i) and (ii), } \\frac{x + y}{\\sqrt{3}} = \\sqrt{3}y \\implies x = 2y",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Distance } x \\text{ is covered in 10 sec. } \\therefore \\text{Distance } y \\text{ is covered in 5 sec.} \\therefore \\text{Time taken by car to reach the foot of the tower is 5 sec}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "proposed_academic_correction",
+    "teacher_approved": false,
+    "correction_status": "proposed",
+    "proposed_expected_marks": 1.0,
+    "proposal_note": "proposed 4 to 1",
+    "approval_status": "not_approved"
+  },
+  {
+    "case_id": "2022-english-s4-q4__incorrect",
+    "question_id": "2022-english-s4-q4",
+    "variant": "incorrect",
+    "model_answer": "(a) among - between; (b) Much - Few; (c) is - was.",
+    "expected_marks": 0.0,
+    "method": "ai_judge",
+    "reason": "Incorrect corrections; does not satisfy the official marking scheme.",
+    "question_type": "short",
+    "max_marks": 3.0,
+    "ambiguous_ground_truth": false,
+    "human_review_required": false,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Incorrect: among ; Correct: around / in",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Incorrect: Much ; Correct: Most/Many",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(c)",
+        "choice": "",
+        "step": "Incorrect: is ; Correct: are",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "proposed_academic_correction",
+    "teacher_approved": false,
+    "correction_status": "proposed",
+    "proposed_expected_marks": 1.5,
+    "proposal_note": "proposed 0 to 1.5",
+    "approval_status": "not_approved"
+  }
+]

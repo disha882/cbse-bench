@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s1-q36",
+    "job": "f12a26b3162a00209d93423588ada68652bc01b921d7fead89d8ee5f3fcd564f",
+    "candidate": "380c78c73b1a83487a77fd375c336d18eecb98ff72f0f8018c3b7a1ca2259122",
+    "prompt_sha256": "6a11b352e95a893e3b99364487d6fb9817d4c2373b0ce2436adb3a6aa8437de5",
+    "request": "a54f686a6424d03a2c5d4d3ae5626450fa972ff8da560b6e7dd4f0937bfa9b4c",
+    "reserved": 5900,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q36",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Procedure: Take a small aluminium rod AB and using two connecting wires suspend it horizontally from a stand. Place a strong horse-shoe magnet in such a way that the rod lies between the two poles perpendicularly. Connect the aluminium rod in series with a battery and a key. Now pass a current through the aluminium rod from one end to another.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Rod suspended from stand, horseshoe magnet placed, connected to battery/key, current passed \u2014 full procedure present."
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "",
+        "step": "Observation: It is observed that the rod is displaced on passing current though it.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Observation that rod is deflected on passing current is stated."
+      },
+      {
+        "step_index": 2,
+        "part": "b",
+        "choice": "",
+        "step": "Magnetic field will be vertically downwards.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate says field is from back to front (S to N); correct answer is vertically downwards. REVIEW: reasoning misapplies Fleming's rule."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1604,
+      "completion_tokens": 255,
+      "total_tokens": 1859,
+      "cost": 0.000159595,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 76,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000159595,
+      "gateway_cost": 0.000159595
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:04:17Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Rod suspended from stand, horseshoe magnet placed, connected to battery/key, current passed \u2014 full procedure present.\",\"evidence\":\"1.  Take a small aluminium rod (AB) and suspend it from a stand using two flexible wires.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Observation that rod is deflected on passing current is stated.\",\"evidence\":\"5.  Observe the rod. It gets deflected towards the right.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate says field is from back to front (S to N); correct answer is vertically downwards. REVIEW: reasoning misapplies Fleming's rule.\",\"evidence\":\"*   The magnetic field must be directed from the **South pole to the North pole** (i.e., from the back wall towards the front wall).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e4da040c4547b34488c2329b1eb3f412a8c61283ad6756e652fe210408eeb98c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2f2b14dd5e8d1f8731ca8568df8e8cc9df131c97853633626867d780fe172bcc",
+      "answer_sha256": "14b6952332bde9ba41d2b05aeb8ef9f0e08484a0a3d3518a29cd9b4cc470de9b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "a54f686a6424d03a2c5d4d3ae5626450fa972ff8da560b6e7dd4f0937bfa9b4c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "488f7c6947d15e081b91438a1a6fc6470c6686863ddf0b3b18d660a388f739d2"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM99J4K0RG2WHXX7QV1DKER",
+    "object": "chat.completion",
+    "created": 1798124658,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Rod suspended from stand, horseshoe magnet placed, connected to battery/key, current passed \u2014 full procedure present.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Observation that rod is deflected on passing current is stated.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"Candidate says field is from back to front (S to N); correct answer is vertically downwards. REVIEW: reasoning misapplies Fleming's rule.\"}]}]}",
+          "reasoning": "Item 0: procedure \u2014 rod suspended horizontally, horseshoe magnet, battery/key, current. E0002-E0005 covers it. Award.\nItem 1: observation \u2014 rod displaced. E0006/E0007 deflected. Award.\nItem 2: b \u2014 answer should be vertically downwards. Candidate says S to N (horizontal). Incorrect. Not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: procedure \u2014 rod suspended horizontally, horseshoe magnet, battery/key, current. E0002-E0005 covers it. Award.\nItem 1: observation \u2014 rod displaced. E0006/E0007 deflected. Award.\nItem 2: b \u2014 answer should be vertically downwards. Candidate says S to N (horizontal). Incorrect. Not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124652718,
+                        "endTime": 1798124658297,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "73550474042f5e8dd1991bfd8d9ea060",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000159595",
+              "marketCost": "0.000159595",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000159595",
+              "inferenceCost": "0.000159595",
+              "inputInferenceCost": "0.00010426",
+              "outputInferenceCost": "0.000055335",
+              "generationId": "gen_01MAM99J4K0RG2WHXX7QV1DKER"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1604,
+      "completion_tokens": 255,
+      "total_tokens": 1859,
+      "cost": 0.000159595,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 76,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000159595,
+      "gateway_cost": 0.000159595
+    },
+    "system_fingerprint": "fp_45bxn02tvc",
+    "generationId": "gen_01MAM99J4K0RG2WHXX7QV1DKER"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s3-q10",
+    "job": "dd4c0772e5f51de50167a99070ec55408aa1a09c734c065a32b68f3c20b9ded3",
+    "candidate": "b88b737595a8f257d3c777d97d46aee54e3d8d924f736c900ded43740774a7eb",
+    "prompt_sha256": "fdd5032fa0ff75b72d95935000f3556c7297d91212ffba35e45abd1adc3f4930",
+    "request": "3ab2a12df9f1054e4fda2f3b9ef68116944b20a3697d09e4b4c0d34e67288cdd",
+    "reserved": 5432,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q10",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "To freeze the CFC production at 1986 levels.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Names Montreal Protocol (1987), the UNEP agreement on CFCs; equivalent correct answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Ozone shields the earth\u2019s surface from harmful UV radiations.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States ozone absorbs harmful UV radiation protecting Earth; matches scheme."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1128,
+      "completion_tokens": 199,
+      "total_tokens": 1327,
+      "cost": 0.000116503,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 83,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000116503,
+      "gateway_cost": 0.000116503
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:39:56Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Names Montreal Protocol (1987), the UNEP agreement on CFCs; equivalent correct answer.\",\"evidence\":\"**(i)** The agreement is the **Montreal Protocol (1987)** on Substances that Deplete the Ozone Layer.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States ozone absorbs harmful UV radiation protecting Earth; matches scheme.\",\"evidence\":\"**(ii)** Ozone in the stratosphere absorbs the Sun\u2019s harmful ultraviolet\u2011B (UV\u2011B) and most UV\u2011C radiation, protecting living organisms from DNA damage and other harmful effects. It also helps regulate the temperature structure of the atmosphere.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1b94b7221425741f32b320be5ecf1756fc53dfb2d9c791db4776db865b1c0db5",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "18198755e7f14cac7598a6eba67e49342421580b16dc3f4f0d135ca17bc99c5f",
+      "answer_sha256": "baa8e2f79421eae4fcbb59edbacd3f2a42bf456e6c1ba1465a35441783347717",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3ab2a12df9f1054e4fda2f3b9ef68116944b20a3697d09e4b4c0d34e67288cdd",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f21eff796cc7c0a5b0a423c85600f6b397e2fef1cba73c8bca1979ec8cec70bf"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBAZ1YTW3J65SXQJANA9Q8",
+    "object": "chat.completion",
+    "created": 1798126797,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Names Montreal Protocol (1987), the UNEP agreement on CFCs; equivalent correct answer.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States ozone absorbs harmful UV radiation protecting Earth; matches scheme.\"}]}]}",
+          "reasoning": "Item 0: Montreal Protocol \u2014 not \"freeze CFC production at 1986 levels\". Montreal Protocol is the agreement name; scheme wants the specific provision. Strictly, the scheme says \"To freeze CFC production at 1986 levels.\" Montreal Protocol is arguably equivalent? The question asks \"State this agreement\" \u2014 Montreal Protocol is the correct answer. Award. Item 1: UV protection \u2014 award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: Montreal Protocol \u2014 not \"freeze CFC production at 1986 levels\". Montreal Protocol is the agreement name; scheme wants the specific provision. Strictly, the scheme says \"To freeze CFC production at 1986 levels.\" Montreal Protocol is arguably equivalent? The question asks \"State this agreement\" \u2014 Montreal Protocol is the correct answer. Award. Item 1: UV protection \u2014 award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126795869,
+                        "endTime": 1798126797959,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a562d28846d7538daa6a3e0e05b8bc3c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000116503",
+              "marketCost": "0.000116503",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000116503",
+              "inferenceCost": "0.000116503",
+              "inputInferenceCost": "0.00007332",
+              "outputInferenceCost": "0.000043183",
+              "generationId": "gen_01MAMBAZ1YTW3J65SXQJANA9Q8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1128,
+      "completion_tokens": 199,
+      "total_tokens": 1327,
+      "cost": 0.000116503,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 83,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000116503,
+      "gateway_cost": 0.000116503
+    },
+    "system_fingerprint": "fp_e98ztpej7o",
+    "generationId": "gen_01MAMBAZ1YTW3J65SXQJANA9Q8"
+  }
+}

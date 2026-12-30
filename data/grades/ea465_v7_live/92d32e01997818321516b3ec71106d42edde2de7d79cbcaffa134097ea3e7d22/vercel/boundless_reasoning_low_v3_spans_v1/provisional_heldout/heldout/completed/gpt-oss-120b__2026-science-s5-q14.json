@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s5-q14",
+    "job": "156fa9ea9dd1904d4b6767449ce85455f5385771712c7074406ec1b27f5bac3a",
+    "candidate": "383c029a23fd0502db2beea4303f1b14617620e8ec2bfb5661e60d5d814266dc",
+    "prompt_sha256": "fe215e6fd7086f0094df7f167b4feeae1a13f181c65a90a0b9558f5d2dd9b598",
+    "request": "c1f50470731e0a13390d137a1b034c47748d19fd7bc6776e7a4172d2ed3d4a23",
+    "reserved": 5628,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q14",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Plastics being non-biodegradable persist in environment for a long time.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States plastics take hundreds of years to decompose, equivalent to non-biodegradable persistence."
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Alternative - Jute or cloth bag",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Suggests cloth or jute reusable bags."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Pesticides and chemical fertilizers are not biodegradable. They accumulate progressively at each trophic level. As human beings occupy the top level in any food chain the maximum concentration of these chemicals get accumulated in our bodies.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explains chemicals enter human body via food chain through successive trophic levels."
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "This Phenomenon is biological magnification.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Names the phenomenon as biomagnification."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 347,
+      "total_tokens": 1665,
+      "cost": 0.000160969,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 105,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000160969,
+      "gateway_cost": 0.000160969
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:43:10Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States plastics take hundreds of years to decompose, equivalent to non-biodegradable persistence.\",\"evidence\":\"*Harmful effect:* Plastic bags take hundreds of years to decompose and release toxic substances, causing soil and water pollution.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Suggests cloth or jute reusable bags.\",\"evidence\":\"- Cloth or jute reusable bags\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explains chemicals enter human body via food chain through successive trophic levels.\",\"evidence\":\"The pesticides and chemical fertilizers leach into water bodies, are taken up by aquatic organisms and crops, and then enter the human body through the food we eat. This transfer through successive trophic levels is called **biomagnification** (also referred to as bio\u2011accumulation).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Names the phenomenon as biomagnification.\",\"evidence\":\"The pesticides and chemical fertilizers leach into water bodies, are taken up by aquatic organisms and crops, and then enter the human body through the food we eat. This transfer through successive trophic levels is called **biomagnification** (also referred to as bio\u2011accumulation).\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No additional relevant point beyond scheme needed; all objectives covered.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4cf3d9a209b59ead63b8be114091d49f83e0c6ac49055348fd980ab25bdaa6da",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f698e9d100149098cd60dbb446bf2a5c3efb6be564420b4bca6a03901fd25caf",
+      "answer_sha256": "1a15acfef3fbbcee3d206d511d28ce4fd48cffb4ad33f92f13d7773208361af0",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c1f50470731e0a13390d137a1b034c47748d19fd7bc6776e7a4172d2ed3d4a23",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ef9f41e877e9cad102de82cf6c8ec6a94c87c6dc3425fe51ec233dfc8a7eadf3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBGT84234M3Z9V3Z2C4WXH",
+    "object": "chat.completion",
+    "created": 1798126990,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States plastics take hundreds of years to decompose, equivalent to non-biodegradable persistence.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Suggests cloth or jute reusable bags.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Explains chemicals enter human body via food chain through successive trophic levels.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Names the phenomenon as biomagnification.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme needed; all objectives covered.\"}]}]}",
+          "reasoning": "Item 0: non-biodegradable persistence \u2014 E0002 says \"take hundreds of years to decompose\" \u2014 equivalent, award. Item 1: cloth/jute \u2014 E0004. Item 2: explanation of accumulation through trophic levels, humans top \u2014 E0008 mentions transfer through trophic levels, enter human body; partial but reasonable \u2014 award. Item 3: biomagnification \u2014 E0008. Item 4: other relevant \u2014 not needed; attempted null, awarded false.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: non-biodegradable persistence \u2014 E0002 says \"take hundreds of years to decompose\" \u2014 equivalent, award. Item 1: cloth/jute \u2014 E0004. Item 2: explanation of accumulation through trophic levels, humans top \u2014 E0008 mentions transfer through trophic levels, enter human body; partial but reasonable \u2014 award. Item 3: biomagnification \u2014 E0008. Item 4: other relevant \u2014 not needed; attempted null, awarded false.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126987544,
+                        "endTime": 1798126990964,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bf303890955fd2f249dcd4f0afe0f529",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000160969",
+              "marketCost": "0.000160969",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000160969",
+              "inferenceCost": "0.000160969",
+              "inputInferenceCost": "0.00008567",
+              "outputInferenceCost": "0.000075299",
+              "generationId": "gen_01MAMBGT84234M3Z9V3Z2C4WXH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 347,
+      "total_tokens": 1665,
+      "cost": 0.000160969,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 105,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000160969,
+      "gateway_cost": 0.000160969
+    },
+    "system_fingerprint": "fp_l6bl5kpdq3",
+    "generationId": "gen_01MAMBGT84234M3Z9V3Z2C4WXH"
+  }
+}

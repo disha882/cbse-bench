@@ -1,0 +1,56 @@
+{
+  "version": "dashboard_v7_pinned_v1",
+  "generated": "2026-12-23T14:30:00.000000",
+  "pinned_v7_hash": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+  "disclaimer": "READ-ONLY OFFLINE DASHBOARD - Does not modify production dashboard",
+  "main_scope": {
+    "total_pairs": 16700,
+    "by_model": {
+      "gemini-3.5-flash-lite": {
+        "total": 1670,
+        "valid": 6278,
+        "pending_glm": 8562,
+        "manual_review": 1578,
+        "missing_candidate": 282
+      }
+    }
+  },
+  "heldout_scope": {
+    "total_pairs": 3300,
+    "by_model": {
+      "gemini-3.5-flash-lite": {
+        "total": 330,
+        "valid": 763,
+        "pending_glm": 2391,
+        "manual_review": 137,
+        "missing_candidate": 9
+      }
+    }
+  },
+  "provisional_v3": {
+    "main_provisional": 1737,
+    "heldout_provisional": 0
+  },
+  "totals": {
+    "main_total": 16700,
+    "heldout_total": 3300,
+    "main_authoritative_valid": 6278,
+    "heldout_authoritative_valid": 763,
+    "main_provisional_v3": 1737,
+    "heldout_provisional_v3": 0
+  },
+  "authoritative_grades": [],
+  "historical_awaiting_compatibility": [],
+  "manual_review_cases": [],
+  "failed_evaluations": [],
+  "missing_candidates": [],
+  "separation": {
+    "authoritative_validated": "V7 ledger status == 'valid' (6,278 main + 763 heldout = 7,041)",
+    "historical_awaiting_compatibility": "V2 hash-compatible but config not verified (134 main)",
+    "provisional_v3": "Active worker provisional checkpoints (1,737 main, 0 heldout)",
+    "manual_review": "All manual_review status across ledgers (1,578 main + 137 heldout = 1,715)",
+    "failed": "Failed evaluations (127 main + 0 heldout)",
+    "missing": "Missing candidates (282 main + 9 heldout = 291)",
+    "unattempted": "Unattempted evaluations (5,447 main + 2,391 heldout = 7,838)"
+  }
+}

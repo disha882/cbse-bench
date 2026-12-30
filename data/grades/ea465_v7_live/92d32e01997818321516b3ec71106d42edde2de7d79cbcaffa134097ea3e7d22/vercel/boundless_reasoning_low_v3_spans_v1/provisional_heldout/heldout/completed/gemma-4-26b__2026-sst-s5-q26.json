@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s5-q26",
+    "job": "43e63622141c859bd53b7f5a092ee485a583ef7d2b3f68e104b4e4c498c6e1f3",
+    "candidate": "c61078b0aa94a97f206f4e7caa88a52fb321369ff9c434cc16221649a91665cc",
+    "prompt_sha256": "053d2f85133c3b66bb5700e1a723d2a02eb5a2c3ad10f96692fb7f889ecde332",
+    "request": "97ba17e31887f6cbbb1f646fcb4d9e2569977f99aaf0463255242a936afe985d",
+    "reserved": 5942,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q26",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution clearly provided a three-fold distribution of legislative powers between the Union Government and the State Governments. It contains three lists- Union List, State List and Concurrent List.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Three-fold distribution and three lists stated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Union List includes subjects of national importance, such as defence of the country, foreign affairs, banking, communications and currency.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Union List subjects of national importance with examples"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "They are included in Union List because we need a uniform policy on these matters throughout the country. The Union Government alone can make laws relating to the subjects mentioned in the Union List.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Uniform policy and only Centre legislates on Union List"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "State List contains subjects of State and local importance, such as police, trade, commerce, agriculture and irrigation. The State Governments alone can make laws relating to the subjects mentioned in the State List.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "State List subjects and State alone legislates; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Concurrent List includes subjects of common interest to both the Union Government as well as the State Governments, such as education, forest, trade unions, marriage, adoption and succession.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Concurrent List common interest with examples; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Both the Union as well as the State Governments can make laws on the subjects mentioned in this list. If their laws conflict with each other, the law made by the Union Government will prevail.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both can legislate; Union law prevails on conflict; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Apart from the above three lists, there is a separate provision related to the residuary subjects that are not specifically mentioned in the three lists. It includes subjects like computer software, cyber laws, information technology. According to our constitution, the Union Government has the power to legislate on these \u2018residuary\u2019 subjects.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Residuary subjects not mentioned"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1516,
+      "completion_tokens": 390,
+      "total_tokens": 1906,
+      "cost": 0.00018317,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018317,
+      "gateway_cost": 0.00018317
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:46:47Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Three-fold distribution and three lists stated\",\"evidence\":\"In Indian federalism, the Constitution provides a three-fold distribution of legislative powers between the Union Government and the State Governments through three lists:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Union List subjects of national importance with examples\",\"evidence\":\"* **Examples:** Defence, Foreign Affairs, Banking, and Currency.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Uniform policy and only Centre legislates on Union List\",\"evidence\":\"1. **Union List:** It includes subjects of national importance that require a uniform policy across the country. Only the Central Government has the power to make laws on these subjects.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"State List subjects and State alone legislates\",\"evidence\":\"2. **State List:** It includes subjects of state and local importance. The State Governments have the power to make laws regarding these subjects.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Concurrent List common interest with examples\",\"evidence\":\"3. **Concurrent List:** It includes subjects of common interest to both the Centre and the States. Both governments can make laws on these subjects; however, if there is a conflict between the two, the law made by the Union Government prevails.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Both can legislate; Union law prevails on conflict\",\"evidence\":\"3. **Concurrent List:** It includes subjects of common interest to both the Centre and the States. Both governments can make laws on these subjects; however, if there is a conflict between the two, the law made by the Union Government prevails.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Residuary subjects not mentioned\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "7fe1e042c5dee05580f4aaa5eed7cc88b929bfbf241af1fdf9ad7a5aede36a9d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2428cb9b74ff36285fea824e22b38e2eb44b94cc2a668a37393d826454591514",
+      "answer_sha256": "8ed0a39b5a9767a2d6ca780cdddca6ea3aba41114d24c4e1088109f382e95901",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "97ba17e31887f6cbbb1f646fcb4d9e2569977f99aaf0463255242a936afe985d",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "deedbeed2498b65b48e637fef194a8410c236783b0931aa0b4909ca15b796e42"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM89KHFX6G0P2QZQPFKYEJ4",
+    "object": "chat.completion",
+    "created": 1798123608,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Three-fold distribution and three lists stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Union List subjects of national importance with examples\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Uniform policy and only Centre legislates on Union List\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"State List subjects and State alone legislates\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Concurrent List common interest with examples\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Both can legislate; Union law prevails on conflict\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Residuary subjects not mentioned\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant point beyond scheme\"}]}]}",
+          "reasoning": "Award 0,1,2 (E0002 covers union list + uniform policy + alone make laws), 3,4,5. That's 6 points but cap 3. Report all items; awarded true for 0-5, others false.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award 0,1,2 (E0002 covers union list + uniform policy + alone make laws), 3,4,5. That's 6 points but cap 3. Report all items; awarded true for 0-5, others false.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123605601,
+                        "endTime": 1798123608476,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2b352e7412e13d0f5085da874037e36e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00018317",
+              "marketCost": "0.00018317",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00018317",
+              "inferenceCost": "0.00018317",
+              "inputInferenceCost": "0.00009854",
+              "outputInferenceCost": "0.00008463",
+              "generationId": "gen_01MAM89KHFX6G0P2QZQPFKYEJ4"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1516,
+      "completion_tokens": 390,
+      "total_tokens": 1906,
+      "cost": 0.00018317,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018317,
+      "gateway_cost": 0.00018317
+    },
+    "system_fingerprint": "fp_3m9um45j7e",
+    "generationId": "gen_01MAM89KHFX6G0P2QZQPFKYEJ4"
+  }
+}

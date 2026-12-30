@@ -1,0 +1,469 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-maths-s5-q27",
+    "job": "97a9b9c3a10377a562bdfe59e5e2823ba7418d83c72f2c763c7525ef4a611261",
+    "candidate": "21002da7f775412ce9bf081f29b62d4f9108abf539322a888ab44906cbd67b7a",
+    "prompt_sha256": "8685f13dc1c522ca4c962ccee3b8b5a2906b9c632d486f67e9f86b91d87a6f9e",
+    "request": "44e225d2e33daf5ca17e517ca931d49a4ea7f71a04078089b6d61a6c23b725a8",
+    "reserved": 5788,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s5-q27",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "(a + 14d) = (a + 7d) + 21",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equation T15 - T8 = 21 formed correctly; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies d = 3",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "d = 3 derived; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "S_{10} = 55 = \\frac{10}{2} [2a + 9 \\times 3]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "S10 = 5(2a+9d) = 55 shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies a = -8",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "a = -8 obtained; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "\\therefore A.P. is -8, -5, -2, \\dots",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "A.P. -8, -5, -2, ... stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "S_n = 2n^2 + 13n",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sn = 2n^2 + 13n stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "S_1 = a_1 = 15",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "a1 = 15 implied by Tn = 4n+11 at n=1; equivalent route REVIEW: no explicit S1 shown but Tn method valid; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "S_2 = a_1 + a_2 = 34 \\implies a_2 = 19",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "a2 = 19 implied by Tn = 4n+11; equivalent route; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "\\implies d = 19 - 15 = 4 \\therefore a_n = 15 + (n - 1) \\times 4 = 4n + 11",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Tn = 4n + 11 derived via Sn - S(n-1), valid alternative; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Hence a_{10} = 4 \\times 10 + 11 = 51",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "T10 = 51 computed; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2065,
+      "completion_tokens": 529,
+      "total_tokens": 2594,
+      "cost": 0.000249018,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000249018,
+      "gateway_cost": 0.000249018
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:36:01Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equation T15 - T8 = 21 formed correctly\",\"evidence\":\"(a+14d)-(a+7d)=7d=21\\\\;\\\\Longrightarrow\\\\;d=3.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"d = 3 derived\",\"evidence\":\"(a+14d)-(a+7d)=7d=21\\\\;\\\\Longrightarrow\\\\;d=3.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"S10 = 5(2a+9d) = 55 shown\",\"evidence\":\"S_{10}= \\\\frac{10}{2}\\\\,[2a+(10-1)d]=5\\\\,(2a+9d)=55.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"a = -8 obtained\",\"evidence\":\"5\\\\,(2a+27)=55\\\\;\\\\Longrightarrow\\\\;2a+27=11\\\\;\\\\Longrightarrow\\\\;2a=-16\\\\;\\\\Longrightarrow\\\\;a=-8.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"A.P. -8, -5, -2, ... stated\",\"evidence\":\"\\\\boxed{\\\\text{A.P. }:-8,\\\\,-5,\\\\,-2,\\\\,1,\\\\,4,\\\\dots\\\\;(a=-8,\\\\;d=3)}\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sn = 2n^2 + 13n stated\",\"evidence\":\"S_n = 2n^{2}+13n.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"a1 = 15 implied by Tn = 4n+11 at n=1; equivalent route REVIEW: no explicit S1 shown but Tn method valid\",\"evidence\":\"&= 4n+11.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"a2 = 19 implied by Tn = 4n+11; equivalent route\",\"evidence\":\"&= 4n+11.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Tn = 4n + 11 derived via Sn - S(n-1), valid alternative\",\"evidence\":\"&= 4n+11.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"T10 = 51 computed\",\"evidence\":\"T_{10}=4(10)+11=40+11=51.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 149,
+          "end": 192,
+          "quote": "(a+14d)-(a+7d)=7d=21\\;\\Longrightarrow\\;d=3."
+        },
+        {
+          "start": 224,
+          "end": 273,
+          "quote": "S_{10}= \\frac{10}{2}\\,[2a+(10-1)d]=5\\,(2a+9d)=55."
+        },
+        {
+          "start": 304,
+          "end": 393,
+          "quote": "5\\,(2a+27)=55\\;\\Longrightarrow\\;2a+27=11\\;\\Longrightarrow\\;2a=-16\\;\\Longrightarrow\\;a=-8."
+        },
+        {
+          "start": 401,
+          "end": 462,
+          "quote": "\\boxed{\\text{A.P. }:-8,\\,-5,\\,-2,\\,1,\\,4,\\dots\\;(a=-8,\\;d=3)}"
+        }
+      ],
+      "b": [
+        {
+          "start": 520,
+          "end": 537,
+          "quote": "S_n = 2n^{2}+13n."
+        },
+        {
+          "start": 828,
+          "end": 837,
+          "quote": "&= 4n+11."
+        },
+        {
+          "start": 936,
+          "end": 961,
+          "quote": "T_{10}=4(10)+11=40+11=51."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 3.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Equation T15 - T8 = 21 formed correctly",
+        "evidence": "(a+14d)-(a+7d)=7d=21\\;\\Longrightarrow\\;d=3."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "d = 3 derived",
+        "evidence": "(a+14d)-(a+7d)=7d=21\\;\\Longrightarrow\\;d=3."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "S10 = 5(2a+9d) = 55 shown",
+        "evidence": "S_{10}= \\frac{10}{2}\\,[2a+(10-1)d]=5\\,(2a+9d)=55."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "a = -8 obtained",
+        "evidence": "5\\,(2a+27)=55\\;\\Longrightarrow\\;2a+27=11\\;\\Longrightarrow\\;2a=-16\\;\\Longrightarrow\\;a=-8."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "A.P. -8, -5, -2, ... stated",
+        "evidence": "\\boxed{\\text{A.P. }:-8,\\,-5,\\,-2,\\,1,\\,4,\\dots\\;(a=-8,\\;d=3)}"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Sn = 2n^2 + 13n stated",
+        "evidence": "S_n = 2n^{2}+13n."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "a1 = 15 implied by Tn = 4n+11 at n=1; equivalent route REVIEW: no explicit S1 shown but Tn method valid",
+        "evidence": "&= 4n+11."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "a2 = 19 implied by Tn = 4n+11; equivalent route",
+        "evidence": "&= 4n+11."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Tn = 4n + 11 derived via Sn - S(n-1), valid alternative",
+        "evidence": "&= 4n+11."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "T10 = 51 computed",
+        "evidence": "T_{10}=4(10)+11=40+11=51."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c9eaca02d55f409667086afd793d1c731b781e417590333f8a5d495b7e2af32b",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c7c79d9e0a532931ffc1b8958c626edae65b5227c35ab85e7a82833b5b3fdcd8",
+      "answer_sha256": "8d1bacbd2658147865fc5ef53f1f775098b817bcdcf4c3ebf20254ed6457c415",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "44e225d2e33daf5ca17e517ca931d49a4ea7f71a04078089b6d61a6c23b725a8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "58b8a56b7d02fd68b2eaeb4edc0d3723ab8518417fcb874e6df2975865ec5e08"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMB3JTDA6NXM52DYRX5X6RE",
+    "object": "chat.completion",
+    "created": 1798126562,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Equation T15 - T8 = 21 formed correctly\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"d = 3 derived\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"S10 = 5(2a+9d) = 55 shown\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"a = -8 obtained\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"A.P. -8, -5, -2, ... stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0028\",\"reason\":\"Sn = 2n^2 + 13n stated\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0037\",\"reason\":\"a1 = 15 implied by Tn = 4n+11 at n=1; equivalent route REVIEW: no explicit S1 shown but Tn method valid\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0037\",\"reason\":\"a2 = 19 implied by Tn = 4n+11; equivalent route\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0037\",\"reason\":\"Tn = 4n + 11 derived via Sn - S(n-1), valid alternative\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0046\",\"reason\":\"T10 = 51 computed\"}]}]}",
+          "reasoning": "Both parts fully correct. But cap 3 per choice; candidate did both. Evaluate all items; award both branches? Rules cap 3 per choice. Award all steps true.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both parts fully correct. But cap 3 per choice; candidate did both. Evaluate all items; award both branches? Rules cap 3 per choice. Award all steps true.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126553973,
+                        "endTime": 1798126562162,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "89806228894478aedfda1a971ccc5194",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000249018",
+              "marketCost": "0.000249018",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000249018",
+              "inferenceCost": "0.000249018",
+              "inputInferenceCost": "0.000134225",
+              "outputInferenceCost": "0.000114793",
+              "generationId": "gen_01MAMB3JTDA6NXM52DYRX5X6RE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2065,
+      "completion_tokens": 529,
+      "total_tokens": 2594,
+      "cost": 0.000249018,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000249018,
+      "gateway_cost": 0.000249018
+    },
+    "system_fingerprint": "fp_xb3yp60n9s",
+    "generationId": "gen_01MAMB3JTDA6NXM52DYRX5X6RE"
+  }
+}

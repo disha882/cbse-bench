@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-sst-s4-q28",
+    "job": "4d36ec9a7e8d00f9d31bbb52c706489680bc0e6159f92bcea140594a8af29ab9",
+    "candidate": "9c3deb0d092102dbcd5d50d249ab19ee0f21effd363323a6aeaa3a91b9b8fa78",
+    "prompt_sha256": "75e776598c41bd1abf7950b5011f8eeeadc56a7c26be8f29e62fca3edc29173a",
+    "request": "5b0229dea3a98c2c135f61f27bcdf0d8d72f32524e9baac98e382cc371954807",
+    "reserved": 5912,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q28",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "28.1",
+        "choice": "",
+        "step": "(i) None of the organs can exercise unlimited power. Each organ checks the others.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States no organ exercises unlimited power; each checks the others."
+      },
+      {
+        "step_index": 1,
+        "part": "28.2",
+        "choice": "",
+        "step": "(i) Judges are appointed by the executive, they can check the functioning of executive or laws made by the legislatures.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Matches scheme: judges appointed by executive yet check executive/legislature."
+      },
+      {
+        "step_index": 2,
+        "part": "28.3",
+        "choice": "",
+        "step": "(i) There are three organs of the government- Legislative, Executive and Judiciary.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Names three organs: legislature, executive, judiciary."
+      },
+      {
+        "step_index": 3,
+        "part": "28.3",
+        "choice": "",
+        "step": "(ii) It allows different organs of government placed at the same level to exercise different powers.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Organs at same level exercise different powers (horizontal)."
+      },
+      {
+        "step_index": 4,
+        "part": "28.3",
+        "choice": "",
+        "step": "(iii) The function of legislature is to formulate law.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 2 for 28.3 reached; legislature function present but not creditable."
+      },
+      {
+        "step_index": 5,
+        "part": "28.3",
+        "choice": "",
+        "step": "(iv) The function of executive is to implement the law",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 2 for 28.3 reached."
+      },
+      {
+        "step_index": 6,
+        "part": "28.3",
+        "choice": "",
+        "step": "(v) The function of judiciary is to interpret the laws and resolve the disputes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 2 for 28.3 reached."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1555,
+      "completion_tokens": 448,
+      "total_tokens": 2003,
+      "cost": 0.000198291,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 80,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000198291,
+      "gateway_cost": 0.000198291
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:14:25Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States no organ exercises unlimited power; each checks the others.\",\"evidence\":\"**28.1 Balance of Power:** It is the arrangement where no organ of government can exercise unlimited power, as each organ checks the others, resulting in a balance among institutions.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Matches scheme: judges appointed by executive yet check executive/legislature.\",\"evidence\":\"**28.2 Independent Judiciary:** The judiciary is independent because, although judges are appointed by the executive, it can check the functioning of the executive and the laws made by the legislature.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Names three organs: legislature, executive, judiciary.\",\"evidence\":\"**28.3 Sharing of Power:** Power is shared horizontally among the legislature, executive and judiciary placed at the same level. Each organ exercises different powers \u2014 legislature makes laws, executive implements them, and judiciary interprets and checks them.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Organs at same level exercise different powers (horizontal).\",\"evidence\":\"**28.3 Sharing of Power:** Power is shared horizontally among the legislature, executive and judiciary placed at the same level. Each organ exercises different powers \u2014 legislature makes laws, executive implements them, and judiciary interprets and checks them.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 2 for 28.3 reached; legislature function present but not creditable.\",\"evidence\":\"**28.3 Sharing of Power:** Power is shared horizontally among the legislature, executive and judiciary placed at the same level. Each organ exercises different powers \u2014 legislature makes laws, executive implements them, and judiciary interprets and checks them.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 2 for 28.3 reached.\",\"evidence\":\"**28.3 Sharing of Power:** Power is shared horizontally among the legislature, executive and judiciary placed at the same level. Each organ exercises different powers \u2014 legislature makes laws, executive implements them, and judiciary interprets and checks them.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 2 for 28.3 reached.\",\"evidence\":\"**28.3 Sharing of Power:** Power is shared horizontally among the legislature, executive and judiciary placed at the same level. Each organ exercises different powers \u2014 legislature makes laws, executive implements them, and judiciary interprets and checks them.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No extra relevant point beyond capped scheme.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a0fa2035e6fedd869049d30a5865b1a091a9d3ea4c2c9b58d317696321103536",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c3c8a347bcdc162598848376fcba2b882a2aa63e484017c7bab96d2e9b209e40",
+      "answer_sha256": "3167a0e71c1e5e7d7ce29ff42999a4483ce912b22325bab0a0dc6bd72033201c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "5b0229dea3a98c2c135f61f27bcdf0d8d72f32524e9baac98e382cc371954807",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ef5cf87a375367eab3e3a02c88421047e1e32a390ac4869c27fa8f1cf580e7eb"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGQYRXDPPFF25X4PY9X40M",
+    "object": "chat.completion",
+    "created": 1798132466,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States no organ exercises unlimited power; each checks the others.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Matches scheme: judges appointed by executive yet check executive/legislature.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Names three organs: legislature, executive, judiciary.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Organs at same level exercise different powers (horizontal).\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap of 2 for 28.3 reached; legislature function present but not creditable.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap of 2 for 28.3 reached.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap of 2 for 28.3 reached.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond capped scheme.\"}]}]}",
+          "reasoning": "All points covered. 28.3: any 2 of 5, cap 2. E0003 covers (i),(ii),(iv),(v) \u2014 award 2 points max. Which two? Award items 2 and 3 (or any two). Item 7 other relevant: cap? Rules cap 28.3 at 2, so item 7 not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All points covered. 28.3: any 2 of 5, cap 2. E0003 covers (i),(ii),(iv),(v) \u2014 award 2 points max. Which two? Award items 2 and 3 (or any two). Item 7 other relevant: cap? Rules cap 28.3 at 2, so item 7 not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132464460,
+                        "endTime": 1798132466630,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ff7d6ca6a5f4fb03e59f7dd1cfc6b339",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000198291",
+              "marketCost": "0.000198291",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000198291",
+              "inferenceCost": "0.000198291",
+              "inputInferenceCost": "0.000101075",
+              "outputInferenceCost": "0.000097216",
+              "generationId": "gen_01MAMGQYRXDPPFF25X4PY9X40M"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1555,
+      "completion_tokens": 448,
+      "total_tokens": 2003,
+      "cost": 0.000198291,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 80,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000198291,
+      "gateway_cost": 0.000198291
+    },
+    "system_fingerprint": "fp_27d8ff1mmp",
+    "generationId": "gen_01MAMGQYRXDPPFF25X4PY9X40M"
+  }
+}

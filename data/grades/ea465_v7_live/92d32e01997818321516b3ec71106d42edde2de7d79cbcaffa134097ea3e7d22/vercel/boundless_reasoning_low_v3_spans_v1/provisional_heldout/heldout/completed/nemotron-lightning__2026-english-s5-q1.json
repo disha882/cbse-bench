@@ -1,0 +1,472 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-english-s5-q1",
+    "job": "cbc1565c5e6ab2988428832202876dd01c84a591f04aa117268cba333d60a697",
+    "candidate": "ca261cf2b79de2e77d597157ad5b145e4735d3c950842eeb41eb6b8f405d49d5",
+    "prompt_sha256": "58fbb3683f231992e1b680252b446904a17f239a20a8ff51361c57d859669cbb",
+    "request": "75c2da8f7e8de92ce52a3cf7e6024a0f003f8882d95a4fec32d379b41f969ebc",
+    "reserved": 5989,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-english-s5-q1",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 10.0,
+    "awarded_marks": 9.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "Forests",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Answer identifies forests"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)",
+        "choice": "",
+        "step": "maintain ecological balance",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of ecological balance"
+      },
+      {
+        "step_index": 2,
+        "part": "(i)",
+        "choice": "",
+        "step": "help keep the air clean",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Says help keep the air clean; capped at 1; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(i)",
+        "choice": "",
+        "step": "absorb carbon dioxide and release oxygen",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No CO2/oxygen point; capped at 1"
+      },
+      {
+        "step_index": 4,
+        "part": "(i)",
+        "choice": "",
+        "step": "regulate earth\u2019s temperature",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Regulate temperature mentioned but cap reached"
+      },
+      {
+        "step_index": 5,
+        "part": "(ii)",
+        "choice": "",
+        "step": "(A) balancing climate change and creating livelihoods for people",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (a)"
+      },
+      {
+        "step_index": 6,
+        "part": "(iii)",
+        "choice": "",
+        "step": "home to a wide variety of flora and fauna",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Quotes flora and fauna point; capped at 2"
+      },
+      {
+        "step_index": 7,
+        "part": "(iii)",
+        "choice": "",
+        "step": "home to endemic and endangered species",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned; cap reached"
+      },
+      {
+        "step_index": 8,
+        "part": "(iii)",
+        "choice": "",
+        "step": "provide critical ecosystem services",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States ecosystem services; cap 2 reached"
+      },
+      {
+        "step_index": 9,
+        "part": "(iii)",
+        "choice": "",
+        "step": "help in water conservation",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached"
+      },
+      {
+        "step_index": 10,
+        "part": "(iii)",
+        "choice": "",
+        "step": "increase soil fertility",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached"
+      },
+      {
+        "step_index": 11,
+        "part": "(iii)",
+        "choice": "",
+        "step": "do carbon sequestration (or separation)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached"
+      },
+      {
+        "step_index": 12,
+        "part": "(iii)",
+        "choice": "",
+        "step": "regulates earth\u2019s temperature",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached"
+      },
+      {
+        "step_index": 13,
+        "part": "(iii)",
+        "choice": "",
+        "step": "combats climate change",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached"
+      },
+      {
+        "step_index": 14,
+        "part": "(iv)",
+        "choice": "",
+        "step": "(C) forest cover is rapidly declining",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (C)"
+      },
+      {
+        "step_index": 15,
+        "part": "(v)",
+        "choice": "",
+        "step": "(B) The introduction of initiatives like Van Mahotsav serve as compensatory afforestation",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Chose (a), incorrect; correct is (b)"
+      },
+      {
+        "step_index": 16,
+        "part": "(vi)",
+        "choice": "",
+        "step": "True",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct: True"
+      },
+      {
+        "step_index": 17,
+        "part": "(vii)",
+        "choice": "",
+        "step": "planting monoculture disrupts ecosystem",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Monoculture disrupts ecosystems"
+      },
+      {
+        "step_index": 18,
+        "part": "(vii)",
+        "choice": "",
+        "step": "overlook rights or displacement of indigenous people",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap 1 reached"
+      },
+      {
+        "step_index": 19,
+        "part": "(viii)",
+        "choice": "",
+        "step": "empower local communities to act as custodians of the forest",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Custodians point; cap 2"
+      },
+      {
+        "step_index": 20,
+        "part": "(viii)",
+        "choice": "",
+        "step": "ensure the livelihood of local communities",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Livelihoods point; cap 2 reached"
+      },
+      {
+        "step_index": 21,
+        "part": "(viii)",
+        "choice": "",
+        "step": "ensure health of the forest",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached"
+      },
+      {
+        "step_index": 22,
+        "part": "(viii)",
+        "choice": "",
+        "step": "raising awareness about the importance of forest can inspire collective action",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned; cap reached"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2610,
+      "completion_tokens": 877,
+      "total_tokens": 3487,
+      "cost": 0.000359959,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000359959,
+      "gateway_cost": 0.000359959
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:30:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Answer identifies forests\",\"evidence\":\"(i) Forests regulate temperatures and help keep the air clean.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of ecological balance\",\"evidence\":\"(i) Forests regulate temperatures and help keep the air clean.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Says help keep the air clean; capped at 1\",\"evidence\":\"(i) Forests regulate temperatures and help keep the air clean.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No CO2/oxygen point; capped at 1\",\"evidence\":\"(i) Forests regulate temperatures and help keep the air clean.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Regulate temperature mentioned but cap reached\",\"evidence\":\"(i) Forests regulate temperatures and help keep the air clean.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct option (a)\",\"evidence\":\"(ii) (a)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Quotes flora and fauna point; capped at 2\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Not mentioned; cap reached\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States ecosystem services; cap 2 reached\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap reached\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap reached\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap reached\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap reached\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap reached\",\"evidence\":\"(iii) \\\"Forests also provide critical ecosystem services like water conservation, soil fertility, and carbon sequestration, which are essential in combating climate change.\\\" (Paragraph 2)\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct option (C)\",\"evidence\":\"(iv) (C)\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Chose (a), incorrect; correct is (b)\",\"evidence\":\"(v) (a)\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct: True\",\"evidence\":\"(vi) True\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Monoculture disrupts ecosystems\",\"evidence\":\"(vii) Planting monoculture species that disrupt ecosystems rather than restore natural biodiversity.\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap 1 reached\",\"evidence\":\"(vii) Planting monoculture species that disrupt ecosystems rather than restore natural biodiversity.\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Custodians point; cap 2\",\"evidence\":\"(viii) Empowering local communities to act as custodians ensures both their livelihoods and the health of forest ecosystems.\"},{\"item\":20,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Livelihoods point; cap 2 reached\",\"evidence\":\"(viii) Empowering local communities to act as custodians ensures both their livelihoods and the health of forest ecosystems.\"},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap reached\",\"evidence\":\"(viii) Empowering local communities to act as custodians ensures both their livelihoods and the health of forest ecosystems.\"},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Not mentioned; cap reached\",\"evidence\":\"(viii) Empowering local communities to act as custodians ensures both their livelihoods and the health of forest ecosystems.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s5-q1"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "23d7d398fed687df3879c497831a40681a49a515c1397b85c8afda47dc6a7876",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "6ad89fd2a623626d061d5b20d1dab80e0fe6581cece83df783a0b9a273001434",
+      "answer_sha256": "bc615a66d02ab2d6566e329b1cf2276a95e52ab797883fa681d85119cf839a4a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "75c2da8f7e8de92ce52a3cf7e6024a0f003f8882d95a4fec32d379b41f969ebc",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a05f062e7cb55f43cd00ded6b1999efb7f2c0a8e3786ac0b17c6d560af0943d7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMN2SHKTERMHBTYB5H1WJ01",
+    "object": "chat.completion",
+    "created": 1798137021,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Answer identifies forests\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"No mention of ecological balance\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Says help keep the air clean; capped at 1\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"No CO2/oxygen point; capped at 1\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Regulate temperature mentioned but cap reached\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct option (a)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Quotes flora and fauna point; capped at 2\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Not mentioned; cap reached\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States ecosystem services; cap 2 reached\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap reached\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap reached\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap reached\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap reached\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cap reached\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Correct option (C)\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Chose (a), incorrect; correct is (b)\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Correct: True\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Monoculture disrupts ecosystems\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Cap 1 reached\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Custodians point; cap 2\"},{\"item\":20,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Livelihoods point; cap 2 reached\"},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Cap reached\"},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Not mentioned; cap reached\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137013882,
+                        "endTime": 1798137021440,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fa4bc1b10554b400ab0a035b7abd068b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000359959",
+              "marketCost": "0.000359959",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000359959",
+              "inferenceCost": "0.000359959",
+              "inputInferenceCost": "0.00016965",
+              "outputInferenceCost": "0.000190309",
+              "generationId": "gen_01MAMN2SHKTERMHBTYB5H1WJ01"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2610,
+      "completion_tokens": 877,
+      "total_tokens": 3487,
+      "cost": 0.000359959,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000359959,
+      "gateway_cost": 0.000359959
+    },
+    "system_fingerprint": "fp_npyi3t0yz6",
+    "generationId": "gen_01MAMN2SHKTERMHBTYB5H1WJ01"
+  }
+}

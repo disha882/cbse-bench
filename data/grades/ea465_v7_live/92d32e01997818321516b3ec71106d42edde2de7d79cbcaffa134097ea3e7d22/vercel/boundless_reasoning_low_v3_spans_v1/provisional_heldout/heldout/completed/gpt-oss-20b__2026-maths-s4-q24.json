@@ -1,0 +1,310 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-maths-s4-q24",
+    "job": "b2172bfd1c2f7567158f5e1bf03a8c623093adb73eb8a4aff16f75b0bba92f86",
+    "candidate": "f75767e13aa3bd0f38c979c4ff121b3cc06076e33029683478c0d374990b410b",
+    "prompt_sha256": "18368e0850e17a2acc535bb4d01a46ef0b34c791bb5d1d7c67f00c3e2fc1790b",
+    "request": "ef7b944070fb5db6911ac027cedebc97961f2a788e357dd19d772c3d6bb7a5b4",
+    "reserved": 5562,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q24",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let 2 + 3\\sqrt{5} be a rational number. \\therefore 2 + 3\\sqrt{5} = \\frac{p}{q}, \\text{where } q \\neq 0 \\text{ and } p \\text{ and } q \\text{ are integers.}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies \\sqrt{5} = \\frac{p-2q}{3q}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "As \\frac{p-2q}{3q} is a rational number, so \\sqrt{5} is rational. But we know that \\sqrt{5} is irrational. \\therefore Our assumption is wrong. Hence, 2 + 3\\sqrt{5} is an irrational number.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "210 = 2 \\times 3 \\times 5 \\times 7, 55 = 5 \\times 11",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "HCF stated as 5 but prime factorization 210=2x3x5x7, 55=5x11 not shown"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "H.C.F. (210, 55) = 5",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "HCF(210,55)=5 correctly stated"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "\\therefore 5 = 210 \\times 5 + 55m \\implies m = -19",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equation set up and solved correctly, m=-19 shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1502,
+      "completion_tokens": 311,
+      "total_tokens": 1813,
+      "cost": 0.000165117,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000165117,
+      "gateway_cost": 0.000165117
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:06:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"HCF stated as 5 but prime factorization 210=2x3x5x7, 55=5x11 not shown\",\"evidence\":\"The HCF of 210 and 55 is 5.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"HCF(210,55)=5 correctly stated\",\"evidence\":\"The HCF of 210 and 55 is 5.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equation set up and solved correctly, m=-19 shown\",\"evidence\":\"5 = 1050 + 55m \\\\;\\\\;\\\\Longrightarrow\\\\;\\\\; 55m = 5 - 1050 = -1045\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 18,
+          "end": 45,
+          "quote": "The HCF of 210 and 55 is 5."
+        },
+        {
+          "start": 141,
+          "end": 202,
+          "quote": "5 = 1050 + 55m \\;\\;\\Longrightarrow\\;\\; 55m = 5 - 1050 = -1045"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ad9931465ec705d349052fbd1d894bbae0e72b25328d9acb80cbfd32c14dc103",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f15afdda61f5c4b54f825293779a4a1bcdfa13bac3ff32ac76865dafdf4551fe",
+      "answer_sha256": "2f33ac8dd436e23ce453676c023b7446a21918b5a859b5e1b5e18c2a4b92857b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ef7b944070fb5db6911ac027cedebc97961f2a788e357dd19d772c3d6bb7a5b4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "dcc41b9b8df8c1c687ff0d6a624e5d4527fad3440177030408690eeb6c4aecaa"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMCV9K9GHMNS8RDFQ5DFE5F",
+    "object": "chat.completion",
+    "created": 1798128381,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"HCF stated as 5 but prime factorization 210=2x3x5x7, 55=5x11 not shown\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"HCF(210,55)=5 correctly stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Equation set up and solved correctly, m=-19 shown\"}]}]}",
+          "reasoning": "Part b only. Step 3: prime factorization not shown \u2014 but HCF=5 stated (E0002). Step 3 not demonstrated. Step 4 awarded. Step 5 awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part b only. Step 3: prime factorization not shown \u2014 but HCF=5 stated (E0002). Step 3 not demonstrated. Step 4 awarded. Step 5 awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128379510,
+                        "endTime": 1798128381088,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8bfa18aa1bbece5f1cb34ce10c90e20d",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000165117",
+              "marketCost": "0.000165117",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000165117",
+              "inferenceCost": "0.000165117",
+              "inputInferenceCost": "0.00009763",
+              "outputInferenceCost": "0.000067487",
+              "generationId": "gen_01MAMCV9K9GHMNS8RDFQ5DFE5F"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1502,
+      "completion_tokens": 311,
+      "total_tokens": 1813,
+      "cost": 0.000165117,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000165117,
+      "gateway_cost": 0.000165117
+    },
+    "system_fingerprint": "fp_qperat4sju",
+    "generationId": "gen_01MAMCV9K9GHMNS8RDFQ5DFE5F"
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-maths-s5-q27",
+    "job": "8f907d3819666190ca79fbe01c33441207d6e7f3643acbd7fc127c91ed2cabb0",
+    "candidate": "f25747792d50fa3e3f11ee9ad8c21339a926837b6fae9124cc72c554259b3271",
+    "prompt_sha256": "4c180b72a7a6da3aee35814a7661e8b9b460c379fb39fabd2021bec730dc940b",
+    "request": "74fec05f498a4ef4f4af41bd2fc01416ab7e7c0ec3a86b5d5905ca6fb4d6accd",
+    "reserved": 5567,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s5-q27",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "(a + 14d) = (a + 7d) + 21",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equation (a+14d)-(a+7d)=21 shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies d = 3",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "7d=21 gives d=3; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "S_{10} = 55 = \\frac{10}{2} [2a + 9 \\times 3]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "S10 = 10/2[2a+9d]=55 shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies a = -8",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "2a+27=11 gives a=-8; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "\\therefore A.P. is -8, -5, -2, \\dots",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "A.P. -8,-5,-2,1,4,... stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "S_n = 2n^2 + 13n",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "S_n = 2n^2+13n stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "S_1 = a_1 = 15",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "S1=a1=15 not explicitly shown; a_n formula alone not this step's working"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "S_2 = a_1 + a_2 = 34 \\implies a_2 = 19",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "S2=34, a2=19 not shown"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "\\implies d = 19 - 15 = 4 \\therefore a_n = 15 + (n - 1) \\times 4 = 4n + 11",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid alternative: a_n = S_n - S_{n-1} = 4n+11; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Hence a_{10} = 4 \\times 10 + 11 = 51",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "a10 = 4(10)+11 = 51 shown; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1605,
+      "completion_tokens": 597,
+      "total_tokens": 2202,
+      "cost": 0.000233874,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 118,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000233874,
+      "gateway_cost": 0.000233874
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:02:37Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equation (a+14d)-(a+7d)=21 shown\",\"evidence\":\"$(a+14d)-(a+7d)=21$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"7d=21 gives d=3\",\"evidence\":\"$7d=21 \\\\implies d=3$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"S10 = 10/2[2a+9d]=55 shown\",\"evidence\":\"$\\\\frac{10}{2}[2a+9d]=55$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"2a+27=11 gives a=-8\",\"evidence\":\"$2a+27=11 \\\\implies a=-8$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"A.P. -8,-5,-2,1,4,... stated\",\"evidence\":\"A.P. is $-8, -5, -2, 1, 4, \\\\dots$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"S_n = 2n^2+13n stated\",\"evidence\":\"(b) $S_n = 2n^2+13n$\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"S1=a1=15 not explicitly shown; a_n formula alone not this step's working\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"S2=34, a2=19 not shown\",\"evidence\":null},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid alternative: a_n = S_n - S_{n-1} = 4n+11\",\"evidence\":\"$= 4n+11$\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"a10 = 4(10)+11 = 51 shown\",\"evidence\":\"$a_{10} = 4(10)+11 = 51$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 75,
+          "end": 94,
+          "quote": "$(a+14d)-(a+7d)=21$"
+        },
+        {
+          "start": 95,
+          "end": 115,
+          "quote": "$7d=21 \\implies d=3$"
+        },
+        {
+          "start": 129,
+          "end": 153,
+          "quote": "$\\frac{10}{2}[2a+9d]=55$"
+        },
+        {
+          "start": 168,
+          "end": 192,
+          "quote": "$2a+27=11 \\implies a=-8$"
+        },
+        {
+          "start": 194,
+          "end": 227,
+          "quote": "A.P. is $-8, -5, -2, 1, 4, \\dots$"
+        }
+      ],
+      "b": [
+        {
+          "start": 233,
+          "end": 253,
+          "quote": "(b) $S_n = 2n^2+13n$"
+        },
+        {
+          "start": 313,
+          "end": 322,
+          "quote": "$= 4n+11$"
+        },
+        {
+          "start": 324,
+          "end": 348,
+          "quote": "$a_{10} = 4(10)+11 = 51$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Equation (a+14d)-(a+7d)=21 shown",
+        "evidence": "$(a+14d)-(a+7d)=21$"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "7d=21 gives d=3",
+        "evidence": "$7d=21 \\implies d=3$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "S10 = 10/2[2a+9d]=55 shown",
+        "evidence": "$\\frac{10}{2}[2a+9d]=55$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "2a+27=11 gives a=-8",
+        "evidence": "$2a+27=11 \\implies a=-8$"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "A.P. -8,-5,-2,1,4,... stated",
+        "evidence": "A.P. is $-8, -5, -2, 1, 4, \\dots$"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "S_n = 2n^2+13n stated",
+        "evidence": "(b) $S_n = 2n^2+13n$"
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "attempted": true,
+        "reason": "S1=a1=15 not explicitly shown; a_n formula alone not this step's working",
+        "evidence": null
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": true,
+        "reason": "S2=34, a2=19 not shown",
+        "evidence": null
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Valid alternative: a_n = S_n - S_{n-1} = 4n+11",
+        "evidence": "$= 4n+11$"
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "a10 = 4(10)+11 = 51 shown",
+        "evidence": "$a_{10} = 4(10)+11 = 51$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1766751c8ebe309e03231e742a5d06c0e574312a850beaeb01ad64c7648b098d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c7c79d9e0a532931ffc1b8958c626edae65b5227c35ab85e7a82833b5b3fdcd8",
+      "answer_sha256": "a26a58f571180cd7fcd4a4c304d84af2f0303e3f324c2364ad4b01544d3dbb8e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "74fec05f498a4ef4f4af41bd2fc01416ab7e7c0ec3a86b5d5905ca6fb4d6accd",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6a6ea7b1f21e02a646b5a899ffc5fa47eb58fe1363d09f307bee555a71527d0d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMG295DPCMMN2DGV7WCFBCH",
+    "object": "chat.completion",
+    "created": 1798131758,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Equation (a+14d)-(a+7d)=21 shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"7d=21 gives d=3\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"S10 = 10/2[2a+9d]=55 shown\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"2a+27=11 gives a=-8\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"A.P. -8,-5,-2,1,4,... stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"S_n = 2n^2+13n stated\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":null,\"reason\":\"S1=a1=15 not explicitly shown; a_n formula alone not this step's working\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":null,\"reason\":\"S2=34, a2=19 not shown\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Valid alternative: a_n = S_n - S_{n-1} = 4n+11\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"a10 = 4(10)+11 = 51 shown\"}]}]}",
+          "reasoning": "Both parts answered; evaluate both. Part (a): all steps present. Part (b): [5] yes, [6] S1=15? Not shown explicitly; a_n=4n+11 gives a1=15 but step [6] requires S1=a1=15 \u2014 not demonstrated. [7] S2=34, a2=19 \u2014 not shown. [8] d=4, a_n=4n+11 \u2014 a_n derived via valid alternative (S_n - S_{n-1}), award. [9] yes.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both parts answered; evaluate both. Part (a): all steps present. Part (b): [5] yes, [6] S1=15? Not shown explicitly; a_n=4n+11 gives a1=15 but step [6] requires S1=a1=15 \u2014 not demonstrated. [7] S2=34, a2=19 \u2014 not shown. [8] d=4, a_n=4n+11 \u2014 a_n derived via valid alternative (S_n - S_{n-1}), award. [9] yes.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798131754202,
+                        "endTime": 1798131758601,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "89806228894478aedfda1a971ccc5194",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000233874",
+              "marketCost": "0.000233874",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000233874",
+              "inferenceCost": "0.000233874",
+              "inputInferenceCost": "0.000104325",
+              "outputInferenceCost": "0.000129549",
+              "generationId": "gen_01MAMG295DPCMMN2DGV7WCFBCH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1605,
+      "completion_tokens": 597,
+      "total_tokens": 2202,
+      "cost": 0.000233874,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 118,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000233874,
+      "gateway_cost": 0.000233874
+    },
+    "system_fingerprint": "fp_w0xt0ydqdu",
+    "generationId": "gen_01MAMG295DPCMMN2DGV7WCFBCH"
+  }
+}

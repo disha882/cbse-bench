@@ -1,0 +1,219 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "nemotron-lightning__2026-maths-s3-q13",
+    "job": "97a846f2c167720fcce8e446c5b8de1dd7be79480b2eed4680c20f241aa91441",
+    "candidate": "a4f64f655ccada4c7b4f6e3e54f947a5d3ef22c4bfb2992b92d886b1f59c17bb",
+    "rubric_sha256": "0383583ba6805c5eeedf9b8064f483cb83b8243f3a587670a96bb569d139f2db",
+    "request": "7a998f2a913cad153f2e155bbe0351affef22b40b0cc779762e2ba2e0fded309",
+    "reserved": 1313210,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q13",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(D) 3.6 cm",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct correspondence and computation QR = 9 x 2/5 = 3.6 cm, answer (D)."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1206,
+      "completion_tokens": 85,
+      "total_tokens": 1291,
+      "cost": 9.6835e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.6835e-05,
+      "gateway_cost": 9.6835e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T13:08:25Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct correspondence and computation QR = 9 x 2/5 = 3.6 cm, answer (D).\",\"evidence\":\"QR = AB \u00d7 (2 / 5) = 9 \u00d7 (2 / 5) = 18 / 5 = 3.6 cm.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q13"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1c3eba0fb746feec6259c1b56c03d932d7780ce79381406a241c8707394fcc02",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "0383583ba6805c5eeedf9b8064f483cb83b8243f3a587670a96bb569d139f2db",
+      "answer_sha256": "ebe024a3dc7c6a1107f5a82504d860dc9e0dcb57c961cfeaac1d74fc33acb9d2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7a998f2a913cad153f2e155bbe0351affef22b40b0cc779762e2ba2e0fded309",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f74bfadaedc19202d6cc9484b63ed24a761a882e43679fd3af7bbb47de4751ea"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPN27J7XBDX67K4MW9B7EFC",
+    "object": "chat.completion",
+    "created": 1798204105,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Correct correspondence and computation QR = 9 x 2/5 = 3.6 cm, answer (D).\"}]}]}",
+          "reasoning": "Correct: QR = 3.6. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Correct: QR = 3.6. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798204104290,
+                        "endTime": 1798204105449,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fa094606341515c8c0145217806f466b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000096835",
+              "marketCost": "0.000096835",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000096835",
+              "inferenceCost": "0.000096835",
+              "inputInferenceCost": "0.00007839",
+              "outputInferenceCost": "0.000018445",
+              "generationId": "gen_01MAPN27J7XBDX67K4MW9B7EFC"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1206,
+      "completion_tokens": 85,
+      "total_tokens": 1291,
+      "cost": 9.6835e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.6835e-05,
+      "gateway_cost": 9.6835e-05
+    },
+    "system_fingerprint": "fp_3fxpnmswqt",
+    "generationId": "gen_01MAPN27J7XBDX67K4MW9B7EFC"
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s4-q25",
+    "job": "94cfecf34e50c49277d2fdf3d263ecebc6d01e740d00be1904a15f31d1a2cb9d",
+    "candidate": "5be8cbac19f2df23686aadd5cd025832b9aa9b9a439cac3ace7d51f63faffb72",
+    "prompt_sha256": "86bcd000cdfe8068dbc75e70e6613984f272697b03a52b0e836893fd271e3f6d",
+    "request": "c4f7cd6ee70dcc853485940d4286a60204b5ec8523b4c505d5ebb4faf251de5c",
+    "reserved": 5564,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q25",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: It is a form of Government where people elect their leaders. / Dictatorship: A form of government where people have no role in selecting the ruler.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Election of leaders vs no role not explicitly stated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Government is accountable to the citizens. / Dictatorship: Government is not accountable to the citizens.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Accountability not mentioned"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Power lies with the people / Dictatorship: Power lies with one person or small group of people.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Decisions by elected representatives per people's will vs single leader/small group"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Free & fair elections are held at regular intervals. / Dictatorship: Either elections are not held or they are nor free and fair.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Elections not discussed"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: People enjoy rights and freedom / Dictatorship: People do not get rights and freedom.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Rights and freedoms enjoyed vs limited/suppressed"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1231,
+      "completion_tokens": 274,
+      "total_tokens": 1505,
+      "cost": 0.000139473,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000139473,
+      "gateway_cost": 0.000139473
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:44:10Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Election of leaders vs no role not explicitly stated\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Accountability not mentioned\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Decisions by elected representatives per people's will vs single leader/small group\",\"evidence\":\"| **Decision Making** | Decisions are made by elected representatives based on the will of the people. | Decisions are made by a single leader or a small group without public consent. |\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Elections not discussed\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Rights and freedoms enjoyed vs limited/suppressed\",\"evidence\":\"| **Rights and Freedoms** | Citizens enjoy fundamental rights and freedom of speech and expression. | Citizens have limited rights, and dissent is often suppressed by the state. |\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional distinct point beyond credited items\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2bb8d00f25b518a3c11465e0f767ea6683da3458b8701f2952c7fe6553c5fe41",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "26036fc8d60d3db6e73f862455911c94e2af5fd4c2e1dfa4b2c2f1493db49413",
+      "answer_sha256": "1354685c0450278a368c5a210f36138c40ad905095d2c1009ec92cdfa7604097",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c4f7cd6ee70dcc853485940d4286a60204b5ec8523b4c505d5ebb4faf251de5c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a703fc3d7c585cfbb686994fc6f736300c16e8e75a9e14677a271b2ba9073db9"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM84TDZBAMREJAPA7MRN5JR",
+    "object": "chat.completion",
+    "created": 1798123451,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Election of leaders vs no role not explicitly stated\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Accountability not mentioned\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Decisions by elected representatives per people's will vs single leader/small group\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Elections not discussed\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Rights and freedoms enjoyed vs limited/suppressed\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional distinct point beyond credited items\"}]}]}",
+          "reasoning": "Two distinct points: decision-making/power with people vs one person (item 2), and rights/freedoms (item 4). Award 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Two distinct points: decision-making/power with people vs one person (item 2), and rights/freedoms (item 4). Award 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123448790,
+                        "endTime": 1798123451504,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "af2a65f7ddb340458319bbd05350d7ad",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000139473",
+              "marketCost": "0.000139473",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000139473",
+              "inferenceCost": "0.000139473",
+              "inputInferenceCost": "0.000080015",
+              "outputInferenceCost": "0.000059458",
+              "generationId": "gen_01MAM84TDZBAMREJAPA7MRN5JR"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1231,
+      "completion_tokens": 274,
+      "total_tokens": 1505,
+      "cost": 0.000139473,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000139473,
+      "gateway_cost": 0.000139473
+    },
+    "system_fingerprint": "fp_nw1eeq0i01",
+    "generationId": "gen_01MAM84TDZBAMREJAPA7MRN5JR"
+  }
+}

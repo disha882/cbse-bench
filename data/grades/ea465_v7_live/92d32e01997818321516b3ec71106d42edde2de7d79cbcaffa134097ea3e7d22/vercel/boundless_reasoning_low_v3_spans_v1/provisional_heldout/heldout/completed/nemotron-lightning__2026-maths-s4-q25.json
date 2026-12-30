@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-maths-s4-q25",
+    "job": "40a87abf2c194cd2440f738dea483e18def1ee973f9835d11480cae1f9bc1443",
+    "candidate": "f0f5f6f69662bf662aa9b6effb2738ecc93c14dfa6ae46c51bb6776939018f31",
+    "prompt_sha256": "60a61f70f25849f2d4f51d9f1adea3f4ce454a5af11b5a80e562b99a48ae0c70",
+    "request": "cf54262363d2362f0938e433183880e6ec9eb66f94fa0e8dea06fd2d9fa2dd42",
+    "reserved": 5514,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q25",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "\\alpha + \\beta = \\frac{16}{5}, \\alpha \\beta = -2",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sum 16/5 and product -2 both shown"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore \\frac{\\alpha}{\\beta} + \\frac{\\beta}{\\alpha} = \\frac{(\\alpha+\\beta)^2 - 2\\alpha\\beta}{\\alpha\\beta} = \\frac{(\\frac{16}{5})^2 + 4}{-2}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct identity and substitution shown"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= -\\frac{356}{50} \\text{ or } -\\frac{178}{25}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Final answer -178/25 correct"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1405,
+      "completion_tokens": 142,
+      "total_tokens": 1547,
+      "cost": 0.000122139,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000122139,
+      "gateway_cost": 0.000122139
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:34:50Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sum 16/5 and product -2 both shown\",\"evidence\":\"Sum of zeroes: \\\\(\\\\alpha + \\\\beta = \\\\frac{16}{5}\\\\)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct identity and substitution shown\",\"evidence\":\"\\\\frac{\\\\alpha}{\\\\beta} + \\\\frac{\\\\beta}{\\\\alpha} = \\\\frac{\\\\alpha^2 + \\\\beta^2}{\\\\alpha\\\\beta} = \\\\frac{(\\\\alpha + \\\\beta)^2 - 2\\\\alpha\\\\beta}{\\\\alpha\\\\beta}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Final answer -178/25 correct\",\"evidence\":\"= -\\\\frac{178}{25}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "75da32cfaf8207edab1a36ea4c3e5708e201d59c4860eb7b808b5c633961bdf0",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bfc6db2e21f1efc57539f55b331294fa9b1fabfbb7446cb05e73884affeb122d",
+      "answer_sha256": "6d7e3ea83f3a736dfa60a6c316725f68c37b8c29f25c6821323e050e7e430400",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cf54262363d2362f0938e433183880e6ec9eb66f94fa0e8dea06fd2d9fa2dd42",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e0de6c85defaeef9de36bd1d3a9b0bc2bcf35afbe1a5e7ed676dafef1e9f32a3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNB78D9TSQ9TN31KXV6BXN",
+    "object": "chat.completion",
+    "created": 1798137291,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Sum 16/5 and product -2 both shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Correct identity and substitution shown\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Final answer -178/25 correct\"}]}]}",
+          "reasoning": "All correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137290042,
+                        "endTime": 1798137291358,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fbea0b9fd16a4aa998515669059a7ea7",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000122139",
+              "marketCost": "0.000122139",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000122139",
+              "inferenceCost": "0.000122139",
+              "inputInferenceCost": "0.000091325",
+              "outputInferenceCost": "0.000030814",
+              "generationId": "gen_01MAMNB78D9TSQ9TN31KXV6BXN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1405,
+      "completion_tokens": 142,
+      "total_tokens": 1547,
+      "cost": 0.000122139,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000122139,
+      "gateway_cost": 0.000122139
+    },
+    "system_fingerprint": "fp_u5wymadrdw",
+    "generationId": "gen_01MAMNB78D9TSQ9TN31KXV6BXN"
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-english-s2-q10",
+    "job": "04835c29d91acc15d5b4fa1418ef02883656ef23f175814f3d9e7959fa659518",
+    "candidate": "f1e65694474fa8ade006fb00aed44d495c062e7040463caf5545eb42f0db71bb",
+    "prompt_sha256": "db13f3cc40b0ed394ac4a96a6a919d5128e9e41d4e14f27f28be0425a47070c5",
+    "request": "c83b7ca5c29cd8b5c6691c86ae958d5db599406f4fa66ff33d26a9d928c743fd",
+    "reserved": 5616,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-english-s2-q10",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": 6.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Lencho: Poor farmer, dependent on crops for survival",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Lencho described as a farmer dependent on crops"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Lencho: Corn fields destroyed by hailstorm, ruined him and left his family on the verge of starvation",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Crops lost due to hailstorm"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Lencho: Responds with unshakable faith in God",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Writes letter to God showing faith"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Lencho: Asks for 100 pesos to survive, when receives less money than requested, still believed God helped him",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "100 pesos/less money point not mentioned; postmaster detail only"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Lencho: Suspects the post office employees-shows his blind faith in God",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Suspicion of post office employees absent"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "Kisa Gotami: Kisa Gotami\u2019s only son died",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Kisa Gotami's only son dies; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "Kisa Gotami: Refuses to accept death",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Refusal to accept death not explicitly stated REVIEW:"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "Kisa Gotami: Went to Buddha to seek cure",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Goes to Buddha; mustard seed episode; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "a",
+        "step": "Kisa Gotami: But then realized that death is inevitable to all",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Realizes death is common to all; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "a",
+        "step": "Synthesis: Both suffered great loss",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both respond to losses with despair; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "a",
+        "step": "Synthesis: Lencho\u2019s loss is material",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Lencho's material loss of crops; not counted by enforced rule"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "a",
+        "step": "Synthesis: Kisa Gotami\u2019s loss is emotional",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Kisa's grief over son's death; not counted by enforced rule"
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "a",
+        "step": "Synthesis: But ultimately both try to come out of their loss / grief in their own way.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both eventually find a way to cope; not counted by enforced rule"
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "a",
+        "step": "Synthesis: Lencho overcomes his loss through strong faith and hope in God",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Overcoming via human kindness, not faith in God REVIEW:"
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "a",
+        "step": "Synthesis: Kisa Gotami overcomes her loss by gaining wisdom and acceptance through understanding the reality of human life/ Lets go of her attachment.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Overcomes grief through acceptance of reality; not counted by enforced rule"
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "b",
+        "step": "Pilot: Pilot was confident but when saw black clouds panicked at first",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 16,
+        "part": "",
+        "choice": "b",
+        "step": "Pilot: Then kept on flying",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 17,
+        "part": "",
+        "choice": "b",
+        "step": "Pilot: Showed his determination",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 18,
+        "part": "",
+        "choice": "b",
+        "step": "Pilot: Reveals his inner strength",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 19,
+        "part": "",
+        "choice": "b",
+        "step": "Pilot: Mystery of black aeroplane provides him hope and guidance",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 20,
+        "part": "",
+        "choice": "b",
+        "step": "Custard: Used to think of himself as a coward",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 21,
+        "part": "",
+        "choice": "b",
+        "step": "Custard: Real danger comes when the pirate attacked",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 22,
+        "part": "",
+        "choice": "b",
+        "step": "Custard: Fought bravely",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 23,
+        "part": "",
+        "choice": "b",
+        "step": "Custard: Saved and surprised everyone",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 24,
+        "part": "",
+        "choice": "b",
+        "step": "Custard: Perceived a true hero than a coward",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 25,
+        "part": "",
+        "choice": "b",
+        "step": "Custard: Unexpected courage and strength of custard was revealed, when everyone panicked",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 26,
+        "part": "",
+        "choice": "b",
+        "step": "Contrast: Both faced unexpected danger",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 27,
+        "part": "",
+        "choice": "b",
+        "step": "Contrast: But dealt courageously in their respective situations",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 28,
+        "part": "",
+        "choice": "b",
+        "step": "Contrast: Both show their inner and true strength when faced danger",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      },
+      {
+        "step_index": 29,
+        "part": "",
+        "choice": "b",
+        "step": "Contrast: Ultimately saved themselves from their predicaments",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2514,
+      "completion_tokens": 1976,
+      "total_tokens": 4490,
+      "cost": 0.000592202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 655,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000592202,
+      "gateway_cost": 0.000592202
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:24:06Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Lencho described as a farmer dependent on crops\",\"evidence\":\"Lencho, a farmer, loses his crops due to a hailstorm. Initially, he is devastated but then writes a letter to God asking for help, showing his faith.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Crops lost due to hailstorm\",\"evidence\":\"Lencho, a farmer, loses his crops due to a hailstorm. Initially, he is devastated but then writes a letter to God asking for help, showing his faith.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Writes letter to God showing faith\",\"evidence\":\"Lencho, a farmer, loses his crops due to a hailstorm. Initially, he is devastated but then writes a letter to God asking for help, showing his faith.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"100 pesos/less money point not mentioned; postmaster detail only\",\"evidence\":\"Lencho's faith in God is tested when he receives a response to his letter, but it's actually the postmaster who helps him, teaching Lencho about the kindness of humans. Kisa Gotami understands that death is common to all and overcomes her grief by accepting the reality of life and death.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Suspicion of post office employees absent\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Kisa Gotami's only son dies\",\"evidence\":\"Kisa Gotami's only son dies. She goes to the Buddha, who tells her to bring a mustard seed from a house where no one has died. Unable to find such a house, she realizes the universality of suffering.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Refusal to accept death not explicitly stated REVIEW:\",\"evidence\":\"Kisa Gotami's only son dies. She goes to the Buddha, who tells her to bring a mustard seed from a house where no one has died. Unable to find such a house, she realizes the universality of suffering.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Goes to Buddha; mustard seed episode\",\"evidence\":\"Kisa Gotami's only son dies. She goes to the Buddha, who tells her to bring a mustard seed from a house where no one has died. Unable to find such a house, she realizes the universality of suffering.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Realizes death is common to all\",\"evidence\":\"Lencho's faith in God is tested when he receives a response to his letter, but it's actually the postmaster who helps him, teaching Lencho about the kindness of humans. Kisa Gotami understands that death is common to all and overcomes her grief by accepting the reality of life and death.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Both respond to losses with despair\",\"evidence\":\"Both characters respond to their losses with initial despair but eventually find a way to cope. Lencho through a renewed sense of community and faith in human kindness, and Kisa Gotami through a deeper understanding and acceptance of life's realities.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Lencho's material loss of crops\",\"evidence\":\"Lencho, a farmer, loses his crops due to a hailstorm. Initially, he is devastated but then writes a letter to God asking for help, showing his faith.\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Kisa's grief over son's death\",\"evidence\":\"Lencho's faith in God is tested when he receives a response to his letter, but it's actually the postmaster who helps him, teaching Lencho about the kindness of humans. Kisa Gotami understands that death is common to all and overcomes her grief by accepting the reality of life and death.\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Both eventually find a way to cope\",\"evidence\":\"Both characters respond to their losses with initial despair but eventually find a way to cope. Lencho through a renewed sense of community and faith in human kindness, and Kisa Gotami through a deeper understanding and acceptance of life's realities.\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Overcoming via human kindness, not faith in God REVIEW:\",\"evidence\":\"Both characters respond to their losses with initial despair but eventually find a way to cope. Lencho through a renewed sense of community and faith in human kindness, and Kisa Gotami through a deeper understanding and acceptance of life's realities.\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Overcomes grief through acceptance of reality\",\"evidence\":\"Lencho's faith in God is tested when he receives a response to his letter, but it's actually the postmaster who helps him, teaching Lencho about the kindness of humans. Kisa Gotami understands that death is common to all and overcomes her grief by accepting the reality of life and death.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":23,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":24,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":25,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":26,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":27,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":29,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":30,\"awarded\":true,\"awarded_marks\":2,\"attempted\":true,\"reason\":\"Coherent, organised expression within word limit\",\"evidence\":\"Both characters respond to their losses with initial despair but eventually find a way to cope. Lencho through a renewed sense of community and faith in human kindness, and Kisa Gotami through a deeper understanding and acceptance of life's realities.\"},{\"item\":31,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Mostly accurate; minor misinterpretation of Lencho's ending REVIEW:\",\"evidence\":\"Lencho's faith in God is tested when he receives a response to his letter, but it's actually the postmaster who helps him, teaching Lencho about the kindness of humans. Kisa Gotami understands that death is common to all and overcomes her grief by accepting the reality of life and death.\"},{\"item\":32,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":33,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted\",\"evidence\":null},{\"item\":34,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Relevant point on postmaster's kindness\",\"evidence\":\"Lencho's faith in God is tested when he receives a response to his letter, but it's actually the postmaster who helps him, teaching Lencho about the kindness of humans. Kisa Gotami understands that death is common to all and overcomes her grief by accepting the reality of life and death.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 459,
+          "end": 608,
+          "quote": "Lencho, a farmer, loses his crops due to a hailstorm. Initially, he is devastated but then writes a letter to God asking for help, showing his faith."
+        },
+        {
+          "start": 689,
+          "end": 888,
+          "quote": "Kisa Gotami's only son dies. She goes to the Buddha, who tells her to bring a mustard seed from a house where no one has died. Unable to find such a house, she realizes the universality of suffering."
+        },
+        {
+          "start": 947,
+          "end": 1235,
+          "quote": "Lencho's faith in God is tested when he receives a response to his letter, but it's actually the postmaster who helps him, teaching Lencho about the kindness of humans. Kisa Gotami understands that death is common to all and overcomes her grief by accepting the reality of life and death."
+        },
+        {
+          "start": 1283,
+          "end": 1534,
+          "quote": "Both characters respond to their losses with initial despair but eventually find a way to cope. Lencho through a renewed sense of community and faith in human kindness, and Kisa Gotami through a deeper understanding and acceptance of life's realities."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 6.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s2-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8dd092e3f2b966892292f8a4dba3710fed835230b8f2388f5e3b81102b5720dd",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "0da09bf98a5417942e7c74cbad88fc7347007af5c4c6d8c70aae43c1a79b35a5",
+      "answer_sha256": "17b836bc7e18a7ae1541a63157d59988bf9faf613bcbf0f09b77bb4636b07e7b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c83b7ca5c29cd8b5c6691c86ae958d5db599406f4fa66ff33d26a9d928c743fd",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "9221bf71b30413281341c4b14a5fd98d18151712468002a689411ad75fe9b01d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMDVGSTCPF4EP45X8HSE6B4",
+    "object": "chat.completion",
+    "created": 1798129447,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Lencho described as a farmer dependent on crops\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Crops lost due to hailstorm\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Writes letter to God showing faith\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"100 pesos/less money point not mentioned; postmaster detail only\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Suspicion of post office employees absent\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Kisa Gotami's only son dies\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Refusal to accept death not explicitly stated REVIEW:\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Goes to Buddha; mustard seed episode\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Realizes death is common to all\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Both respond to losses with despair\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Lencho's material loss of crops\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Kisa's grief over son's death\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Both eventually find a way to cope\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Overcoming via human kindness, not faith in God REVIEW:\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Overcomes grief through acceptance of reality\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":23,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":24,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":25,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":26,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":27,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":29,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":30,\"awarded\":true,\"awarded_marks\":2,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Coherent, organised expression within word limit\"},{\"item\":31,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Mostly accurate; minor misinterpretation of Lencho's ending REVIEW:\"},{\"item\":32,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":33,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted\"},{\"item\":34,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Relevant point on postmaster's kindness\"}]}]}",
+          "reasoning": "Answer (a) chosen. Evaluate items 0\u201314 (choice a), rubric 30,31; b items not attempted; item 34 other relevant.\n\nSpans:\n- E0006: Lencho farmer, crops destroyed by hailstorm, writes letter to God showing faith \u2192 items 0,1,2.\n- Item 3: asks 100 pesos, receives less, still believed God helped \u2014 E0010 says receives response, postmaster helps, \"teaching Lencho about kindness of humans\" \u2014 not the 100 pesos/less money point. Not awarded.\n- Item 4: suspects post office employees \u2014 not present. No.\n- Item 5: Kisa's only son died \u2014 E0008 yes.\n- Item 6: refuses to accept death \u2014 not stated explicitly; she goes to Buddha... \"Unable to find such a house\" \u2014 refusal to accept death implied? She goes to Buddha to seek cure (item 7) \u2014 E0008 says goes to Buddha who tells mustard seed. Item 7 yes. Item 6: not clearly stated; arguably implied by seeking cure. I'll award item 7 only, item 6 REVIEW? Seeking cure implies not accepting death \u2014 I'll award 6 as implied? Conservative: award 7, not 6 (REVIEW maybe). I'll award 6 false.\n- Item 8: realized death inevitable \u2014 E0008/E0010 yes.\n- Item 9: both suffered great loss \u2014 E0004/E0012 yes.\n- Item 10: Lencho's loss material \u2014 E0006 crops lost \u2014 yes (implied). Award.\n- Item 11: Kisa's loss emotional \u2014 son died, grief \u2014 E0010 \"overcomes her grief\" \u2014 award.\n- Item 12: both try to come out of grief \u2014 E0012 yes.\n- Item 13: Lencho overcomes through faith in God \u2014 candidate says through community/human kindness, not faith \u2014 E0006 shows faith but overcoming via kindness. Not awarded (misinterpretation). REVIEW? Award false.\n- Item 14: Kisa overcomes via acceptance \u2014 E0010 yes.\n- Rubric Expression 2: answer is structured, coherent but somewhat off (misreads Lencho ending). Award expression 2? It's coherent, ~within word count. Award true 2. Accuracy 1: mostly accurate but Lencho ending wrong \u2014 award 1? Accuracy partial; award 1 true? The postmaster detail is accurate factually actually (postmaster did help). But Lencho didn't learn kindness\u2014he suspected employees. The candidate's interpretation is inaccurate. Award accuracy false? I'll award 1 mark true with REVIEW? Give accuracy true (facts mostly correct) \u2014 hmm. I'll award accuracy 1 true, noting minor misinterpretation.\n- Item 34 other relevant: accepts_other_relevant true; candidate's point about postmaster's kindness could be other relevant \u2014 award 1? It's a valid relevant point. Award true 1.\n- Items 15\u201329, 32, 33 (choice b): not attempted, attempted=false, awarded false, evidence null.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Answer (a) chosen. Evaluate items 0\u201314 (choice a), rubric 30,31; b items not attempted; item 34 other relevant.\n\nSpans:\n- E0006: Lencho farmer, crops destroyed by hailstorm, writes letter to God showing faith \u2192 items 0,1,2.\n- Item 3: asks 100 pesos, receives less, still believed God helped \u2014 E0010 says receives response, postmaster helps, \"teaching Lencho about kindness of humans\" \u2014 not the 100 pesos/less money point. Not awarded.\n- Item 4: suspects post office employees \u2014 not present. No.\n- Item 5: Kisa's only son died \u2014 E0008 yes.\n- Item 6: refuses to accept death \u2014 not stated explicitly; she goes to Buddha... \"Unable to find such a house\" \u2014 refusal to accept death implied? She goes to Buddha to seek cure (item 7) \u2014 E0008 says goes to Buddha who tells mustard seed. Item 7 yes. Item 6: not clearly stated; arguably implied by seeking cure. I'll award item 7 only, item 6 REVIEW? Seeking cure implies not accepting death \u2014 I'll award 6 as implied? Conservative: award 7, not 6 (REVIEW maybe). I'll award 6 false.\n- Item 8: realized death inevitable \u2014 E0008/E0010 yes.\n- Item 9: both suffered great loss \u2014 E0004/E0012 yes.\n- Item 10: Lencho's loss material \u2014 E0006 crops lost \u2014 yes (implied). Award.\n- Item 11: Kisa's loss emotional \u2014 son died, grief \u2014 E0010 \"overcomes her grief\" \u2014 award.\n- Item 12: both try to come out of grief \u2014 E0012 yes.\n- Item 13: Lencho overcomes through faith in God \u2014 candidate says through community/human kindness, not faith \u2014 E0006 shows faith but overcoming via kindness. Not awarded (misinterpretation). REVIEW? Award false.\n- Item 14: Kisa overcomes via acceptance \u2014 E0010 yes.\n- Rubric Expression 2: answer is structured, coherent but somewhat off (misreads Lencho ending). Award expression 2? It's coherent, ~within word count. Award true 2. Accuracy 1: mostly accurate but Lencho ending wrong \u2014 award 1? Accuracy partial; award 1 true? The postmaster detail is accurate factually actually (postmaster did help). But Lencho didn't learn kindness\u2014he suspected employees. The candidate's interpretation is inaccurate. Award accuracy false? I'll award 1 mark true with REVIEW? Give accuracy true (facts mostly correct) \u2014 hmm. I'll award accuracy 1 true, noting minor misinterpretation.\n- Item 34 other relevant: accepts_other_relevant true; candidate's point about postmaster's kindness could be other relevant \u2014 award 1? It's a valid relevant point. Award true 1.\n- Items 15\u201329, 32, 33 (choice b): not attempted, attempted=false, awarded false, evidence null.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798129435530,
+                        "endTime": 1798129447254,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "d937e77ab46464b3549f6bdfba510c24",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000592202",
+              "marketCost": "0.000592202",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000592202",
+              "inferenceCost": "0.000592202",
+              "inputInferenceCost": "0.00016341",
+              "outputInferenceCost": "0.000428792",
+              "generationId": "gen_01MAMDVGSTCPF4EP45X8HSE6B4"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2514,
+      "completion_tokens": 1976,
+      "total_tokens": 4490,
+      "cost": 0.000592202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 655,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000592202,
+      "gateway_cost": 0.000592202
+    },
+    "system_fingerprint": "fp_lq6nbk42b5",
+    "generationId": "gen_01MAMDVGSTCPF4EP45X8HSE6B4"
+  }
+}

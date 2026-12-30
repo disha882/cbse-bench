@@ -1,0 +1,512 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s5-q16",
+    "job": "4bc71a0ab0e5767dc8b50ceaaaac8bccf4cf49106ae2a066baedce0f53d4d9aa",
+    "candidate": "b1352e03ac90d770e0bd874bbf64ee2d3042c963a131085bc0889f7533677974",
+    "prompt_sha256": "db47e354b7107e7cc5e516734d0687404819052e22c84ffb9fae19031b1f7407",
+    "request": "6acdcdf8658889ee3f164458b982d744ebcc9401a6834e54b2d8d9a93dcedb89",
+    "reserved": 5136,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q16",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)(a)",
+        "choice": "a",
+        "step": "Zygote: It divides several times to form an embryo within the ovule.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Zygote develops into embryo; equivalent to scheme; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)(b)",
+        "choice": "a",
+        "step": "Ovule: It develops a tough coat and is gradually converted into a seed.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Ovule develops into seed; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "(i)(c)",
+        "choice": "a",
+        "step": "Ovary: Grows rapidly and ripens to form a fruit.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Ovary develops into fruit; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(i)(d)",
+        "choice": "a",
+        "step": "Sepals: They shrivel and fall off.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sepals wither and fall off; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "Germination is the process when the mature seed develops into a seedling under appropriate conditions.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Seed develops into seedling under suitable conditions; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(i)",
+        "choice": "b",
+        "step": "Vegetative propagation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Vegetative propagation named; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "Plants raised by vegetative propagation can bear flowers and fruits earlier than those produced from seeds.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Earlier flowering/fruiting advantage not stated"
+      },
+      {
+        "step_index": 7,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "Plants produced by vegetative propagation are genetically similar to the parent plant.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Genetically identical clones of parent stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "Plants that have lost the capacity to produce seed can reproduce by Vegetative propagation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Plants grown where seed formation difficult; equivalent; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "Roses, grapes, banana, orange, jasmine etc. (any two examples)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Rose and jasmine given; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "(iv)",
+        "choice": "b",
+        "step": "Regeneration is carried out by specialised cells. The organism which have those cells only can show regeneration.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Specialised cells needed for regeneration explained; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2026,
+      "completion_tokens": 711,
+      "total_tokens": 2737,
+      "cost": 0.000285977,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 222,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000285977,
+      "gateway_cost": 0.000285977
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:32:15Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Zygote develops into embryo; equivalent to scheme\",\"evidence\":\"- (a) **Zygote** \u2192 develops into an **embryo**\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Ovule develops into seed\",\"evidence\":\"- (b) **Ovule** \u2192 develops into a **seed**\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Ovary develops into fruit\",\"evidence\":\"- (c) **Ovary** \u2192 develops into a **fruit** (ovary wall becomes the pericarp)\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sepals wither and fall off\",\"evidence\":\"- (d) **Sepals** \u2192 wither and **fall off** (shed)\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Seed develops into seedling under suitable conditions\",\"evidence\":\"**(ii) Germination:** The process in which a seed sprouts and develops into a young plant (seedling) under suitable conditions of water, air and temperature.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Vegetative propagation named\",\"evidence\":\"**(i)** Vegetative propagation (asexual reproduction).\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Earlier flowering/fruiting advantage not stated\",\"evidence\":\"- The offspring are genetically identical (clones) of the parent, so desirable characters such as high yield and disease resistance are maintained.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Genetically identical clones of parent stated\",\"evidence\":\"- The offspring are genetically identical (clones) of the parent, so desirable characters such as high yield and disease resistance are maintained.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Plants grown where seed formation difficult; equivalent\",\"evidence\":\"- No seeds are required, so there is no wastage of reproductive material, and plants can be grown even where seed formation is difficult.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Rose and jasmine given\",\"evidence\":\"**(iii)** Rose and jasmine.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Specialised cells needed for regeneration explained\",\"evidence\":\"**(iv)** In most higher animals, specialised cells lose the ability to divide and dedifferentiate, so they cannot be reorganised to rebuild lost body parts. Hence regeneration is possible only in animals whose cells retain regenerative potential, e.g., *Planaria* and *Hydra*.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No extra relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 45,
+          "end": 91,
+          "quote": "- (a) **Zygote** \u2192 develops into an **embryo**"
+        },
+        {
+          "start": 92,
+          "end": 134,
+          "quote": "- (b) **Ovule** \u2192 develops into a **seed**"
+        },
+        {
+          "start": 135,
+          "end": 212,
+          "quote": "- (c) **Ovary** \u2192 develops into a **fruit** (ovary wall becomes the pericarp)"
+        },
+        {
+          "start": 213,
+          "end": 262,
+          "quote": "- (d) **Sepals** \u2192 wither and **fall off** (shed)"
+        },
+        {
+          "start": 264,
+          "end": 421,
+          "quote": "**(ii) Germination:** The process in which a seed sprouts and develops into a young plant (seedling) under suitable conditions of water, air and temperature."
+        }
+      ],
+      "b": [
+        {
+          "start": 431,
+          "end": 485,
+          "quote": "**(i)** Vegetative propagation (asexual reproduction)."
+        },
+        {
+          "start": 516,
+          "end": 663,
+          "quote": "- The offspring are genetically identical (clones) of the parent, so desirable characters such as high yield and disease resistance are maintained."
+        },
+        {
+          "start": 664,
+          "end": 801,
+          "quote": "- No seeds are required, so there is no wastage of reproductive material, and plants can be grown even where seed formation is difficult."
+        },
+        {
+          "start": 803,
+          "end": 830,
+          "quote": "**(iii)** Rose and jasmine."
+        },
+        {
+          "start": 832,
+          "end": 1108,
+          "quote": "**(iv)** In most higher animals, specialised cells lose the ability to divide and dedifferentiate, so they cannot be reorganised to rebuild lost body parts. Hence regeneration is possible only in animals whose cells retain regenerative potential, e.g., *Planaria* and *Hydra*."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Zygote develops into embryo; equivalent to scheme",
+        "evidence": "- (a) **Zygote** \u2192 develops into an **embryo**"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Ovule develops into seed",
+        "evidence": "- (b) **Ovule** \u2192 develops into a **seed**"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Ovary develops into fruit",
+        "evidence": "- (c) **Ovary** \u2192 develops into a **fruit** (ovary wall becomes the pericarp)"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Sepals wither and fall off",
+        "evidence": "- (d) **Sepals** \u2192 wither and **fall off** (shed)"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Seed develops into seedling under suitable conditions",
+        "evidence": "**(ii) Germination:** The process in which a seed sprouts and develops into a young plant (seedling) under suitable conditions of water, air and temperature."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Vegetative propagation named",
+        "evidence": "**(i)** Vegetative propagation (asexual reproduction)."
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Earlier flowering/fruiting advantage not stated",
+        "evidence": "- The offspring are genetically identical (clones) of the parent, so desirable characters such as high yield and disease resistance are maintained."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Genetically identical clones of parent stated",
+        "evidence": "- The offspring are genetically identical (clones) of the parent, so desirable characters such as high yield and disease resistance are maintained."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Plants grown where seed formation difficult; equivalent",
+        "evidence": "- No seeds are required, so there is no wastage of reproductive material, and plants can be grown even where seed formation is difficult."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Rose and jasmine given",
+        "evidence": "**(iii)** Rose and jasmine."
+      },
+      {
+        "item": 10,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Specialised cells needed for regeneration explained",
+        "evidence": "**(iv)** In most higher animals, specialised cells lose the ability to divide and dedifferentiate, so they cannot be reorganised to rebuild lost body parts. Hence regeneration is possible only in animals whose cells retain regenerative potential, e.g., *Planaria* and *Hydra*."
+      },
+      {
+        "item": 11,
+        "awarded": false,
+        "attempted": null,
+        "reason": "No extra relevant point beyond scheme",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "fcc97c16d1ac708c7905779ac017443fc8fed3370ae50011d91b18418eb372be",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f95724afd122e47c4f7dbfea442879fd02daa27b755c4a0c5495db849a62fddb",
+      "answer_sha256": "404e4844e38f188fcd12effbfbe3ff1c6d18bf421850b68344643baab6418648",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6acdcdf8658889ee3f164458b982d744ebcc9401a6834e54b2d8d9a93dcedb89",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "14e8db1c3f1357ad9b9c90b9790864f360e7031f2aa3406f3cdab4b4ea76660d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHRGSAT1X0PWH7Q0P8QAP1",
+    "object": "chat.completion",
+    "created": 1798133536,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Zygote develops into embryo; equivalent to scheme\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Ovule develops into seed\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Ovary develops into fruit\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Sepals wither and fall off\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Seed develops into seedling under suitable conditions\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Vegetative propagation named\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Earlier flowering/fruiting advantage not stated\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Genetically identical clones of parent stated\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Plants grown where seed formation difficult; equivalent\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Rose and jasmine given\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Specialised cells needed for regeneration explained\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme\"}]}]}",
+          "reasoning": "Evaluate items 0-11. Choice A answered fully; B also answered. Both OR branches answered \u2014 evaluate both independently.\n\nItem 0: zygote\u2192embryo within ovule \u2014 E0003 says develops into embryo; \"within ovule\" missing but acceptable? Scheme: divides to form embryo within ovule. E0003 just \"develops into an embryo\" \u2014 award, equivalent. Item 1: seed \u2713. Item 2: fruit \u2713. Item 3: fall off \u2713. Item 4: germination \u2713. Item 5: vegetative propagation \u2713. Item 6: earlier flowers/fruits \u2014 not stated. Item 7: genetically similar \u2713 (E0011). Item 8: lost seed capacity can reproduce \u2014 E0012 \"plants can be grown even where seed formation is difficult\" \u2014 close enough? \"No seeds required... grown even where seed formation is difficult\" \u2014 equivalent, award. Item 9: rose, jasmine \u2713. Item 10: specialised cells \u2713 (E0014). Item 11: other relevant \u2014 null.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Evaluate items 0-11. Choice A answered fully; B also answered. Both OR branches answered \u2014 evaluate both independently.\n\nItem 0: zygote\u2192embryo within ovule \u2014 E0003 says develops into embryo; \"within ovule\" missing but acceptable? Scheme: divides to form embryo within ovule. E0003 just \"develops into an embryo\" \u2014 award, equivalent. Item 1: seed \u2713. Item 2: fruit \u2713. Item 3: fall off \u2713. Item 4: germination \u2713. Item 5: vegetative propagation \u2713. Item 6: earlier flowers/fruits \u2014 not stated. Item 7: genetically similar \u2713 (E0011). Item 8: lost seed capacity can reproduce \u2014 E0012 \"plants can be grown even where seed formation is difficult\" \u2014 close enough? \"No seeds required... grown even where seed formation is difficult\" \u2014 equivalent, award. Item 9: rose, jasmine \u2713. Item 10: specialised cells \u2713 (E0014). Item 11: other relevant \u2014 null.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133531456,
+                        "endTime": 1798133536869,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "1a71ef2806a83819a78f794b5405a08e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000285977",
+              "marketCost": "0.000285977",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000285977",
+              "inferenceCost": "0.000285977",
+              "inputInferenceCost": "0.00013169",
+              "outputInferenceCost": "0.000154287",
+              "generationId": "gen_01MAMHRGSAT1X0PWH7Q0P8QAP1"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2026,
+      "completion_tokens": 711,
+      "total_tokens": 2737,
+      "cost": 0.000285977,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 222,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000285977,
+      "gateway_cost": 0.000285977
+    },
+    "system_fingerprint": "fp_79mtshuy2b",
+    "generationId": "gen_01MAMHRGSAT1X0PWH7Q0P8QAP1"
+  }
+}

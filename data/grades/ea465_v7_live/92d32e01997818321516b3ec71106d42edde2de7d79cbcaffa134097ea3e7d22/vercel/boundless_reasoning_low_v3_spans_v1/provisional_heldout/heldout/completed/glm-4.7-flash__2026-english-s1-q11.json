@@ -1,0 +1,354 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-english-s1-q11",
+    "job": "441af1c8dc44f4d3626c80bd50f018a733fdcbf860da986f48725afb020ba037",
+    "candidate": "8c0d79936b28b0b061df89dc93ccdfe91e92fd3ca63c61c7b1482f763a62ed7c",
+    "prompt_sha256": "96e8cee792e0d7ce58e6dc231d9f4204a88ed2b13969a92a570d157500db993c",
+    "request": "42ddd2d9ec3e0a73059c730e475801bfa58359096e5f3db3c5016be488970c13",
+    "reserved": 5910,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-english-s1-q11",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "I",
+        "choice": "a",
+        "step": "Pumphrey's excessive love nearly kills Tricki / She mistakes indulgence for care- Tricki becomes 'a bloated sausage' with 'rheumy eyes'",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Overindulgence as root cause of Tricki's illness stated"
+      },
+      {
+        "step_index": 1,
+        "part": "I",
+        "choice": "a",
+        "step": "At surgery too, she continued to send eggs, brandy, and other treats / She ignores Dr. Herriot's advice of giving him exercise and cutting down on chocolates / Love without discipline is harmful",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Eggs/brandy/ignoring vet's advice not mentioned; only generic rich food removal"
+      },
+      {
+        "step_index": 2,
+        "part": "I",
+        "choice": "a",
+        "step": "Real care means setting clear boundaries- importance of saying NO / Spoiling children with excess damages them",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "True care requires setting boundaries explicitly stated"
+      },
+      {
+        "step_index": 3,
+        "part": "II",
+        "choice": "b",
+        "step": "Matilda borrows a diamond necklace to look rich-loses it / Spends ten years in poverty repaying the debt for its replacement",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option II not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "II",
+        "choice": "b",
+        "step": "Final twist- the original necklace was fake / Matilda sacrificed her youth and health for one night of pretending / She equated worth with wealth/ physical appearance and social status",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option II not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "II",
+        "choice": "b",
+        "step": "Irony \u2013 the very thing she desired(the necklace) was fake / The chapter critiques how chasing social status leads to ruin / Pride and superficiality leads to misery / True worth lies in contentment",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option II not attempted"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "I",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "I",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "II",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "II",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 535,
+      "total_tokens": 2199,
+      "cost": 0.000224255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 101,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000224255,
+      "gateway_cost": 0.000224255
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:39:39Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Overindulgence as root cause of Tricki's illness stated\",\"evidence\":\"In \\\"A Triumph of Surgery,\\\" Mrs. Pumphrey\u2019s overindulgence and pampering are the root causes of Tricki\u2019s illness. Her failure to understand the dog's physical needs, prioritizing his comfort over health, leads to his lethargy. However, the vet\u2019s intervention\u2014removing the rich food and imposing strict discipline\u2014serves as a crucial lesson. It demonstrates that true care requires setting boundaries\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Eggs/brandy/ignoring vet's advice not mentioned; only generic rich food removal\",\"evidence\":\"In \\\"A Triumph of Surgery,\\\" Mrs. Pumphrey\u2019s overindulgence and pampering are the root causes of Tricki\u2019s illness. Her failure to understand the dog's physical needs, prioritizing his comfort over health, leads to his lethargy. However, the vet\u2019s intervention\u2014removing the rich food and imposing strict discipline\u2014serves as a crucial lesson. It demonstrates that true care requires setting boundaries\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"True care requires setting boundaries explicitly stated\",\"evidence\":\"In \\\"A Triumph of Surgery,\\\" Mrs. Pumphrey\u2019s overindulgence and pampering are the root causes of Tricki\u2019s illness. Her failure to understand the dog's physical needs, prioritizing his comfort over health, leads to his lethargy. However, the vet\u2019s intervention\u2014removing the rich food and imposing strict discipline\u2014serves as a crucial lesson. It demonstrates that true care requires setting boundaries\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option II not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option II not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option II not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Coherent, well-organised expression\",\"evidence\":\"In \\\"A Triumph of Surgery,\\\" Mrs. Pumphrey\u2019s overindulgence and pampering are the root causes of Tricki\u2019s illness. Her failure to understand the dog's physical needs, prioritizing his comfort over health, leads to his lethargy. However, the vet\u2019s intervention\u2014removing the rich food and imposing strict discipline\u2014serves as a crucial lesson. It demonstrates that true care requires setting boundaries\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Accurate content, appropriate length\",\"evidence\":\"In \\\"A Triumph of Surgery,\\\" Mrs. Pumphrey\u2019s overindulgence and pampering are the root causes of Tricki\u2019s illness. Her failure to understand the dog's physical needs, prioritizing his comfort over health, leads to his lethargy. However, the vet\u2019s intervention\u2014removing the rich food and imposing strict discipline\u2014serves as a crucial lesson. It demonstrates that true care requires setting boundaries\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option II not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option II not attempted\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 14,
+          "end": 412,
+          "quote": "In \"A Triumph of Surgery,\" Mrs. Pumphrey\u2019s overindulgence and pampering are the root causes of Tricki\u2019s illness. Her failure to understand the dog's physical needs, prioritizing his comfort over health, leads to his lethargy. However, the vet\u2019s intervention\u2014removing the rich food and imposing strict discipline\u2014serves as a crucial lesson. It demonstrates that true care requires setting boundaries"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s1-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3de6452c900731cbd63d6f1524ce357e1c3c0cc4d890922266625099a8a81a77",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "93ca02de0ddb424ffe6f5bcfb2faa5499f377b6251a150bf7bddd501d7883f72",
+      "answer_sha256": "50f1347c6b495f5f41c5f6759cda159da55e59120088a9e1bb4619e5986f3b77",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "42ddd2d9ec3e0a73059c730e475801bfa58359096e5f3db3c5016be488970c13",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a78b8ce42c5a34a23c23f844a51e7428471e6ed970feb8bf7c8c92ab455ebb4e"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXJSH6ABK0E6P9QR2R3828",
+    "object": "chat.completion",
+    "created": 1798112379,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Overindulgence as root cause of Tricki's illness stated\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Eggs/brandy/ignoring vet's advice not mentioned; only generic rich food removal\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"True care requires setting boundaries explicitly stated\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option II not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option II not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option II not attempted\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Coherent, well-organised expression\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Accurate content, appropriate length\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option II not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option II not attempted\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme\"}]}]}",
+          "reasoning": "Answer chose Option I. Points: [0] excessive love nearly kills Tricki \u2014 \"overindulgence... root causes of Tricki's illness\" \u2014 yes, awarded. [1] eggs/brandy/ignoring advice \u2014 not mentioned; \"removing the rich food\" \u2014 that's Herriot's treatment, not her sending treats. Not awarded. [2] boundaries \u2014 yes. Rubric expression/accuracy for I: award. II items not attempted. Other relevant: no.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Answer chose Option I. Points: [0] excessive love nearly kills Tricki \u2014 \"overindulgence... root causes of Tricki's illness\" \u2014 yes, awarded. [1] eggs/brandy/ignoring advice \u2014 not mentioned; \"removing the rich food\" \u2014 that's Herriot's treatment, not her sending treats. Not awarded. [2] boundaries \u2014 yes. Rubric expression/accuracy for I: award. II items not attempted. Other relevant: no.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112372291,
+                        "endTime": 1798112379781,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bfc81ecaaf25f889e284c1e1fa1272cf",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000224255",
+              "marketCost": "0.000224255",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000224255",
+              "inferenceCost": "0.000224255",
+              "inputInferenceCost": "0.00010816",
+              "outputInferenceCost": "0.000116095",
+              "generationId": "gen_01MAKXJSH6ABK0E6P9QR2R3828"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 535,
+      "total_tokens": 2199,
+      "cost": 0.000224255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 101,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000224255,
+      "gateway_cost": 0.000224255
+    },
+    "system_fingerprint": "fp_x12agxznyb",
+    "generationId": "gen_01MAKXJSH6ABK0E6P9QR2R3828"
+  }
+}

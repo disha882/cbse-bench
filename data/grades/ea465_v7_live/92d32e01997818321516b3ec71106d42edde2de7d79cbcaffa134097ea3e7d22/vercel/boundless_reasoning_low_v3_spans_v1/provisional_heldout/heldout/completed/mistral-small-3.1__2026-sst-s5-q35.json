@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s5-q35",
+    "job": "6a67ece3e3070e40052a8c10d4cd936643718cd09dee06b74cc768d4359e72d8",
+    "candidate": "fc3846d42dcf6c8faea46b72bfdbdb5f420ea7a672d6a433c4f43da6b8795c88",
+    "prompt_sha256": "cd4096db1a9d7a97a2622433835551c5f2c0e9832e675d63db276b78cb51db45",
+    "request": "8122afa5a797dbf5546d5050866b58bd0408252baab6494874c9f77e962a5cb0",
+    "reserved": 5893,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q35",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rapid improvement in technology has stimulated the globalisation process. For instance, the past fifty years have seen several improvements in transportation technology. This has made much faster delivery of goods across long distances possible at lower costs.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Transportation technology improvements reducing time and cost of moving goods explained."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Telecommunication facilities (tele graph, telephone including mobile phones, fax) are used to contact one another around the world, to access information instantly, and to communicate from remote areas.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Internet and mobile devices enabling faster global communication covered."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Support by satellite communication devices has further facilitated information and communication technology.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of satellite communication."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The internet has transformed the way we obtain and share information. The Internet also allows us to send instant electronic mail (e-mail) and talk (voice-mail) across the world at negligible costs.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Internet transforming access to and sharing of information explained."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1409,
+      "completion_tokens": 308,
+      "total_tokens": 1717,
+      "cost": 0.000158421,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000158421,
+      "gateway_cost": 0.000158421
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:21:15Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Transportation technology improvements reducing time and cost of moving goods explained.\",\"evidence\":\"2. **Efficient Transportation**: Technological progress in transportation, including faster and more reliable air and sea travel, has reduced the time and cost of moving goods and people. This has significantly boosted international trade and tourism.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Internet and mobile devices enabling faster global communication covered.\",\"evidence\":\"1. **Improved Communication**: Advancements in technology, such as the internet and mobile devices, have made communication faster and more efficient. This enables real-time interaction across the globe, facilitating international business and cultural exchange.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of satellite communication.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Internet transforming access to and sharing of information explained.\",\"evidence\":\"3. **Global Information Access**: The internet provides access to a vast amount of information, allowing businesses and individuals to stay informed about global trends and opportunities. This knowledge sharing is crucial for global economic integration.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"E-commerce point is other relevant but cap of 3 already reached.\",\"evidence\":\"4. **E-commerce and Digital Platforms**: The rise of e-commerce platforms has made it easier for businesses to reach global markets. Digital platforms enable transactions and services to be conducted online, breaking down geographical barriers.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "eeaa928254ec6a6e2eb46972235bed0b3bbf6b5a88ce8df6188f872b499b4b01",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bf1d0e14bc340ea7e1f3b20b558006de29760783b50dc758ed8dfa46816e93eb",
+      "answer_sha256": "763fa9e4e2c614dd92540fe31e3883cc5948d253d376492a7833e2d9c7e3be88",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8122afa5a797dbf5546d5050866b58bd0408252baab6494874c9f77e962a5cb0",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "011fcff9230277ea1f58663ff5345dc72a9a7443d074c3748a590138b5592381"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMMJ9SWF6HXJYH8YP36ESPP",
+    "object": "chat.completion",
+    "created": 1798136476,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Transportation technology improvements reducing time and cost of moving goods explained.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Internet and mobile devices enabling faster global communication covered.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of satellite communication.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Internet transforming access to and sharing of information explained.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"E-commerce point is other relevant but cap of 3 already reached.\"}]}]}",
+          "reasoning": "Item0: transportation \u2014 E0003 yes. Item1: telecommunication \u2014 E0002 yes. Item2: satellite \u2014 no. Item3: internet/email \u2014 E0002/E0004 internet; item3 specifically internet transforming info sharing \u2014 E0004 yes. Item4 other relevant: e-commerce E0005 \u2014 but cap 3, any 3. Report all items.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item0: transportation \u2014 E0003 yes. Item1: telecommunication \u2014 E0002 yes. Item2: satellite \u2014 no. Item3: internet/email \u2014 E0002/E0004 internet; item3 specifically internet transforming info sharing \u2014 E0004 yes. Item4 other relevant: e-commerce E0005 \u2014 but cap 3, any 3. Report all items.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798136473461,
+                        "endTime": 1798136476879,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "91b8e9ac904a06b38c57b528bfb13a83",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000158421",
+              "marketCost": "0.000158421",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000158421",
+              "inferenceCost": "0.000158421",
+              "inputInferenceCost": "0.000091585",
+              "outputInferenceCost": "0.000066836",
+              "generationId": "gen_01MAMMJ9SWF6HXJYH8YP36ESPP"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1409,
+      "completion_tokens": 308,
+      "total_tokens": 1717,
+      "cost": 0.000158421,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000158421,
+      "gateway_cost": 0.000158421
+    },
+    "system_fingerprint": "fp_npbwjtdjka",
+    "generationId": "gen_01MAMMJ9SWF6HXJYH8YP36ESPP"
+  }
+}

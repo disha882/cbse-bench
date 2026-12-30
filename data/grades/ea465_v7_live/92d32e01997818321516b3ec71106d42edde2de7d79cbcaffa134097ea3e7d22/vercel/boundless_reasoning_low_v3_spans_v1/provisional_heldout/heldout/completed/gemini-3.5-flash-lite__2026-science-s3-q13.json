@@ -1,0 +1,229 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s3-q13",
+    "job": "8e346fc982c92431107a7fb238b92c3d2986c56b75ef12a190ad337203383083",
+    "candidate": "76fd6e80391f94b6ffe0f93fe9b17bba8cfcf045f0ddf5422e9c0830bc26eed7",
+    "prompt_sha256": "e6fbcfd73df79c96ebe97ba20a95b2498a8c06a17948b30cb1ff4cf123860bce",
+    "request": "80f1e3542d3d00b9f089e4b31601c83ef81601dfd777470d3025d6ec3b5eaaad",
+    "reserved": 5580,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q13",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Root pressure: Cells in the contact of the soil actively take up ions and creates a difference in concentration between roots and soil, water moves from soil to root to eliminate this difference.",
+        "marks": 1.5,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Root pressure: ion uptake creates concentration difference, water moves from soil to root."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Transpirational pull: Water lost through transpiration from aerial parts of plants, creates a suction which pulls water column from xylem cells of roots.",
+        "marks": 1.5,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Transpirational pull: water loss via transpiration creates suction pulling water up."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1217,
+      "completion_tokens": 119,
+      "total_tokens": 1336,
+      "cost": 0.000104928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000104928,
+      "gateway_cost": 0.000104928
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:03:15Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Root pressure: ion uptake creates concentration difference, water moves from soil to root.\",\"evidence\":\"1. **Root Pressure:** Root cells actively take up ions from the soil, creating a concentration difference. Water flows into the root xylem from the soil, creating a positive pressure that pushes water up to small heights.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Transpirational pull: water loss via transpiration creates suction pulling water up.\",\"evidence\":\"2. **Transpiration Pull:** Water is continuously lost in the form of water vapour from the stomata of leaves (transpiration). This creates a suction pull (low pressure) in the xylem cells of the leaves, which draws water upwards from the stems and roots into the leaves to replace the lost water.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q13"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ac47de60f41a73a134400018086acffbc3d5e5d4b5941beeb9c9296658fa9809",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "ce17e40d125031f4c21ee233d4c06da656578169ef19870dc4c24e8bcc8c9729",
+      "answer_sha256": "457c3401c5350ea499b0e2ef9fd6593aa40b3800711738de6625de2d5ef70c4a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "80f1e3542d3d00b9f089e4b31601c83ef81601dfd777470d3025d6ec3b5eaaad",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "adc95f956cbc5e7a1014ccf7b6cade927d7e175f172b167e1f744032688f3ff6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5SYR4RSHNPV4XXJFX3SQ6",
+    "object": "chat.completion",
+    "created": 1798120996,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Root pressure: ion uptake creates concentration difference, water moves from soil to root.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Transpirational pull: water loss via transpiration creates suction pulling water up.\"}]}]}",
+          "reasoning": "Both points covered.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both points covered.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120995606,
+                        "endTime": 1798120996570,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0bb471581fda8f725d2c5e2131a0f8ef",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000104928",
+              "marketCost": "0.000104928",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000104928",
+              "inferenceCost": "0.000104928",
+              "inputInferenceCost": "0.000079105",
+              "outputInferenceCost": "0.000025823",
+              "generationId": "gen_01MAM5SYR4RSHNPV4XXJFX3SQ6"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1217,
+      "completion_tokens": 119,
+      "total_tokens": 1336,
+      "cost": 0.000104928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000104928,
+      "gateway_cost": 0.000104928
+    },
+    "system_fingerprint": "fp_50zu9nb33j",
+    "generationId": "gen_01MAM5SYR4RSHNPV4XXJFX3SQ6"
+  }
+}

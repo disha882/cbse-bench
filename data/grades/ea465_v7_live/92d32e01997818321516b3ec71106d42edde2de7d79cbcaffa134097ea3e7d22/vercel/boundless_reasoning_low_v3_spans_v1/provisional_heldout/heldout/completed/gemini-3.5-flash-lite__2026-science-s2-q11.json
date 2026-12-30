@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s2-q11",
+    "job": "3c2786708c80860268cd59f1bcb78d154d0d663e595e2f61781f151cc1adf9df",
+    "candidate": "0ed2ecbc42cb49e817023565886240a9241be4edd9173e6f661b91050f89e020",
+    "prompt_sha256": "b2f6aadb8cf1ab0278192a9847837477e463fe748d13afe67676fc49eab56978",
+    "request": "c51646340ab2fe0207cf5ac9f34d3e76830150d6a48c887e38d37c66491f0996",
+    "reserved": 5464,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q11",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Variation provides chance for species to survive under unfavourable / changing environmental conditions.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States variation enables survival under changing conditions"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "e.g. if there were a population of bacteria living in temperate waters and if water temperature increased by global warming, most of these bacteria would die but the few variants resistant to heat would survive and grow further.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Bacteria heat-resistant variant example matches scheme"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1107,
+      "completion_tokens": 137,
+      "total_tokens": 1244,
+      "cost": 0.000101684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000101684,
+      "gateway_cost": 0.000101684
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:01:39Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States variation enables survival under changing conditions\",\"evidence\":\"Variations enable a species to adapt to changing environmental conditions, preventing its extinction.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Bacteria heat-resistant variant example matches scheme\",\"evidence\":\"If the temperature of a water body suddenly increases due to global warming, most bacteria living in that water might die. However, if a few heat-resistant variants of bacteria are present, they will survive, reproduce, and continue the species over time.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Other relevant point not needed; both scheme points awarded\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "49974ef70e7fa939bfaede3c1e4d805d3077737c2c88e1f7f7ae6d7d383be640",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b0197ce6d79d947da1cd74a4f79a8c7177972a77c25dd7adee038849726812f2",
+      "answer_sha256": "9f588d16d9194a1d8da95e96b2c904e3ddd7e6c642ccbe4d0d11122c2b8a86e2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c51646340ab2fe0207cf5ac9f34d3e76830150d6a48c887e38d37c66491f0996",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "54de965106eb96ebe8ff45f00f72d4475a78fe1859b241c9287ab04ddad64cdb"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5PZZE7WHTPN493F3VF599",
+    "object": "chat.completion",
+    "created": 1798120900,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States variation enables survival under changing conditions\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Bacteria heat-resistant variant example matches scheme\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Other relevant point not needed; both scheme points awarded\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120898564,
+                        "endTime": 1798120900452,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "06bca79d84cbb9e5ecc9142326e0591a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000101684",
+              "marketCost": "0.000101684",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000101684",
+              "inferenceCost": "0.000101684",
+              "inputInferenceCost": "0.000071955",
+              "outputInferenceCost": "0.000029729",
+              "generationId": "gen_01MAM5PZZE7WHTPN493F3VF599"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1107,
+      "completion_tokens": 137,
+      "total_tokens": 1244,
+      "cost": 0.000101684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000101684,
+      "gateway_cost": 0.000101684
+    },
+    "system_fingerprint": "fp_gcd8p7ckri",
+    "generationId": "gen_01MAM5PZZE7WHTPN493F3VF599"
+  }
+}

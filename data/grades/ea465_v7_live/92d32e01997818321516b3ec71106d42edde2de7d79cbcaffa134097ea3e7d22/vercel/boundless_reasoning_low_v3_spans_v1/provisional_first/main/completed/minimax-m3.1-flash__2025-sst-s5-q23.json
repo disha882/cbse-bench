@@ -1,0 +1,270 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s5-q23",
+    "job": "1f2028dba0f064e04d893d2f6caceff58f3d9cff52268d7d06aa08f975797938",
+    "candidate": "cad7760f775726525bd307f205b87cf58d9574e4b04c34eaae248841ada9c2f8",
+    "prompt_sha256": "fde809d8cb0c9378c27961ca32a4e82e974524841225c76c0aa0c6caa67e28ff",
+    "request": "88a4959abcee88773a0157e820145d4a892b4ddfea45456e8735c091edead52d",
+    "reserved": 1318,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "2a51e560b24b6b201a98333dc06f7bd5202fb390dcf1566477bc74c08374d08d",
+    "candidate_row_sha256": "cad7760f775726525bd307f205b87cf58d9574e4b04c34eaae248841ada9c2f8",
+    "rubric_sha256": "7da786eaf007770a1feff5f848c849d3fa86e0543360b15ea29add24681e86d7",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-sst-s5-q23",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "To ensure a fair proportion of women in the elected bodies.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Reserving seats for women ensures fair proportion in elected bodies"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "To enhance political education and awareness amongst women.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of political education/awareness"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Increase education and skill development among women.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of education/skill development"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Laws like Nari Shakti Vandan Adhiniyam, 2023 (Women Reservation Act, 2023) should be effectively implemented.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of Nari Shakti Vandan Adhiniyam"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1097,
+      "completion_tokens": 252,
+      "total_tokens": 1349,
+      "cost": 0.000125989,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000125989,
+      "gateway_cost": 0.000125989
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T09:00:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Reserving seats for women ensures fair proportion in elected bodies\",\"evidence\":\"1. Reserve a fixed proportion of seats for women in Parliament and state legislative assemblies.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of political education/awareness\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of education/skill development\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of Nari Shakti Vandan Adhiniyam\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Encouraging parties to nominate more women is a valid other relevant measure\",\"evidence\":\"2. Encourage political parties to nominate and elect more women candidates.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s5-q23"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "29eee629b4dbba6bee5cdc120daa302d3a30a258bf9ec380142905342fe0dfb0",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "7da786eaf007770a1feff5f848c849d3fa86e0543360b15ea29add24681e86d7",
+      "answer_sha256": "2a51e560b24b6b201a98333dc06f7bd5202fb390dcf1566477bc74c08374d08d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "88a4959abcee88773a0157e820145d4a892b4ddfea45456e8735c091edead52d",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c7518f06d26edd4025423c6d045dc073000907113445ea1499fb5a4f4ac4afa5"
+    }
+  },
+  "response": {
+    "id": "gen_01MARS90A7YR4VP3Y2FMC6TATA",
+    "object": "chat.completion",
+    "created": 1798275632,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Reserving seats for women ensures fair proportion in elected bodies\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of political education/awareness\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of education/skill development\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of Nari Shakti Vandan Adhiniyam\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Encouraging parties to nominate more women is a valid other relevant measure\"}]}]}",
+          "reasoning": "Two valid measures: seat reservation (matches [0]/[3] intent) and party nomination \u2014 other relevant. Award 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Two valid measures: seat reservation (matches [0]/[3] intent) and party nomination \u2014 other relevant. Award 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275629414,
+                        "endTime": 1798275632249,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "728c0795ecd1a0ceb4a0c772764bee42",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000125989",
+              "marketCost": "0.000125989",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000125989",
+              "inferenceCost": "0.000125989",
+              "inputInferenceCost": "0.000071305",
+              "outputInferenceCost": "0.000054684",
+              "generationId": "gen_01MARS90A7YR4VP3Y2FMC6TATA"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1097,
+      "completion_tokens": 252,
+      "total_tokens": 1349,
+      "cost": 0.000125989,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000125989,
+      "gateway_cost": 0.000125989
+    },
+    "system_fingerprint": "fp_1evu1dlew7",
+    "generationId": "gen_01MARS90A7YR4VP3Y2FMC6TATA"
+  }
+}

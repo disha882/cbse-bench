@@ -1,0 +1,373 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s2-q29",
+    "job": "9fb3903ca926000838ce9d2106e7c4bbb2c89e75057942ac1fdebf0422900ae5",
+    "candidate": "d15ae60c2f9f561e72948381990720a3c7365ce048602d706bffc1065ae385b4",
+    "prompt_sha256": "2321bffc21cd66ef44d1b3582511f1e47226a5b93e1836c66192ef91e4d2aa22",
+    "request": "105143a82c16bc07a6e6cf048f1be9ea8eacc6585ca81cde77484d2d8c8d960e",
+    "reserved": 5163,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q29",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a.i",
+        "choice": "a",
+        "step": "P - Ethanol / $C_2H_5OH$ / $CH_3CH_2OH$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Identified P as ethylene glycol, not ethanol; incorrect."
+      },
+      {
+        "step_index": 1,
+        "part": "a.ii.I",
+        "choice": "a",
+        "step": "$CH_3CH_2OH \\xrightarrow{conc. H_2SO_4, 443K} CH_2=CH_2 + H_2O$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Equation based on wrong compound; does not show ethanol to ethene."
+      },
+      {
+        "step_index": 2,
+        "part": "a.ii.II",
+        "choice": "a",
+        "step": "Dehydrating agent / Catalyst",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States conc. H2SO4 acts as dehydrating agent."
+      },
+      {
+        "step_index": 3,
+        "part": "a.iii",
+        "choice": "a",
+        "step": "Sweet smelling compound/ester is formed.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States ester (ethyl acetate) is formed via esterification."
+      },
+      {
+        "step_index": 4,
+        "part": "a.iii",
+        "choice": "a",
+        "step": "$CH_3COOH + C_2H_5OH \\xrightarrow{H^+} CH_3COOC_2H_5 + H_2O$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Equation uses glycol, not ethanol + ethanoic acid; incorrect."
+      },
+      {
+        "step_index": 5,
+        "part": "b.i",
+        "choice": "b",
+        "step": "Structural formula of benzene (hexagon with alternate double bonds).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      },
+      {
+        "step_index": 6,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Carbon cannot form $C^{4+}$ cation because removal of four electrons is energetically not possible. Carbon cannot form $C^{4-}$ anion because nucleus with six protons cannot hold ten electrons.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      },
+      {
+        "step_index": 7,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "Covalent bond",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      },
+      {
+        "step_index": 8,
+        "part": "b.iv",
+        "choice": "b",
+        "step": "Ethanol is converted to Ethanoic Acid by adding Alkaline $KMnO_4$/Acidified $K_2Cr_2O_7$ as oxidising agent.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      },
+      {
+        "step_index": 9,
+        "part": "b.v",
+        "choice": "b",
+        "step": "$CH_3COOC_2H_5 + NaOH \\rightarrow CH_3COONa + C_2H_5OH$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2338,
+      "completion_tokens": 588,
+      "total_tokens": 2926,
+      "cost": 0.000279566,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 159,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000279566,
+      "gateway_cost": 0.000279566
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:09:47Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Identified P as ethylene glycol, not ethanol; incorrect.\",\"evidence\":\"Hence, compound\u202fP is **ethane\u20111,2\u2011diol (ethylene glycol)**, \\\\(HOCH_{2}CH_{2}OH\\\\).\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Equation based on wrong compound; does not show ethanol to ethene.\",\"evidence\":\"HOCH_{2}CH_{2}OH \\\\;+\\\\; 2\\\\,H_{2}SO_{4}\\\\;\\\\xrightarrow{443\\\\,K}\\\\; (CH_{3}CH_{2})_{2}O \\\\;+\\\\; 2\\\\,H_{2}O \\\\;+\\\\; 2\\\\,SO_{2}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"States conc. H2SO4 acts as dehydrating agent.\",\"evidence\":\"Concentrated sulphuric acid acts as a **strong acid and dehydrating agent**; it protonates the alcohol oxygen, facilitates loss of water, and drives the condensation (dehydration) to give the ether.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"States ester (ethyl acetate) is formed via esterification.\",\"evidence\":\"The reaction is a **esterification** (Fischer esterification) of the diol with acetic acid, giving **ethyl acetate** and water.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Equation uses glycol, not ethanol + ethanoic acid; incorrect.\",\"evidence\":\"HOCH_{2}CH_{2}OH \\\\;+\\\\; 2\\\\,CH_{3}COOH \\\\;\\\\xrightarrow{H^{+}}\\\\; 2\\\\,CH_{3}COOCH_{2}CH_{2}OH \\\\;+\\\\; 2\\\\,H_{2}O\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 242,
+          "end": 323,
+          "quote": "Hence, compound\u202fP is **ethane\u20111,2\u2011diol (ethylene glycol)**, \\(HOCH_{2}CH_{2}OH\\)."
+        },
+        {
+          "start": 415,
+          "end": 528,
+          "quote": "HOCH_{2}CH_{2}OH \\;+\\; 2\\,H_{2}SO_{4}\\;\\xrightarrow{443\\,K}\\; (CH_{3}CH_{2})_{2}O \\;+\\; 2\\,H_{2}O \\;+\\; 2\\,SO_{2}"
+        },
+        {
+          "start": 617,
+          "end": 815,
+          "quote": "Concentrated sulphuric acid acts as a **strong acid and dehydrating agent**; it protonates the alcohol oxygen, facilitates loss of water, and drives the condensation (dehydration) to give the ether."
+        },
+        {
+          "start": 902,
+          "end": 1029,
+          "quote": "The reaction is a **esterification** (Fischer esterification) of the diol with acetic acid, giving **ethyl acetate** and water."
+        },
+        {
+          "start": 1034,
+          "end": 1137,
+          "quote": "HOCH_{2}CH_{2}OH \\;+\\; 2\\,CH_{3}COOH \\;\\xrightarrow{H^{+}}\\; 2\\,CH_{3}COOCH_{2}CH_{2}OH \\;+\\; 2\\,H_{2}O"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8b99b3b6906ed7f0b1724f6d25b7af008d9aaae90a224f05ad900cfbab879f0a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d2f0ba21371fbaf0c5dabc496ce2d4826ddd79e5944b1bdbb0394402ffd555d9",
+      "answer_sha256": "6edb911748dcd714f8c4610e78834ed8d09189a50606deec9a3eedc70d31378e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "105143a82c16bc07a6e6cf048f1be9ea8eacc6585ca81cde77484d2d8c8d960e",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e4ef503014dfba8ad301cb40fe06e1aec768ef58643fc1a4f53f20b9e9a2e291"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD1HYBSSSK17Q7B6NT4612",
+    "object": "chat.completion",
+    "created": 1798128588,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Identified P as ethylene glycol, not ethanol; incorrect.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Equation based on wrong compound; does not show ethanol to ethene.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"States conc. H2SO4 acts as dehydrating agent.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"States ester (ethyl acetate) is formed via esterification.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Equation uses glycol, not ethanol + ethanoic acid; incorrect.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"}]}]}",
+          "reasoning": "Candidate chose (a), wrong compound. Evaluate items 0-4; b items not attempted (attempted false, awarded false, evidence null).\n\nItem 0: P identified as ethylene glycol \u2014 incorrect. Attempted true, evidence E0005.\nItem 1: equation wrong. Attempted, E0009.\nItem 2: dehydrating agent mentioned \u2014 awarded, E0013.\nItem 3: ester formed \u2014 says esterification giving ethyl acetate \u2014 sweet smelling ester formed? They say ester formed; mark awarded? Scheme: \"Sweet smelling compound/ester is formed.\" They say esterification giving ethyl acetate. Awarded true, E0015.\nItem 4: equation wrong (uses glycol). Not awarded, E0017.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate chose (a), wrong compound. Evaluate items 0-4; b items not attempted (attempted false, awarded false, evidence null).\n\nItem 0: P identified as ethylene glycol \u2014 incorrect. Attempted true, evidence E0005.\nItem 1: equation wrong. Attempted, E0009.\nItem 2: dehydrating agent mentioned \u2014 awarded, E0013.\nItem 3: ester formed \u2014 says esterification giving ethyl acetate \u2014 sweet smelling ester formed? They say ester formed; mark awarded? Scheme: \"Sweet smelling compound/ester is formed.\" They say esterification giving ethyl acetate. Awarded true, E0015.\nItem 4: equation wrong (uses glycol). Not awarded, E0017.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128584697,
+                        "endTime": 1798128588543,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "35fa42d0be5a3a0ed5458e842ba5a929",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000279566",
+              "marketCost": "0.000279566",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000279566",
+              "inferenceCost": "0.000279566",
+              "inputInferenceCost": "0.00015197",
+              "outputInferenceCost": "0.000127596",
+              "generationId": "gen_01MAMD1HYBSSSK17Q7B6NT4612"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2338,
+      "completion_tokens": 588,
+      "total_tokens": 2926,
+      "cost": 0.000279566,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 159,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000279566,
+      "gateway_cost": 0.000279566
+    },
+    "system_fingerprint": "fp_wv2rhb5aoi",
+    "generationId": "gen_01MAMD1HYBSSSK17Q7B6NT4612"
+  }
+}

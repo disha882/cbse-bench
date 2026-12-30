@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-science-s5-q12",
+    "job": "9676a5c613d8a8a73d7e67b9eb1cb33674c802bbbdd52c77e22aafb817831293",
+    "candidate": "2e94977bb0fd6f95bdedb148cab2630440e44e90814f430ec81761d01309c130",
+    "prompt_sha256": "05c660a5d44a2dd9177df848f6ff7ba342c806b0ce39ee0ea285a80dfa44724d",
+    "request": "1d38c1fa648c65aa4e1c9e95cce5265677073636ed0e47f10545f8a1e51e5fdf",
+    "reserved": 5486,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q12",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Oxygenated blood from lungs comes to left atrium which pushes it to left ventricle $\\rightarrow$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Oxygenated blood from lungs returns to left atrium stated; LA to LV push not explicit but pulmonary circuit flow covered. REVIEW:"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Left ventricle contracts to push blood into aorta, to be sent to body parts $\\rightarrow$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Left ventricle pumps oxygenated blood via aorta to body stated."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Deoxygenated blood from body parts is collected and sent to right atrium $\\rightarrow$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Deoxygenated blood from body returns to right atrium via vena cava stated."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Right atrium pushes it to right ventricle, to be sent to lungs for oxygenation.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Right ventricle pumps deoxygenated blood to lungs for oxygenation stated."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1170,
+      "completion_tokens": 481,
+      "total_tokens": 1651,
+      "cost": 0.000180427,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 254,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000180427,
+      "gateway_cost": 0.000180427
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:34:48Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Oxygenated blood from lungs returns to left atrium stated; LA to LV push not explicit but pulmonary circuit flow covered. REVIEW:\",\"evidence\":\"1. **Pulmonary Circulation:** Deoxygenated blood is pumped from the right ventricle to the lungs via the pulmonary artery. Oxygenated blood then returns from the lungs to the left atrium through the pulmonary vein.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Left ventricle pumps oxygenated blood via aorta to body stated.\",\"evidence\":\"2. **Systemic Circulation:** Oxygenated blood is pumped from the left ventricle to the rest of the body via the aorta. Deoxygenated blood from the body tissues returns to the right atrium through the vena cava.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Deoxygenated blood from body returns to right atrium via vena cava stated.\",\"evidence\":\"2. **Systemic Circulation:** Oxygenated blood is pumped from the left ventricle to the rest of the body via the aorta. Deoxygenated blood from the body tissues returns to the right atrium through the vena cava.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Right ventricle pumps deoxygenated blood to lungs for oxygenation stated.\",\"evidence\":\"1. **Pulmonary Circulation:** Deoxygenated blood is pumped from the right ventricle to the lungs via the pulmonary artery. Oxygenated blood then returns from the lungs to the left atrium through the pulmonary vein.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q12"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cc6aec92641b621cbdc46871b1f4cdefb95fce27391031f04198ff4d984f9b28",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b8fcec06374f73cb971619e59dc3331123955a4b43807a486bc2acaf4389962c",
+      "answer_sha256": "c7c14c05f7cc48401d79973d2fe8ae6b64dcd1070f62dce7243343a6ee070fa9",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1d38c1fa648c65aa4e1c9e95cce5265677073636ed0e47f10545f8a1e51e5fdf",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "007641714098076bf4c9eff0df4fe2bac2acf1d743039679bbb272798d97b582"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7KMF854S6YMGM0FS1FV42",
+    "object": "chat.completion",
+    "created": 1798122889,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Oxygenated blood from lungs returns to left atrium stated; LA to LV push not explicit but pulmonary circuit flow covered. REVIEW:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Left ventricle pumps oxygenated blood via aorta to body stated.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Deoxygenated blood from body returns to right atrium via vena cava stated.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Right ventricle pumps deoxygenated blood to lungs for oxygenation stated.\"}]}]}",
+          "reasoning": "Map steps: [0] lungs\u2192left atrium\u2192left ventricle: E0002 covers lungs\u2192left atrium; left atrium\u2192left ventricle not stated. Hmm step 0 includes both. E0002 says oxygenated blood returns from lungs to left atrium \u2014 partial. Step 0 objective: oxygenated blood from lungs to left atrium, pushed to left ventricle. Missing atrium\u2192ventricle. I'd award? Strictly partial. Award [0]? The key content lungs\u2192LA present; LA\u2192LV missing. I'll award [0] as mostly covered? Better: award since main flow stated; but LA\u2192LV is part of step. I'll award [0] true (lungs\u2192LA present, LA\u2192LV arguably implied). Actually be strict: award [0] true with REVIEW? I'll award [0] true (lungs\u2192LA), [1] true (LV\u2192aorta\u2192body, E0003), [2] true (body\u2192right atrium, E0003), [3] true (RA\u2192RV\u2192lungs, E0002). Step 0's LA\u2192LV missing but pulmonary circuit covers lungs\u2194heart; award with note.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Map steps: [0] lungs\u2192left atrium\u2192left ventricle: E0002 covers lungs\u2192left atrium; left atrium\u2192left ventricle not stated. Hmm step 0 includes both. E0002 says oxygenated blood returns from lungs to left atrium \u2014 partial. Step 0 objective: oxygenated blood from lungs to left atrium, pushed to left ventricle. Missing atrium\u2192ventricle. I'd award? Strictly partial. Award [0]? The key content lungs\u2192LA present; LA\u2192LV missing. I'll award [0] as mostly covered? Better: award since main flow stated; but LA\u2192LV is part of step. I'll award [0] true (lungs\u2192LA present, LA\u2192LV arguably implied). Actually be strict: award [0] true with REVIEW? I'll award [0] true (lungs\u2192LA), [1] true (LV\u2192aorta\u2192body, E0003), [2] true (body\u2192right atrium, E0003), [3] true (RA\u2192RV\u2192lungs, E0002). Step 0's LA\u2192LV missing but pulmonary circuit covers lungs\u2194heart; award with note.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122885639,
+                        "endTime": 1798122889565,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ba9a897186b1b097c32b5b6f60252956",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000180427",
+              "marketCost": "0.000180427",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000180427",
+              "inferenceCost": "0.000180427",
+              "inputInferenceCost": "0.00007605",
+              "outputInferenceCost": "0.000104377",
+              "generationId": "gen_01MAM7KMF854S6YMGM0FS1FV42"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1170,
+      "completion_tokens": 481,
+      "total_tokens": 1651,
+      "cost": 0.000180427,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 254,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000180427,
+      "gateway_cost": 0.000180427
+    },
+    "system_fingerprint": "fp_ggx82d00rk",
+    "generationId": "gen_01MAM7KMF854S6YMGM0FS1FV42"
+  }
+}

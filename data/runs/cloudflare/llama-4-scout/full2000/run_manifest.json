@@ -1,0 +1,77 @@
+{
+  "provider": "cloudflare",
+  "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "data\\benchmark\\v3_full2000\\benchmark.jsonl",
+  "benchmark_hash": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+  "started_at": "2026-12-13T18:11:08.353422+00:00",
+  "max_output_tokens": 4096,
+  "max_retries": 3,
+  "temperature": 0.0,
+  "reasoning_effort": null,
+  "thinking_level": null,
+  "generation_config": {
+    "provider": "cloudflare",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "temperature": 0.0,
+    "max_output_tokens": 4096,
+    "reasoning_effort": null,
+    "base_url": null,
+    "openrouter_upstream_provider": null
+  },
+  "zero_budget": true,
+  "track_usage_only": true,
+  "quota_limits": null,
+  "neuron_rates": {
+    "@cf/zai-org/glm-4.7-flash": {
+      "input": 5500,
+      "output": 36400
+    },
+    "@cf/nvidia/nemotron-3-120b-a12b": {
+      "input": 45455,
+      "output": 136364
+    },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": {
+      "input": 24545,
+      "output": 77273
+    },
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+      "input": 31876,
+      "output": 50488
+    }
+  },
+  "finished_at": "2026-12-13T18:14:50.588296+00:00",
+  "processed_this_run": 4,
+  "completed_total": 1670,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 703159,
+  "usage_totals": {
+    "questions": 1268,
+    "requests": 1284,
+    "successes": 1264,
+    "errors": 4,
+    "empties": 0,
+    "prompt_tokens": 179673,
+    "completion_tokens": 521995,
+    "total_tokens": 701668,
+    "latency_ms": 16437881,
+    "finish_reasons": {
+      "stop": 1264
+    },
+    "estimated_neurons": {
+      "input": 4410.073784999998,
+      "output": 40336.119635000054,
+      "total": 44746.19341999998
+    }
+  },
+  "cumulative_neurons": 44746.19341999998,
+  "stopped_reason": null,
+  "successful_total": 1670,
+  "failed_total": 0,
+  "missing_total": 0,
+  "truncated_total": 0
+}

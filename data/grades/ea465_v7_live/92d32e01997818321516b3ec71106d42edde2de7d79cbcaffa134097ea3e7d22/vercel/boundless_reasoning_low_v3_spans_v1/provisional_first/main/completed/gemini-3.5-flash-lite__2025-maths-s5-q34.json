@@ -1,0 +1,449 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "gemini-3.5-flash-lite__2025-maths-s5-q34",
+    "job": "3fec0cf7875edf08cdb99d38fdc89fec3e6fa17924fd591696c029ac05da1998",
+    "candidate": "0e9b091484c4869b87d54ad511576f380c74ee89d5eeef558800a8f467c3c514",
+    "prompt_sha256": "c25d618cb4b641b740b3013cebfd54a30950c607404fb91dd8793e9c4683f060",
+    "request": "62e39d8105a97ab4572a2d3258db0033fe859432c8df508c5b77e3486afa7613",
+    "reserved": 2061,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261221_v1/gemini-3.5-flash-lite/main/answers.jsonl",
+    "answer_sha256": "e46e55f0eaf98f4c1a74e291711e6bd4258e89bd91ca93c0425bc1c9bc64c91f",
+    "candidate_row_sha256": "0e9b091484c4869b87d54ad511576f380c74ee89d5eeef558800a8f467c3c514",
+    "rubric_sha256": "aa6352dcc1c6ababc939c29181899bbf32a13c275af2a3341780e8ddbaac257f",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2025-maths-s5-q34",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Total number of hemispheres = (14 \u00d7 14) / (1.4 \u00d7 1.4) = 100",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No hemisphere-count calculation (100) shown; candidate used single hemisphere method"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Total Surface Area of remaining solid = Surface Area of Cube + Curved Surface Area of 100 hemispheres - Area of 100 circles",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "TSA = cube SA - circle + hemisphere CSA, equivalent structure to scheme step; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "= 6 \u00d7 14 \u00d7 14 + 100 \u00d7 2 \u00d7 (22/7) \u00d7 0.7 \u00d7 0.7 - 100 \u00d7 (22/7) \u00d7 0.7 \u00d7 0.7",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Correct substitution 6(14)^2 + (22/7)(7)^2, equivalent numeric working; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "= 1330 cm^2",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Final answer 1330 cm^2 correct with working; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Volume of remaining solid = Volume of cylinder - Volume of two cones = ... = 8800/7 or 1257.14 cm^3",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No volume calculation attempted; question asked TSA"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "l = \\sqrt{12^2 + 5^2} = 13 cm",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "l = sqrt(5^2+12^2) = 13 cm correctly computed; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "Surface Area of remaining solid = Curved Surface Area of cylinder + Curved Surface Area of two cones",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Omitted cylinder CSA (took cylinder height 0); formula incorrect"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "= 2 \u00d7 (22/7) \u00d7 5 \u00d7 24 + 2 \u00d7 (22/7) \u00d7 5 \u00d7 13",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Used 2\u03c0rl only, missing cylinder term 2\u03c0rH"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "= 8140/7 or 1162.85 cm^2 approx.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Got 408.57 cm^2, not 1162.85; misinterpreted dimensions"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2377,
+      "completion_tokens": 816,
+      "total_tokens": 3193,
+      "cost": 0.000331577,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 377,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000331577,
+      "gateway_cost": 0.000331577
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:33:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No hemisphere-count calculation (100) shown; candidate used single hemisphere method\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"TSA = cube SA - circle + hemisphere CSA, equivalent structure to scheme step\",\"evidence\":\"$$\\\\text{Total Surface Area of the remaining solid} = \\\\text{Total Surface Area of the cube} - \\\\text{Base area of the hemisphere} + \\\\text{Curved Surface Area of the hemisphere}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Correct substitution 6(14)^2 + (22/7)(7)^2, equivalent numeric working\",\"evidence\":\"$$\\\\text{TSA} = 6(14)^2 + \\\\frac{22}{7} \\\\times (7)^2$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Final answer 1330 cm^2 correct with working\",\"evidence\":\"$$\\\\text{TSA} = 1330\\\\text{ cm}^2$$\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No volume calculation attempted; question asked TSA\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"l = sqrt(5^2+12^2) = 13 cm correctly computed\",\"evidence\":\"$$l = \\\\sqrt{r^2 + h^2} = \\\\sqrt{5^2 + 12^2} = \\\\sqrt{25 + 144} = \\\\sqrt{169} = 13\\\\text{ cm}$$\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Omitted cylinder CSA (took cylinder height 0); formula incorrect\",\"evidence\":\"$$\\\\text{Total Surface Area of the toy} = \\\\text{CSA of upper cone} + \\\\text{CSA of lower cone}$$\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Used 2\u03c0rl only, missing cylinder term 2\u03c0rH\",\"evidence\":\"$$\\\\text{TSA} = 2 \\\\times \\\\frac{22}{7} \\\\times 5 \\\\times 13$$\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Got 408.57 cm^2, not 1162.85; misinterpreted dimensions\",\"evidence\":\"$$\\\\text{TSA} = 408.57\\\\text{ cm}^2$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 193,
+          "end": 369,
+          "quote": "$$\\text{Total Surface Area of the remaining solid} = \\text{Total Surface Area of the cube} - \\text{Base area of the hemisphere} + \\text{Curved Surface Area of the hemisphere}$$"
+        },
+        {
+          "start": 459,
+          "end": 511,
+          "quote": "$$\\text{TSA} = 6(14)^2 + \\frac{22}{7} \\times (7)^2$$"
+        },
+        {
+          "start": 631,
+          "end": 664,
+          "quote": "$$\\text{TSA} = 1330\\text{ cm}^2$$"
+        }
+      ],
+      "b": [
+        {
+          "start": 1482,
+          "end": 1572,
+          "quote": "$$l = \\sqrt{r^2 + h^2} = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ cm}$$"
+        },
+        {
+          "start": 1587,
+          "end": 1681,
+          "quote": "$$\\text{Total Surface Area of the toy} = \\text{CSA of upper cone} + \\text{CSA of lower cone}$$"
+        },
+        {
+          "start": 1739,
+          "end": 1796,
+          "quote": "$$\\text{TSA} = 2 \\times \\frac{22}{7} \\times 5 \\times 13$$"
+        },
+        {
+          "start": 1869,
+          "end": 1904,
+          "quote": "$$\\text{TSA} = 408.57\\text{ cm}^2$$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 4.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No hemisphere-count calculation (100) shown; candidate used single hemisphere method",
+        "evidence": null
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "TSA = cube SA - circle + hemisphere CSA, equivalent structure to scheme step",
+        "evidence": "$$\\text{Total Surface Area of the remaining solid} = \\text{Total Surface Area of the cube} - \\text{Base area of the hemisphere} + \\text{Curved Surface Area of the hemisphere}$$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Correct substitution 6(14)^2 + (22/7)(7)^2, equivalent numeric working",
+        "evidence": "$$\\text{TSA} = 6(14)^2 + \\frac{22}{7} \\times (7)^2$$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Final answer 1330 cm^2 correct with working",
+        "evidence": "$$\\text{TSA} = 1330\\text{ cm}^2$$"
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No volume calculation attempted; question asked TSA",
+        "evidence": null
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "l = sqrt(5^2+12^2) = 13 cm correctly computed",
+        "evidence": "$$l = \\sqrt{r^2 + h^2} = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ cm}$$"
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Omitted cylinder CSA (took cylinder height 0); formula incorrect",
+        "evidence": "$$\\text{Total Surface Area of the toy} = \\text{CSA of upper cone} + \\text{CSA of lower cone}$$"
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Used 2\u03c0rl only, missing cylinder term 2\u03c0rH",
+        "evidence": "$$\\text{TSA} = 2 \\times \\frac{22}{7} \\times 5 \\times 13$$"
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Got 408.57 cm^2, not 1162.85; misinterpreted dimensions",
+        "evidence": "$$\\text{TSA} = 408.57\\text{ cm}^2$$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-maths-s5-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "89c6dd62942cb7b054f98e8394ace892891dd96c2c147bce2e9ce6add2325fa2",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "aa6352dcc1c6ababc939c29181899bbf32a13c275af2a3341780e8ddbaac257f",
+      "answer_sha256": "e46e55f0eaf98f4c1a74e291711e6bd4258e89bd91ca93c0425bc1c9bc64c91f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "62e39d8105a97ab4572a2d3258db0033fe859432c8df508c5b77e3486afa7613",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "5be9841b3f3d0efdf30a9c131f8cbf93e5523155da076652bb52bee834bd47d0"
+    }
+  },
+  "response": {
+    "id": "gen_01MARQQ7GPGKTK8NP849QFPAAC",
+    "object": "chat.completion",
+    "created": 1798274011,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No hemisphere-count calculation (100) shown; candidate used single hemisphere method\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"TSA = cube SA - circle + hemisphere CSA, equivalent structure to scheme step\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Correct substitution 6(14)^2 + (22/7)(7)^2, equivalent numeric working\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Final answer 1330 cm^2 correct with working\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No volume calculation attempted; question asked TSA\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0029\",\"reason\":\"l = sqrt(5^2+12^2) = 13 cm correctly computed\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0031\",\"reason\":\"Omitted cylinder CSA (took cylinder height 0); formula incorrect\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0034\",\"reason\":\"Used 2\u03c0rl only, missing cylinder term 2\u03c0rH\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0037\",\"reason\":\"Got 408.57 cm^2, not 1162.85; misinterpreted dimensions\"}]}]}",
+          "reasoning": "Case 1: Part (a) done correctly with alternative method (single hemisphere, r=7). Official scheme steps [0]-[3] seem mismatched (100 hemispheres of 0.7 radius \u2014 odd scheme, but evaluate). Candidate's (a): TSA = 6a\u00b2 + \u03c0r\u00b2 = 1330. Step [3] final answer 1330 cm\u00b2 \u2014 awarded. Steps [0],[1],[2] reference 100 hemispheres \u2014 candidate's method is equivalent? Actually the scheme seems wrong (likely from a different problem), but candidate's method: TSA = cube \u2212 circle + hemisphere CSA. Step [1] objective: TSA = SA cube + CSA hemispheres \u2212 area circles. Candidate demonstrates equivalent structure (E0007). Award [1]. Step [2] numeric substitution: candidate has 6\u00d7196 + (22/7)\u00d749 \u2014 equivalent substitution. Award [2]. Step [0]: \"Total number of hemispheres = 100\" \u2014 candidate doesn't compute that; it's irrelevant to their method. Not attempted. Hmm, but scheme is weird; candidate's answer is correct standard answer. I'll award [1],[2],[3] for (a), not [0].\n\nPart (b): candidate misreads: cylinder height 0, TSA = 2\u03c0rl = 408.57. Step [5] l=13: awarded (E0029). Step [6]: SA = CSA cylinder + CSA two cones \u2014 candidate omits cylinder CSA (height 0). Not awarded. Step [7]: not. Step [8]: final 1162.85 \u2014 not, candidate got 408.57. Step [4] is volume \u2014 not attempted (question asks TSA; scheme step [4] volume seems erroneous). Not attempted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1: Part (a) done correctly with alternative method (single hemisphere, r=7). Official scheme steps [0]-[3] seem mismatched (100 hemispheres of 0.7 radius \u2014 odd scheme, but evaluate). Candidate's (a): TSA = 6a\u00b2 + \u03c0r\u00b2 = 1330. Step [3] final answer 1330 cm\u00b2 \u2014 awarded. Steps [0],[1],[2] reference 100 hemispheres \u2014 candidate's method is equivalent? Actually the scheme seems wrong (likely from a different problem), but candidate's method: TSA = cube \u2212 circle + hemisphere CSA. Step [1] objective: TSA = SA cube + CSA hemispheres \u2212 area circles. Candidate demonstrates equivalent structure (E0007). Award [1]. Step [2] numeric substitution: candidate has 6\u00d7196 + (22/7)\u00d749 \u2014 equivalent substitution. Award [2]. Step [0]: \"Total number of hemispheres = 100\" \u2014 candidate doesn't compute that; it's irrelevant to their method. Not attempted. Hmm, but scheme is weird; candidate's answer is correct standard answer. I'll award [1],[2],[3] for (a), not [0].\n\nPart (b): candidate misreads: cylinder height 0, TSA = 2\u03c0rl = 408.57. Step [5] l=13: awarded (E0029). Step [6]: SA = CSA cylinder + CSA two cones \u2014 candidate omits cylinder CSA (height 0). Not awarded. Step [7]: not. Step [8]: final 1162.85 \u2014 not, candidate got 408.57. Step [4] is volume \u2014 not attempted (question asks TSA; scheme step [4] volume seems erroneous). Not attempted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798273998385,
+                        "endTime": 1798274011997,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "893cdd78087532bf4ecf31b4d21c6c1b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000331577",
+              "marketCost": "0.000331577",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000331577",
+              "inferenceCost": "0.000331577",
+              "inputInferenceCost": "0.000154505",
+              "outputInferenceCost": "0.000177072",
+              "generationId": "gen_01MARQQ7GPGKTK8NP849QFPAAC"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2377,
+      "completion_tokens": 816,
+      "total_tokens": 3193,
+      "cost": 0.000331577,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 377,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000331577,
+      "gateway_cost": 0.000331577
+    },
+    "system_fingerprint": "fp_zvddzd9u6l",
+    "generationId": "gen_01MARQQ7GPGKTK8NP849QFPAAC"
+  }
+}

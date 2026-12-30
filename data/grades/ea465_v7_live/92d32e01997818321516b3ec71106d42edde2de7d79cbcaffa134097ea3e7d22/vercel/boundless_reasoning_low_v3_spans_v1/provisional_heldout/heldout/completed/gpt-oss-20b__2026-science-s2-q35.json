@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s2-q35",
+    "job": "8640d9aa33dbef8bc1dd8e1283424b2b89029305dfc655724deed373da943a04",
+    "candidate": "ce9c389ab988efecee0b686d726839c0c7277edd875e55aef0d725bd52e2133c",
+    "prompt_sha256": "bd5bf4899fc77348d6a7765e141749eb419edd170c0cc6b9422a055089cfa0ec",
+    "request": "a1c9b361751652fb36cf064ec53cce77691c6be2332bc974bfb9cfdfdc7e6442",
+    "reserved": 5709,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q35",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Magnification, $m = \\frac{Image distance}{Object distance} = \\frac{v}{u}$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Gives m = h_i/h_o = -d_i/d_o; equivalent to m = v/u under stated sign convention. REVIEW: sign convention differs from scheme but is self-consistent."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Using $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$ with $f = +20, u = -10$, we get $v = -20 cm$.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Uses lens formula with f=20, d_o=10, obtains d_i = -20 cm, matching v = -20 cm."
+      },
+      {
+        "step_index": 2,
+        "part": "b",
+        "choice": "",
+        "step": "$m = \\frac{v}{u} = \\frac{-20}{-10} = 2$; $hi = m \\times ho = 2 \\times 4 = 8 cm$.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Computes m = 2 and h_i = 2 x 4 = 8 cm."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1683,
+      "completion_tokens": 482,
+      "total_tokens": 2165,
+      "cost": 0.000213989,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 278,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213989,
+      "gateway_cost": 0.000213989
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:09:58Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Gives m = h_i/h_o = -d_i/d_o; equivalent to m = v/u under stated sign convention. REVIEW: sign convention differs from scheme but is self-consistent.\",\"evidence\":\"m=\\\\frac{h_i}{h_o}=-\\\\frac{d_i}{d_o}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Uses lens formula with f=20, d_o=10, obtains d_i = -20 cm, matching v = -20 cm.\",\"evidence\":\"\\\\frac{1}{20} = \\\\frac{1}{10} + \\\\frac{1}{d_i}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Computes m = 2 and h_i = 2 x 4 = 8 cm.\",\"evidence\":\"m = -\\\\frac{d_i}{d_o} = -\\\\frac{-20}{10} = 2\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "fb03d32430cf61e792bba10109d42b1895e54509a6160df2a25bde40874bbf8d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "77352e090913db034287855b8398ed6448080aa48c1268f6ca7da78eaca8bdd5",
+      "answer_sha256": "5fb4027a467a80bb9fe0b5b924f84b25fcda1953b9799ea8ca13a936224e68e4",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "a1c9b361751652fb36cf064ec53cce77691c6be2332bc974bfb9cfdfdc7e6442",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "58a48d03b0f01f26c217f6975fae794bceccec7a90398cedb9d7e5244284f387"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD1XGEJ5EMN9SSHD837WRG",
+    "object": "chat.completion",
+    "created": 1798128599,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Gives m = h_i/h_o = -d_i/d_o; equivalent to m = v/u under stated sign convention. REVIEW: sign convention differs from scheme but is self-consistent.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"Uses lens formula with f=20, d_o=10, obtains d_i = -20 cm, matching v = -20 cm.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0032\",\"reason\":\"Computes m = 2 and h_i = 2 x 4 = 8 cm.\"}]}]}",
+          "reasoning": "Item 0: m = v/u \u2014 candidate wrote m = -d_i/d_o. With sign convention, m = v/u equals -d_i/d_o? Actually m = v/u; candidate's -d_i/d_o with d_i=-20, d_o=10 gives 2, consistent. But the question asks expression in terms of object and image distance; candidate gave m = h_i/h_o = -d_i/d_o. Is that equivalent? The official is m = v/u. Candidate's -d_i/d_o differs by sign from v/u under CBSE convention (v/u with u negative gives positive m for virtual). Hmm: v/u = -20/-10 = 2; -d_i/d_o = -(-20)/10 = 2. Both give 2 here but as expressions they differ in sign convention. CBSE convention: u negative, so m = v/u. Candidate uses d_o positive, so m = -d_i/d_o is the equivalent in their convention. Semantically equivalent given stated convention. Award with REVIEW? I'll award, noting sign convention. Actually safer: award true with reason noting equivalent convention.\n\nItem 1: lens formula used, v=-20 cm \u2014 yes, E0016-E0028. Award.\nItem 2: m=2, hi=8 \u2014 yes. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: m = v/u \u2014 candidate wrote m = -d_i/d_o. With sign convention, m = v/u equals -d_i/d_o? Actually m = v/u; candidate's -d_i/d_o with d_i=-20, d_o=10 gives 2, consistent. But the question asks expression in terms of object and image distance; candidate gave m = h_i/h_o = -d_i/d_o. Is that equivalent? The official is m = v/u. Candidate's -d_i/d_o differs by sign from v/u under CBSE convention (v/u with u negative gives positive m for virtual). Hmm: v/u = -20/-10 = 2; -d_i/d_o = -(-20)/10 = 2. Both give 2 here but as expressions they differ in sign convention. CBSE convention: u negative, so m = v/u. Candidate uses d_o positive, so m = -d_i/d_o is the equivalent in their convention. Semantically equivalent given stated convention. Award with REVIEW? I'll award, noting sign convention. Actually safer: award true with reason noting equivalent convention.\n\nItem 1: lens formula used, v=-20 cm \u2014 yes, E0016-E0028. Award.\nItem 2: m=2, hi=8 \u2014 yes. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128596529,
+                        "endTime": 1798128599925,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "023ad3f2b613665a31d3b36208e9a032",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000213989",
+              "marketCost": "0.000213989",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000213989",
+              "inferenceCost": "0.000213989",
+              "inputInferenceCost": "0.000109395",
+              "outputInferenceCost": "0.000104594",
+              "generationId": "gen_01MAMD1XGEJ5EMN9SSHD837WRG"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1683,
+      "completion_tokens": 482,
+      "total_tokens": 2165,
+      "cost": 0.000213989,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 278,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213989,
+      "gateway_cost": 0.000213989
+    },
+    "system_fingerprint": "fp_djon2hrfk3",
+    "generationId": "gen_01MAMD1XGEJ5EMN9SSHD837WRG"
+  }
+}

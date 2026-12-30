@@ -1,0 +1,353 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-science-s4-q12",
+    "job": "271d447f5c0df70c7aaa4579ac553d9033bcd10bc0580478bda0e747d34fec22",
+    "candidate": "ed463f8a55907a0ce7b5bad7b1f9228f65d37e9a32dd776f65fd2792674781b9",
+    "prompt_sha256": "cdcc51d76d66dd476a49129f92d4b89f8ac62535a01caa8a58a4c89b0bd2d8ae",
+    "request": "57b1ec5301e8c0bff8492d1343014c5a3d966717d1712104d89766aff63c9fde",
+    "reserved": 5099,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q12",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "As his pancreatic duct is blocked, enzymes for digestion will not be transported to small intestine / The blockage will cause difficulty in digestion of proteins, carbohydrates and fats.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Blockage hinders secretion of digestive enzymes into small intestine; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Insulin secretion is already affected.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate says endocrine function not affected; does not state insulin secretion already affected REVIEW:"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "Reflex action",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Identifies reflex action; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "An automatic and quick response to a stimulus which does not involve thinking.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Involuntary, instantaneous response to stimulus - equivalent definition; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Stimulus -> Receptor -> sensory neuron -> relay neuron (spinal cord) -> Motor neuron -> effector (muscle) response.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Flow chart shows Stimulus\u2192Sensory neuron\u2192Spinal cord\u2192Motor neuron\u2192Muscle\u2192Response; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1806,
+      "completion_tokens": 394,
+      "total_tokens": 2200,
+      "cost": 0.000202888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 148,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000202888,
+      "gateway_cost": 0.000202888
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:40:36Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Blockage hinders secretion of digestive enzymes into small intestine\",\"evidence\":\"A blockage in the pancreatic duct will primarily affect the exocrine function of the pancreas, as it will hinder the secretion of digestive enzymes into the small intestine. However, the endocrine function, which involves the production and secretion of hormones like insulin (important for a diabetic individual), will not be directly affected by the blockage in the pancreatic duct because\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate says endocrine function not affected; does not state insulin secretion already affected REVIEW:\",\"evidence\":\"A blockage in the pancreatic duct will primarily affect the exocrine function of the pancreas, as it will hinder the secretion of digestive enzymes into the small intestine. However, the endocrine function, which involves the production and secretion of hormones like insulin (important for a diabetic individual), will not be directly affected by the blockage in the pancreatic duct because\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Identifies reflex action\",\"evidence\":\"The action described, where Sunil unconsciously touched a hot iron rod and immediately withdrew his hand, is a reflex action.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Involuntary, instantaneous response to stimulus - equivalent definition\",\"evidence\":\"A reflex action is an involuntary and nearly instantaneous movement in response to a stimulus.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Flow chart shows Stimulus\u2192Sensory neuron\u2192Spinal cord\u2192Motor neuron\u2192Muscle\u2192Response\",\"evidence\":\"Stimulus \u2192 Sensory neuron \u2192 Spinal cord \u2192 Motor neuron \u2192 Muscle \u2192 Response\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 489,
+          "end": 880,
+          "quote": "A blockage in the pancreatic duct will primarily affect the exocrine function of the pancreas, as it will hinder the secretion of digestive enzymes into the small intestine. However, the endocrine function, which involves the production and secretion of hormones like insulin (important for a diabetic individual), will not be directly affected by the blockage in the pancreatic duct because"
+        }
+      ],
+      "b": [
+        {
+          "start": 1019,
+          "end": 1144,
+          "quote": "The action described, where Sunil unconsciously touched a hot iron rod and immediately withdrew his hand, is a reflex action."
+        },
+        {
+          "start": 1173,
+          "end": 1267,
+          "quote": "A reflex action is an involuntary and nearly instantaneous movement in response to a stimulus."
+        },
+        {
+          "start": 2284,
+          "end": 2358,
+          "quote": "Stimulus \u2192 Sensory neuron \u2192 Spinal cord \u2192 Motor neuron \u2192 Muscle \u2192 Response"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Blockage hinders secretion of digestive enzymes into small intestine",
+        "evidence": "A blockage in the pancreatic duct will primarily affect the exocrine function of the pancreas, as it will hinder the secretion of digestive enzymes into the small intestine. However, the endocrine function, which involves the production and secretion of hormones like insulin (important for a diabetic individual), will not be directly affected by the blockage in the pancreatic duct because"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Candidate says endocrine function not affected; does not state insulin secretion already affected REVIEW:",
+        "evidence": "A blockage in the pancreatic duct will primarily affect the exocrine function of the pancreas, as it will hinder the secretion of digestive enzymes into the small intestine. However, the endocrine function, which involves the production and secretion of hormones like insulin (important for a diabetic individual), will not be directly affected by the blockage in the pancreatic duct because"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Identifies reflex action",
+        "evidence": "The action described, where Sunil unconsciously touched a hot iron rod and immediately withdrew his hand, is a reflex action."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Involuntary, instantaneous response to stimulus - equivalent definition",
+        "evidence": "A reflex action is an involuntary and nearly instantaneous movement in response to a stimulus."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Flow chart shows Stimulus\u2192Sensory neuron\u2192Spinal cord\u2192Motor neuron\u2192Muscle\u2192Response",
+        "evidence": "Stimulus \u2192 Sensory neuron \u2192 Spinal cord \u2192 Motor neuron \u2192 Muscle \u2192 Response"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q12"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cea90fa9268d157106a8ab34cd4b72ace63a5984ce0083e8d76e6aa24ab2b88b",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b29bd38c754ad6799945a6ef3059ad0ae0c5d148a23581bd011d4c2863e2f4e2",
+      "answer_sha256": "3d5f89dded285c5b83e9e78492b681ea0408f892ba4e9d99b30ab612603095bd",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "57b1ec5301e8c0bff8492d1343014c5a3d966717d1712104d89766aff63c9fde",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6e17ee938c3789ba705413c168c932def4b67ffdb400221ea9a3f9c0f0050004"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMESZVFNJHQ5GJR79J6361S",
+    "object": "chat.completion",
+    "created": 1798130437,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Blockage hinders secretion of digestive enzymes into small intestine\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Candidate says endocrine function not affected; does not state insulin secretion already affected REVIEW:\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Identifies reflex action\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Involuntary, instantaneous response to stimulus - equivalent definition\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0030\",\"reason\":\"Flow chart shows Stimulus\u2192Sensory neuron\u2192Spinal cord\u2192Motor neuron\u2192Muscle\u2192Response\"}]}]}",
+          "reasoning": "Case 1: candidate answered both parts. Items 0-1 (choice a): E0006 says enzymes hindered \u2014 awards item 0. Item 1: \"Insulin secretion is already affected\" \u2014 candidate says endocrine not directly affected; but Varun is diabetic so insulin already affected \u2014 candidate says endocrine function less impacted, doesn't state insulin already affected. Not awarded. Items 2-4 (choice b): reflex action (E0009) \u2014 item 2. Definition: \"involuntary and nearly instantaneous movement in response to a stimulus\" \u2014 equivalent \u2014 item 3. Flow chart: E0028/E0030 shows path \u2014 item 4 awarded. Cap 2 per choice.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1: candidate answered both parts. Items 0-1 (choice a): E0006 says enzymes hindered \u2014 awards item 0. Item 1: \"Insulin secretion is already affected\" \u2014 candidate says endocrine not directly affected; but Varun is diabetic so insulin already affected \u2014 candidate says endocrine function less impacted, doesn't state insulin already affected. Not awarded. Items 2-4 (choice b): reflex action (E0009) \u2014 item 2. Definition: \"involuntary and nearly instantaneous movement in response to a stimulus\" \u2014 equivalent \u2014 item 3. Flow chart: E0028/E0030 shows path \u2014 item 4 awarded. Cap 2 per choice.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130433939,
+                        "endTime": 1798130437235,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6c4ac13c559254453a52e9d2eeca72ef",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000202888",
+              "marketCost": "0.000202888",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000202888",
+              "inferenceCost": "0.000202888",
+              "inputInferenceCost": "0.00011739",
+              "outputInferenceCost": "0.000085498",
+              "generationId": "gen_01MAMESZVFNJHQ5GJR79J6361S"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1806,
+      "completion_tokens": 394,
+      "total_tokens": 2200,
+      "cost": 0.000202888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 148,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000202888,
+      "gateway_cost": 0.000202888
+    },
+    "system_fingerprint": "fp_icxeo4vg3l",
+    "generationId": "gen_01MAMESZVFNJHQ5GJR79J6361S"
+  }
+}

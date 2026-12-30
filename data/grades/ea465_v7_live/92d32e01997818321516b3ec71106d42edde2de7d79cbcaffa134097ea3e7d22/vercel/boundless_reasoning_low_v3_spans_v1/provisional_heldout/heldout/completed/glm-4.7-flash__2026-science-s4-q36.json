@@ -1,0 +1,229 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s4-q36",
+    "job": "a28c0cb74c7eb5f869b5c136da0c98ce5886d57bcc1699784cd0b237e4428fa5",
+    "candidate": "4587227ee17a314f6b51eb77946be7a1526a030e6cc1632c27bcc3c83b21af1d",
+    "prompt_sha256": "cda9095845efb864bd0345eda4726076a4a6af52cb74b097295c72fe3f24c271",
+    "request": "0c7d4623d6ab096710755623d8a0e1a884bb39cfd732774e554e6ff6b9ee6fc1",
+    "reserved": 5641,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q36",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rainbow is caused by dispersion of sunlight by tiny water droplets, present in the atmosphere. The water droplets act like small prisms. They refract and disperse the incident sunlight, then reflect it internally, and finally refract it again when it comes out of the raindrop.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Explains dispersion of sunlight by water droplets acting as prisms, with refraction, internal reflection, and refraction on exit."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Labelled ray diagram showing dispersion, internal reflection, and refraction in raindrop.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "ASCII diagram shows refraction and internal reflection but lacks dispersion/spectrum separation in the raindrop; REVIEW: partial diagram, no colour dispersion shown."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1360,
+      "completion_tokens": 274,
+      "total_tokens": 1634,
+      "cost": 0.000147858,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 137,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000147858,
+      "gateway_cost": 0.000147858
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:08:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Explains dispersion of sunlight by water droplets acting as prisms, with refraction, internal reflection, and refraction on exit.\",\"evidence\":\"A rainbow is a meteorological phenomenon caused by the dispersion of sunlight by water droplets in the atmosphere, acting as a prism. It occurs when the sun is behind the observer and the rain is in front. Sunlight enters the raindrop, undergoes internal reflection, and refracts again as it exits the droplet. The different wavelengths of light (colors) are deviated by different angles, separating\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"ASCII diagram shows refraction and internal reflection but lacks dispersion/spectrum separation in the raindrop; REVIEW: partial diagram, no colour dispersion shown.\",\"evidence\":\"Sunlight (White)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2ce43c50862a827e46309372174350eb4796cadb5da7e77013406389e0c96223",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2e30fef09a5ff3ba78fbdc5bc2b387abf7a8bb44530b17eba82bb4e79d91ac95",
+      "answer_sha256": "29a63c2668660a0794f08a4ad2e92f1c007b80569c4f1d2220689ed1c8841991",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0c7d4623d6ab096710755623d8a0e1a884bb39cfd732774e554e6ff6b9ee6fc1",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "be3a6006e79b9a8691a105fb655f2ee44f12340258b0e9e811c264982c7ceb1a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9H11GXBF0ZKFE4Q3KNMZQ",
+    "object": "chat.completion",
+    "created": 1798124900,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Explains dispersion of sunlight by water droplets acting as prisms, with refraction, internal reflection, and refraction on exit.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"ASCII diagram shows refraction and internal reflection but lacks dispersion/spectrum separation in the raindrop; REVIEW: partial diagram, no colour dispersion shown.\"}]}]}",
+          "reasoning": "Explanation covers dispersion, refraction, internal reflection, refraction again \u2014 award [0]. Diagram: ASCII shows refraction, internal reflection, but no dispersion of colors shown? It shows white sunlight, no spectrum separation in diagram. Scheme requires dispersion in diagram. Diagram lacks dispersion/colors. Award [1]? Diagram shows refraction, internal reflection, refraction \u2014 but not dispersion. Partial? Item is single 1-mark; missing dispersion element. I'd not award, or flag REVIEW. I'll award false with REVIEW note? The diagram does show the raindrop with refraction and internal reflection but no dispersion. Strictly missing dispersion \u2014 not fully awarded. Mark false, REVIEW.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Explanation covers dispersion, refraction, internal reflection, refraction again \u2014 award [0]. Diagram: ASCII shows refraction, internal reflection, but no dispersion of colors shown? It shows white sunlight, no spectrum separation in diagram. Scheme requires dispersion in diagram. Diagram lacks dispersion/colors. Award [1]? Diagram shows refraction, internal reflection, refraction \u2014 but not dispersion. Partial? Item is single 1-mark; missing dispersion element. I'd not award, or flag REVIEW. I'll award false with REVIEW note? The diagram does show the raindrop with refraction and internal reflection but no dispersion. Strictly missing dispersion \u2014 not fully awarded. Mark false, REVIEW.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124897363,
+                        "endTime": 1798124900245,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "aa240bbb6511c264396bd0050979b47c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000147858",
+              "marketCost": "0.000147858",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000147858",
+              "inferenceCost": "0.000147858",
+              "inputInferenceCost": "0.0000884",
+              "outputInferenceCost": "0.000059458",
+              "generationId": "gen_01MAM9H11GXBF0ZKFE4Q3KNMZQ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1360,
+      "completion_tokens": 274,
+      "total_tokens": 1634,
+      "cost": 0.000147858,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 137,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000147858,
+      "gateway_cost": 0.000147858
+    },
+    "system_fingerprint": "fp_90k42099cs",
+    "generationId": "gen_01MAM9H11GXBF0ZKFE4Q3KNMZQ"
+  }
+}

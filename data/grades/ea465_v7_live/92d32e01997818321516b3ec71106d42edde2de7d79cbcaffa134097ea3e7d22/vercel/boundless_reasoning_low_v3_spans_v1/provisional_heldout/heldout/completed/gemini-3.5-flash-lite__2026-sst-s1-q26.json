@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-sst-s1-q26",
+    "job": "0347cd086e984edc0d0feedba0db11c8960a4f9deb0ea6802cc9954fa8378c63",
+    "candidate": "d02dde0c0e72d4d4ea31fecc36c98263760dd082647c75e0cfe92f8e3c79b8b9",
+    "prompt_sha256": "a2b4fa9dc090c397d8717900a9411e4c9675c84ec5372a7a8babd8bc81e444ce",
+    "request": "7029b8f0ff7208f0a25bed35e601948a6ed5b103c991d7498e27f4a032a0c58d",
+    "reserved": 5944,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q26",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Parties contest elections.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Contesting elections explained with example."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Parties put forward different policies and programmes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Policies and programmes explained with example."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "They group a variety of public opinions into a few basic positions, providing direction for government policy-making.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Direction for policy-making via grouping opinions not stated."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Parties play a decisive role in making laws.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Decisive role in making laws explained."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Parties recruit leaders, train them, and make them ministers to run the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Form and run government, recruit/train ministers explained.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Parties that lose elections act as the opposition. They voice alternative views, criticise government failures or wrong policies and mobilise public opinion against government decisions when necessary.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Opposition role with criticism explained.; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Parties raise and highlight issues, often launching movement. They help to crystallise societal opinions along the lines parties support.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Raise issues, launch movements, shape opinion explained.; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "Parties help people access government machinery and benefit from welfare schemes implemented by the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Access to government machinery and welfare schemes explained.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1519,
+      "completion_tokens": 484,
+      "total_tokens": 2003,
+      "cost": 0.000203763,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 102,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000203763,
+      "gateway_cost": 0.000203763
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:07:55Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Contesting elections explained with example.\",\"evidence\":\"1. **Contest Elections:** Parties contest elections by putting up candidates. In countries like India, top party leaders choose candidates for contesting elections. *(Example: BJP and Congress nominate candidates for the Lok Sabha elections.)*\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Policies and programmes explained with example.\",\"evidence\":\"2. **Form Policies and Programmes:** Parties put forward different policies and programmes, and voters choose from them. A government is expected to base its policies on the line taken by the ruling party. *(Example: Promising farm loan waivers or free electricity in manifesto.)*\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Direction for policy-making via grouping opinions not stated.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Decisive role in making laws explained.\",\"evidence\":\"3. **Make Laws:** Parties play a decisive role in making laws for a country. Laws are debated and passed in the legislature, where most members belong to a political party.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Form and run government, recruit/train ministers explained.\",\"evidence\":\"4. **Form and Run Government:** The winning party forms the government, recruits and trains ministers, and runs the administration according to its policies.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Opposition role with criticism explained.\",\"evidence\":\"5. **Play the Role of Opposition:** Parties that lose elections play the role of opposition to the party in power, voicing different views and criticising government failures or wrong policies.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Raise issues, launch movements, shape opinion explained.\",\"evidence\":\"6. **Shape Public Opinion:** Parties raise and highlight issues, launch movements to solve problems of people, and have lakhs of members spread across the country.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Access to government machinery and welfare schemes explained.\",\"evidence\":\"7. **Provide Access to Government Machinery:** Parties provide people access to government machinery and welfare schemes implemented by governments, as it is easier for an ordinary citizen to approach a local party leader than a government officer.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional point beyond scheme.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e442e0b5085be7908c1f1ff3c29f71535321200ace407750b390eaf8830d3b31",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f88a773bdeaf1ea0ce6c80aaf21b1680facaff023e2e874dd28a4ca1ab58fa5b",
+      "answer_sha256": "ce6e4959e421ecf20e842929f4d57a13e8860a7b319c840cdc543e063878d087",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7029b8f0ff7208f0a25bed35e601948a6ed5b103c991d7498e27f4a032a0c58d",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "fc8f0b3e33087fbfc65c04f6084094470cb4bb6b8263cf9bed2bc87ddd58b0e6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM62C9X2VANMH2JW1HJ4HD6",
+    "object": "chat.completion",
+    "created": 1798121276,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Contesting elections explained with example.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Policies and programmes explained with example.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Direction for policy-making via grouping opinions not stated.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Decisive role in making laws explained.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Form and run government, recruit/train ministers explained.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Opposition role with criticism explained.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Raise issues, launch movements, shape opinion explained.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Access to government machinery and welfare schemes explained.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional point beyond scheme.\"}]}]}",
+          "reasoning": "Award 3 (cap). Items 0-8: evaluate each; award first three correct ones? Rule: any 3, cap 3. Mark items 0,1,2 awarded (or more?). Typically award all matching but cap enforced by Python. I'll award items 0-7 true, item 8 false (covered). Actually \"any three\" \u2014 safest: award all correct points, Python caps. I'll mark 0-7 true with evidence, 8 false.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award 3 (cap). Items 0-8: evaluate each; award first three correct ones? Rule: any 3, cap 3. Mark items 0,1,2 awarded (or more?). Typically award all matching but cap enforced by Python. I'll award items 0-7 true, item 8 false (covered). Actually \"any three\" \u2014 safest: award all correct points, Python caps. I'll mark 0-7 true with evidence, 8 false.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121271644,
+                        "endTime": 1798121276547,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "4000db15a29185d70fbaeffb519c7d12",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000203763",
+              "marketCost": "0.000203763",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000203763",
+              "inferenceCost": "0.000203763",
+              "inputInferenceCost": "0.000098735",
+              "outputInferenceCost": "0.000105028",
+              "generationId": "gen_01MAM62C9X2VANMH2JW1HJ4HD6"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1519,
+      "completion_tokens": 484,
+      "total_tokens": 2003,
+      "cost": 0.000203763,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 102,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000203763,
+      "gateway_cost": 0.000203763
+    },
+    "system_fingerprint": "fp_wr7ngfnr7f",
+    "generationId": "gen_01MAM62C9X2VANMH2JW1HJ4HD6"
+  }
+}

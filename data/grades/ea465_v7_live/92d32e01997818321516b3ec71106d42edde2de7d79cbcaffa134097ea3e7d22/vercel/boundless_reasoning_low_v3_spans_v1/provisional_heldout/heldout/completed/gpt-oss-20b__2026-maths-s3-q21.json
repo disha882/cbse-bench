@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-maths-s3-q21",
+    "job": "ebf9abf095635cebda24b1ffd67d9fe90b7283b5fcd2ed73c82d5bedbeb4b960",
+    "candidate": "49517ed43fb622babfc6c7538588c892b3b6239c46dd66beec8d1bbbe89b72ac",
+    "prompt_sha256": "e8d035c3cd291f236c358b3477df88fb53eeaa017cfe3dcc4d7843cb6fcca524",
+    "request": "2c834e2714000e06640c4b988d5cd8401bc8b0dbf91d9854dd62604137698dd7",
+    "reserved": 5437,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q21",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "4 m 20 cm = 420 cm and 5 m 4 cm = 504 cm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Both lengths correctly converted to cm"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Size of plank should be maximum, so we will find HCF (420, 504)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Finds gcd(420,504) as longest plank"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "HCF (420, 504) = 84, \\therefore the required length of the plank is 84 cm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "HCF computed as 84 via subtraction; final answer 84 cm"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1243,
+      "completion_tokens": 152,
+      "total_tokens": 1395,
+      "cost": 0.000113779,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000113779,
+      "gateway_cost": 0.000113779
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:04:52Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Both lengths correctly converted to cm\",\"evidence\":\"4\\\\text{ m }20\\\\text{ cm}=420\\\\text{ cm},\\\\qquad 5\\\\text{ m }4\\\\text{ cm}=504\\\\text{ cm}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Finds gcd(420,504) as longest plank\",\"evidence\":\"Find \\\\(\\\\gcd(420,504)\\\\):\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"HCF computed as 84 via subtraction; final answer 84 cm\",\"evidence\":\"\\\\boxed{84\\\\text{ cm}}\\\\;(\\\\text{or }0.84\\\\text{ m})\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "74b77c6d7637aa7f6e85a16ab71f401642cb6dd8c8dd40535e6f9415c1e50702",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9aae20e3186625207525cb38206e6be4d4b4b195949e798a4168b7eadda23960",
+      "answer_sha256": "f1a0844d3cedc926e68fd0085782428dd85ca10d026296d26bc6238e41cbe14d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2c834e2714000e06640c4b988d5cd8401bc8b0dbf91d9854dd62604137698dd7",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "b2b386a6546725cd06f99460b149cb3ad602bd5237dac1e60541cd90afab5167"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMCRM70P2J0WRNZ5ZK0B3Z1",
+    "object": "chat.completion",
+    "created": 1798128293,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Both lengths correctly converted to cm\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Finds gcd(420,504) as longest plank\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"HCF computed as 84 via subtraction; final answer 84 cm\"}]}]}",
+          "reasoning": "All steps demonstrated.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps demonstrated.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128292100,
+                        "endTime": 1798128293319,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "824ce5259da1bc80e3b57042ecbee3d2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000113779",
+              "marketCost": "0.000113779",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000113779",
+              "inferenceCost": "0.000113779",
+              "inputInferenceCost": "0.000080795",
+              "outputInferenceCost": "0.000032984",
+              "generationId": "gen_01MAMCRM70P2J0WRNZ5ZK0B3Z1"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1243,
+      "completion_tokens": 152,
+      "total_tokens": 1395,
+      "cost": 0.000113779,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000113779,
+      "gateway_cost": 0.000113779
+    },
+    "system_fingerprint": "fp_pxx3578wc1",
+    "generationId": "gen_01MAMCRM70P2J0WRNZ5ZK0B3Z1"
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "gemini-3.5-flash-lite__2025-maths-s4-q29",
+    "job": "060b9ad10135e3b609068a7e945720660ae30332eef5928810ad7eded8a62121",
+    "candidate": "cab2bc67da4deaee312fc41c47bc97048b07be2d77d79f07465a214d8e964f0f",
+    "prompt_sha256": "697cf7bed17ff73fa765729daeb3cf6af3541a0da8a2a49b95c921939d3c7d62",
+    "request": "1779f0d1ad6a3aff758be5e26898f838b3dfabdbdea9898cfa8c4af38fa6ce7f",
+    "reserved": 1644,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261221_v1/gemini-3.5-flash-lite/main/answers.jsonl",
+    "answer_sha256": "f1fe99c10c16111ebcff193e17a316c4b534d9ce9ec8fa63dc75700c0efdcede",
+    "candidate_row_sha256": "cab2bc67da4deaee312fc41c47bc97048b07be2d77d79f07465a214d8e964f0f",
+    "rubric_sha256": "f5961e38036f730a48b848d7b84b363b811752cc4c0516f4645de470c5d4d09b",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-maths-s4-q29",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Convert to $\\frac{\\cot A + 1 - \\operatorname{cosec} A}{\\cot A - 1 + \\operatorname{cosec} A}$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "LHS converted to cot/cosec form by dividing by sin A"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Use $1 = \\operatorname{cosec}^2 A - \\cot^2 A$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Uses 1 = cosec^2 A - cot^2 A"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Factorize and simplify to get $\\operatorname{cosec} A - \\cot A$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Factorizes and cancels to get cosec A - cot A"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "LHS $= p^2 - q^2 = (p+q)(p-q) = 2 \\cot \\theta \\cdot 2 \\cos \\theta = 4 \\cot \\theta \\cos \\theta$",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "RHS $= 4\\sqrt{(\\cot \\theta + \\cos \\theta)(\\cot \\theta - \\cos \\theta)} = 4\\sqrt{\\cot^2 \\theta - \\cos^2 \\theta} = 4 \\cot \\theta \\cos \\theta$",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1798,
+      "completion_tokens": 229,
+      "total_tokens": 2027,
+      "cost": 0.000166563,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000166563,
+      "gateway_cost": 0.000166563
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:30:05Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"LHS converted to cot/cosec form by dividing by sin A\",\"evidence\":\"$$\\\\text{LHS} = \\\\frac{\\\\cot A + 1 - \\\\operatorname{cosec} A}{\\\\cot A - 1 + \\\\operatorname{cosec} A}$$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Uses 1 = cosec^2 A - cot^2 A\",\"evidence\":\"Using the identity $\\\\operatorname{cosec}^2 A - \\\\cot^2 A = 1$, substitute $1 = \\\\operatorname{cosec}^2 A - \\\\cot^2 A$ in the numerator:\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Factorizes and cancels to get cosec A - cot A\",\"evidence\":\"$$\\\\text{LHS} = \\\\frac{(\\\\operatorname{cosec} A - \\\\cot A)(\\\\operatorname{cosec} A + \\\\cot A - 1)}{\\\\cot A - \\\\operatorname{cosec} A + 1}$$\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 409,
+          "end": 505,
+          "quote": "$$\\text{LHS} = \\frac{\\cot A + 1 - \\operatorname{cosec} A}{\\cot A - 1 + \\operatorname{cosec} A}$$"
+        },
+        {
+          "start": 507,
+          "end": 639,
+          "quote": "Using the identity $\\operatorname{cosec}^2 A - \\cot^2 A = 1$, substitute $1 = \\operatorname{cosec}^2 A - \\cot^2 A$ in the numerator:"
+        },
+        {
+          "start": 776,
+          "end": 907,
+          "quote": "$$\\text{LHS} = \\frac{(\\operatorname{cosec} A - \\cot A)(\\operatorname{cosec} A + \\cot A - 1)}{\\cot A - \\operatorname{cosec} A + 1}$$"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-maths-s4-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f55ca5ed0cd7a2e79e347851193fbf9c9d60e37e8c3c7bf727ce51c60df557dd",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "f5961e38036f730a48b848d7b84b363b811752cc4c0516f4645de470c5d4d09b",
+      "answer_sha256": "f1fe99c10c16111ebcff193e17a316c4b534d9ce9ec8fa63dc75700c0efdcede",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1779f0d1ad6a3aff758be5e26898f838b3dfabdbdea9898cfa8c4af38fa6ce7f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "42508f0e191e91f5ea8e0a5f055ad3f320159eaca727085ecda8e2a16b4a5d65"
+    }
+  },
+  "response": {
+    "id": "gen_01MARQH93ERGTJBQ3BRNG16JN9",
+    "object": "chat.completion",
+    "created": 1798273806,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"LHS converted to cot/cosec form by dividing by sin A\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Uses 1 = cosec^2 A - cot^2 A\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Factorizes and cancels to get cosec A - cot A\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798273803391,
+                        "endTime": 1798273806223,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e344c9a579131b004d52527f78ca16e0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000166563",
+              "marketCost": "0.000166563",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000166563",
+              "inferenceCost": "0.000166563",
+              "inputInferenceCost": "0.00011687",
+              "outputInferenceCost": "0.000049693",
+              "generationId": "gen_01MARQH93ERGTJBQ3BRNG16JN9"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1798,
+      "completion_tokens": 229,
+      "total_tokens": 2027,
+      "cost": 0.000166563,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000166563,
+      "gateway_cost": 0.000166563
+    },
+    "system_fingerprint": "fp_32asnvcy5m",
+    "generationId": "gen_01MARQH93ERGTJBQ3BRNG16JN9"
+  }
+}

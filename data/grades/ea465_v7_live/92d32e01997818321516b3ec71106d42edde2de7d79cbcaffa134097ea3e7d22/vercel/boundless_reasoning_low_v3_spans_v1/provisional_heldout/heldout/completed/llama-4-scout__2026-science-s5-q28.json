@@ -1,0 +1,429 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-science-s5-q28",
+    "job": "32c0d8f7c3929ba46aa6366ae758ab812d80a7602f98a6fd74e1818c93c46794",
+    "candidate": "e1ffe310eeb8d91e2208b1f54d6cd050f18948cb096b4190a8caa33b48778de9",
+    "prompt_sha256": "37e1ded32915f5a446860ea21146b13b5d606c819bb1da6ca053b37f7cfb24de",
+    "request": "a9dceeba0080c6e01fabeb9c21d09d27e50910b9089faa56e95b9d9a8bcf924f",
+    "reserved": 5376,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q28",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{CH}_2 - \\text{CH}_2 - \\text{OH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Structural formula CH3CH2CH2CH2OH given"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Butanol",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Named butan-1-ol"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Ethanol gets oxidised to form ethanoic acid.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States oxidation to ethanoic acid"
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{OH} \\xrightarrow{\\text{alkaline KMnO}_4 + \\text{heat}} \\text{CH}_3\\text{COOH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equation showing ethanol to CH3COOH (with KMnO4) equivalent"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "$\\text{CH}_3\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4} \\text{CH}_3\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct esterification equation; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Esterification reaction.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Named esterification; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Ethanol will get dehydrated to form ethene.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Dehydration to ethene stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "(c)",
+        "choice": "b",
+        "step": "$\\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4\\text{ at 443K}} \\text{CH}_2=\\text{CH}_2 + \\text{H}_2\\text{O}$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct equation at 443K; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Dehydrating agent/ Catalyst",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Conc. H2SO4 acts as dehydrating agent; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2699,
+      "completion_tokens": 460,
+      "total_tokens": 3159,
+      "cost": 0.000275255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 69,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000275255,
+      "gateway_cost": 0.000275255
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:42:45Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Structural formula CH3CH2CH2CH2OH given\",\"evidence\":\"The general formula for the alcohol homologous series is $\\\\text{C}_n\\\\text{H}_{2n + 1}\\\\text{--OH}$. To find the 4th member, we substitute $n = 4$ into the formula, which gives $\\\\text{C}_4\\\\text{H}_{2*4 + 1}\\\\text{--OH} = \\\\text{C}_4\\\\text{H}_9\\\\text{--OH}$. The structural formula for the 4th member, butanol, is $\\\\text{CH}_3\\\\text{CH}_2\\\\text{CH}_2\\\\text{CH}_2\\\\text{--OH}$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Named butan-1-ol\",\"evidence\":\"The structural formula is $\\\\text{CH}_3\\\\text{CH}_2\\\\text{CH}_2\\\\text{CH}_2\\\\text{--OH}$ and the name is butan-1-ol.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States oxidation to ethanoic acid\",\"evidence\":\"When ethanol is heated with alkaline $\\\\text{KMnO}_4$, it gets oxidized to ethanal (acetaldehyde) and then to ethanoic acid (acetic acid). The chemical equation for the complete oxidation to ethanoic acid is: $\\\\text{C}_2\\\\text{H}_5\\\\text{OH} + 2\\\\text{KMnO}_4 + 3\\\\text{H}_2\\\\text{SO}_4 \\\\rightarrow \\\\text{CH}_3\\\\text{COOH} + 2\\\\text{MnSO}_4 + \\\\text{K}_2\\\\text{SO}_4 + 3\\\\text{H}_2\\\\text{O}$.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equation showing ethanol to CH3COOH (with KMnO4) equivalent\",\"evidence\":\"When ethanol is heated with alkaline $\\\\text{KMnO}_4$, it gets oxidized to ethanal (acetaldehyde) and then to ethanoic acid (acetic acid). The chemical equation for the complete oxidation to ethanoic acid is: $\\\\text{C}_2\\\\text{H}_5\\\\text{OH} + 2\\\\text{KMnO}_4 + 3\\\\text{H}_2\\\\text{SO}_4 \\\\rightarrow \\\\text{CH}_3\\\\text{COOH} + 2\\\\text{MnSO}_4 + \\\\text{K}_2\\\\text{SO}_4 + 3\\\\text{H}_2\\\\text{O}$.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct esterification equation\",\"evidence\":\"The reaction of ethanol with ethanoic acid in the presence of concentrated $\\\\text{H}_2\\\\text{SO}_4$ produces ethyl ethanoate (ethyl acetate). The chemical equation is: $\\\\text{CH}_3\\\\text{CH}_2\\\\text{OH} + \\\\text{CH}_3\\\\text{COOH} \\\\xrightarrow{\\\\text{conc. } \\\\text{H}_2\\\\text{SO}_4} \\\\text{CH}_3\\\\text{COOCH}_2\\\\text{CH}_3 + \\\\text{H}_2\\\\text{O}$. This reaction is called esterification.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Named esterification\",\"evidence\":\"The reaction of ethanol with ethanoic acid in the presence of concentrated $\\\\text{H}_2\\\\text{SO}_4$ produces ethyl ethanoate (ethyl acetate). The chemical equation is: $\\\\text{CH}_3\\\\text{CH}_2\\\\text{OH} + \\\\text{CH}_3\\\\text{COOH} \\\\xrightarrow{\\\\text{conc. } \\\\text{H}_2\\\\text{SO}_4} \\\\text{CH}_3\\\\text{COOCH}_2\\\\text{CH}_3 + \\\\text{H}_2\\\\text{O}$. This reaction is called esterification.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Dehydration to ethene stated\",\"evidence\":\"When ethanol is heated with excess concentrated sulphuric acid at 443 K, it undergoes dehydration to form ethene. The chemical equation is: $\\\\text{CH}_3\\\\text{CH}_2\\\\text{OH} \\\\xrightarrow{\\\\text{conc. } \\\\text{H}_2\\\\text{SO}_4, 443\\\\text{K}} \\\\text{CH}_2\\\\text{=CH}_2 + \\\\text{H}_2\\\\text{O}$. Concentrated sulphuric acid acts as a dehydrating agent.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct equation at 443K\",\"evidence\":\"When ethanol is heated with excess concentrated sulphuric acid at 443 K, it undergoes dehydration to form ethene. The chemical equation is: $\\\\text{CH}_3\\\\text{CH}_2\\\\text{OH} \\\\xrightarrow{\\\\text{conc. } \\\\text{H}_2\\\\text{SO}_4, 443\\\\text{K}} \\\\text{CH}_2\\\\text{=CH}_2 + \\\\text{H}_2\\\\text{O}$. Concentrated sulphuric acid acts as a dehydrating agent.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Conc. H2SO4 acts as dehydrating agent\",\"evidence\":\"When ethanol is heated with excess concentrated sulphuric acid at 443 K, it undergoes dehydration to form ethene. The chemical equation is: $\\\\text{CH}_3\\\\text{CH}_2\\\\text{OH} \\\\xrightarrow{\\\\text{conc. } \\\\text{H}_2\\\\text{SO}_4, 443\\\\text{K}} \\\\text{CH}_2\\\\text{=CH}_2 + \\\\text{H}_2\\\\text{O}$. Concentrated sulphuric acid acts as a dehydrating agent.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 1238,
+          "end": 1612,
+          "quote": "The reaction of ethanol with ethanoic acid in the presence of concentrated $\\text{H}_2\\text{SO}_4$ produces ethyl ethanoate (ethyl acetate). The chemical equation is: $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{CH}_3\\text{COOH} \\xrightarrow{\\text{conc. } \\text{H}_2\\text{SO}_4} \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$. This reaction is called esterification."
+        }
+      ],
+      "b": [
+        {
+          "start": 1703,
+          "end": 2042,
+          "quote": "When ethanol is heated with excess concentrated sulphuric acid at 443 K, it undergoes dehydration to form ethene. The chemical equation is: $\\text{CH}_3\\text{CH}_2\\text{OH} \\xrightarrow{\\text{conc. } \\text{H}_2\\text{SO}_4, 443\\text{K}} \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$. Concentrated sulphuric acid acts as a dehydrating agent."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Structural formula CH3CH2CH2CH2OH given",
+        "evidence": "The general formula for the alcohol homologous series is $\\text{C}_n\\text{H}_{2n + 1}\\text{--OH}$. To find the 4th member, we substitute $n = 4$ into the formula, which gives $\\text{C}_4\\text{H}_{2*4 + 1}\\text{--OH} = \\text{C}_4\\text{H}_9\\text{--OH}$. The structural formula for the 4th member, butanol, is $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{--OH}$."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Named butan-1-ol",
+        "evidence": "The structural formula is $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{--OH}$ and the name is butan-1-ol."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "States oxidation to ethanoic acid",
+        "evidence": "When ethanol is heated with alkaline $\\text{KMnO}_4$, it gets oxidized to ethanal (acetaldehyde) and then to ethanoic acid (acetic acid). The chemical equation for the complete oxidation to ethanoic acid is: $\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{KMnO}_4 + 3\\text{H}_2\\text{SO}_4 \\rightarrow \\text{CH}_3\\text{COOH} + 2\\text{MnSO}_4 + \\text{K}_2\\text{SO}_4 + 3\\text{H}_2\\text{O}$."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Equation showing ethanol to CH3COOH (with KMnO4) equivalent",
+        "evidence": "When ethanol is heated with alkaline $\\text{KMnO}_4$, it gets oxidized to ethanal (acetaldehyde) and then to ethanoic acid (acetic acid). The chemical equation for the complete oxidation to ethanoic acid is: $\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{KMnO}_4 + 3\\text{H}_2\\text{SO}_4 \\rightarrow \\text{CH}_3\\text{COOH} + 2\\text{MnSO}_4 + \\text{K}_2\\text{SO}_4 + 3\\text{H}_2\\text{O}$."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct esterification equation",
+        "evidence": "The reaction of ethanol with ethanoic acid in the presence of concentrated $\\text{H}_2\\text{SO}_4$ produces ethyl ethanoate (ethyl acetate). The chemical equation is: $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{CH}_3\\text{COOH} \\xrightarrow{\\text{conc. } \\text{H}_2\\text{SO}_4} \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$. This reaction is called esterification."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Named esterification",
+        "evidence": "The reaction of ethanol with ethanoic acid in the presence of concentrated $\\text{H}_2\\text{SO}_4$ produces ethyl ethanoate (ethyl acetate). The chemical equation is: $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{CH}_3\\text{COOH} \\xrightarrow{\\text{conc. } \\text{H}_2\\text{SO}_4} \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$. This reaction is called esterification."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Dehydration to ethene stated",
+        "evidence": "When ethanol is heated with excess concentrated sulphuric acid at 443 K, it undergoes dehydration to form ethene. The chemical equation is: $\\text{CH}_3\\text{CH}_2\\text{OH} \\xrightarrow{\\text{conc. } \\text{H}_2\\text{SO}_4, 443\\text{K}} \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$. Concentrated sulphuric acid acts as a dehydrating agent."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct equation at 443K",
+        "evidence": "When ethanol is heated with excess concentrated sulphuric acid at 443 K, it undergoes dehydration to form ethene. The chemical equation is: $\\text{CH}_3\\text{CH}_2\\text{OH} \\xrightarrow{\\text{conc. } \\text{H}_2\\text{SO}_4, 443\\text{K}} \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$. Concentrated sulphuric acid acts as a dehydrating agent."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Conc. H2SO4 acts as dehydrating agent",
+        "evidence": "When ethanol is heated with excess concentrated sulphuric acid at 443 K, it undergoes dehydration to form ethene. The chemical equation is: $\\text{CH}_3\\text{CH}_2\\text{OH} \\xrightarrow{\\text{conc. } \\text{H}_2\\text{SO}_4, 443\\text{K}} \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$. Concentrated sulphuric acid acts as a dehydrating agent."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ded92bf31a0e627dd403c3b7213dfad66f730b6824d9e6fd9b977c975a5d2aab",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "583b4ed6b0358de275c8aed046ed76b5b58bf9f0ad7cf603797c41c260d2f607",
+      "answer_sha256": "3edfe50c100bfa35bc1e92b5aa512caaad4b7f0e60b450efd00ad842c877f242",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "a9dceeba0080c6e01fabeb9c21d09d27e50910b9089faa56e95b9d9a8bcf924f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a8e331dd9d39554983fda11160cdbba674a107f0c3fc4c2c8a699a0311b3cc22"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEXXS2APHTPW3GA5V7721E",
+    "object": "chat.completion",
+    "created": 1798130566,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Structural formula CH3CH2CH2CH2OH given\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Named butan-1-ol\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"States oxidation to ethanoic acid\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Equation showing ethanol to CH3COOH (with KMnO4) equivalent\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Correct esterification equation\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Named esterification\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Dehydration to ethene stated\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Correct equation at 443K\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Conc. H2SO4 acts as dehydrating agent\"}]}]}",
+          "reasoning": "Case 1: all items answered. (a) structural formula correct, name butan-1-ol correct. (b) oxidation stated, equation given (with KMnO4/H2SO4 \u2014 acceptable equivalent). (c)a equation and esterification. (c)b dehydration, equation, dehydrating agent. All awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1: all items answered. (a) structural formula correct, name butan-1-ol correct. (b) oxidation stated, equation given (with KMnO4/H2SO4 \u2014 acceptable equivalent). (c)a equation and esterification. (c)b dehydration, equation, dehydrating agent. All awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130562896,
+                        "endTime": 1798130566215,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a88f545b7c603cf9fc6afcf2d507a279",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000275255",
+              "marketCost": "0.000275255",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000275255",
+              "inferenceCost": "0.000275255",
+              "inputInferenceCost": "0.000175435",
+              "outputInferenceCost": "0.00009982",
+              "generationId": "gen_01MAMEXXS2APHTPW3GA5V7721E"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2699,
+      "completion_tokens": 460,
+      "total_tokens": 3159,
+      "cost": 0.000275255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 69,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000275255,
+      "gateway_cost": 0.000275255
+    },
+    "system_fingerprint": "fp_imbc7pafzi",
+    "generationId": "gen_01MAMEXXS2APHTPW3GA5V7721E"
+  }
+}

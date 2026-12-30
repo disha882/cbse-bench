@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-maths-s5-q21",
+    "job": "3cc3121b58f0ab129607ed7f6db55650fbe705b64fc04b58f960b2262803d534",
+    "candidate": "cb68d5ee5b72750699dfece79ab5efc484bcfb520aa37ccb90c6907865ec1802",
+    "prompt_sha256": "8a8c3bd76ffb3858efadfa0648dfde541302d6e7f9450ab8002898864b3ee315",
+    "request": "77c08f182516c9401d1a67867f58a222211ae89937a90a522d16886573bc02f8",
+    "reserved": 5605,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q21",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Let 2 - 5\\sqrt{3} be a rational number.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Assumes 2-5\u221a3 is rational for contradiction."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore 2 - 5\\sqrt{3} = \\frac{a}{b} \\text{ where a and b are integers and } b \\neq 0. \\implies \\sqrt{3} = \\frac{2b - a}{5b}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Derives \u221a3 = (2q-p)/5q, equivalent to scheme."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "RHS is rational but LHS is an irrational which is a contradiction to our supposition. Hence 2 - 5\\sqrt{3} is an irrational number.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "RHS rational vs irrational \u221a3, contradiction, concludes irrational."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1495,
+      "completion_tokens": 166,
+      "total_tokens": 1661,
+      "cost": 0.000133197,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000133197,
+      "gateway_cost": 0.000133197
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:00:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Assumes 2-5\u221a3 is rational for contradiction.\",\"evidence\":\"1. **Assume for contradiction** that \\\\(2 - 5\\\\sqrt{3}\\\\) is rational. This means there exist integers \\\\(p\\\\) and \\\\(q\\\\) (with \\\\(q \\\\neq 0\\\\)) such that:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Derives \u221a3 = (2q-p)/5q, equivalent to scheme.\",\"evidence\":\"\\\\sqrt{3} = \\\\frac{2q - p}{5q}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"RHS rational vs irrational \u221a3, contradiction, concludes irrational.\",\"evidence\":\"6. **Contradiction**: Since \\\\(\\\\sqrt{3}\\\\) is given to be irrational, it cannot be expressed as a ratio of two integers. This contradicts our assumption that \\\\(2 - 5\\\\sqrt{3}\\\\) is rational.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "35938133f77ffb3c2ffdc58875cd6dfbf02b848fda107b11b945d591a45e08a3",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "4c0d29d81904e59596e4baf9fbcdc7a15b56f1b71910541bfcd104ce6359f404",
+      "answer_sha256": "333a96ed8e14fdd30dcfd4a6af72d73f14e69f92216fdba5fe3bb31143841668",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "77c08f182516c9401d1a67867f58a222211ae89937a90a522d16886573bc02f8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1d875ed7a9ced220d1be6efcef0719eb378d7486d1be29178ae619ffd2b452bb"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKBXACCABJYX495C5MKQHT",
+    "object": "chat.completion",
+    "created": 1798135217,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Assumes 2-5\u221a3 is rational for contradiction.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Derives \u221a3 = (2q-p)/5q, equivalent to scheme.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"RHS rational vs irrational \u221a3, contradiction, concludes irrational.\"}]}]}",
+          "reasoning": "All three steps present.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All three steps present.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135215574,
+                        "endTime": 1798135217425,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f5f8bcf20938ced641fe4dd60cc8e500",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000133197",
+              "marketCost": "0.000133197",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000133197",
+              "inferenceCost": "0.000133197",
+              "inputInferenceCost": "0.000097175",
+              "outputInferenceCost": "0.000036022",
+              "generationId": "gen_01MAMKBXACCABJYX495C5MKQHT"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1495,
+      "completion_tokens": 166,
+      "total_tokens": 1661,
+      "cost": 0.000133197,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000133197,
+      "gateway_cost": 0.000133197
+    },
+    "system_fingerprint": "fp_sd4lwvaqsd",
+    "generationId": "gen_01MAMKBXACCABJYX495C5MKQHT"
+  }
+}

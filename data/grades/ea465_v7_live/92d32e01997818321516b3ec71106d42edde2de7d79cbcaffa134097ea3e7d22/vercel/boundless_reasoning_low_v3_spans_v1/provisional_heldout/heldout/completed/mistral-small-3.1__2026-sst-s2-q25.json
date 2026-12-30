@@ -1,0 +1,335 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s2-q25",
+    "job": "4b6dd247acfdbaffce7d1550abfc1d39850516ac402b849e1f43c402927aaa0e",
+    "candidate": "bcd82cb20239eb621f8c64e33cbdc443715fb5572707a100f4d73ee73e04f5ff",
+    "prompt_sha256": "7fc618767a290181dbf752d394bb490f7f8d8718edd3ea8b52dc80b28cf6e7c3",
+    "request": "7044c5165ecd877ed2f9cf8ac390909f791177c1894bde5998d9b571f40a8fae",
+    "reserved": 5946,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q25",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Some national leaders feared that creation of linguistic states would lead to the disintegration of country.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of leaders fearing disintegration."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Initially, the central government resisted demand for linguistic states for some time.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of initial central resistance."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The boundaries of several old States of India were changed in order to create new states.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States Reorganisation Act 1956 / reorganisation of states shows boundaries changed to create new states."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The linguistic states were created to ensure that people who spoke the same language lived in the same State.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Same-language people living in same state not stated."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Far from undermining Indian unity, linguistic states have helped strengthen it.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Strengthening of unity via linguistic states not explicitly credited; only generic balancing claim."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "The experience has shown that the formation of linguistic state has actually made the country more united.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Country made more united not stated."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "It has reinforced trust of people in democracy.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Reinforced trust in democracy not stated."
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "It has made administration easier.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Easier administration not mentioned."
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "",
+        "step": "It has strengthened the faith of the people in their elected representatives.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Faith in elected representatives not mentioned."
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Other relevant: accommodating regional linguistic aspirations within unified nation."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1500,
+      "completion_tokens": 684,
+      "total_tokens": 2184,
+      "cost": 0.000245928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 226,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000245928,
+      "gateway_cost": 0.000245928
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:13:41Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of leaders fearing disintegration.\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of initial central resistance.\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"States Reorganisation Act 1956 / reorganisation of states shows boundaries changed to create new states.\",\"evidence\":\"2. **Constitutional Amendments**: The reorganization of states based on language required amendments to the Constitution, demonstrating the flexibility and adaptability of India's democratic institutions. The States Reorganisation Act of 1956 was a major step in this direction.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Same-language people living in same state not stated.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Strengthening of unity via linguistic states not explicitly credited; only generic balancing claim.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Country made more united not stated.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Reinforced trust in democracy not stated.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Easier administration not mentioned.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Faith in elected representatives not mentioned.\",\"evidence\":null},{\"item\":9,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Other relevant: accommodating regional linguistic aspirations within unified nation.\",\"evidence\":\"1. **Addressing Regional Aspirations**: The demand for linguistic states arose from the need to recognize and respect the linguistic and cultural identities of various regions. This showed the government's willingness to accommodate diverse regional aspirations within the framework of a unified nation.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Other relevant: creating linguistic states to prevent conflict and maintain stability.\",\"evidence\":\"3. **Preventing Conflict**: By creating linguistic states, the government aimed to prevent potential conflicts and unrest that could arise from linguistic tensions. This proactive approach helped in maintaining peace and stability.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a08b76e4f3d5968f317c8718af30ed0fabb6905fc1eb64d38002b315e9427e2a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "01dc0afa688e636764ee8ef0f952a40061916554f5a0fceb35f871d2842cec24",
+      "answer_sha256": "86df2112d994d487f6387fa28c150f02238471ac87895d2d331d488c13ad7f07",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7044c5165ecd877ed2f9cf8ac390909f791177c1894bde5998d9b571f40a8fae",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "15629c8f1bf6da626879f5b49875d50ece5d5e68f30895c0eac300a81a103043"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMM4BDT020BHRJBJ783VGHW",
+    "object": "chat.completion",
+    "created": 1798136022,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of leaders fearing disintegration.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of initial central resistance.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States Reorganisation Act 1956 / reorganisation of states shows boundaries changed to create new states.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Same-language people living in same state not stated.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Strengthening of unity via linguistic states not explicitly credited; only generic balancing claim.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Country made more united not stated.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Reinforced trust in democracy not stated.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Easier administration not mentioned.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Faith in elected representatives not mentioned.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Other relevant: accommodating regional linguistic aspirations within unified nation.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Other relevant: creating linguistic states to prevent conflict and maintain stability.\"}]}]}",
+          "reasoning": "Map: E0002 ~ accommodating regional aspirations \u2014 not exactly scheme points. E0003: boundaries changed/States Reorganisation Act 1956 \u2192 step [2]. E0004: prevent conflict \u2014 not listed; could be \"other relevant\"? Scheme points: fear of disintegration, initial resistance, boundaries changed, same language people, strengthened unity, more united, reinforced trust, easier administration, faith in representatives. E0004 preventing conflict \u2014 arguably other relevant. E0005: voices heard \u2014 other relevant? E0002: accommodate regional aspirations \u2014 could map to \"people who spoke same language lived in same state\"? Not really. Award [2] via E0003. Others: E0002 could count as other relevant (respecting linguistic identities). E0004 other relevant? Only one \"any other relevant point\" allowed? Rule: any 3 points, cap 3. I'll award [2], and other-relevant for E0002 (accommodation of linguistic identities) and E0004 (preventing conflict) \u2014 but avoid double counting; they're distinct. Award 3 total.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Map: E0002 ~ accommodating regional aspirations \u2014 not exactly scheme points. E0003: boundaries changed/States Reorganisation Act 1956 \u2192 step [2]. E0004: prevent conflict \u2014 not listed; could be \"other relevant\"? Scheme points: fear of disintegration, initial resistance, boundaries changed, same language people, strengthened unity, more united, reinforced trust, easier administration, faith in representatives. E0004 preventing conflict \u2014 arguably other relevant. E0005: voices heard \u2014 other relevant? E0002: accommodate regional aspirations \u2014 could map to \"people who spoke same language lived in same state\"? Not really. Award [2] via E0003. Others: E0002 could count as other relevant (respecting linguistic identities). E0004 other relevant? Only one \"any other relevant point\" allowed? Rule: any 3 points, cap 3. I'll award [2], and other-relevant for E0002 (accommodation of linguistic identities) and E0004 (preventing conflict) \u2014 but avoid double counting; they're distinct. Award 3 total.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798136016335,
+                        "endTime": 1798136022755,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "144cd0a581b83e9d17420873cd391943",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000245928",
+              "marketCost": "0.000245928",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000245928",
+              "inferenceCost": "0.000245928",
+              "inputInferenceCost": "0.0000975",
+              "outputInferenceCost": "0.000148428",
+              "generationId": "gen_01MAMM4BDT020BHRJBJ783VGHW"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1500,
+      "completion_tokens": 684,
+      "total_tokens": 2184,
+      "cost": 0.000245928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 226,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000245928,
+      "gateway_cost": 0.000245928
+    },
+    "system_fingerprint": "fp_29q5wp2amv",
+    "generationId": "gen_01MAMM4BDT020BHRJBJ783VGHW"
+  }
+}

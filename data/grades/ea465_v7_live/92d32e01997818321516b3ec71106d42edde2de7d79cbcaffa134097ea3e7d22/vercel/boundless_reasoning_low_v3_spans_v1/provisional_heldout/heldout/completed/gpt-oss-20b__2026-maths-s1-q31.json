@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-maths-s1-q31",
+    "job": "822f2aa9c0f7a78af88e300c7bfdffda30a32d853e150447dfa312a258c9115d",
+    "candidate": "f75a48fdd3d899d79c3024585e0321304b1ac1b1a8b493dc4943845ee6d29f15",
+    "prompt_sha256": "3d291898b389fcb3d0d92f707b0ec1f9c8dc63a7e33f3982eebdc0d7fbb4824a",
+    "request": "17e76d8e69b9191650b5eb075d232a7a09698a9b3c4041035c6cc28eb89f40fc",
+    "reserved": 5708,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s1-q31",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Possible outcomes are (1,1)(1,2), (1,3), (1,4), (1,5), (1,6); (2,1), (2,2), (2,3), (2,4), (2,5), (2,6); (3,1)(3,2), (3,3), (3,4), (3,5), (3,6); (4,1)(4,2), (4,3), (4,4), (4,5), (4,6); (5,1), (5,2), (5,3), (5,4), (5,5), (5,6); (6,1), (6,2), (6,3), (6,4), (6,5), (6,6)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "All 36 ordered outcomes listed correctly"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)",
+        "choice": "",
+        "step": "P(same number appear on both the dice) = \\frac{6}{36} \\text{ or } \\frac{1}{6}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "P(same)=6/36=1/6 correct with working"
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "",
+        "step": "P(different number appear on both the dice) = 1 - \\frac{1}{6} = \\frac{5}{6}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "P(different)=30/36=5/6 correct with working"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1761,
+      "completion_tokens": 154,
+      "total_tokens": 1915,
+      "cost": 0.000147883,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000147883,
+      "gateway_cost": 0.000147883
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:04:35Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"All 36 ordered outcomes listed correctly\",\"evidence\":\"&(1,1),(1,2),(1,3),(1,4),(1,5),(1,6),\\\\\\\\\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"P(same)=6/36=1/6 correct with working\",\"evidence\":\"P(\\\\text{same})=\\\\frac{6}{36}=\\\\frac{1}{6}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"P(different)=30/36=5/6 correct with working\",\"evidence\":\"P(\\\\text{different})=\\\\frac{30}{36}=\\\\frac{5}{6}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q31"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "70f0bfbe457956bfe3ba6d21667683f8144533dcdae7acdd1e8c3e9fcff8bd6a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d8b597330fe9727fee5f93737ac309c6334bea9f14ebcbb06f73e816aeb06468",
+      "answer_sha256": "e9d58afec45e52881c38c549d5d95079fc238740663852b695588146eecac6ca",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "17e76d8e69b9191650b5eb075d232a7a09698a9b3c4041035c6cc28eb89f40fc",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "86056d0e1f057a32e9bf702eec3932a0f91e31bcaebab9c51761b782a2e2c0de"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMCR36K3GR5Q254KCSQ4A95",
+    "object": "chat.completion",
+    "created": 1798128276,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"All 36 ordered outcomes listed correctly\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"P(same)=6/36=1/6 correct with working\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"P(different)=30/36=5/6 correct with working\"}]}]}",
+          "reasoning": "All correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128274682,
+                        "endTime": 1798128276686,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2c1b22f823564be86aa32b557c265fb0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000147883",
+              "marketCost": "0.000147883",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000147883",
+              "inferenceCost": "0.000147883",
+              "inputInferenceCost": "0.000114465",
+              "outputInferenceCost": "0.000033418",
+              "generationId": "gen_01MAMCR36K3GR5Q254KCSQ4A95"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1761,
+      "completion_tokens": 154,
+      "total_tokens": 1915,
+      "cost": 0.000147883,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000147883,
+      "gateway_cost": 0.000147883
+    },
+    "system_fingerprint": "fp_3wfowrpc6c",
+    "generationId": "gen_01MAMCR36K3GR5Q254KCSQ4A95"
+  }
+}

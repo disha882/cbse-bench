@@ -1,0 +1,790 @@
+[
+ {
+  "qno": "1",
+  "section": "A",
+  "marks": 2,
+  "type": "very_short",
+  "question": "(a) Solve the quadratic equation for x :\n\nx^2 - 2ax - (4b^2 - a^2) = 0\n\nOR\n\n(b) If the quadratic equation\n\n(1 + a^2) x^2 + 2abx + (b^2 - c^2) = 0\n\nhas equal and real roots, then prove that :\n\nb^2 = c^2 (1 + a^2)",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "a",
+    "step": "x^2 - 2ax - (4b^2 - a^2) = 0 \\text{ gives } x^2 - 2ax + a^2 - 4b^2 = 0 \\implies (x - a)^2 - (2b)^2 = 0 \\implies (x - a + 2b)(x - a - 2b) = 0",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "a",
+    "step": "\\therefore x = a - 2b \\text{ and } a + 2b",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "\\text{The equation has equal roots, therefore } 4a^2b^2 - 4(1 + a^2)(b^2 - c^2) = 0",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "\\implies b^2 = c^2(1 + a^2)",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "a",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "x = a - 2b, a + 2b OR b^2 = c^2(1 + a^2)",
+  "id": "2022-maths-s3-q1",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "2",
+  "section": "A",
+  "marks": 2,
+  "type": "very_short",
+  "question": "Find the sum of first 20 terms of an AP in which d = 5 and a_{20} = 135.",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "a + 19 \\times 5 = 135 \\implies a = 40",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "S_{20} = \\frac{20}{2} [80 + 19 \\times 5] = 1750",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "S_{20} = 1750",
+  "id": "2022-maths-s3-q2",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "3",
+  "section": "A",
+  "marks": 2,
+  "type": "very_short",
+  "question": "Find the mode of the given frequency distribution :\n\n$$\\begin{array}{|c|c|}\n\\hline\n\\text{Class} & \\text{Frequency} \\\\\n\\hline\n15 - 25 & 6 \\\\\n25 - 35 & 11 \\\\\n35 - 45 & 22 \\\\\n45 - 55 & 23 \\\\\n55 - 65 & 14 \\\\\n65 - 75 & 5 \\\\\n\\hline\n\\end{array}$$",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Modal class is } 45 - 55",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Mode} = 45 + \\frac{23 - 22}{46 - 22 - 14} \\times 10",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "= 46",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "46",
+  "id": "2022-maths-s3-q3",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "4",
+  "section": "A",
+  "marks": 2,
+  "type": "very_short",
+  "question": "(a) 150 spherical marbles, each of diameter 1.4 cm, are dropped in a cylindrical vessel of diameter 7 cm containing some water, and are completely immersed in water. Find the rise in the level of water in the cylindrical vessel.\n\nOR\n\n(b) Three cubes of side 6 cm each, are joined as shown in Figure 1. Find the total surface area of the resulting cuboid.",
+  "has_figure": true,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "a",
+    "step": "\\text{Let } h \\text{ cm be the rise in the water level. Then } \\pi (3.5)^2 h = \\frac{4}{3} \\pi (0.7)^3 (150)",
+    "marks": 1.5
+   },
+   {
+    "part": "",
+    "choice": "a",
+    "step": "\\implies h = 5.6 \\text{ cm}",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "\\text{Length of cuboid} = 18\\text{ cm}",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "\\text{Total surface area of solid} = 2(18 \\times 6 + 6 \\times 6 + 6 \\times 18)",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "= 504\\text{ cm}^2",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "a",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "Rise in water level = 5.6 cm OR Total surface area = 504 cm^2",
+  "id": "2022-maths-s3-q4",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "5",
+  "section": "A",
+  "marks": 2,
+  "type": "very_short",
+  "question": "For what value of n, are the n^{\\text{th}} terms of the APs : 9, 7, 5, ..... and 15, 12, 9, ..... the same ?",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "n^{\\text{th}} \\text{ terms are } 9 + (n - 1)(-2) \\text{ and } 15 + (n - 1)(-3)",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Thus, } 9 - 2(n - 1) = 15 - 3(n - 1) \\text{ gives } n = 7",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "n = 7",
+  "id": "2022-maths-s3-q5",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "6",
+  "section": "A",
+  "marks": 2,
+  "type": "very_short",
+  "question": "In Figure 2, PQ and PR are tangents to the circle centred at O. If \\angle OPR = 45^\\circ, then prove that ORPQ is a square.",
+  "has_figure": true,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\Delta OQP \\cong \\Delta ORP \\implies \\angle QPO = \\angle RPO = 45^\\circ",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\implies \\angle QPR = 90^\\circ. \\text{ Also } \\angle OQP = \\angle ORP = \\angle QOR = 90^\\circ",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Also } OR = OQ. \\text{ This implies ORPQ is a square.}",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "ORPQ is a square since all four angles are 90° and adjacent sides are equal",
+  "id": "2022-maths-s3-q6",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "7",
+  "section": "B",
+  "marks": 3,
+  "type": "map_or_diagram",
+  "question": "(a) Draw a line segment AB of length 8 cm and locate a point P on AB such that AP : PB = 1 : 5.\n\nOR\n\n(b) Draw a circle of radius 3 cm. From a point P lying outside the circle at a distance of 6 cm from its centre, construct two tangents PA and PB to the circle.",
+  "has_figure": true,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "a",
+    "step": "Correct construction",
+    "marks": 3.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "Correct construction",
+    "marks": 3.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "a",
+    "any_n": null,
+    "cap": 3,
+    "kind": ""
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "any_n": null,
+    "cap": 3,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "Correct geometric construction",
+  "id": "2022-maths-s3-q7",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "8",
+  "section": "B",
+  "marks": 3,
+  "type": "short",
+  "question": "The tops of two poles of heights 20 m and 28 m are connected with a wire. The wire is inclined to the horizontal at an angle of 30^\\circ. Find the length of the wire and the distance between the two poles.",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Correct Figure, } AE = 8\\text{ m}",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\sin 30^\\circ = \\frac{AE}{AC} = \\frac{1}{2} \\implies AC = 16\\text{ m (length of wire)}",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\cos 30^\\circ = \\frac{x}{16} = \\frac{\\sqrt{3}}{2} \\implies x = 8\\sqrt{3}\\text{ m} \\therefore \\text{The distance between two poles } = 8\\sqrt{3}\\text{ m}",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 3,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "Length of wire = 16 m, distance between poles = 8√3 m",
+  "id": "2022-maths-s3-q8",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "9",
+  "section": "B",
+  "marks": 3,
+  "type": "short",
+  "question": "The weights (in kg) of 50 wild animals of a National Park were recorded and the following data was obtained :\n\n$$\\begin{array}{|c|c|}\n\\hline\n\\text{Weight (in kg)} & \\text{Number of animals} \\\\\n\\hline\n100 - 110 & 4 \\\\\n110 - 120 & 12 \\\\\n120 - 130 & 23 \\\\\n130 - 140 & 8 \\\\\n140 - 150 & 3 \\\\\n\\hline\n\\end{array}$$\n\nFind the mean weight (in kg) of animals, using assumed mean method.",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Correct Table (with class marks x, d = x - 125, and fd)",
+    "marks": 2.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\bar{x} = 125 - \\frac{60}{50} = 123.8 \\therefore \\text{Mean Weight of animals is } 123.8\\text{ kg}",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 3,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "123.8 kg",
+  "id": "2022-maths-s3-q9",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "10",
+  "section": "B",
+  "marks": 3,
+  "type": "short",
+  "question": "For the following frequency distribution, find the median :\n\n$$\\begin{array}{|c|c|}\n\\hline\n\\text{Class} & \\text{Frequency} \\\\\n\\hline\n1400 - 1550 & 6 \\\\\n1550 - 1700 & 13 \\\\\n1700 - 1850 & 25 \\\\\n1850 - 2000 & 10 \\\\\n\\hline\n\\end{array}$$",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Correct Table",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Median class is } 1700 - 1850",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Median} = 1700 + \\frac{150}{25}(27 - 19)",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "= 1748",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 3,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "1748",
+  "id": "2022-maths-s3-q10",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "11",
+  "section": "C",
+  "marks": 4,
+  "type": "long",
+  "question": "(a) In Figure 3, two circles with centres at O and O' of radii 2r and r respectively, touch each other internally at A. A chord AB of the bigger circle meets the smaller circle at C. Show that C bisects AB.\n\nOR\n\n(b) In Figure 4, O is centre of a circle of radius 5 cm. PA and BC are tangents to the circle at A and B respectively. If OP = 13 cm, then find the length of tangents PA and BC.",
+  "has_figure": true,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "a",
+    "step": "\\angle OCA = 90^\\circ",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "a",
+    "step": "\\text{In } \\Delta\\text{s } OCA \\text{ and } OCB, \\text{ we have } OA = OB, \\angle OCA = \\angle OCB = 90^\\circ \\text{ and } OC = OC \\implies \\Delta OCA \\cong \\Delta OCB",
+    "marks": 2.0
+   },
+   {
+    "part": "",
+    "choice": "a",
+    "step": "\\implies AC = BC \\implies C \\text{ bisects } AB",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "PA = \\sqrt{OP^2 - OA^2} = \\sqrt{169 - 25} \\implies PA = 12\\text{ cm}",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "\\text{Let } BC = x \\implies AC = x",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "\\therefore PC = 12 - x",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "step": "OP \\perp BC \\implies (12 - x)^2 = x^2 + 8^2 \\implies x = \\frac{10}{3}\\text{ cm} \\therefore BC = \\frac{10}{3}\\text{ cm}",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "a",
+    "any_n": null,
+    "cap": 4,
+    "kind": ""
+   },
+   {
+    "part": "",
+    "choice": "b",
+    "any_n": null,
+    "cap": 4,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "AC = BC (C bisects AB) OR PA = 12 cm, BC = 10/3 cm",
+  "id": "2022-maths-s3-q11",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "12",
+  "section": "C",
+  "marks": 4,
+  "type": "long",
+  "question": "A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30^\\circ, which is approaching the foot of the tower with a uniform speed. Ten seconds later, the angle of depression of the car is found to be 60^\\circ. Find the time taken by the car to reach the foot of the tower from this point.",
+  "has_figure": false,
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Correct Figure}",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\tan 30^\\circ = \\frac{h}{x + y} = \\frac{1}{\\sqrt{3}} \\implies x + y = \\sqrt{3}h \\dots (i)",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\tan 60^\\circ = \\frac{h}{y} = \\sqrt{3} \\implies h = \\sqrt{3}y \\dots (ii)",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Using (i) and (ii), } \\frac{x + y}{\\sqrt{3}} = \\sqrt{3}y \\implies x = 2y",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "\\text{Distance } x \\text{ is covered in 10 sec. } \\therefore \\text{Distance } y \\text{ is covered in 5 sec.} \\therefore \\text{Time taken by car to reach the foot of the tower is 5 sec}",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "",
+    "choice": "",
+    "any_n": null,
+    "cap": 4,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "5 seconds",
+  "id": "2022-maths-s3-q12",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "13",
+  "section": "C",
+  "marks": 4,
+  "type": "case_based",
+  "question": "Case Study – 1\n\nIn the picture given below, one can see a rectangular in-ground swimming pool installed by a family in their backyard. There is a concrete sidewalk around the pool of width x m. The outside edges of the sidewalk measure 7 m and 12 m. The area of the pool is 36 sq. m.\n\n(a) Based on the information given above, form a quadratic equation in terms of x.\n(b) Find the width of the sidewalk around the pool.",
+  "has_figure": true,
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "",
+    "step": "\\text{Sides of pool are } 7 - 2x \\text{ and } 12 - 2x",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "\\text{Area } = 36\\text{ sq. m} \\implies (7 - 2x)(12 - 2x) = 36",
+    "marks": 1.0
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "\\implies 4x^2 - 38x + 48 = 0",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "2x^2 - 19x + 24 = 0 \\implies (x - 8)(2x - 3) = 0",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "x \\neq 8\\text{ m} \\therefore x = \\frac{3}{2}\\text{ m} \\therefore \\text{width of sidewalk around the pool is } \\frac{3}{2}\\text{ m}",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "a",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) 4x^2 - 38x + 48 = 0 (b) 3/2 m (or 1.5 m)",
+  "id": "2022-maths-s3-q13",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "14",
+  "section": "C",
+  "marks": 4,
+  "type": "case_based",
+  "question": "Case Study – 2\n\nJohn planned a birthday party for his younger sister with his friends. They decided to make some birthday caps by themselves and to buy a cake from a bakery shop. For these two items, they decided the following dimensions :\n\nCake : Cylindrical shape with diameter 24 cm and height 14 cm.\nCap : Conical shape with base circumference 44 cm and height 24 cm.\n\nBased on the above information, answer the following questions :\n\n(a) How many square cm paper would be used to make 4 such caps ?\n(b) The bakery shop sells cakes by weight (0.5 kg, 1 kg, 1.5 kg, etc.). To have the required dimensions, how much cake should they order, if 650 cm^3 equals 100 g of cake ?",
+  "has_figure": true,
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "",
+    "step": "2\\pi r = 44 \\implies r = 7",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "\\text{Therefore, } l = \\sqrt{24^2 + 7^2} = 25\\text{ cm}",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "\\text{Paper required for 4 caps} = 4 \\times \\pi r l = 4 \\times \\frac{22}{7} \\times 7 \\times 25 = 2200\\text{ cm}^2 \\text{ or } 700\\pi\\text{ cm}^2",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "\\text{Volume of cake} = \\frac{22}{7} \\times 12 \\times 12 \\times 14 = 6336\\text{ cm}^3",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "6336\\text{ cm}^3 \\text{ is nearest to } 6500\\text{ cm}^3. \\text{ Now, } 650\\text{ cm}^3 = 100\\text{ g} \\implies 6500\\text{ cm}^3 = 1\\text{ kg} \\therefore 1\\text{ kg cake should be ordered.}",
+    "marks": 1.0
+   }
+  ],
+  "rules": [
+   {
+    "part": "a",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) 2200 cm^2 (b) 1 kg",
+  "id": "2022-maths-s3-q14",
+  "year": 2022,
+  "subject": "maths",
+  "series": 3,
+  "split": "older",
+  "schema": 3,
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ }
+]

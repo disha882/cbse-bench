@@ -1,0 +1,294 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-science-s4-q12",
+    "job": "a7156f853422ef20886d41d3ec9b35b6e42df3601f29c8b48b504d0b01a7ca22",
+    "candidate": "df564675839df77e28fe8303846d04dafa2f3c997f738a880e1e7f4cf30c597f",
+    "prompt_sha256": "edcdda56acde4591a1eafade28bb2fe0802d37fec68b43d51387f8fc628f855f",
+    "request": "cd1d97f8dff2fe90b1ca75595953289a8d72762fbf841f148b13f4042703aa3e",
+    "reserved": 5568,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q12",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "As his pancreatic duct is blocked, enzymes for digestion will not be transported to small intestine / The blockage will cause difficulty in digestion of proteins, carbohydrates and fats.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Insulin secretion is already affected.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "Reflex action",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Reflex action stated"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "An automatic and quick response to a stimulus which does not involve thinking.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct definition of reflex action"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Stimulus -> Receptor -> sensory neuron -> relay neuron (spinal cord) -> Motor neuron -> effector (muscle) response.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Flow chart missing relay neuron and response; incomplete path"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1253,
+      "completion_tokens": 203,
+      "total_tokens": 1456,
+      "cost": 0.000125496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000125496,
+      "gateway_cost": 0.000125496
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:40:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Reflex action stated\",\"evidence\":\"**Type of action:** Reflex action.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct definition of reflex action\",\"evidence\":\"**Definition:** A reflex action is an automatic, rapid, and involuntary response to a stimulus, mediated by the spinal cord without the conscious involvement of the brain.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Flow chart missing relay neuron and response; incomplete path\",\"evidence\":\"Receptor \u2192 Sensory neuron \u2192 Spinal cord \u2192 Motor neuron \u2192 Effector (muscle)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 10,
+          "end": 44,
+          "quote": "**Type of action:** Reflex action."
+        },
+        {
+          "start": 48,
+          "end": 219,
+          "quote": "**Definition:** A reflex action is an automatic, rapid, and involuntary response to a stimulus, mediated by the spinal cord without the conscious involvement of the brain."
+        },
+        {
+          "start": 262,
+          "end": 336,
+          "quote": "Receptor \u2192 Sensory neuron \u2192 Spinal cord \u2192 Motor neuron \u2192 Effector (muscle)"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q12"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0989673abf43aa53d213771c95d5f4ced29b230114ec7bfaa2b192475c4c7778",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b29bd38c754ad6799945a6ef3059ad0ae0c5d148a23581bd011d4c2863e2f4e2",
+      "answer_sha256": "f8290585375200d9463dc8990c946c3bd3d99f6c5ead7c252cfe4f178249260a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cd1d97f8dff2fe90b1ca75595953289a8d72762fbf841f148b13f4042703aa3e",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "fa1b6b4f7ea829ce55b76953748c2861ee7c8d7493ccc1e09b572f6be4782c8b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNN4J67CMG3BETDGGK03QM",
+    "object": "chat.completion",
+    "created": 1798137617,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Reflex action stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Correct definition of reflex action\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Flow chart missing relay neuron and response; incomplete path\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137614936,
+                        "endTime": 1798137617427,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6c4ac13c559254453a52e9d2eeca72ef",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000125496",
+              "marketCost": "0.000125496",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000125496",
+              "inferenceCost": "0.000125496",
+              "inputInferenceCost": "0.000081445",
+              "outputInferenceCost": "0.000044051",
+              "generationId": "gen_01MAMNN4J67CMG3BETDGGK03QM"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1253,
+      "completion_tokens": 203,
+      "total_tokens": 1456,
+      "cost": 0.000125496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000125496,
+      "gateway_cost": 0.000125496
+    },
+    "system_fingerprint": "fp_i91lhe6a9f",
+    "generationId": "gen_01MAMNN4J67CMG3BETDGGK03QM"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-sst-s1-q35",
+    "job": "c43911d9a25f55c56bdb502d69fbd30be23e4b5d86591c6ab31b5046fa439570",
+    "candidate": "da53ca5a88750b8e6414f80d1eed3121b543fb3a31b4745c877e91d81797744c",
+    "prompt_sha256": "502addda90c739f46c2a7b9777bfa178d4c29947c8583780e2c8620cb2fa5854",
+    "request": "1eea5e2e70893b4f547f49fedcf327f265e4c23ddec3cf53953a1db5498508de",
+    "reserved": 5721,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q35",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rapid improvement in technology has stimulated the globalisation process.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Technology enabling global village/connected community matches globalisation stimulated by technology"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Improvements in transportation technology made much faster delivery of goods across long distances possible at lower costs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of transportation technology or faster delivery of goods"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Developments in information and communication technology especially in telecommunications, computers, and the Internet help to access information instantly.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Instant access to information via internet/search engines matches ICT development point"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "It is used to contact one another around the world, to access information and to communicate from remote areas.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Real-time connection regardless of distance matches contacting/communicating around the world"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Satellite communication devices have facilitated global communication and information sharing.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of satellite communication"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Computers have now entered almost every field of activity, making information management and communication easier.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of computers entering every field"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "The Internet allows us to obtain and share information on almost anything, send instant electronic mail (e-mail) and talk (voice-mail) across the world at negligible costs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of e-mail/voice-mail at negligible cost"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 457,
+      "total_tokens": 1775,
+      "cost": 0.000184839,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 108,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000184839,
+      "gateway_cost": 0.000184839
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:14:59Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Technology enabling global village/connected community matches globalisation stimulated by technology\",\"evidence\":\"New technology has made the world a \u201cglobal village\u201d by enabling instant communication, rapid information exchange, and seamless collaboration across borders.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of transportation technology or faster delivery of goods\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Instant access to information via internet/search engines matches ICT development point\",\"evidence\":\"2. **Information access** \u2013 Search engines and digital libraries provide instant access to knowledge, breaking geographical barriers.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Real-time connection regardless of distance matches contacting/communicating around the world\",\"evidence\":\"1. **Communication** \u2013 Mobile phones, the internet, and social media allow people to connect in real time, regardless of distance.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of satellite communication\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of computers entering every field\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of e-mail/voice-mail at negligible cost\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Economic integration point could be other relevant, but cap of 3 already reached\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f8bf945832847446190903dbb8079d46c71adc95f1ecf47ead5680f90cf68e64",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "48515ee5148e110281589ee6b7d9f1ed2bff115847810d36e334fcea74448d0a",
+      "answer_sha256": "a9dc6ee218dd19c22a93b0bb10be5f9942b83eba03f048d3c133b3bf70c7bcd2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1eea5e2e70893b4f547f49fedcf327f265e4c23ddec3cf53953a1db5498508de",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c2e62bc42378c3ca747861353e057379abeb4ff6acad77c95de4427d91f5e0c3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMDB373E95EPMH0JW7DG7KE",
+    "object": "chat.completion",
+    "created": 1798128900,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Technology enabling global village/connected community matches globalisation stimulated by technology\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of transportation technology or faster delivery of goods\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Instant access to information via internet/search engines matches ICT development point\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Real-time connection regardless of distance matches contacting/communicating around the world\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of satellite communication\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of computers entering every field\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of e-mail/voice-mail at negligible cost\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Economic integration point could be other relevant, but cap of 3 already reached\"}]}]}",
+          "reasoning": "Item 0: technology stimulated globalisation \u2014 E0002/E0006 arguably. Item 2: ICT/Internet access info instantly \u2014 E0004. Item 3: contact around world/communicate \u2014 E0003. Item 6: internet email \u2014 E0003 partially. Cap 3. Award 0,2,3 (or 6). E0003 covers contact/communicate \u2192 item 3. E0004 \u2192 item 2. E0002 global village/connected \u2192 item 0.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: technology stimulated globalisation \u2014 E0002/E0006 arguably. Item 2: ICT/Internet access info instantly \u2014 E0004. Item 3: contact around world/communicate \u2014 E0003. Item 6: internet email \u2014 E0003 partially. Cap 3. Award 0,2,3 (or 6). E0003 covers contact/communicate \u2192 item 3. E0004 \u2192 item 2. E0002 global village/connected \u2192 item 0.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128897282,
+                        "endTime": 1798128900295,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9c0a5b875fc5d90a359e539c7feb62c0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000184839",
+              "marketCost": "0.000184839",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000184839",
+              "inferenceCost": "0.000184839",
+              "inputInferenceCost": "0.00008567",
+              "outputInferenceCost": "0.000099169",
+              "generationId": "gen_01MAMDB373E95EPMH0JW7DG7KE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 457,
+      "total_tokens": 1775,
+      "cost": 0.000184839,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 108,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000184839,
+      "gateway_cost": 0.000184839
+    },
+    "system_fingerprint": "fp_kbmyfooti2",
+    "generationId": "gen_01MAMDB373E95EPMH0JW7DG7KE"
+  }
+}

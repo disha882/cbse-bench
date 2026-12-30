@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s5-q26",
+    "job": "3620c1ff4d3c94ea42fb43bc7d38073e358d11741e188b6d865a0bfa72aee34e",
+    "candidate": "93a8361848210db0b2b205804365d75fe8d847bfb33800730f6594550aa27d5e",
+    "prompt_sha256": "772ea6ceb0e9c024c85959a7fe6964ba33fd028800a775a422c5ea28c6170734",
+    "request": "7be8d95964bb131cbea0c81c98bb52311d6db81fee25fec6d38ed758db25c35a",
+    "reserved": 5728,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q26",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "Brown fumes of nitrogen dioxide are formed.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "NO2 mentioned but brown fumes observation not stated"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)",
+        "choice": "",
+        "step": "$2\\text{Pb(NO}_3)_2(s) \\xrightarrow{\\text{Heat}} 2\\text{PbO}(s) + 4\\text{NO}_2(g) + \\text{O}_2(g)$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation (equivalent to scheme, scaled by 2)"
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Smell of burning sulphur is observed/ Colour of crystal changes.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No observation (burning sulphur smell/colour change) stated"
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "",
+        "step": "$2\\text{FeSO}_4(s) \\xrightarrow{\\text{Heat}} \\text{Fe}_2\\text{O}_3(s) + \\text{SO}_2(g) + \\text{SO}_3(g)$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "REVIEW: equation balanced but products (O2 instead of SO3) differ from accepted decomposition"
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "",
+        "step": "White silver chloride turns grey.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Colour change white to grey not stated"
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "$2\\text{AgCl}(s) \\xrightarrow{\\text{Sunlight}} 2\\text{Ag}(s) + \\text{Cl}_2(g)$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct balanced photodecomposition equation"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1623,
+      "completion_tokens": 653,
+      "total_tokens": 2276,
+      "cost": 0.000247196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 377,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000247196,
+      "gateway_cost": 0.000247196
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:43:46Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"NO2 mentioned but brown fumes observation not stated\",\"evidence\":\"When Pb(NO\u2083)\u2082 is strongly heated it decomposes to give lead(II) oxide, nitrogen dioxide and oxygen.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation (equivalent to scheme, scaled by 2)\",\"evidence\":\"\\\\boxed{\\\\displaystyle \\\\text{Pb(NO}_3)_2 \\\\xrightarrow{\\\\Delta} \\\\text{PbO} + 2\\\\,\\\\text{NO}_2 + \\\\tfrac12\\\\,\\\\text{O}_2}\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No observation (burning sulphur smell/colour change) stated\",\"evidence\":\"On strong heating FeSO\u2084 loses water of crystallisation (if any) and then decomposes to iron(III) oxide, sulfur dioxide and oxygen.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: equation balanced but products (O2 instead of SO3) differ from accepted decomposition\",\"evidence\":\"\\\\boxed{\\\\displaystyle 2\\\\,\\\\text{FeSO}_4 \\\\xrightarrow{\\\\Delta} \\\\text{Fe}_2\\\\text{O}_3 + 2\\\\,\\\\text{SO}_2 + \\\\tfrac12\\\\,\\\\text{O}_2}\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Colour change white to grey not stated\",\"evidence\":\"Silver chloride undergoes photodecomposition; the chloride ion is reduced to chloride ion and metallic silver precipitates, while chlorine gas is liberated.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct balanced photodecomposition equation\",\"evidence\":\"\\\\boxed{\\\\displaystyle 2\\\\,\\\\text{AgCl} \\\\xrightarrow{\\\\text{sunlight}} 2\\\\,\\\\text{Ag} + \\\\text{Cl}_2}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "087750d2d8bb2089f89bea25e7714d05a11eed7905f7dfa9657c64cb59b20847",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "15fc959f131163e5174903c0a0eb740f3d327b890510a1c8bc81338d4c7f9633",
+      "answer_sha256": "98835f19a0321818006f2d8b15aa7b65ee5ee80ac794c031b64d49d6124e9700",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7be8d95964bb131cbea0c81c98bb52311d6db81fee25fec6d38ed758db25c35a",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6a094e97febf10e8b12a416d69692aa84ced87cc1e7c76a0566eca431750b5df"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBHRFZSFJ8D52WA5DYGP0A",
+    "object": "chat.completion",
+    "created": 1798127027,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"NO2 mentioned but brown fumes observation not stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Balanced equation (equivalent to scheme, scaled by 2)\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"No observation (burning sulphur smell/colour change) stated\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"REVIEW: equation balanced but products (O2 instead of SO3) differ from accepted decomposition\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Colour change white to grey not stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Correct balanced photodecomposition equation\"}]}]}",
+          "reasoning": "Case 1:\n(i) observation: brown fumes NO2 \u2014 E0002 mentions NO2 but not brown fumes. Observation not stated. Item 0: not awarded. Equation: E0004 is balanced (multiply by 2: 2Pb(NO3)2\u21922PbO+4NO2+O2). Award item 1.\n(ii) observation: smell of burning sulphur/colour change \u2014 E0007 mentions decomposition, no observation. Not awarded. Equation: E0009: 2FeSO4\u2192Fe2O3+2SO2+\u00bdO2 \u2014 balanced? Fe:2, S:2, O:8+4+1=13 vs Fe2O3(3)+2SO2(4)+\u00bdO2(1)=8... wait FeSO4 has 8 O; products 3+4+1=8. Balanced. But products differ from scheme (SO3 vs O2) \u2014 chemically valid alternative? Actual decomposition gives SO2+SO3. The candidate's equation is balanced but chemically the standard is SO2+SO3. Hmm. Scheme rule: \"Award full marks if balanced chemical equation is written\". Candidate's equation is balanced and represents decomposition; but is it chemically correct? Fe2O3+SO2+O2 is not the accepted reaction. Strictly, marking scheme expects SO2+SO3. I'd not award, flag REVIEW? The scheme says award if balanced equation written. Candidate's is balanced but different chemistry. I'll award with REVIEW? Safer: not award, reason incorrect products. Actually many textbooks accept Fe2O3+SO2+SO3 only. I'll mark false with REVIEW.\n(iii) observation: white turns grey \u2014 not stated. Equation E0014 correct, award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1:\n(i) observation: brown fumes NO2 \u2014 E0002 mentions NO2 but not brown fumes. Observation not stated. Item 0: not awarded. Equation: E0004 is balanced (multiply by 2: 2Pb(NO3)2\u21922PbO+4NO2+O2). Award item 1.\n(ii) observation: smell of burning sulphur/colour change \u2014 E0007 mentions decomposition, no observation. Not awarded. Equation: E0009: 2FeSO4\u2192Fe2O3+2SO2+\u00bdO2 \u2014 balanced? Fe:2, S:2, O:8+4+1=13 vs Fe2O3(3)+2SO2(4)+\u00bdO2(1)=8... wait FeSO4 has 8 O; products 3+4+1=8. Balanced. But products differ from scheme (SO3 vs O2) \u2014 chemically valid alternative? Actual decomposition gives SO2+SO3. The candidate's equation is balanced but chemically the standard is SO2+SO3. Hmm. Scheme rule: \"Award full marks if balanced chemical equation is written\". Candidate's equation is balanced and represents decomposition; but is it chemically correct? Fe2O3+SO2+O2 is not the accepted reaction. Strictly, marking scheme expects SO2+SO3. I'd not award, flag REVIEW? The scheme says award if balanced equation written. Candidate's is balanced but different chemistry. I'll award with REVIEW? Safer: not award, reason incorrect products. Actually many textbooks accept Fe2O3+SO2+SO3 only. I'll mark false with REVIEW.\n(iii) observation: white turns grey \u2014 not stated. Equation E0014 correct, award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798127018531,
+                        "endTime": 1798127027368,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2492d99421e91e1eaaf77e2c3e640bc0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000247196",
+              "marketCost": "0.000247196",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000247196",
+              "inferenceCost": "0.000247196",
+              "inputInferenceCost": "0.000105495",
+              "outputInferenceCost": "0.000141701",
+              "generationId": "gen_01MAMBHRFZSFJ8D52WA5DYGP0A"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1623,
+      "completion_tokens": 653,
+      "total_tokens": 2276,
+      "cost": 0.000247196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 377,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000247196,
+      "gateway_cost": 0.000247196
+    },
+    "system_fingerprint": "fp_9ntznesann",
+    "generationId": "gen_01MAMBHRFZSFJ8D52WA5DYGP0A"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-sst-s5-q36",
+    "job": "14f390508142bdf05c8aefabcbb7e19f9bb5864558460a71fc7a4ea08c07c382",
+    "candidate": "45e380a7ff8c199cd1e47f1a8a10d2ed22c1bc3b73c9c8c4e2fc627c8f651764",
+    "prompt_sha256": "f2f3b34559305e02af989854a8723ab62f14cacb3fee38d2446a9979dbb18721",
+    "request": "8f17e8d8bd4f4ca32f2f30fcda441d9aa753c242fbeb029f5d6f48046c8f7405",
+    "reserved": 5722,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q36",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "The Reserve Bank of India mints currency on behalf of the Government of India.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States RBI issues currency notes"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "The Reserve Bank of India supervises the functioning of formal sources of loans.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States RBI supervises banks/formal loan sources"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The RBI monitors the banks in maintaining cash balance. The banks have to maintain a minimum cash balance out of the deposits they receive.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cash balance monitoring not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The RBI also sees that the banks give loans not just to profit-making businesses and traders but also to small cultivators, small scale industries, to small borrowers etc.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Loans to small borrowers not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "The RBI ensures that cheap and affordable credit is available to everyone. Cheap and affordable credit is crucial for the country\u2019s development.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cheap and affordable credit not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Periodically, banks have to submit information to the RBI on how much they are lending, to whom, at what interest rate, etc.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Periodic reporting to RBI not mentioned"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1359,
+      "completion_tokens": 352,
+      "total_tokens": 1711,
+      "cost": 0.000164719,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 69,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000164719,
+      "gateway_cost": 0.000164719
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:44:53Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States RBI issues currency notes\",\"evidence\":\"1. **Currency and monetary control:** It issues currency notes (except one-rupee notes) and regulates the money supply through repo rate, CRR, SLR and open market operations, thereby maintaining price stability and controlling inflation.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States RBI supervises banks/formal loan sources\",\"evidence\":\"2. **Regulation of the banking sector:** It licenses, inspects and supervises banks and other financial institutions to ensure their sound functioning and protect the interests of depositors.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cash balance monitoring not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Loans to small borrowers not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cheap and affordable credit not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Periodic reporting to RBI not mentioned\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Banker to government and banks is a valid other relevant point\",\"evidence\":\"3. **Banker to the government and banks:** It keeps government accounts, provides loans to the government and acts as the banker to commercial banks by giving them funds during shortages.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b257c78fce1c0e2fcb7f676669ef31fb110a85315ad5a72106ca517e1b3a85f7",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "dec3318834863806c417830fbc3a3c696a81164c753ba37a5f246a6258315480",
+      "answer_sha256": "9584d3b3cc4fec80e70bbaeb358aa997cbd9e2e4c704c4948ab2b7818b268d6d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8f17e8d8bd4f4ca32f2f30fcda441d9aa753c242fbeb029f5d6f48046c8f7405",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "3a4eb2d0657df48c5656bdf8266902d48847e09a5fdb42c2bdd1f07c4f07c369"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMJFPF2RQGHEQCHGN46KBYH",
+    "object": "chat.completion",
+    "created": 1798134294,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States RBI issues currency notes\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"States RBI supervises banks/formal loan sources\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cash balance monitoring not mentioned\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Loans to small borrowers not mentioned\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cheap and affordable credit not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Periodic reporting to RBI not mentioned\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Banker to government and banks is a valid other relevant point\"}]}]}",
+          "reasoning": "E0003 covers minting currency (step 0). E0004 covers supervises formal sources of loans (step 1). Steps 2,3,5 not covered. E0005 banker to government/banks \u2014 other relevant? Possibly. Award 0,1, and other relevant (E0005). Cap 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0003 covers minting currency (step 0). E0004 covers supervises formal sources of loans (step 1). Steps 2,3,5 not covered. E0005 banker to government/banks \u2014 other relevant? Possibly. Award 0,1, and other relevant (E0005). Cap 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798134290937,
+                        "endTime": 1798134294061,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8a06e845129ddc00866a9d9667faef58",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000164719",
+              "marketCost": "0.000164719",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000164719",
+              "inferenceCost": "0.000164719",
+              "inputInferenceCost": "0.000088335",
+              "outputInferenceCost": "0.000076384",
+              "generationId": "gen_01MAMJFPF2RQGHEQCHGN46KBYH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1359,
+      "completion_tokens": 352,
+      "total_tokens": 1711,
+      "cost": 0.000164719,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 69,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000164719,
+      "gateway_cost": 0.000164719
+    },
+    "system_fingerprint": "fp_3unh2mvvr1",
+    "generationId": "gen_01MAMJFPF2RQGHEQCHGN46KBYH"
+  }
+}

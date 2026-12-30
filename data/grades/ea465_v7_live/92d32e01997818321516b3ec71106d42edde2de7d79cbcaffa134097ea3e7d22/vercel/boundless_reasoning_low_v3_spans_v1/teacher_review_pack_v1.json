@@ -1,0 +1,530 @@
+{
+  "2022-maths-s3-q12__full_correct": {
+    "awarded_marks": 3.0,
+    "candidate_answer": "Correct figure. tan30 = h/(x+y) = 1/sqrt3, so x+y = sqrt3 h. tan60 = h/y = sqrt3, so h = sqrt3 y. Thus x = 2y. Since x is covered in 10 s, y is covered in 5 s. Time to reach foot = 5 s.",
+    "case": "2022-maths-s3-q12__full_correct",
+    "control_sha256": "da2711bd9985c45609b636f273a9cce9e8304b1c3170e03f884eac9e5605c41e",
+    "existing_teacher_approved_marks": 3,
+    "expected_marks": 3,
+    "grade_status": "manual_review",
+    "official_marking_scheme": {
+      "accepts_other_relevant": false,
+      "has_figure": false,
+      "id": "2022-maths-s3-q12",
+      "marking_scheme": [
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "\\text{Correct Figure}"
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "\\tan 30^\\circ = \\frac{h}{x + y} = \\frac{1}{\\sqrt{3}} \\implies x + y = \\sqrt{3}h \\dots (i)"
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "\\tan 60^\\circ = \\frac{h}{y} = \\sqrt{3} \\implies h = \\sqrt{3}y \\dots (ii)"
+        },
+        {
+          "choice": "",
+          "marks": 0.5,
+          "part": "",
+          "step": "\\text{Using (i) and (ii), } \\frac{x + y}{\\sqrt{3}} = \\sqrt{3}y \\implies x = 2y"
+        },
+        {
+          "choice": "",
+          "marks": 0.5,
+          "part": "",
+          "step": "\\text{Distance } x \\text{ is covered in 10 sec. } \\therefore \\text{Distance } y \\text{ is covered in 5 sec.} \\therefore \\text{Time taken by car to reach the foot of the tower is 5 sec}"
+        }
+      ],
+      "marks": 4,
+      "reference_answer": "5 seconds",
+      "rules": [
+        {
+          "any_n": null,
+          "cap": 4,
+          "choice": "",
+          "kind": "",
+          "part": ""
+        }
+      ],
+      "scheme_rule": "",
+      "type": "long"
+    },
+    "pilot_expected_marks": 4.0,
+    "question": {
+      "id": "2022-maths-s3-q12",
+      "marks": 4,
+      "qno": "12",
+      "question": "A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30^\\circ, which is approaching the foot of the tower with a uniform speed. Ten seconds later, the angle of depression of the car is found to be 60^\\circ. Find the time taken by the car to reach the foot of the tower from this point.",
+      "section": "C",
+      "series": 3,
+      "split": "older",
+      "subject": "maths",
+      "type": "long",
+      "year": 2022
+    },
+    "question_id": "2022-maths-s3-q12",
+    "resolved_evidence": [
+      {
+        "attempted": true,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": 185,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 0,
+        "judge_reason": "Only claims 'Correct figure'; no actual figure shown. REVIEW: claim only",
+        "requires_review": true,
+        "resolved_evidence": "Correct figure. tan30 = h/(x+y) = 1/sqrt3, so x+y = sqrt3 h. tan60 = h/y = sqrt3, so h = sqrt3 y. Thus x = 2y. Since x is covered in 10 s, y is covered in 5 s. Time to reach foot = 5 s."
+      },
+      {
+        "attempted": true,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evidence_end": 185,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 1,
+        "judge_reason": "tan30 = h/(x+y) = 1/\u221a3, x+y = \u221a3h shown",
+        "requires_review": false,
+        "resolved_evidence": "Correct figure. tan30 = h/(x+y) = 1/sqrt3, so x+y = sqrt3 h. tan60 = h/y = sqrt3, so h = sqrt3 y. Thus x = 2y. Since x is covered in 10 s, y is covered in 5 s. Time to reach foot = 5 s."
+      },
+      {
+        "attempted": true,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evidence_end": 185,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 2,
+        "judge_reason": "tan60 = h/y = \u221a3, h = \u221a3y shown",
+        "requires_review": false,
+        "resolved_evidence": "Correct figure. tan30 = h/(x+y) = 1/sqrt3, so x+y = sqrt3 h. tan60 = h/y = sqrt3, so h = sqrt3 y. Thus x = 2y. Since x is covered in 10 s, y is covered in 5 s. Time to reach foot = 5 s."
+      },
+      {
+        "attempted": true,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evidence_end": 185,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 3,
+        "judge_reason": "Derives x = 2y from both equations",
+        "requires_review": false,
+        "resolved_evidence": "Correct figure. tan30 = h/(x+y) = 1/sqrt3, so x+y = sqrt3 h. tan60 = h/y = sqrt3, so h = sqrt3 y. Thus x = 2y. Since x is covered in 10 s, y is covered in 5 s. Time to reach foot = 5 s."
+      },
+      {
+        "attempted": true,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evidence_end": 185,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 4,
+        "judge_reason": "x in 10 s implies y in 5 s; answer 5 s",
+        "requires_review": false,
+        "resolved_evidence": "Correct figure. tan30 = h/(x+y) = 1/sqrt3, so x+y = sqrt3 h. tan60 = h/y = sqrt3, so h = sqrt3 y. Thus x = 2y. Since x is covered in 10 s, y is covered in 5 s. Time to reach foot = 5 s."
+      }
+    ],
+    "response_sha256": "8429ce64ebd9a44a204ac6416ef881533e208f03c4f7ad4aeae5ca8895a0a404",
+    "review_rationale": {
+      "flagged_items": [
+        {
+          "item": 0,
+          "reason": "Only claims 'Correct figure'; no actual figure shown. REVIEW: claim only"
+        }
+      ],
+      "trigger": "judge_reason_contains_REVIEW"
+    },
+    "review_status": "manual_review",
+    "version": "v3_manual_review_adjudication_v1"
+  },
+  "2022-sst-s1-q7__incorrect": {
+    "awarded_marks": 0.0,
+    "candidate_answer": "Folk traditions were discouraged during colonial rule.",
+    "case": "2022-sst-s1-q7__incorrect",
+    "control_sha256": "7ab67f24c8cda370f9f3542e205f08c362bd7114308f3c1f6f9aa3f79b103878",
+    "existing_teacher_approved_marks": null,
+    "expected_marks": 0.0,
+    "grade_status": "manual_review",
+    "official_marking_scheme": {
+      "accepts_other_relevant": true,
+      "has_figure": false,
+      "id": "2022-sst-s1-q7",
+      "marking_scheme": [
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "Idea of Nationalism was based on the revival of Indian folk lore."
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "Folk tales, folk songs and legends were sung by bards."
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "Rabindernath Tagore collected ballads, rhymes and myths."
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "In Madras, Natesa Shastri published massive four volume collection of Tamil folk tales (The Folklore of Southern India)."
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "Folklore was considered as manifestation of people\u2019s real thought and characteristics."
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "Many Indian tried to instil a sense of pride in the Indian folk history."
+        }
+      ],
+      "marks": 3,
+      "reference_answer": "Preserving folklore revived national identity, with leaders like Rabindranath Tagore and Natesa Sastri collecting tales to restore pride in India's heritage.",
+      "rules": [
+        {
+          "any_n": 3,
+          "cap": 3.0,
+          "choice": "",
+          "kind": "",
+          "part": ""
+        }
+      ],
+      "scheme_rule": "Any three points to be explained.",
+      "type": "short"
+    },
+    "pilot_expected_marks": 0.0,
+    "question": {
+      "id": "2022-sst-s1-q7",
+      "marks": 3,
+      "qno": "7",
+      "question": "\u201cIt was essential to preserve folk tradition in order to discover one\u2019s national identity and restore a sense of pride in one\u2019s past.\u201d Support the statement in reference to India.",
+      "section": "B",
+      "series": 1,
+      "split": "older",
+      "subject": "sst",
+      "type": "short",
+      "year": 2022
+    },
+    "question_id": "2022-sst-s1-q7",
+    "resolved_evidence": [
+      {
+        "attempted": false,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": null,
+        "evidence_id": null,
+        "evidence_start": null,
+        "item": 0,
+        "judge_reason": "No mention of nationalism based on revival of folklore",
+        "requires_review": false,
+        "resolved_evidence": null
+      },
+      {
+        "attempted": false,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": null,
+        "evidence_id": null,
+        "evidence_start": null,
+        "item": 1,
+        "judge_reason": "Bards singing folk tales/songs/legends not stated",
+        "requires_review": false,
+        "resolved_evidence": null
+      },
+      {
+        "attempted": false,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": null,
+        "evidence_id": null,
+        "evidence_start": null,
+        "item": 2,
+        "judge_reason": "Tagore collecting ballads not mentioned",
+        "requires_review": false,
+        "resolved_evidence": null
+      },
+      {
+        "attempted": false,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": null,
+        "evidence_id": null,
+        "evidence_start": null,
+        "item": 3,
+        "judge_reason": "Natesa Shastri not mentioned",
+        "requires_review": false,
+        "resolved_evidence": null
+      },
+      {
+        "attempted": false,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": null,
+        "evidence_id": null,
+        "evidence_start": null,
+        "item": 4,
+        "judge_reason": "Folklore as manifestation of people's thoughts not stated",
+        "requires_review": false,
+        "resolved_evidence": null
+      },
+      {
+        "attempted": false,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": null,
+        "evidence_id": null,
+        "evidence_start": null,
+        "item": 5,
+        "judge_reason": "Instilling pride in folk history not explained",
+        "requires_review": false,
+        "resolved_evidence": null
+      },
+      {
+        "attempted": true,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": 54,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 6,
+        "judge_reason": "REVIEW: Only a general claim about colonial discouragement; no scheme point explained",
+        "requires_review": true,
+        "resolved_evidence": "Folk traditions were discouraged during colonial rule."
+      }
+    ],
+    "response_sha256": "c1a4e33f5a5d05122ade3d7f1ee8b679b835288e252bb24394009d9960fbf93f",
+    "review_rationale": {
+      "flagged_items": [
+        {
+          "item": 6,
+          "reason": "REVIEW: Only a general claim about colonial discouragement; no scheme point explained"
+        }
+      ],
+      "trigger": "judge_reason_contains_REVIEW"
+    },
+    "review_status": "manual_review",
+    "version": "v3_manual_review_adjudication_v1"
+  },
+  "2023-maths-s1-q32__full_correct": {
+    "awarded_marks": 4.0,
+    "candidate_answer": "Given triangle ABC with DE parallel BC. To prove: AD/DB = AE/EC. Construction and figure as required. Proof: angle ADE = angle ABC and angle AED = angle ACB, so triangle ADE ~ triangle ABC, hence AD/AB = AE/AC, which gives AD/DB = AE/EC.",
+    "case": "2023-maths-s1-q32__full_correct",
+    "control_sha256": "fd3071f3c7473ee31e134af0c8fcae6c1d35f065fe49e30cf2cc28692f66de34",
+    "existing_teacher_approved_marks": 4,
+    "expected_marks": 4,
+    "grade_status": "manual_review",
+    "official_marking_scheme": {
+      "accepts_other_relevant": false,
+      "has_figure": false,
+      "id": "2023-maths-s1-q32",
+      "marking_scheme": [
+        {
+          "choice": "",
+          "marks": 2.0,
+          "part": "",
+          "step": "Correct Given, to prove, figure, construction"
+        },
+        {
+          "choice": "",
+          "marks": 3.0,
+          "part": "",
+          "step": "Correct proof"
+        }
+      ],
+      "marks": 5,
+      "reference_answer": "Proof",
+      "rules": [
+        {
+          "any_n": null,
+          "cap": 5,
+          "choice": "",
+          "kind": "",
+          "part": ""
+        }
+      ],
+      "scheme_rule": "",
+      "type": "long"
+    },
+    "pilot_expected_marks": 5.0,
+    "question": {
+      "id": "2023-maths-s1-q32",
+      "marks": 5,
+      "qno": "32",
+      "question": "If a line is drawn parallel to one side of a triangle to intersect the other two sides at distinct points, prove that the other two sides are divided in the same ratio.",
+      "section": "D",
+      "series": 1,
+      "split": "older",
+      "subject": "maths",
+      "type": "long",
+      "year": 2023
+    },
+    "question_id": "2023-maths-s1-q32",
+    "resolved_evidence": [
+      {
+        "attempted": true,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evidence_end": 237,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 0,
+        "judge_reason": "Given and to prove stated correctly; figure/construction only claimed, not shown. REVIEW: partial credit split",
+        "requires_review": true,
+        "resolved_evidence": "Given triangle ABC with DE parallel BC. To prove: AD/DB = AE/EC. Construction and figure as required. Proof: angle ADE = angle ABC and angle AED = angle ACB, so triangle ADE ~ triangle ABC, hence AD/AB = AE/AC, which gives AD/DB = AE/EC."
+      },
+      {
+        "attempted": true,
+        "awarded": true,
+        "awarded_marks": 3.0,
+        "evidence_end": 237,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 1,
+        "judge_reason": "Valid proof via similarity of ADE and ABC leading to AD/DB=AE/EC",
+        "requires_review": false,
+        "resolved_evidence": "Given triangle ABC with DE parallel BC. To prove: AD/DB = AE/EC. Construction and figure as required. Proof: angle ADE = angle ABC and angle AED = angle ACB, so triangle ADE ~ triangle ABC, hence AD/AB = AE/AC, which gives AD/DB = AE/EC."
+      }
+    ],
+    "response_sha256": "5f2416a66f288b9b3ccee06e3dd25d3155119293f974676f5dad8a24dcc68579",
+    "review_rationale": {
+      "flagged_items": [
+        {
+          "item": 0,
+          "reason": "Given and to prove stated correctly; figure/construction only claimed, not shown. REVIEW: partial credit split"
+        }
+      ],
+      "trigger": "judge_reason_contains_REVIEW"
+    },
+    "review_status": "manual_review",
+    "version": "v3_manual_review_adjudication_v1"
+  },
+  "2024-science-s4-q27__incorrect": {
+    "awarded_marks": 0.0,
+    "candidate_answer": "Plaster of Paris; Calcium sulphate dihydrate; prepared by heating gypsum at 500 K.",
+    "case": "2024-science-s4-q27__incorrect",
+    "control_sha256": "c395c913cf40466a25c145b34387146a1f670e115f1d612b4a1a74f162f64a46",
+    "existing_teacher_approved_marks": null,
+    "expected_marks": 0.0,
+    "grade_status": "manual_review",
+    "official_marking_scheme": {
+      "accepts_other_relevant": false,
+      "has_figure": false,
+      "id": "2024-science-s4-q27",
+      "marking_scheme": [
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "Plaster of Paris; Calcium sulphate hemihydrate"
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "Prepared from gypsum ($\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$) by heating it at 373K"
+        },
+        {
+          "choice": "",
+          "marks": 1.0,
+          "part": "",
+          "step": "$\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + 1\\frac{1}{2}\\text{H}_2\\text{O} \\rightarrow \\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$"
+        }
+      ],
+      "marks": 3,
+      "reference_answer": "Plaster of Paris / Calcium sulphate hemihydrate; prepared by heating gypsum at 373K; reaction with water forms gypsum.",
+      "rules": [
+        {
+          "any_n": null,
+          "cap": 3.0,
+          "choice": "",
+          "kind": "",
+          "part": ""
+        }
+      ],
+      "scheme_rule": "",
+      "type": "short"
+    },
+    "pilot_expected_marks": 0.0,
+    "question": {
+      "id": "2024-science-s4-q27",
+      "marks": 3,
+      "qno": "27",
+      "question": "Write the common name and the chemical name of the compound $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$. Write the method of its preparation. Give chemical equation for the reaction, when water reacts with $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$.",
+      "section": "C",
+      "series": 4,
+      "split": "older",
+      "subject": "science",
+      "type": "short",
+      "year": 2024
+    },
+    "question_id": "2024-science-s4-q27",
+    "resolved_evidence": [
+      {
+        "attempted": true,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": 82,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 0,
+        "judge_reason": "Common name correct but chemical name given as dihydrate, not hemihydrate; both required for the mark.",
+        "requires_review": false,
+        "resolved_evidence": "Plaster of Paris; Calcium sulphate dihydrate; prepared by heating gypsum at 500 K."
+      },
+      {
+        "attempted": true,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": 82,
+        "evidence_id": "E0001",
+        "evidence_start": 0,
+        "item": 1,
+        "judge_reason": "Heating gypsum stated but temperature given as 500 K, not 373 K; REVIEW: partial credit possible.",
+        "requires_review": true,
+        "resolved_evidence": "Plaster of Paris; Calcium sulphate dihydrate; prepared by heating gypsum at 500 K."
+      },
+      {
+        "attempted": false,
+        "awarded": false,
+        "awarded_marks": null,
+        "evidence_end": null,
+        "evidence_id": null,
+        "evidence_start": null,
+        "item": 2,
+        "judge_reason": "No equation for reaction with water provided.",
+        "requires_review": false,
+        "resolved_evidence": null
+      }
+    ],
+    "response_sha256": "1453b2401dcfbab53b7792ebd3c48d7f3949b2dc33b757f907536257b14ea1f3",
+    "review_rationale": {
+      "flagged_items": [
+        {
+          "item": 1,
+          "reason": "Heating gypsum stated but temperature given as 500 K, not 373 K; REVIEW: partial credit possible."
+        }
+      ],
+      "trigger": "judge_reason_contains_REVIEW"
+    },
+    "review_status": "manual_review",
+    "version": "v3_manual_review_adjudication_v1"
+  }
+}

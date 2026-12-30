@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-maths-s5-q28",
+    "job": "eb592342df16bd1cd24d6410cc02d28ddabfd28bfe6bbf994ca5f69c60c8caa2",
+    "candidate": "e3ff407d01e83da7ce9f26be09642d6d178ca76d302a41e5f593e5c8a10b05fa",
+    "prompt_sha256": "3bc3753d1b8fff2dfe68fbd9ad707757112100db14dd7975191ed0d211c8b8c1",
+    "request": "216009a7cd3a1374dda511f86965e8fc1a64f1ffc7fa5efbd2ad99d59da6a4cf",
+    "reserved": 5973,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s5-q28",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "LHS = \\left[ \\frac{\\frac{\\sin \\theta}{\\cos \\theta}}{1 - \\frac{\\cos \\theta}{\\sin \\theta}} \\right] + \\left[ \\frac{\\frac{\\cos \\theta}{\\sin \\theta}}{1 - \\frac{\\sin \\theta}{\\cos \\theta}} \\right]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "LHS rewritten using cot=1/tan, equivalent conversion of both fractions (alternative to sin/cos form)."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sin^2 \\theta}{\\cos \\theta (\\sin \\theta - \\cos \\theta)} + \\frac{\\cos^2 \\theta}{\\sin \\theta (\\cos \\theta - \\sin \\theta)}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Each fraction correctly simplified to single expressions (tan\u00b2/(tan\u22121) and 1/(tan(1\u2212tan)))."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sin^3 \\theta - \\cos^3 \\theta}{\\sin \\theta \\cos \\theta (\\sin \\theta - \\cos \\theta)}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Both terms combined over common denominator tan(tan\u22121); setup correct though resulting numerator has sign slip."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sin \\theta - \\cos \\theta)(\\sin^2 \\theta + \\cos^2 \\theta + \\sin \\theta \\cos \\theta)}{\\sin \\theta \\cos \\theta(\\sin \\theta - \\cos \\theta)}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Factoring step incorrect: (tan\u22121)(tan\u00b2+tan+1)+1 = tan\u00b3, not tan\u00b3+1; algebra error breaks chain."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sin^2 \\theta}{\\sin \\theta \\cos \\theta} + \\frac{\\cos^2 \\theta}{\\sin \\theta \\cos \\theta} + \\frac{\\sin \\theta \\cos \\theta}{\\sin \\theta \\cos \\theta}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Separation shown but from erroneous expression; leftover term 1/(tan(tan\u22121)) is dropped, so step not validly demonstrated."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "= \\tan \\theta + \\cot \\theta + 1 = RHS",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Final equality to 1+tan+cot stated; REVIEW: conclusion stated but supporting working contains an algebra error."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2182,
+      "completion_tokens": 1569,
+      "total_tokens": 3751,
+      "cost": 0.000482303,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1201,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000482303,
+      "gateway_cost": 0.000482303
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:36:40Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"LHS rewritten using cot=1/tan, equivalent conversion of both fractions (alternative to sin/cos form).\",\"evidence\":\"Write \\\\(\\\\cot\\\\theta=\\\\dfrac{1}{\\\\tan\\\\theta}\\\\).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Each fraction correctly simplified to single expressions (tan\u00b2/(tan\u22121) and 1/(tan(1\u2212tan))).\",\"evidence\":\"=\\\\frac{\\\\tan^{2}\\\\theta}{\\\\tan\\\\theta-1}.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Both terms combined over common denominator tan(tan\u22121); setup correct though resulting numerator has sign slip.\",\"evidence\":\"Put everything over the common denominator \\\\((\\\\tan\\\\theta-1)\\\\tan\\\\theta\\\\):\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Factoring step incorrect: (tan\u22121)(tan\u00b2+tan+1)+1 = tan\u00b3, not tan\u00b3+1; algebra error breaks chain.\",\"evidence\":\"&=\\\\frac{(\\\\tan\\\\theta-1)(\\\\tan^{2}\\\\theta+\\\\tan\\\\theta+1)+1}{\\\\tan\\\\theta(\\\\tan\\\\theta-1)}\\\\\\\\[2mm]\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Separation shown but from erroneous expression; leftover term 1/(tan(tan\u22121)) is dropped, so step not validly demonstrated.\",\"evidence\":\"\\\\frac{\\\\tan^{2}\\\\theta}{\\\\tan\\\\theta}= \\\\tan\\\\theta,\\\\qquad\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Final equality to 1+tan+cot stated; REVIEW: conclusion stated but supporting working contains an algebra error.\",\"evidence\":\"\\\\frac{\\\\tan\\\\theta}{1-\\\\cot\\\\theta}+\\\\frac{\\\\cot\\\\theta}{1-\\\\tan\\\\theta}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f101a00cc53c5d3211547fdd96b0c776d3802ce0bb9bbecdbacbc08490ee77d7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "4b62f1a43f5172de16359860445a817786518c8236e4f26b4446f9bd2d7bad9c",
+      "answer_sha256": "74c8e9e2a0d40c0f2531f981c6b1cf7176d42c63d4b41162723e5270408dda70",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "216009a7cd3a1374dda511f86965e8fc1a64f1ffc7fa5efbd2ad99d59da6a4cf",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ae766bb6c66e6295ce327b26162b716d8c97f9baddfdcb16fe6122b427261515"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMB3Y2M0SXQ02ZPMN63D9CW",
+    "object": "chat.completion",
+    "created": 1798126601,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"LHS rewritten using cot=1/tan, equivalent conversion of both fractions (alternative to sin/cos form).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Each fraction correctly simplified to single expressions (tan\u00b2/(tan\u22121) and 1/(tan(1\u2212tan))).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0029\",\"reason\":\"Both terms combined over common denominator tan(tan\u22121); setup correct though resulting numerator has sign slip.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0033\",\"reason\":\"Factoring step incorrect: (tan\u22121)(tan\u00b2+tan+1)+1 = tan\u00b3, not tan\u00b3+1; algebra error breaks chain.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0042\",\"reason\":\"Separation shown but from erroneous expression; leftover term 1/(tan(tan\u22121)) is dropped, so step not validly demonstrated.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0048\",\"reason\":\"Final equality to 1+tan+cot stated; REVIEW: conclusion stated but supporting working contains an algebra error.\"}]}]}",
+          "reasoning": "Candidate uses alternative method. Check correctness: E0027: tan\u00b2/(tan\u03b8\u22121) + 1/(tan\u03b8(1\u2212tan\u03b8)) = tan\u00b2/(t\u22121) \u2212 1/(t(t\u22121)) = (t\u00b3\u22121)/(t(t\u22121)) = t\u00b2+t+1... wait candidate wrote tan\u00b3+1? E0032: (tan\u00b3+1)/(t(t\u22121)) \u2014 that's wrong sign? Actually 1/(t(1\u2212t)) = \u22121/(t(t\u22121)), so sum = (t\u00b3\u22121)/(t(t\u22121)) = (t\u00b2+t+1)/t. Candidate wrote tan\u00b3+1, then split into (t\u22121)(t\u00b2+t+1)+1 over t(t\u22121) = (t\u00b2+t+1)/t + 1/(t(t\u22121)). But (t\u22121)(t\u00b2+t+1)=t\u00b3\u22121, not t\u00b3+1. So candidate's algebra is inconsistent: (t\u00b3+1) \u2260 (t\u22121)(t\u00b2+t+1)+1 = t\u00b3. Actually (t\u22121)(t\u00b2+t+1)+1 = t\u00b3\u22121+1 = t\u00b3. So E0033 equals t\u00b3/(t(t\u22121)), not (t\u00b3+1). Candidate's line E0032 (t\u00b3+1) is wrong; correct is t\u00b3\u22121. Then E0036-37: (t\u00b2+t+1)/t + 1/(t(t\u22121)) \u2014 but if numerator is t\u00b3\u22121 = (t\u22121)(t\u00b2+t+1), then whole thing = (t\u00b2+t+1)/t, no leftover. Candidate's leftover 1/(t(t\u22121)) is spurious. Then E0042-44 separates (t\u00b2+t+1)/t into tan+1+cot, and ignores the leftover term. So the derivation contains an error but final answer correct. Hmm \u2014 actually the correct result: sum = (t\u00b3\u22121)/(t(t\u22121)) = (t\u00b2+t+1)/t = t+1+1/t. Candidate's work has sign error at E0032 and spurious leftover term dropped. So working is flawed.\n\nAward steps? Step [0]: converting to sin/cos \u2014 candidate used tan only, equivalent conversion? Official step 0 objective: express in terms of sin & cos. Candidate instead wrote cot=1/tan \u2014 a valid alternative start. Step [1]: combine denominators \u2014 candidate did simplify each fraction. Step [2]: combine over common denominator \u2014 candidate did (E0027-29). Step [3]: factor \u2014 candidate attempted factoring but with error. Step [4]: separate terms \u2014 candidate did separate (E0042-44). Step [5]: final = RHS.\n\nBut the working contains an actual algebra error (t\u00b3+1 vs t\u00b3\u22121, spurious term). Should we award? The steps' objectives: candidate demonstrates combining, factoring attempt (with error), separation. The error means step [3] factoring is incorrect (claims (t\u22121)(t\u00b2+t+1)+1 = t\u00b3+1, wrong). Step [4] separation of (t\u00b2+t+1)/t is fine as algebra but the preceding expression was wrong. Hmm.\n\nStrictly: step 0: candidate's conversion cot=1/tan is a valid alternative to sin/cos conversion \u2014 award? Objective is rewriting LHS fractions; candidate did rewrite. I'd award 0 and 1 (simplification of each fraction correct). Step 2: combining over common denominator \u2014 E0027 correct expression; E0032 combination has sign error. Partially. The combination step itself (common denominator) is set up at E0029; the result is wrong. I'd award step 2? The setup is correct but evaluation wrong. Give step 2 awarded (common denominator demonstrated), step 3 not (factoring incorrect), step 4: separation of terms \u2014 candidate separates correctly but from wrong expression and drops a term; the objective \"split into tan+cot+1\" \u2014 E0042-44 does that but the extra term 1/(t(t\u22121)) is unaccounted. I'd not award step 4? Actually the separation of (t\u00b2+t+1)/t into three terms is valid algebra; but the overall line is invalid. Hmm. The marking objective of step 4 is splitting the fraction into three terms \u2014 demonstrated. But since preceding is erroneous, the derivation doesn't validly reach RHS. I'll award 0,1,2 and 5? Step 5 final = RHS stated but derived invalidly. Policy: correct bare final answer doesn't get working marks; step 5 is the final equality \u2014 candidate states it. Award step 5? It's the conclusion; candidate does state = 1+tan+cot. But derivation flawed. I'd award step 5 as the final statement is present (0.5 for conclusion). Hmm, but with erroneous working, the conclusion isn't established. Conservative: award 0,1,2; deny 3,4; step 5 \u2014 the final line E0048-49 states equality; award? I'll deny step 5 too since derivation invalid? Many judges award final answer mark if stated. The step 5 mark is \"= tan+cot+1 = RHS\" \u2014 candidate wrote it. I'll award it, noting REVIEW? Actually the error makes chain broken; but the final statement itself is correct and matches. I'll award step 5 with note. Total 2.0. Flag step 3/4 reasons.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate uses alternative method. Check correctness: E0027: tan\u00b2/(tan\u03b8\u22121) + 1/(tan\u03b8(1\u2212tan\u03b8)) = tan\u00b2/(t\u22121) \u2212 1/(t(t\u22121)) = (t\u00b3\u22121)/(t(t\u22121)) = t\u00b2+t+1... wait candidate wrote tan\u00b3+1? E0032: (tan\u00b3+1)/(t(t\u22121)) \u2014 that's wrong sign? Actually 1/(t(1\u2212t)) = \u22121/(t(t\u22121)), so sum = (t\u00b3\u22121)/(t(t\u22121)) = (t\u00b2+t+1)/t. Candidate wrote tan\u00b3+1, then split into (t\u22121)(t\u00b2+t+1)+1 over t(t\u22121) = (t\u00b2+t+1)/t + 1/(t(t\u22121)). But (t\u22121)(t\u00b2+t+1)=t\u00b3\u22121, not t\u00b3+1. So candidate's algebra is inconsistent: (t\u00b3+1) \u2260 (t\u22121)(t\u00b2+t+1)+1 = t\u00b3. Actually (t\u22121)(t\u00b2+t+1)+1 = t\u00b3\u22121+1 = t\u00b3. So E0033 equals t\u00b3/(t(t\u22121)), not (t\u00b3+1). Candidate's line E0032 (t\u00b3+1) is wrong; correct is t\u00b3\u22121. Then E0036-37: (t\u00b2+t+1)/t + 1/(t(t\u22121)) \u2014 but if numerator is t\u00b3\u22121 = (t\u22121)(t\u00b2+t+1), then whole thing = (t\u00b2+t+1)/t, no leftover. Candidate's leftover 1/(t(t\u22121)) is spurious. Then E0042-44 separates (t\u00b2+t+1)/t into tan+1+cot, and ignores the leftover term. So the derivation contains an error but final answer correct. Hmm \u2014 actually the correct result: sum = (t\u00b3\u22121)/(t(t\u22121)) = (t\u00b2+t+1)/t = t+1+1/t. Candidate's work has sign error at E0032 and spurious leftover term dropped. So working is flawed.\n\nAward steps? Step [0]: converting to sin/cos \u2014 candidate used tan only, equivalent conversion? Official step 0 objective: express in terms of sin & cos. Candidate instead wrote cot=1/tan \u2014 a valid alternative start. Step [1]: combine denominators \u2014 candidate did simplify each fraction. Step [2]: combine over common denominator \u2014 candidate did (E0027-29). Step [3]: factor \u2014 candidate attempted factoring but with error. Step [4]: separate terms \u2014 candidate did separate (E0042-44). Step [5]: final = RHS.\n\nBut the working contains an actual algebra error (t\u00b3+1 vs t\u00b3\u22121, spurious term). Should we award? The steps' objectives: candidate demonstrates combining, factoring attempt (with error), separation. The error means step [3] factoring is incorrect (claims (t\u22121)(t\u00b2+t+1)+1 = t\u00b3+1, wrong). Step [4] separation of (t\u00b2+t+1)/t is fine as algebra but the preceding expression was wrong. Hmm.\n\nStrictly: step 0: candidate's conversion cot=1/tan is a valid alternative to sin/cos conversion \u2014 award? Objective is rewriting LHS fractions; candidate did rewrite. I'd award 0 and 1 (simplification of each fraction correct). Step 2: combining over common denominator \u2014 E0027 correct expression; E0032 combination has sign error. Partially. The combination step itself (common denominator) is set up at E0029; the result is wrong. I'd award step 2? The setup is correct but evaluation wrong. Give step 2 awarded (common denominator demonstrated), step 3 not (factoring incorrect), step 4: separation of terms \u2014 candidate separates correctly but from wrong expression and drops a term; the objective \"split into tan+cot+1\" \u2014 E0042-44 does that but the extra term 1/(t(t\u22121)) is unaccounted. I'd not award step 4? Actually the separation of (t\u00b2+t+1)/t into three terms is valid algebra; but the overall line is invalid. Hmm. The marking objective of step 4 is splitting the fraction into three terms \u2014 demonstrated. But since preceding is erroneous, the derivation doesn't validly reach RHS. I'll award 0,1,2 and 5? Step 5 final = RHS stated but derived invalidly. Policy: correct bare final answer doesn't get working marks; step 5 is the final equality \u2014 candidate states it. Award step 5? It's the conclusion; candidate does state = 1+tan+cot. But derivation flawed. I'd award step 5 as the final statement is present (0.5 for conclusion). Hmm, but with erroneous working, the conclusion isn't established. Conservative: award 0,1,2; deny 3,4; step 5 \u2014 the final line E0048-49 states equality; award? I'll deny step 5 too since derivation invalid? Many judges award final answer mark if stated. The step 5 mark is \"= tan+cot+1 = RHS\" \u2014 candidate wrote it. I'll award it, noting REVIEW? Actually the error makes chain broken; but the final statement itself is correct and matches. I'll award step 5 with note. Total 2.0. Flag step 3/4 reasons.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126565485,
+                        "endTime": 1798126601639,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "97859b4da9043413261198c89f3e5b84",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000482303",
+              "marketCost": "0.000482303",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000482303",
+              "inferenceCost": "0.000482303",
+              "inputInferenceCost": "0.00014183",
+              "outputInferenceCost": "0.000340473",
+              "generationId": "gen_01MAMB3Y2M0SXQ02ZPMN63D9CW"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2182,
+      "completion_tokens": 1569,
+      "total_tokens": 3751,
+      "cost": 0.000482303,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1201,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000482303,
+      "gateway_cost": 0.000482303
+    },
+    "system_fingerprint": "fp_auivb3uvuk",
+    "generationId": "gen_01MAMB3Y2M0SXQ02ZPMN63D9CW"
+  }
+}

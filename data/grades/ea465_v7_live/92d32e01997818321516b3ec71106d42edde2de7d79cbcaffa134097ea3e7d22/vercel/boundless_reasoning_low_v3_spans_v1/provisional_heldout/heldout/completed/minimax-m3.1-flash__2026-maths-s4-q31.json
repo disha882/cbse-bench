@@ -1,0 +1,234 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-maths-s4-q31",
+    "job": "659f1a9375f70911bfdda7dc84c9bcea170bd276ba3761dd8b6c6594248fbd98",
+    "candidate": "58e00a518ea74dd1b6b88160c2de030d61790c585c5792199b8dcb92138e5d3f",
+    "prompt_sha256": "75604566d864a6bc5f24ac7114abe6df86e994e3a95d712e2c62f23c1d93e30e",
+    "request": "cf08924c0b10a8c6893ff580f1466776973defec139de80b3fd021414c06ca1c",
+    "reserved": 5387,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q31",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "48 = 2^4 \\times 3, 60 = 2^2 \\times 3 \\times 5, 65 = 5 \\times 13",
+        "marks": 1.5,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Prime factorisations of 48, 60, 65 shown correctly"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "L.C.M. (48, 60, 65) = 2^4 \\times 3 \\times 5 \\times 13 = 3120",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "LCM computed as 2^4\u00d73\u00d75\u00d713 = 3120"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore Highest multiple of 3120, less than 10,000 = 3120 \\times 3 = 9360",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "3120\u00d73 = 9360 < 10,000 shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1228,
+      "completion_tokens": 165,
+      "total_tokens": 1393,
+      "cost": 0.000115625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000115625,
+      "gateway_cost": 0.000115625
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:26:05Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Prime factorisations of 48, 60, 65 shown correctly\",\"evidence\":\"- 48 = 2\u2074 \u00d7 3\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"LCM computed as 2^4\u00d73\u00d75\u00d713 = 3120\",\"evidence\":\"LCM = 2\u2074 \u00d7 3 \u00d7 5 \u00d7 13 = 3120\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"3120\u00d73 = 9360 < 10,000 shown\",\"evidence\":\"3120 \u00d7 3 = 9360 (3120 \u00d7 4 = 12480 > 10,000)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q31"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "adea10259b1bd0edc5b6289fa84b5a90419d92078964d47fff525ae4d8a207fa",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "896469cca61e596667a1c78b1fadf754771b543ee97b38bb136263bd6fa8beb7",
+      "answer_sha256": "5d73db036b76c0d00f554b5f4c6166a00f7688b4973dd2c90d7b912a539de3f4",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cf08924c0b10a8c6893ff580f1466776973defec139de80b3fd021414c06ca1c",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "2faa3394b9e11562cc397a66d2518b341bca0af087a18d5a6fb6b52bafa0a7a1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHDB65FKSGEA6TCMF440BM",
+    "object": "chat.completion",
+    "created": 1798133166,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Prime factorisations of 48, 60, 65 shown correctly\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"LCM computed as 2^4\u00d73\u00d75\u00d713 = 3120\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"3120\u00d73 = 9360 < 10,000 shown\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133165279,
+                        "endTime": 1798133166030,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9513ce0ea2262015d6e35f94bedc0a3d",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000115625",
+              "marketCost": "0.000115625",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000115625",
+              "inferenceCost": "0.000115625",
+              "inputInferenceCost": "0.00007982",
+              "outputInferenceCost": "0.000035805",
+              "generationId": "gen_01MAMHDB65FKSGEA6TCMF440BM"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1228,
+      "completion_tokens": 165,
+      "total_tokens": 1393,
+      "cost": 0.000115625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000115625,
+      "gateway_cost": 0.000115625
+    },
+    "system_fingerprint": "fp_alz9zvx8wa",
+    "generationId": "gen_01MAMHDB65FKSGEA6TCMF440BM"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s5-q25",
+    "job": "f9d420cdcd135de3fbc0f70e5086f98d65bf81814d8b541e109ddfa9c4e692cb",
+    "candidate": "94523c8b983981cda4fc55f7d9730a0a01b580e5fe1565ee00f75124bc1ff976",
+    "prompt_sha256": "cf3230f7c645648ddc1980d36a231c017df84d779c08da7f5b00c95337ed6aca",
+    "request": "79dceccf8db6988b367753b475d9e6dc750aa9af3e5a33f37e32bc974e03626e",
+    "reserved": 5597,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s5-q25",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Promotes equality among citizens.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Equality mentioned but cap of 2 reached; REVIEW: cap allocation"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Enhances the dignity of the individual.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Rights/dignity implied but cap reached"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Improves the quality of decision-making.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Citizens participate in decision-making, improving its quality"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Provides a method to resolve conflicts.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explicitly states mechanism to resolve conflicts peacefully"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Allows room to correct mistakes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Correcting mistakes not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Citizens have the freedom of speech and expression.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Freedom of speech not mentioned"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "They also have the right to vote and elect their own representatives. It is a legitimate government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Elections/accountability mentioned but cap reached"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "Democracy provides freedom to form their own government whereas dictatorships are based on self-created interest.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Comparison with dictatorship not made"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1263,
+      "completion_tokens": 444,
+      "total_tokens": 1707,
+      "cost": 0.000178443,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 84,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000178443,
+      "gateway_cost": 0.000178443
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:19:42Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Equality mentioned but cap of 2 reached; REVIEW: cap allocation\",\"evidence\":\"4.  **Human Rights:** It upholds the rights of individuals and promotes social justice and equality.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Rights/dignity implied but cap reached\",\"evidence\":\"4.  **Human Rights:** It upholds the rights of individuals and promotes social justice and equality.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Citizens participate in decision-making, improving its quality\",\"evidence\":\"1.  **Inclusive Decision Making:** It allows all citizens to participate in the decision-making process, ensuring that the government reflects the will of the people.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explicitly states mechanism to resolve conflicts peacefully\",\"evidence\":\"3.  **Conflict Resolution:** It provides a mechanism to resolve conflicts peacefully through dialogue and debate, rather than violence.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Correcting mistakes not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Freedom of speech not mentioned\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Elections/accountability mentioned but cap reached\",\"evidence\":\"2.  **Accountability:** It ensures that those in power are accountable to the people, as they must face elections periodically.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Comparison with dictatorship not made\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional point beyond capped two\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8bcb4e88d9f5fea53712dd790575077bc33a9b1aade12f6d50ab3693cbb5f4d4",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "1b08e1f96748d2f23c73e15c4bd836c8d83eebd2fdc009596e7419e9ec57f13d",
+      "answer_sha256": "8a9465a04dcad00ae7b1c79780dc9f66e695f7161cfa48e63e5c1b902e104566",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "79dceccf8db6988b367753b475d9e6dc750aa9af3e5a33f37e32bc974e03626e",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e31c2d20bb5682e5c1357a4c548f3fd81a755c1505d94a0cfc211f113de4eab1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMA5TD2W6QMDFJZDZ3RBY80",
+    "object": "chat.completion",
+    "created": 1798125583,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Equality mentioned but cap of 2 reached; REVIEW: cap allocation\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Rights/dignity implied but cap reached\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Citizens participate in decision-making, improving its quality\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Explicitly states mechanism to resolve conflicts peacefully\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Correcting mistakes not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Freedom of speech not mentioned\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Elections/accountability mentioned but cap reached\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Comparison with dictatorship not made\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional point beyond capped two\"}]}]}",
+          "reasoning": "Points: E0004 \u2192 [3] conflict resolution. E0002 \u2192 improves quality of decision-making [2]. E0003 \u2192 right to vote/elect [6]? Accountability via elections \u2014 could map to [6] or [7]. E0005 \u2192 promotes equality [0] and dignity [1]. Cap 2. Award any two: [2] and [3]. Others attempted but capped.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Points: E0004 \u2192 [3] conflict resolution. E0002 \u2192 improves quality of decision-making [2]. E0003 \u2192 right to vote/elect [6]? Accountability via elections \u2014 could map to [6] or [7]. E0005 \u2192 promotes equality [0] and dignity [1]. Cap 2. Award any two: [2] and [3]. Others attempted but capped.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798125578684,
+                        "endTime": 1798125583891,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "aafe1f0b9d94769a5eea383ed8a33f96",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000178443",
+              "marketCost": "0.000178443",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000178443",
+              "inferenceCost": "0.000178443",
+              "inputInferenceCost": "0.000082095",
+              "outputInferenceCost": "0.000096348",
+              "generationId": "gen_01MAMA5TD2W6QMDFJZDZ3RBY80"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1263,
+      "completion_tokens": 444,
+      "total_tokens": 1707,
+      "cost": 0.000178443,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 84,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000178443,
+      "gateway_cost": 0.000178443
+    },
+    "system_fingerprint": "fp_h83g929t5x",
+    "generationId": "gen_01MAMA5TD2W6QMDFJZDZ3RBY80"
+  }
+}

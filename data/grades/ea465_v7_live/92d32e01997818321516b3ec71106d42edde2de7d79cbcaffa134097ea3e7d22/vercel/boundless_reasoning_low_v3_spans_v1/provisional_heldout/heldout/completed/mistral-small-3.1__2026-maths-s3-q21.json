@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-maths-s3-q21",
+    "job": "1fda8dd544f31f8bfe2f4af4b1d60cb53a7784c4cc21738deddf1d51557c1f56",
+    "candidate": "500b7f7e5d777b83a4e1e78c463fceb2f22b754de216fe842bd408dab5d042ec",
+    "prompt_sha256": "b1ecd9ae9089af5320ff59103502e427afd7e20b40e3324c8a02584609821243",
+    "request": "38653ad6e8d7ea67edd727e065fd1b6a0b7a705a9daa95c1129f75413bdcbb88",
+    "reserved": 5514,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q21",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "4 m 20 cm = 420 cm and 5 m 4 cm = 504 cm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Both lengths correctly converted to 420 cm and 504 cm"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Size of plank should be maximum, so we will find HCF (420, 504)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States need to find GCD of the two lengths (HCF equivalent)"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "HCF (420, 504) = 84, \\therefore the required length of the plank is 84 cm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "GCD computed as 84 and final answer 84 cm given"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1349,
+      "completion_tokens": 161,
+      "total_tokens": 1510,
+      "cost": 0.000122622,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000122622,
+      "gateway_cost": 0.000122622
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:57:12Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Both lengths correctly converted to 420 cm and 504 cm\",\"evidence\":\"- $4\\\\text{ m } 20\\\\text{ cm} = 420\\\\text{ cm}$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States need to find GCD of the two lengths (HCF equivalent)\",\"evidence\":\"To find the length of the plank that can measure both $4\\\\text{ m } 20\\\\text{ cm}$ and $5\\\\text{ m } 4\\\\text{ cm}$ exactly, we need to find the greatest common divisor (GCD) of the two lengths.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"GCD computed as 84 and final answer 84 cm given\",\"evidence\":\"- GCD = $2^2 \\\\times 3 \\\\times 7 = 4 \\\\times 3 \\\\times 7 = 84$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "006371d8e43bc3f35cd41a193b31d4c27fccc35c96331d0a69c029159b6c94d3",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9aae20e3186625207525cb38206e6be4d4b4b195949e798a4168b7eadda23960",
+      "answer_sha256": "aa27fccf1383322d495da2cc1172d5a23642ca8108847195a886468b5404c6f4",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "38653ad6e8d7ea67edd727e065fd1b6a0b7a705a9daa95c1129f75413bdcbb88",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4c107ea29b91ad9eb8969bc4f836986fb732ef2751e0c779dcbbb87725da0c82"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMK6AMQNAPX46NGGN4XN4WC",
+    "object": "chat.completion",
+    "created": 1798135033,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Both lengths correctly converted to 420 cm and 504 cm\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States need to find GCD of the two lengths (HCF equivalent)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"GCD computed as 84 and final answer 84 cm given\"}]}]}",
+          "reasoning": "All steps awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135032512,
+                        "endTime": 1798135033352,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "824ce5259da1bc80e3b57042ecbee3d2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000122622",
+              "marketCost": "0.000122622",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000122622",
+              "inferenceCost": "0.000122622",
+              "inputInferenceCost": "0.000087685",
+              "outputInferenceCost": "0.000034937",
+              "generationId": "gen_01MAMK6AMQNAPX46NGGN4XN4WC"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1349,
+      "completion_tokens": 161,
+      "total_tokens": 1510,
+      "cost": 0.000122622,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000122622,
+      "gateway_cost": 0.000122622
+    },
+    "system_fingerprint": "fp_ut4ttgmdok",
+    "generationId": "gen_01MAMK6AMQNAPX46NGGN4XN4WC"
+  }
+}

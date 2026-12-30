@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-maths-s4-q22",
+    "job": "e43b01f9ce039c67e75a9d25eb09fc6269635442b7def54136c75f018079a379",
+    "candidate": "9b50016711861eb5003dc6a9db582b746f418ce4dd5b20da6b8afa0007825d34",
+    "prompt_sha256": "d081d966bf13558ff413e83761430a65a2ac44b86dd4dc90015d2636f30ee982",
+    "request": "32e7f000dff941b09f596b34666c4a5bd8fa7bb2761ef0ed29361e35eb86f73b",
+    "reserved": 5403,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q22",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "\\Delta ADC \\sim \\Delta BAC",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "AA similarity established with correct angle equalities; vertex order differs but similarity objective demonstrated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\implies \\frac{DC}{AC} = \\frac{AC}{BC}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct proportion CA/CD = CB/CA equivalent to DC/AC = AC/BC"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "\\implies AC^2 = DC \\times BC \\text{ or } CA^2 = CB \\times CD",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "CA\u00b2 = CB \u00d7 CD derived correctly"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1195,
+      "completion_tokens": 811,
+      "total_tokens": 2006,
+      "cost": 0.000253662,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 653,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000253662,
+      "gateway_cost": 0.000253662
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:34:32Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"AA similarity established with correct angle equalities; vertex order differs but similarity objective demonstrated\",\"evidence\":\"Therefore, \u0394ABC \u223c \u0394CDA (AA similarity criterion).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct proportion CA/CD = CB/CA equivalent to DC/AC = AC/BC\",\"evidence\":\"CA / CD = CB / CA\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"CA\u00b2 = CB \u00d7 CD derived correctly\",\"evidence\":\"\u21d2 CA\u00b2 = CB \u00d7 CD.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q22"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "77478aed28e29a80b409f61d2d4211381725f37209fe482acf59e7525c716878",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "039a178dde2c58e65a061befa27f17cfd125145d45e30329ea70c858c514b24f",
+      "answer_sha256": "3eed9509b171920b252277de9f0dcee34e587f3773e9be553456c38bb167b277",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "32e7f000dff941b09f596b34666c4a5bd8fa7bb2761ef0ed29361e35eb86f73b",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "3e3d366516018bbd3b440d2e617179e13d1d40ee60659d720d287b6d2b841aa1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNAEMZ7JEDXRA8TJ7X1V35",
+    "object": "chat.completion",
+    "created": 1798137273,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"AA similarity established with correct angle equalities; vertex order differs but similarity objective demonstrated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Correct proportion CA/CD = CB/CA equivalent to DC/AC = AC/BC\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"CA\u00b2 = CB \u00d7 CD derived correctly\"}]}]}",
+          "reasoning": "Similarity stated as \u0394ABC \u223c \u0394CDA, scheme wants \u0394ADC \u223c \u0394BAC \u2014 equivalent (same correspondence: A\u2194A? \u0394ADC\u223c\u0394BAC: A\u2194B, D\u2194A, C\u2194C. Candidate \u0394ABC\u223c\u0394CDA: A\u2194C, B\u2194D, C\u2194A. Check ratios: candidate CA/CD=CB/CA gives CA\u00b2=CB\u00b7CD correct. Scheme ratio DC/AC=AC/BC same. So step 0: candidate's similarity statement is a valid equivalent (\u0394CDA \u223c \u0394ABC vs \u0394ADC \u223c \u0394BAC \u2014 same pairing? \u0394ADC\u223c\u0394BAC means AD\u2194BA, DC\u2194AC, AC\u2194BC. Candidate \u0394ABC\u223c\u0394CDA: AB\u2194CD, BC\u2194DA, CA\u2194AC. Hmm different correspondence! Candidate's correspondence: A\u2194C, B\u2194D, C\u2194A. Scheme: A\u2194B, D\u2194A, C\u2194C. Are these the same similarity? Correct similarity: \u2220A=\u2220D (given), \u2220C common, so A\u2194D, C\u2194C, B\u2194A: \u0394ABC \u223c \u0394DAC... wait \u2220CAB=\u2220CDA so angle A of ABC = angle D of ADC. Common angle C. So correspondence A\u2194D, B\u2194A, C\u2194C: \u0394ABC\u223c\u0394DAC. Candidate wrote \u0394ABC\u223c\u0394CDA: A\u2194C, B\u2194D, C\u2194A \u2014 wrong correspondence statement, but then ratios CA/CD=CB/CA: CA\u2194CD, CB\u2194CA \u2014 that's A\u2194D? CA/CD: sides CA and CD; CB/CA. Correct proportion: AC/DC = BC/AC (from \u0394ABC\u223c\u0394DAC: AB/DA=BC/AC=AC/DC). Candidate's ratio CA/CD=CB/CA is correct. But stated similarity \u0394ABC\u223c\u0394CDA is incorrect correspondence. However the ratio used is correct. Step 0 asks for similarity statement \u2014 candidate's statement has wrong vertex order. But the AA reasoning is correct and ratio correct. Strictly, step 0's statement \u0394ADC\u223c\u0394BAC: correspondence A\u2194B, D\u2194A, C\u2194C. Candidate \u0394ABC\u223c\u0394CDA: A\u2194C,B\u2194D,C\u2194A \u2014 different. Hmm, but is candidate's actually wrong? \u0394CDA: angle C = angle A of ABC? \u2220DCA = \u2220CAB? No, \u2220DCA is at C. So candidate's statement is technically incorrect ordering, but the AA argument and ratios are right. I'll award step 0 (AA similarity demonstrated with correct angle equalities \u2014 the objective is establishing similarity; the ratio confirms correct correspondence). Actually the marking objective is the similarity conclusion; candidate demonstrates it via AA with correct angles. Award. Steps 1,2 awarded via E0009, E0010.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Similarity stated as \u0394ABC \u223c \u0394CDA, scheme wants \u0394ADC \u223c \u0394BAC \u2014 equivalent (same correspondence: A\u2194A? \u0394ADC\u223c\u0394BAC: A\u2194B, D\u2194A, C\u2194C. Candidate \u0394ABC\u223c\u0394CDA: A\u2194C, B\u2194D, C\u2194A. Check ratios: candidate CA/CD=CB/CA gives CA\u00b2=CB\u00b7CD correct. Scheme ratio DC/AC=AC/BC same. So step 0: candidate's similarity statement is a valid equivalent (\u0394CDA \u223c \u0394ABC vs \u0394ADC \u223c \u0394BAC \u2014 same pairing? \u0394ADC\u223c\u0394BAC means AD\u2194BA, DC\u2194AC, AC\u2194BC. Candidate \u0394ABC\u223c\u0394CDA: AB\u2194CD, BC\u2194DA, CA\u2194AC. Hmm different correspondence! Candidate's correspondence: A\u2194C, B\u2194D, C\u2194A. Scheme: A\u2194B, D\u2194A, C\u2194C. Are these the same similarity? Correct similarity: \u2220A=\u2220D (given), \u2220C common, so A\u2194D, C\u2194C, B\u2194A: \u0394ABC \u223c \u0394DAC... wait \u2220CAB=\u2220CDA so angle A of ABC = angle D of ADC. Common angle C. So correspondence A\u2194D, B\u2194A, C\u2194C: \u0394ABC\u223c\u0394DAC. Candidate wrote \u0394ABC\u223c\u0394CDA: A\u2194C, B\u2194D, C\u2194A \u2014 wrong correspondence statement, but then ratios CA/CD=CB/CA: CA\u2194CD, CB\u2194CA \u2014 that's A\u2194D? CA/CD: sides CA and CD; CB/CA. Correct proportion: AC/DC = BC/AC (from \u0394ABC\u223c\u0394DAC: AB/DA=BC/AC=AC/DC). Candidate's ratio CA/CD=CB/CA is correct. But stated similarity \u0394ABC\u223c\u0394CDA is incorrect correspondence. However the ratio used is correct. Step 0 asks for similarity statement \u2014 candidate's statement has wrong vertex order. But the AA reasoning is correct and ratio correct. Strictly, step 0's statement \u0394ADC\u223c\u0394BAC: correspondence A\u2194B, D\u2194A, C\u2194C. Candidate \u0394ABC\u223c\u0394CDA: A\u2194C,B\u2194D,C\u2194A \u2014 different. Hmm, but is candidate's actually wrong? \u0394CDA: angle C = angle A of ABC? \u2220DCA = \u2220CAB? No, \u2220DCA is at C. So candidate's statement is technically incorrect ordering, but the AA argument and ratios are right. I'll award step 0 (AA similarity demonstrated with correct angle equalities \u2014 the objective is establishing similarity; the ratio confirms correct correspondence). Actually the marking objective is the similarity conclusion; candidate demonstrates it via AA with correct angles. Award. Steps 1,2 awarded via E0009, E0010.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137264816,
+                        "endTime": 1798137273477,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "d2ea0cfe8dad6e79bc63f8f0dd653b8d",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000253662",
+              "marketCost": "0.000253662",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000253662",
+              "inferenceCost": "0.000253662",
+              "inputInferenceCost": "0.000077675",
+              "outputInferenceCost": "0.000175987",
+              "generationId": "gen_01MAMNAEMZ7JEDXRA8TJ7X1V35"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1195,
+      "completion_tokens": 811,
+      "total_tokens": 2006,
+      "cost": 0.000253662,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 653,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000253662,
+      "gateway_cost": 0.000253662
+    },
+    "system_fingerprint": "fp_gqxdhrh87b",
+    "generationId": "gen_01MAMNAEMZ7JEDXRA8TJ7X1V35"
+  }
+}

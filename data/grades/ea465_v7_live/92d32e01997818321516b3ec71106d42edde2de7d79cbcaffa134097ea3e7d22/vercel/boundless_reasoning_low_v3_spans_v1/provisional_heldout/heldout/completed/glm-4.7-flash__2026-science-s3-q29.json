@@ -1,0 +1,509 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s3-q29",
+    "job": "a4efaa3eb615ad217ef392e0cd44416cb9d673791f3fcbd3af29257fe11e2bb8",
+    "candidate": "0a5936405aa078d546a5f80d0c26a4595ec4fe5f3308a3cc8d4df5bc4ac0f3f4",
+    "prompt_sha256": "e13ca7ad781b41afb701f958f96f468585ae1fd305681c328519b03889681f30",
+    "request": "06aa2259d066f4f55dfcd6718ee01caecf811221f0e710e28b0a958fc8be2988",
+    "reserved": 5437,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s3-q29",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "a",
+        "step": "A series of compounds in which the same functional group substitutes for hydrogen in a carbon chain. / Can be represented by a single general formula and successive members differ by -CH2 unit or 14u.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Defines homologous series via same functional group and general formula; equivalent.; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)",
+        "choice": "a",
+        "step": "C2H4 and C4H8 belong to the same homologous series/ are alkenes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Chose C2H4 and C4H10; correct pair is C2H4 and C4H8."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "(I) CH3CH2OH + CH3COOH --Acid--> CH3COOC2H5 + H2O",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct ester CH3COOC2H5 and water given.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "(II) C2H5OH + 3O2 --Burning--> 2CO2 + 3H2O",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Products CO2 and H2O with energy; unbalanced but products credited.; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "a",
+        "step": "The ionic end of soap interacts with water while the carbon chain interacts with oil/dirt. The soap molecules thus form a structure called micelle.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Hydrophilic head with water, hydrophobic tails aggregate, micelle traps oil/dirt.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(i)",
+        "choice": "b",
+        "step": "(I) Propanone/acetone",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Propanone/acetone named correctly.; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(i)",
+        "choice": "b",
+        "step": "(II) Propyne",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Named 1-Butyne; correct answer is propyne."
+      },
+      {
+        "step_index": 7,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "Hydrogenation/addition reaction.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Hydrogenation named.; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "C4H10 will have higher melting point, as it has a higher molecular mass than C3H8 and melting point increases with the increase in molecular mass.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "More carbon atoms/larger surface area, stronger Van der Waals forces; equivalent reasoning.; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "(iv)",
+        "choice": "b",
+        "step": "Sodium ethoxide (C2H5ONa) is formed and hydrogen gas is evolved / 2C2H5OH + 2Na -> 2C2H5ONa + H2",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sodium ethoxide and hydrogen gas stated; equation unbalanced but products correct.; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "(v)",
+        "choice": "b",
+        "step": "CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct products CH3COONa and C2H5OH.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2693,
+      "completion_tokens": 850,
+      "total_tokens": 3543,
+      "cost": 0.000359495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 304,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000359495,
+      "gateway_cost": 0.000359495
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:06:40Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Defines homologous series via same functional group and general formula; equivalent.\",\"evidence\":\"A homologous series is a group of organic compounds having similar chemical properties and a constant gradation in physical properties due to the presence of the same functional group. The general formula for the series is $C_nH_{2n+2}$.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Chose C2H4 and C4H10; correct pair is C2H4 and C4H8.\",\"evidence\":\"$\\\\text{C}_2\\\\text{H}_4$ and $\\\\text{C}_4\\\\text{H}_{10}$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct ester CH3COOC2H5 and water given.\",\"evidence\":\"(I) $\\\\text{CH}_3 - \\\\text{CH}_2 - \\\\text{OH} + \\\\text{CH}_3\\\\text{COOH} \\\\xrightarrow{\\\\text{Acid}} \\\\text{CH}_3\\\\text{COOCH}_2\\\\text{CH}_3 + \\\\text{H}_2\\\\text{O}$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Products CO2 and H2O with energy; unbalanced but products credited.\",\"evidence\":\"(II) $\\\\text{C}_2\\\\text{H}_5\\\\text{OH} + \\\\text{O}_2 \\\\xrightarrow{\\\\text{Burning}} \\\\text{CO}_2 + \\\\text{H}_2\\\\text{O} + \\\\text{Energy}$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Hydrophilic head with water, hydrophobic tails aggregate, micelle traps oil/dirt.\",\"evidence\":\"Soap molecules have a hydrophilic head and a hydrophobic tail. When soap is added to water, the hydrophobic tails aggregate to minimize contact with water, while the hydrophilic heads remain in contact with water. This forms a spherical cluster called a micelle, which traps dirt and oil particles inside.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Propanone/acetone named correctly.\",\"evidence\":\"(I) $\\\\text{CH}_3 - \\\\text{C}(=\\\\text{O}) - \\\\text{CH}_3$ $\\\\rightarrow$ **Propanone** (or Acetone)\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Named 1-Butyne; correct answer is propyne.\",\"evidence\":\"(II) $\\\\text{H} - \\\\text{C} \\\\equiv \\\\text{C} - \\\\text{CH}_2 - \\\\text{CH}_3$ $\\\\rightarrow$ **1-Butyne**\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Hydrogenation named.\",\"evidence\":\"**Hydrogenation** (or Catalytic hydrogenation)\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"More carbon atoms/larger surface area, stronger Van der Waals forces; equivalent reasoning.\",\"evidence\":\"$\\\\text{C}_4\\\\text{H}_{10}$ has a higher melting point than $\\\\text{C}_3\\\\text{H}_8$ because it has more carbon atoms, resulting in a larger surface area for Van der Waals forces of attraction between molecules.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sodium ethoxide and hydrogen gas stated; equation unbalanced but products correct.\",\"evidence\":\"Sodium reacts with ethanol to form sodium ethoxide and hydrogen gas.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct products CH3COONa and C2H5OH.\",\"evidence\":\"$\\\\text{CH}_3\\\\text{COOC}_2\\\\text{H}_5 + \\\\text{NaOH} \\\\rightarrow \\\\text{CH}_3\\\\text{COONa} + \\\\text{C}_2\\\\text{H}_5\\\\text{OH}$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 62,
+          "end": 299,
+          "quote": "A homologous series is a group of organic compounds having similar chemical properties and a constant gradation in physical properties due to the presence of the same functional group. The general formula for the series is $C_nH_{2n+2}$."
+        },
+        {
+          "start": 374,
+          "end": 426,
+          "quote": "$\\text{C}_2\\text{H}_4$ and $\\text{C}_4\\text{H}_{10}$"
+        },
+        {
+          "start": 459,
+          "end": 611,
+          "quote": "(I) $\\text{CH}_3 - \\text{CH}_2 - \\text{OH} + \\text{CH}_3\\text{COOH} \\xrightarrow{\\text{Acid}} \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$"
+        },
+        {
+          "start": 612,
+          "end": 739,
+          "quote": "(II) $\\text{C}_2\\text{H}_5\\text{OH} + \\text{O}_2 \\xrightarrow{\\text{Burning}} \\text{CO}_2 + \\text{H}_2\\text{O} + \\text{Energy}$"
+        },
+        {
+          "start": 769,
+          "end": 1074,
+          "quote": "Soap molecules have a hydrophilic head and a hydrophobic tail. When soap is added to water, the hydrophobic tails aggregate to minimize contact with water, while the hydrophilic heads remain in contact with water. This forms a spherical cluster called a micelle, which traps dirt and oil particles inside."
+        }
+      ],
+      "b": [
+        {
+          "start": 1125,
+          "end": 1219,
+          "quote": "(I) $\\text{CH}_3 - \\text{C}(=\\text{O}) - \\text{CH}_3$ $\\rightarrow$ **Propanone** (or Acetone)"
+        },
+        {
+          "start": 1220,
+          "end": 1317,
+          "quote": "(II) $\\text{H} - \\text{C} \\equiv \\text{C} - \\text{CH}_2 - \\text{CH}_3$ $\\rightarrow$ **1-Butyne**"
+        },
+        {
+          "start": 1355,
+          "end": 1401,
+          "quote": "**Hydrogenation** (or Catalytic hydrogenation)"
+        },
+        {
+          "start": 1438,
+          "end": 1645,
+          "quote": "$\\text{C}_4\\text{H}_{10}$ has a higher melting point than $\\text{C}_3\\text{H}_8$ because it has more carbon atoms, resulting in a larger surface area for Van der Waals forces of attraction between molecules."
+        },
+        {
+          "start": 1688,
+          "end": 1756,
+          "quote": "Sodium reacts with ethanol to form sodium ethoxide and hydrogen gas."
+        },
+        {
+          "start": 1894,
+          "end": 2012,
+          "quote": "$\\text{CH}_3\\text{COOC}_2\\text{H}_5 + \\text{NaOH} \\rightarrow \\text{CH}_3\\text{COONa} + \\text{C}_2\\text{H}_5\\text{OH}$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 4.0,
+      "b": 4.5
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Defines homologous series via same functional group and general formula; equivalent.",
+        "evidence": "A homologous series is a group of organic compounds having similar chemical properties and a constant gradation in physical properties due to the presence of the same functional group. The general formula for the series is $C_nH_{2n+2}$."
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "attempted": true,
+        "reason": "Chose C2H4 and C4H10; correct pair is C2H4 and C4H8.",
+        "evidence": "$\\text{C}_2\\text{H}_4$ and $\\text{C}_4\\text{H}_{10}$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct ester CH3COOC2H5 and water given.",
+        "evidence": "(I) $\\text{CH}_3 - \\text{CH}_2 - \\text{OH} + \\text{CH}_3\\text{COOH} \\xrightarrow{\\text{Acid}} \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Products CO2 and H2O with energy; unbalanced but products credited.",
+        "evidence": "(II) $\\text{C}_2\\text{H}_5\\text{OH} + \\text{O}_2 \\xrightarrow{\\text{Burning}} \\text{CO}_2 + \\text{H}_2\\text{O} + \\text{Energy}$"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Hydrophilic head with water, hydrophobic tails aggregate, micelle traps oil/dirt.",
+        "evidence": "Soap molecules have a hydrophilic head and a hydrophobic tail. When soap is added to water, the hydrophobic tails aggregate to minimize contact with water, while the hydrophilic heads remain in contact with water. This forms a spherical cluster called a micelle, which traps dirt and oil particles inside."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Propanone/acetone named correctly.",
+        "evidence": "(I) $\\text{CH}_3 - \\text{C}(=\\text{O}) - \\text{CH}_3$ $\\rightarrow$ **Propanone** (or Acetone)"
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "attempted": true,
+        "reason": "Named 1-Butyne; correct answer is propyne.",
+        "evidence": "(II) $\\text{H} - \\text{C} \\equiv \\text{C} - \\text{CH}_2 - \\text{CH}_3$ $\\rightarrow$ **1-Butyne**"
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Hydrogenation named.",
+        "evidence": "**Hydrogenation** (or Catalytic hydrogenation)"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "More carbon atoms/larger surface area, stronger Van der Waals forces; equivalent reasoning.",
+        "evidence": "$\\text{C}_4\\text{H}_{10}$ has a higher melting point than $\\text{C}_3\\text{H}_8$ because it has more carbon atoms, resulting in a larger surface area for Van der Waals forces of attraction between molecules."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Sodium ethoxide and hydrogen gas stated; equation unbalanced but products correct.",
+        "evidence": "Sodium reacts with ethanol to form sodium ethoxide and hydrogen gas."
+      },
+      {
+        "item": 10,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct products CH3COONa and C2H5OH.",
+        "evidence": "$\\text{CH}_3\\text{COOC}_2\\text{H}_5 + \\text{NaOH} \\rightarrow \\text{CH}_3\\text{COONa} + \\text{C}_2\\text{H}_5\\text{OH}$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b60b7c038ea7459ca35149d3d0e304e4063b448463030d95f77018263e4b70ae",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "34146990a1cbcc78e34606df5c3c63d520ae7be42b892d5623d12f82ad76a5d5",
+      "answer_sha256": "c9e3e0fdddabe728383dc9f3a91198c61022edff3bafc60cc48d1f8a3f908344",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "06aa2259d066f4f55dfcd6718ee01caecf811221f0e710e28b0a958fc8be2988",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c3bd7f29ababa26fe966532199d39cf9a72a48f2a077057900ba90ecc3177972"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9DXYE0VYY68FKZSBY7PM2",
+    "object": "chat.completion",
+    "created": 1798124801,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Defines homologous series via same functional group and general formula; equivalent.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Chose C2H4 and C4H10; correct pair is C2H4 and C4H8.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Correct ester CH3COOC2H5 and water given.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Products CO2 and H2O with energy; unbalanced but products credited.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Hydrophilic head with water, hydrophobic tails aggregate, micelle traps oil/dirt.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Propanone/acetone named correctly.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Named 1-Butyne; correct answer is propyne.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Hydrogenation named.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"More carbon atoms/larger surface area, stronger Van der Waals forces; equivalent reasoning.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"Sodium ethoxide and hydrogen gas stated; equation unbalanced but products correct.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"Correct products CH3COONa and C2H5OH.\"}]}]}",
+          "reasoning": "Case 1: candidate answered both (a) and (b). Rules cap per part; evaluate both alternatives independently. Typically only attempted branch credited? Rules say report both OR alternatives independently; caps enforce. But candidate answered both \u2014 Python enforces caps. I'll evaluate all items.\n\nItem 0: definition \u2014 E0003 mentions same functional group, gradation; general formula CnH2n+2 (alkane, not general). Definition partially correct: \"same functional group\" present. Award? Scheme: same functional group substitutes for hydrogen / general formula with -CH2 difference. E0003 has same functional group and general formula mention. Award true.\n\nItem 1: C2H4 and C4H10 \u2014 wrong (should be C2H4 & C4H8). False.\n\nItem 2: ester CH3COOCH2CH3 + H2O \u2014 correct. True.\n\nItem 3: CO2 + H2O + energy (unbalanced) \u2014 products correct. True.\n\nItem 4: micelle explanation \u2014 correct. True.\n\nItem 5: Propanone \u2014 true.\nItem 6: 1-Butyne \u2014 wrong (propyne). False.\nItem 7: Hydrogenation \u2014 true.\nItem 8: more carbon atoms, larger surface area, Van der Waals \u2014 equivalent to molecular mass reasoning. True.\nItem 9: sodium ethoxide + H2 \u2014 true.\nItem 10: correct. True.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1: candidate answered both (a) and (b). Rules cap per part; evaluate both alternatives independently. Typically only attempted branch credited? Rules say report both OR alternatives independently; caps enforce. But candidate answered both \u2014 Python enforces caps. I'll evaluate all items.\n\nItem 0: definition \u2014 E0003 mentions same functional group, gradation; general formula CnH2n+2 (alkane, not general). Definition partially correct: \"same functional group\" present. Award? Scheme: same functional group substitutes for hydrogen / general formula with -CH2 difference. E0003 has same functional group and general formula mention. Award true.\n\nItem 1: C2H4 and C4H10 \u2014 wrong (should be C2H4 & C4H8). False.\n\nItem 2: ester CH3COOCH2CH3 + H2O \u2014 correct. True.\n\nItem 3: CO2 + H2O + energy (unbalanced) \u2014 products correct. True.\n\nItem 4: micelle explanation \u2014 correct. True.\n\nItem 5: Propanone \u2014 true.\nItem 6: 1-Butyne \u2014 wrong (propyne). False.\nItem 7: Hydrogenation \u2014 true.\nItem 8: more carbon atoms, larger surface area, Van der Waals \u2014 equivalent to molecular mass reasoning. True.\nItem 9: sodium ethoxide + H2 \u2014 true.\nItem 10: correct. True.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124795876,
+                        "endTime": 1798124801822,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9e510dc6362294fb51690d4e384de2ee",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000359495",
+              "marketCost": "0.000359495",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000359495",
+              "inferenceCost": "0.000359495",
+              "inputInferenceCost": "0.000175045",
+              "outputInferenceCost": "0.00018445",
+              "generationId": "gen_01MAM9DXYE0VYY68FKZSBY7PM2"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2693,
+      "completion_tokens": 850,
+      "total_tokens": 3543,
+      "cost": 0.000359495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 304,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000359495,
+      "gateway_cost": 0.000359495
+    },
+    "system_fingerprint": "fp_dbi23poazg",
+    "generationId": "gen_01MAM9DXYE0VYY68FKZSBY7PM2"
+  }
+}

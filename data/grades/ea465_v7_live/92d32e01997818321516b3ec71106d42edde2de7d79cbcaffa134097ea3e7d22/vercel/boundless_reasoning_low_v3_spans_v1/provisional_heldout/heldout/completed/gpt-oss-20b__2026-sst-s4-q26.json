@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-sst-s4-q26",
+    "job": "a2e1b715faa3e5de4e6937ca5ff8892198b9a3d28ad7570630d386d2961013fb",
+    "candidate": "0dd93b2b2666d567d315a0e6f9efb3ddbcb6ae609ccec13ea4a5bbb9b74f2ed4",
+    "prompt_sha256": "67cbccb188e1b06b3cd246eaa70565ba40ecc41e2211aa2e0b4273d7f7e555f9",
+    "request": "7a755f5392fe1ce77ea06d07156e172aaadbe2bb57914714cbf70768966aeea4",
+    "reserved": 4990,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s4-q26",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(i) Union List includes subjects of national importance, such as defence of the country, foreign affairs, banking, communications and currency.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Union List with national importance subjects like defence, foreign affairs"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "(ii) The Union Government alone can make laws relating to the subjects mentioned in the Union List as we need a uniform policy on these matters throughout the country.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States Union List exclusive to Parliament"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(iii) State List contains subjects of State and local importance, such as police, trade, commerce, education, forest, trade unions, marriage, adoption and succession.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "State List subjects with examples like police"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "(iv) State government makes the laws relating to the subjects mentioned in this list.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "State List exclusive to State legislatures; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "(v) Concurrent List includes subjects of the common interest to both the Union as well as the state governments, such as education, forest, trade unions, marriage, adoption and succession.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Concurrent List subjects with examples like education, marriage; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "(vi) Both the Union as well as the State governments can make laws on the subjects mentioned in this list. If their laws conflict with each other, the law made by the Union Government will prevail.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both can legislate; Union law prevails on conflict; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "(vii) There are some subjects like computer software that came up after the Constitution was made. Our Constitution has given the power to make laws on these \u2018residuary\u2019 subjects to the Union Government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Residuary subjects not mentioned; Articles 248/250 claims incorrect"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1642,
+      "completion_tokens": 597,
+      "total_tokens": 2239,
+      "cost": 0.000236279,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 238,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000236279,
+      "gateway_cost": 0.000236279
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:19:54Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Union List with national importance subjects like defence, foreign affairs\",\"evidence\":\"| **Union List** | Exclusive to Parliament | Defence, Foreign Affairs, Railways |\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States Union List exclusive to Parliament\",\"evidence\":\"| **Union List** | Exclusive to Parliament | Defence, Foreign Affairs, Railways |\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"State List subjects with examples like police\",\"evidence\":\"| **State List** | Exclusive to State legislatures | Police, Agriculture, Local government |\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"State List exclusive to State legislatures\",\"evidence\":\"| **State List** | Exclusive to State legislatures | Police, Agriculture, Local government |\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Concurrent List subjects with examples like education, marriage\",\"evidence\":\"| **Concurrent List** | Both Parliament and State legislatures can legislate; Union law prevails if there is a conflict | Education, Health, Marriage & Divorce |\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Both can legislate; Union law prevails on conflict\",\"evidence\":\"| **Concurrent List** | Both Parliament and State legislatures can legislate; Union law prevails if there is a conflict | Education, Health, Marriage & Divorce |\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Residuary subjects not mentioned; Articles 248/250 claims incorrect\",\"evidence\":null},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Article 246 and federal structure explanation; some article claims incorrect REVIEW:\",\"evidence\":\"- **Article\u202f246**: Defines the three lists.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2d2702d6ab35a227f003a8e08d3a5f61ed83228285ba44da09ffc7fd85b0688a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "e960cd7e0831ea59cbde18a47ea757bf402165d528d418c3368ac1fab692dc6c",
+      "answer_sha256": "ca06434f0b68564f0097bbf3d0ff5b69e8afccfc34469ed6d49ca109c617c750",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7a755f5392fe1ce77ea06d07156e172aaadbe2bb57914714cbf70768966aeea4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "be38b235d9ffdabb0760307ce7c00af85325d4671c6a8002b0bb68283faaee5b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMDM3N29AMV6N2Y28PMCQ4S",
+    "object": "chat.completion",
+    "created": 1798129195,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Union List with national importance subjects like defence, foreign affairs\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"States Union List exclusive to Parliament\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"State List subjects with examples like police\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"State List exclusive to State legislatures\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Concurrent List subjects with examples like education, marriage\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Both can legislate; Union law prevails on conflict\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Residuary subjects not mentioned; Articles 248/250 claims incorrect\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Article 246 and federal structure explanation; some article claims incorrect REVIEW:\"}]}]}",
+          "reasoning": "Evaluate: Union List with examples (E0005) \u2014 yes, includes defence, foreign affairs. Step 1: Union alone makes laws \u2014 E0005 \"Exclusive to Parliament\" \u2014 yes. Step 2: State List subjects \u2014 E0006 police etc. Step 3: State makes laws \u2014 \"Exclusive to State legislatures\" \u2014 yes. Step 4: Concurrent List subjects \u2014 E0007 education, marriage \u2014 yes. Step 5: both can legislate, Union prevails \u2014 E0007 \u2014 yes. Step 6: residuary \u2014 not mentioned (Articles 248/250 are wrong). Any 3 needed, cap 3. Award first 6? Rule any_n=3 cap 3 \u2014 award all correct ones, Python caps. I'll award items 0-5 true, 6 false, 7 other relevant \u2014 Articles 246 etc. could count as other relevant but some are factually wrong (248, 250 incorrect). Article 246 correct. I'll award other relevant true (Article 246/249 correct info). Actually keep simple: award 7 true with E0009.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Evaluate: Union List with examples (E0005) \u2014 yes, includes defence, foreign affairs. Step 1: Union alone makes laws \u2014 E0005 \"Exclusive to Parliament\" \u2014 yes. Step 2: State List subjects \u2014 E0006 police etc. Step 3: State makes laws \u2014 \"Exclusive to State legislatures\" \u2014 yes. Step 4: Concurrent List subjects \u2014 E0007 education, marriage \u2014 yes. Step 5: both can legislate, Union prevails \u2014 E0007 \u2014 yes. Step 6: residuary \u2014 not mentioned (Articles 248/250 are wrong). Any 3 needed, cap 3. Award first 6? Rule any_n=3 cap 3 \u2014 award all correct ones, Python caps. I'll award items 0-5 true, 6 false, 7 other relevant \u2014 Articles 246 etc. could count as other relevant but some are factually wrong (248, 250 incorrect). Article 246 correct. I'll award other relevant true (Article 246/249 correct info). Actually keep simple: award 7 true with E0009.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798129192659,
+                        "endTime": 1798129195400,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "5a1d80623520b01b24af86cb01104a62",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000236279",
+              "marketCost": "0.000236279",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000236279",
+              "inferenceCost": "0.000236279",
+              "inputInferenceCost": "0.00010673",
+              "outputInferenceCost": "0.000129549",
+              "generationId": "gen_01MAMDM3N29AMV6N2Y28PMCQ4S"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1642,
+      "completion_tokens": 597,
+      "total_tokens": 2239,
+      "cost": 0.000236279,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 238,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000236279,
+      "gateway_cost": 0.000236279
+    },
+    "system_fingerprint": "fp_cieh9f8yxw",
+    "generationId": "gen_01MAMDM3N29AMV6N2Y28PMCQ4S"
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s1-q16",
+    "job": "a8408f223eebe4c848c5385a40ee83931ad798ddd7957187a02cff9d5d68eb62",
+    "candidate": "22a8adfda512de821df7b8c976ed0a00ce7513bf963eadb44401d964c5d75057",
+    "prompt_sha256": "584b7f301a0a1cdef901cb245520814415727050498810ef6dedae80f626923d",
+    "request": "1a1038634dd3f02fdd8ad51a7ac9b74ab1b6e6a7bd069fb1152f992500f28885",
+    "reserved": 5161,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q16",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "a",
+        "step": "(i) Most of these bacteria would die, but the few variants resistant to heat would survive and grow further.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Says population increases; scheme requires most die, heat-resistant variants survive."
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "a",
+        "step": "(ii) Fertilization occurs to form a zygote.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States fertilisation occurs on sperm-egg meeting.; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "a",
+        "choice": "a",
+        "step": "(iii) Cross pollination may occur leading to fruit formation. / No fertilization. / No fruit formation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only restates no self-pollination; no outcome (cross-pollination/no fruit) given. REVIEW:"
+      },
+      {
+        "step_index": 3,
+        "part": "a",
+        "choice": "a",
+        "step": "(iv) If the egg is not fertilised, the thick and spongy lining of the uterus breaks and comes out through vagina as blood and mucus, known as menstruation. / Menstruation will take place.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mentions release during menstruation.; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "a",
+        "choice": "a",
+        "step": "(v) The seed will develop into a seedling. / Germination will take place.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Seed germinates into seedling.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "b",
+        "choice": "b",
+        "step": "(i) When spores land on a substance and get adequate moisture and temperature, it will develop into new Rhizopus.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Spores allow reproduction/spread to new areas, implying new mould growth. REVIEW:; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "b",
+        "choice": "b",
+        "step": "(ii) New plants grow from the buds located in the notches of the leaf.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "New plantlets grow from leaves on wet soil.; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "b",
+        "choice": "b",
+        "step": "(iii) The pollen tube will not be formed. / No fertilisation will take place.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Pollen tube fails to grow/reach ovule.; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "b",
+        "choice": "b",
+        "step": "(iv) Fertilization /Pregnancy will be prevented.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Copper-T prevents implantation, accepted equivalent.; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "b",
+        "choice": "b",
+        "step": "(v) Each fragment or piece grows into a new individual organism.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Each fragment grows into new individual.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1910,
+      "completion_tokens": 782,
+      "total_tokens": 2692,
+      "cost": 0.000293844,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 321,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000293844,
+      "gateway_cost": 0.000293844
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:03:32Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Says population increases; scheme requires most die, heat-resistant variants survive.\",\"evidence\":\"(i) **Increase in population:** The rise in temperature provides a favourable condition for bacterial growth, leading to a rapid increase in their population.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States fertilisation occurs on sperm-egg meeting.\",\"evidence\":\"(ii) **Fertilisation:** The meeting of the sperm and egg in the oviduct results in the fusion of gametes, leading to fertilisation.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only restates no self-pollination; no outcome (cross-pollination/no fruit) given. REVIEW:\",\"evidence\":\"(iii) **No self-pollination:** The presence of only a pistil (female part) prevents the transfer of pollen from the anther (male part) to the stigma, so self-pollination cannot occur.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mentions release during menstruation.\",\"evidence\":\"(iv) **No fertilisation:** The absence of fertilisation results in the failure of the zygote to form, leading to the release of the unfertilised egg during menstruation.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Seed germinates into seedling.\",\"evidence\":\"(v) **Germination:** The seed will germinate and develop into a seedling under the favourable conditions of water and air.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Spores allow reproduction/spread to new areas, implying new mould growth. REVIEW:\",\"evidence\":\"(i) **Spore formation:** The liberation of spores allows the bread mould to reproduce asexually and spread to new areas.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"New plantlets grow from leaves on wet soil.\",\"evidence\":\"(ii) **Vegetative propagation:** The leaves of Bryophyllum can grow into new plantlets when they fall on wet soil, leading to vegetative propagation.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Pollen tube fails to grow/reach ovule.\",\"evidence\":\"(iii) **Pollen tube growth failure:** The pollen tube will not grow or will fail to reach the ovule because the stigma is incompatible with the pollen of a totally unrelated species.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Copper-T prevents implantation, accepted equivalent.\",\"evidence\":\"(iv) **Contraception:** The insertion of Copper-T prevents the implantation of the embryo in the uterus, acting as a contraceptive device.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Each fragment grows into new individual.\",\"evidence\":\"(v) **Fragmentation:** The breaking of Spirogyra into smaller fragments allows each fragment to grow into a new individual, leading to fragmentation.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 8,
+          "end": 166,
+          "quote": "(i) **Increase in population:** The rise in temperature provides a favourable condition for bacterial growth, leading to a rapid increase in their population."
+        },
+        {
+          "start": 167,
+          "end": 298,
+          "quote": "(ii) **Fertilisation:** The meeting of the sperm and egg in the oviduct results in the fusion of gametes, leading to fertilisation."
+        },
+        {
+          "start": 299,
+          "end": 482,
+          "quote": "(iii) **No self-pollination:** The presence of only a pistil (female part) prevents the transfer of pollen from the anther (male part) to the stigma, so self-pollination cannot occur."
+        },
+        {
+          "start": 483,
+          "end": 652,
+          "quote": "(iv) **No fertilisation:** The absence of fertilisation results in the failure of the zygote to form, leading to the release of the unfertilised egg during menstruation."
+        },
+        {
+          "start": 653,
+          "end": 775,
+          "quote": "(v) **Germination:** The seed will germinate and develop into a seedling under the favourable conditions of water and air."
+        }
+      ],
+      "b": [
+        {
+          "start": 785,
+          "end": 905,
+          "quote": "(i) **Spore formation:** The liberation of spores allows the bread mould to reproduce asexually and spread to new areas."
+        },
+        {
+          "start": 906,
+          "end": 1055,
+          "quote": "(ii) **Vegetative propagation:** The leaves of Bryophyllum can grow into new plantlets when they fall on wet soil, leading to vegetative propagation."
+        },
+        {
+          "start": 1056,
+          "end": 1238,
+          "quote": "(iii) **Pollen tube growth failure:** The pollen tube will not grow or will fail to reach the ovule because the stigma is incompatible with the pollen of a totally unrelated species."
+        },
+        {
+          "start": 1239,
+          "end": 1377,
+          "quote": "(iv) **Contraception:** The insertion of Copper-T prevents the implantation of the embryo in the uterus, acting as a contraceptive device."
+        },
+        {
+          "start": 1378,
+          "end": 1527,
+          "quote": "(v) **Fragmentation:** The breaking of Spirogyra into smaller fragments allows each fragment to grow into a new individual, leading to fragmentation."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Says population increases; scheme requires most die, heat-resistant variants survive.",
+        "evidence": "(i) **Increase in population:** The rise in temperature provides a favourable condition for bacterial growth, leading to a rapid increase in their population."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "States fertilisation occurs on sperm-egg meeting.",
+        "evidence": "(ii) **Fertilisation:** The meeting of the sperm and egg in the oviduct results in the fusion of gametes, leading to fertilisation."
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only restates no self-pollination; no outcome (cross-pollination/no fruit) given. REVIEW:",
+        "evidence": "(iii) **No self-pollination:** The presence of only a pistil (female part) prevents the transfer of pollen from the anther (male part) to the stigma, so self-pollination cannot occur."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Mentions release during menstruation.",
+        "evidence": "(iv) **No fertilisation:** The absence of fertilisation results in the failure of the zygote to form, leading to the release of the unfertilised egg during menstruation."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Seed germinates into seedling.",
+        "evidence": "(v) **Germination:** The seed will germinate and develop into a seedling under the favourable conditions of water and air."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Spores allow reproduction/spread to new areas, implying new mould growth. REVIEW:",
+        "evidence": "(i) **Spore formation:** The liberation of spores allows the bread mould to reproduce asexually and spread to new areas."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "New plantlets grow from leaves on wet soil.",
+        "evidence": "(ii) **Vegetative propagation:** The leaves of Bryophyllum can grow into new plantlets when they fall on wet soil, leading to vegetative propagation."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Pollen tube fails to grow/reach ovule.",
+        "evidence": "(iii) **Pollen tube growth failure:** The pollen tube will not grow or will fail to reach the ovule because the stigma is incompatible with the pollen of a totally unrelated species."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Copper-T prevents implantation, accepted equivalent.",
+        "evidence": "(iv) **Contraception:** The insertion of Copper-T prevents the implantation of the embryo in the uterus, acting as a contraceptive device."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Each fragment grows into new individual.",
+        "evidence": "(v) **Fragmentation:** The breaking of Spirogyra into smaller fragments allows each fragment to grow into a new individual, leading to fragmentation."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b71365055b1c455f80c42732487d5b90d5817fb885e5effbd7c4648af4c31c2d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2dcca8401d6f3ce6d75331b27d3eb824656db9e7832bdbe6950c8b8ef3b9dd58",
+      "answer_sha256": "3c5761ecdf6da12d852569a3c1d87b2ba077da4d3779954619b92b24a7974539",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1a1038634dd3f02fdd8ad51a7ac9b74ab1b6e6a7bd069fb1152f992500f28885",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f72d931c3cfacfe2c887bb4cbb1f0a9ea18da86f6984f1b4d4778292c3491c6a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM982X724D9891M5S3SAFCD",
+    "object": "chat.completion",
+    "created": 1798124612,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Says population increases; scheme requires most die, heat-resistant variants survive.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States fertilisation occurs on sperm-egg meeting.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Only restates no self-pollination; no outcome (cross-pollination/no fruit) given. REVIEW:\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Mentions release during menstruation.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Seed germinates into seedling.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Spores allow reproduction/spread to new areas, implying new mould growth. REVIEW:\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"New plantlets grow from leaves on wet soil.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Pollen tube fails to grow/reach ovule.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Copper-T prevents implantation, accepted equivalent.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Each fragment grows into new individual.\"}]}]}",
+          "reasoning": "Evaluate each.\n\na(i): scheme says most die, heat-resistant survive. Candidate says population increases \u2014 incorrect. Awarded false.\na(ii): fertilisation \u2014 correct.\na(iii): scheme: cross pollination may occur / no fertilisation / no fruit formation. Candidate says no self-pollination only \u2014 doesn't state outcome. Hmm, \"self-pollination cannot occur\" \u2014 scheme accepts \"no fertilization/no fruit formation\". Candidate doesn't state outcome. Borderline; the question asks impact. I'd say not awarded (no outcome). Actually \"prevents transfer... so self-pollination cannot occur\" \u2014 that's restating. Mark false, REVIEW maybe. I'll award false with REVIEW.\na(iv): menstruation mentioned \u2014 correct.\na(v): germination \u2014 correct.\nb(i): scheme: spores develop into new Rhizopus under moisture/temp. Candidate: reproduce asexually and spread \u2014 partial; doesn't say new Rhizopus. Borderline. \"reproduce asexually\" implies new individuals. I'll award true? Scheme objective: spores give rise to new bread mould. \"allows bread mould to reproduce asexually and spread to new areas\" \u2014 implies new mould. Award true.\nb(ii): new plantlets \u2014 correct.\nb(iii): pollen tube not formed \u2014 correct.\nb(iv): scheme: prevents fertilization/pregnancy. Candidate: prevents implantation \u2014 that's the actual accepted CBSE answer (Copper-T prevents implantation). Award true.\nb(v): each fragment grows into new individual \u2014 correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Evaluate each.\n\na(i): scheme says most die, heat-resistant survive. Candidate says population increases \u2014 incorrect. Awarded false.\na(ii): fertilisation \u2014 correct.\na(iii): scheme: cross pollination may occur / no fertilisation / no fruit formation. Candidate says no self-pollination only \u2014 doesn't state outcome. Hmm, \"self-pollination cannot occur\" \u2014 scheme accepts \"no fertilization/no fruit formation\". Candidate doesn't state outcome. Borderline; the question asks impact. I'd say not awarded (no outcome). Actually \"prevents transfer... so self-pollination cannot occur\" \u2014 that's restating. Mark false, REVIEW maybe. I'll award false with REVIEW.\na(iv): menstruation mentioned \u2014 correct.\na(v): germination \u2014 correct.\nb(i): scheme: spores develop into new Rhizopus under moisture/temp. Candidate: reproduce asexually and spread \u2014 partial; doesn't say new Rhizopus. Borderline. \"reproduce asexually\" implies new individuals. I'll award true? Scheme objective: spores give rise to new bread mould. \"allows bread mould to reproduce asexually and spread to new areas\" \u2014 implies new mould. Award true.\nb(ii): new plantlets \u2014 correct.\nb(iii): pollen tube not formed \u2014 correct.\nb(iv): scheme: prevents fertilization/pregnancy. Candidate: prevents implantation \u2014 that's the actual accepted CBSE answer (Copper-T prevents implantation). Award true.\nb(v): each fragment grows into new individual \u2014 correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124604474,
+                        "endTime": 1798124612908,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f4ccc05e631852d4b17d0441c3a4a005",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000293844",
+              "marketCost": "0.000293844",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000293844",
+              "inferenceCost": "0.000293844",
+              "inputInferenceCost": "0.00012415",
+              "outputInferenceCost": "0.000169694",
+              "generationId": "gen_01MAM982X724D9891M5S3SAFCD"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1910,
+      "completion_tokens": 782,
+      "total_tokens": 2692,
+      "cost": 0.000293844,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 321,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000293844,
+      "gateway_cost": 0.000293844
+    },
+    "system_fingerprint": "fp_mw6v6yz7s2",
+    "generationId": "gen_01MAM982X724D9891M5S3SAFCD"
+  }
+}

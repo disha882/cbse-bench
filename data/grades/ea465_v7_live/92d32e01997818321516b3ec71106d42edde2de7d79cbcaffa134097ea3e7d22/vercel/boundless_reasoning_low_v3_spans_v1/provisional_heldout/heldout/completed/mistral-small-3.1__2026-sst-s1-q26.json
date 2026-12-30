@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s1-q26",
+    "job": "e99f3d6181d35f53de0b361dc6c8e07ee4e8b1b54a02e56477219b8c396e6999",
+    "candidate": "4e387863923d42585f0d9bb6a415dd4a8fb323db060f51a06fa23ab83ef20d0c",
+    "prompt_sha256": "ebd885a5b4ceaf78f8f5e1ccc82c9209e246022fefe8ddb788b3473a02bd6739",
+    "request": "ff48ea05d1db5c3d94d7d30990711478ee99be50e38dbd036ae928f97e76c4b2",
+    "reserved": 5893,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q26",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Parties contest elections.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Contesting elections not mentioned"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Parties put forward different policies and programmes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Policies and programmes put forward with example"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "They group a variety of public opinions into a few basic positions, providing direction for government policy-making.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Aggregation of public opinions into positions, direction for policy"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Parties play a decisive role in making laws.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Role in making laws not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Parties recruit leaders, train them, and make them ministers to run the government.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Recruitment and training of leaders explained"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Parties that lose elections act as the opposition. They voice alternative views, criticise government failures or wrong policies and mobilise public opinion against government decisions when necessary.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Opposition role, criticism and accountability explained; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Parties raise and highlight issues, often launching movement. They help to crystallise societal opinions along the lines parties support.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Raising issues and shaping public opinion via campaigns; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "Parties help people access government machinery and benefit from welfare schemes implemented by the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Access to welfare schemes not mentioned"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1458,
+      "completion_tokens": 476,
+      "total_tokens": 1934,
+      "cost": 0.000198062,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 111,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000198062,
+      "gateway_cost": 0.000198062
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:10:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Contesting elections not mentioned\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Policies and programmes put forward with example\",\"evidence\":\"1. **Formulation of Policies and Programs**: Political parties develop policies and programs based on their ideology and present them to the public. For example, a party might focus on economic development, social welfare, or environmental protection.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Aggregation of public opinions into positions, direction for policy\",\"evidence\":\"3. **Aggregation of Interests**: Political parties aggregate diverse interests and demands of various groups within society. They act as a bridge between the government and the people, ensuring that the voices of different sections are heard. For example, a party might advocate for farmers' rights or workers' welfare.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Role in making laws not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Recruitment and training of leaders explained\",\"evidence\":\"2. **Recruitment and Training of Leaders**: Parties identify, train, and promote leaders who can represent the party's interests and ideologies. For instance, they organize campaigns and rallies to build the profile of their candidates.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Opposition role, criticism and accountability explained\",\"evidence\":\"4. **Providing Opposition**: Parties that are not in power act as the opposition, scrutinizing the government's actions and policies. They ensure accountability and transparency. For example, they may question the government in parliament or through the media.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Raising issues and shaping public opinion via campaigns\",\"evidence\":\"5. **Educating the Public**: Political parties educate citizens about political issues, policies, and the importance of voting. They conduct awareness campaigns and debates to inform the public. For example, they might organize public meetings or use social media to spread their message.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Access to welfare schemes not mentioned\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional distinct relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "5c26f9b5a44a3d01ec69bff1291e4de17d8df61fcf8ecece3a115f396237ca2f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f88a773bdeaf1ea0ce6c80aaf21b1680facaff023e2e874dd28a4ca1ab58fa5b",
+      "answer_sha256": "3132450f92ea819eada61282fa094de1e28249d94b4c78eb20e5c9f3fc598679",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ff48ea05d1db5c3d94d7d30990711478ee99be50e38dbd036ae928f97e76c4b2",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c797c13de03afd82332655ff61c9549b0773cce1f65bfccd4e2aa1884419d768"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKYHQ6B93BE67TWK65XGQV",
+    "object": "chat.completion",
+    "created": 1798135832,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Contesting elections not mentioned\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Policies and programmes put forward with example\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Aggregation of public opinions into positions, direction for policy\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Role in making laws not mentioned\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Recruitment and training of leaders explained\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Opposition role, criticism and accountability explained\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Raising issues and shaping public opinion via campaigns\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Access to welfare schemes not mentioned\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional distinct relevant point beyond scheme\"}]}]}",
+          "reasoning": "Map: E0002 \u2192 [1]; E0003 \u2192 [4]; E0004 \u2192 [2]; E0005 \u2192 [5]; E0006 \u2192 [6] (raise issues/educate public \u2014 arguably [6] or other). Cap 3. Award [1],[2],[4],[5] \u2014 but cap 3, Python enforces. I mark awarded true for matched ones; cap enforced by Python. Actually should I only award top 3? Rules say Python enforces cap. I'll award all matched.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Map: E0002 \u2192 [1]; E0003 \u2192 [4]; E0004 \u2192 [2]; E0005 \u2192 [5]; E0006 \u2192 [6] (raise issues/educate public \u2014 arguably [6] or other). Cap 3. Award [1],[2],[4],[5] \u2014 but cap 3, Python enforces. I mark awarded true for matched ones; cap enforced by Python. Actually should I only award top 3? Rules say Python enforces cap. I'll award all matched.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135826170,
+                        "endTime": 1798135832359,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "4000db15a29185d70fbaeffb519c7d12",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000198062",
+              "marketCost": "0.000198062",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000198062",
+              "inferenceCost": "0.000198062",
+              "inputInferenceCost": "0.00009477",
+              "outputInferenceCost": "0.000103292",
+              "generationId": "gen_01MAMKYHQ6B93BE67TWK65XGQV"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1458,
+      "completion_tokens": 476,
+      "total_tokens": 1934,
+      "cost": 0.000198062,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 111,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000198062,
+      "gateway_cost": 0.000198062
+    },
+    "system_fingerprint": "fp_o2ltq8p7em",
+    "generationId": "gen_01MAMKYHQ6B93BE67TWK65XGQV"
+  }
+}

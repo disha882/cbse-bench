@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-sst-s4-q36",
+    "job": "6ae20b1b38d22390f6aea75c7fb831d0f78e9b97d9e8cfbcbe564f1939189e32",
+    "candidate": "25d28c588ff5e31b3ad0b4b81395b344d65a07f4501dc1119baf42a1356896ba",
+    "prompt_sha256": "4f0d59e99a7599aebe126d441b7097c7ebcd05d3aac4e203f5dcdeb0572a518b",
+    "request": "ed0fd76fa50de5d22a67babe164b6ba3e27feabbe90a24f63b681fe8ba9e701f",
+    "reserved": 5911,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s4-q36",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(i) In India, the Reserve Bank of India issues currency notes on behalf of the central government.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States RBI issues/manages Indian rupee notes."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "(ii) As per Indian law, no other individual or organisation is allowed to issue currency.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No statement that no other entity can issue currency."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(iii) No individual in India can legally refuse a payment made in rupees.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Legal tender refusal point absent."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "(iv) The Reserve Bank of India supervises the functioning of formal sources of loans.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "RBI licenses and supervises banks (formal loan sources)."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "(v) The RBI monitors that banks maintain a minimum cash balance out of the deposits they receive.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "CRR tool implies monitoring minimum cash balance; REVIEW: only tool named, not explained."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "(vi) The RBI sees that the banks give loans not just to profit-making businesses and traders but also to small cultivators, small scale industries, to small borrowers etc.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Loans to small cultivators/borrowers not stated; E0017 is developmental, not lending directive."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "(vii) Periodically, banks have to submit information to the RBI on how much they are lending, to whom, at what interest rate.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Banks submitting lending information to RBI absent."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1579,
+      "completion_tokens": 593,
+      "total_tokens": 2172,
+      "cost": 0.000231316,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 229,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000231316,
+      "gateway_cost": 0.000231316
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:20:21Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States RBI issues/manages Indian rupee notes.\",\"evidence\":\"\u2022 Issues and manages the supply of Indian rupee notes and coins.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No statement that no other entity can issue currency.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Legal tender refusal point absent.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"RBI licenses and supervises banks (formal loan sources).\",\"evidence\":\"\u2022 Licenses and supervises banks and other financial institutions.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"CRR tool implies monitoring minimum cash balance; REVIEW: only tool named, not explained.\",\"evidence\":\"\u2022 Controls money supply and credit through tools such as repo rate, reverse repo rate, cash reserve ratio (CRR), and statutory liquidity ratio (SLR).\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Loans to small cultivators/borrowers not stated; E0017 is developmental, not lending directive.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Banks submitting lending information to RBI absent.\",\"evidence\":null},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: monetary control via repo/CRR tools.\",\"evidence\":\"\u2022 Controls money supply and credit through tools such as repo rate, reverse repo rate, cash reserve ratio (CRR), and statutory liquidity ratio (SLR).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2f51d2e86e575a942bacd521742226d92dd39b6802f105f048ec05481b42e350",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9dc85d51101d2756b92bc40e7771f108ee8461df8359c28117d48412f0443347",
+      "answer_sha256": "5187a77a7445d3a3c34e1a5576efbb22e7b36113fc1a40b78964dce6ea8d0396",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ed0fd76fa50de5d22a67babe164b6ba3e27feabbe90a24f63b681fe8ba9e701f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "cbaf640947f9905cde451e8702f68b529339ff00fb2d89df5904a5c48e7a8a89"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMDMWTWMMXRR60GAHBAEFQS",
+    "object": "chat.completion",
+    "created": 1798129222,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"States RBI issues/manages Indian rupee notes.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No statement that no other entity can issue currency.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Legal tender refusal point absent.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"RBI licenses and supervises banks (formal loan sources).\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"CRR tool implies monitoring minimum cash balance; REVIEW: only tool named, not explained.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Loans to small cultivators/borrowers not stated; E0017 is developmental, not lending directive.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Banks submitting lending information to RBI absent.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Other relevant: monetary control via repo/CRR tools.\"}]}]}",
+          "reasoning": "RBI issues currency \u2014 E0011 matches step 0. Step 1 (no other individual can issue) \u2014 not stated. Step 3 supervises formal sources of loans \u2014 E0006/E0007 supervises banks, close; formal sources of loans includes banks \u2014 award. Step 4 minimum cash balance \u2014 E0003 mentions CRR? CRR is cash reserve ratio \u2014 banks maintain cash balance out of deposits \u2014 arguably equivalent. Hmm, CRR mention is a tool, not explanation that RBI monitors banks maintain minimum cash balance. Borderline; I'd award? The scheme point is \"RBI monitors banks maintain minimum cash balance out of deposits.\" Mentioning CRR as a tool implies that. I'll award with REVIEW? Keep it awarded. Step 5 loans to small borrowers \u2014 E0017 rural and small-business development \u2014 not exactly lending to small cultivators; borderline. I'll not award. Step 6 reporting \u2014 no. Other relevant: monetary control, lender of last resort \u2014 award one other relevant point. Cap 3: awarded items 0,3,4,7 \u2192 cap 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "RBI issues currency \u2014 E0011 matches step 0. Step 1 (no other individual can issue) \u2014 not stated. Step 3 supervises formal sources of loans \u2014 E0006/E0007 supervises banks, close; formal sources of loans includes banks \u2014 award. Step 4 minimum cash balance \u2014 E0003 mentions CRR? CRR is cash reserve ratio \u2014 banks maintain cash balance out of deposits \u2014 arguably equivalent. Hmm, CRR mention is a tool, not explanation that RBI monitors banks maintain minimum cash balance. Borderline; I'd award? The scheme point is \"RBI monitors banks maintain minimum cash balance out of deposits.\" Mentioning CRR as a tool implies that. I'll award with REVIEW? Keep it awarded. Step 5 loans to small borrowers \u2014 E0017 rural and small-business development \u2014 not exactly lending to small cultivators; borderline. I'll not award. Step 6 reporting \u2014 no. Other relevant: monetary control, lender of last resort \u2014 award one other relevant point. Cap 3: awarded items 0,3,4,7 \u2192 cap 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798129218423,
+                        "endTime": 1798129222027,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "5629fa6f81f1289d16ce8a589def72a9",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000231316",
+              "marketCost": "0.000231316",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000231316",
+              "inferenceCost": "0.000231316",
+              "inputInferenceCost": "0.000102635",
+              "outputInferenceCost": "0.000128681",
+              "generationId": "gen_01MAMDMWTWMMXRR60GAHBAEFQS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1579,
+      "completion_tokens": 593,
+      "total_tokens": 2172,
+      "cost": 0.000231316,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 229,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000231316,
+      "gateway_cost": 0.000231316
+    },
+    "system_fingerprint": "fp_h5fuzju35a",
+    "generationId": "gen_01MAMDMWTWMMXRR60GAHBAEFQS"
+  }
+}

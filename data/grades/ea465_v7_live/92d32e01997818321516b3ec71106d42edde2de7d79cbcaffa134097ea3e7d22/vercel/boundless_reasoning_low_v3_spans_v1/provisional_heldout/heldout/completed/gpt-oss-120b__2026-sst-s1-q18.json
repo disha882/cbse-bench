@@ -1,0 +1,340 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-sst-s1-q18",
+    "job": "db46e25a96b590945efc27bca1dd8fda38aa5aad12c7d312c29ddeb3296a0caa",
+    "candidate": "628f4d131638ad298cca24ae5349e2dc66373c342c4d3f2572e20c6ee9899336",
+    "prompt_sha256": "1a718d990d3c7446dfd229197a4fee195fec2c14e330bc2384eeb46ae3c2dd3a",
+    "request": "2cbeb31a72740056f7bf1f905305d31c4d221dba60387e92a2a09d0ef09daf8a",
+    "reserved": 5077,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q18",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "18.1",
+        "choice": "",
+        "step": "Boil the water before drinking.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Boiled water mentioned"
+      },
+      {
+        "step_index": 1,
+        "part": "18.1",
+        "choice": "",
+        "step": "Drink filtered water.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Filtered water not separately stated; same evidence already used"
+      },
+      {
+        "step_index": 2,
+        "part": "18.1",
+        "choice": "",
+        "step": "Disinfect the water.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "18.1",
+        "choice": "",
+        "step": "Use clean and covered containers.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "18.2",
+        "choice": "",
+        "step": "Eat freshly cooked and dry food.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Freshly cooked dry food stated"
+      },
+      {
+        "step_index": 5,
+        "part": "18.2",
+        "choice": "",
+        "step": "Always keep your food covered.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Food covered stated"
+      },
+      {
+        "step_index": 6,
+        "part": "18.3",
+        "choice": "",
+        "step": "Listen to radio/TV for the latest weather bulletins and flood warnings.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 7,
+        "part": "18.3",
+        "choice": "",
+        "step": "Make a family emergency kit.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 8,
+        "part": "18.3",
+        "choice": "",
+        "step": "Pass on the information to others.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 9,
+        "part": "18.3",
+        "choice": "",
+        "step": "Keep your cash, jewellery, valuables, important documents etc. in a safe place.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 10,
+        "part": "18.3",
+        "choice": "",
+        "step": "If there is a flood, move along with your family members and cattle to safe areas like relief camps, evacuation cents, elevated grounds where you can take shelter.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Move with family to relief camp/elevated ground"
+      },
+      {
+        "step_index": 11,
+        "part": "18.3",
+        "choice": "",
+        "step": "Turn off power and gas connections before leaving your house.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Turn off power and gas connections"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1826,
+      "completion_tokens": 470,
+      "total_tokens": 2296,
+      "cost": 0.00022068,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00022068,
+      "gateway_cost": 0.00022068
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:49:36Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Boiled water mentioned\",\"evidence\":\"**18.1**\u202fUse boiled and filtered drinking water before drinking.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Filtered water not separately stated; same evidence already used\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Freshly cooked dry food stated\",\"evidence\":\"- Eat only freshly cooked, dry food (avoid raw or exposed food).\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Food covered stated\",\"evidence\":\"**18.2**\u202f- Keep all food items covered.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Move with family to relief camp/elevated ground\",\"evidence\":\"- Move with family members (and cattle, if any) to a safe place such as a relief camp or elevated ground.\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Turn off power and gas connections\",\"evidence\":\"**18.3**\u202f- Turn off power and gas connections.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant point needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q18"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3b3d27a9f52fdf94dedf6b46e83d2995d74f72331e29d375529e9e45889cc30e",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "1134ebbd53d069c0d002635dbab24aa6cdd50b4c589b3f49ff3370a8822938b4",
+      "answer_sha256": "9a5074d1559b52d50b4009e3acaecbe62f0824a3c565333e47442015c56d479a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2cbeb31a72740056f7bf1f905305d31c4d221dba60387e92a2a09d0ef09daf8a",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "266c793993266163f5a1412ce37d47633de8b304c7ce17d697d5a4c8f601b730"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKY531E12ATQCVQW9V4PNRS",
+    "object": "chat.completion",
+    "created": 1798112976,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Boiled water mentioned\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Filtered water not separately stated; same evidence already used\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Freshly cooked dry food stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Food covered stated\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Move with family to relief camp/elevated ground\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Turn off power and gas connections\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant point needed\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112971844,
+                        "endTime": 1798112976459,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6adea5abfb63927776ae74b57681f946",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00022068",
+              "marketCost": "0.00022068",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00022068",
+              "inferenceCost": "0.00022068",
+              "inputInferenceCost": "0.00011869",
+              "outputInferenceCost": "0.00010199",
+              "generationId": "gen_01MAKY531E12ATQCVQW9V4PNRS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1826,
+      "completion_tokens": 470,
+      "total_tokens": 2296,
+      "cost": 0.00022068,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00022068,
+      "gateway_cost": 0.00022068
+    },
+    "system_fingerprint": "fp_1ahglipakf",
+    "generationId": "gen_01MAKY531E12ATQCVQW9V4PNRS"
+  }
+}

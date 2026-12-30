@@ -1,0 +1,512 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s4-q33",
+    "job": "29d76e03be8822c211d80afcd7909be628700de40ef32b8754e2f5e3542d52fa",
+    "candidate": "206bd234c1604865fa2ac1dc3c756b1c85f77e7eae02414965b485420ab7c9eb",
+    "prompt_sha256": "743afdd1b784b469e7cdab8f5ef91897d97a34700d6e6f9b236052e0595b0ffa",
+    "request": "523389a98a4d7fd4c8195b4c95e99d54879109780f9ef7f8f52e0bf8116a66c4",
+    "reserved": 2116,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "272e56ea9fd32105df9af626ea2d47d9835a9085248f0a7942814905032c0aa1",
+    "candidate_row_sha256": "206bd234c1604865fa2ac1dc3c756b1c85f77e7eae02414965b485420ab7c9eb",
+    "rubric_sha256": "099971a911074a2f8712d21c6d15569836470a4d694c6722b75ae29c08753bf3",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2025-sst-s4-q33",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "SHG is an organization which works with the rural poor especially women.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "SHG described as formed mainly by women; partially covers 'especially women'. REVIEW: rural poor aspect not explicit."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "It usually consists of 15-20 members belonging to one neighbourhood.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States 15-20 members."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "They meet and save regularly.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Meet regularly and save."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Saving per member varies from Rupees 25 to 100 or more depending on the ability of the people to save.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of saving amount Rs 25-100."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Members can take small loans from the group to meet their needs at a very low rate of interest.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Lend to members needing assistance; E0005 adds low interest."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "If the group is regular in savings, it becomes eligible for availing loans from the bank.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "SHG may obtain loans from banks."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "Loan is sanctioned in the name of the group to create self-employment opportunities for the members.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Loan in name of group for self-employment not stated (income-generating activities is close but group-name sanction absent)."
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "The decisions regarding savings and loan activities are taken by the group members.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Decisions through mutual discussion and participation.; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "a",
+        "step": "The group is responsible for the repayment of the loan.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Group responsible for repayment not stated; only timely repayment encouraged."
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "a",
+        "step": "Any case of non-repayment of loan by anyone-member, other members follow it up seriously.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Non-repayment follow-up by members absent."
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "a",
+        "step": "They get loans even without collateral from the banks.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Loans without collateral not mentioned."
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "a",
+        "step": "SHG is also a platform to discuss and act on various social issues such as health, nutrition, domestic violence etc.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Platform for social issues not mentioned."
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "b",
+        "step": "Formal source of credit includes banks and cooperatives.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "b",
+        "step": "Loans given to small cultivators.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "b",
+        "step": "Reasonable rates of interest charged.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "b",
+        "step": "The cost to the borrower is much lower.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 16,
+        "part": "",
+        "choice": "b",
+        "step": "Borrowers have more income left for themselves.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 17,
+        "part": "",
+        "choice": "b",
+        "step": "Supervised by RBI.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 18,
+        "part": "",
+        "choice": "b",
+        "step": "Encourages people who wish to start an enterprise by borrowing.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 19,
+        "part": "",
+        "choice": "b",
+        "step": "Cheap and affordable credit is crucial for the country's development.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      },
+      {
+        "step_index": 20,
+        "part": "",
+        "choice": "b",
+        "step": "Less chances of rural indebtedness.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1928,
+      "completion_tokens": 1169,
+      "total_tokens": 3097,
+      "cost": 0.000378993,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 285,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000378993,
+      "gateway_cost": 0.000378993
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:59:22Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"SHG described as formed mainly by women; partially covers 'especially women'. REVIEW: rural poor aspect not explicit.\",\"evidence\":\"A Self-Help Group is usually formed by 15\u201320 members, mainly women from similar economic backgrounds. The members:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"States 15-20 members.\",\"evidence\":\"A Self-Help Group is usually formed by 15\u201320 members, mainly women from similar economic backgrounds. The members:\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Meet regularly and save.\",\"evidence\":\"- Meet regularly and save a small amount of money.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of saving amount Rs 25-100.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Lend to members needing assistance; E0005 adds low interest.\",\"evidence\":\"- Pool their savings and lend to members who need financial assistance, mainly for income-generating activities.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"SHG may obtain loans from banks.\",\"evidence\":\"Eventually, the SHG may obtain loans from banks and become self-sufficient.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Loan in name of group for self-employment not stated (income-generating activities is close but group-name sanction absent).\",\"evidence\":null},{\"item\":7,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Decisions through mutual discussion and participation.\",\"evidence\":\"- Take decisions through mutual discussion and participation.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Group responsible for repayment not stated; only timely repayment encouraged.\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Non-repayment follow-up by members absent.\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Loans without collateral not mentioned.\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Platform for social issues not mentioned.\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) not attempted.\",\"evidence\":null},{\"item\":21,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Other relevant: maintaining records/accounts; also training and reducing dependence on moneylenders.\",\"evidence\":\"- Maintain proper records and accounts of savings, loans and interest.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 51,
+          "end": 165,
+          "quote": "A Self-Help Group is usually formed by 15\u201320 members, mainly women from similar economic backgrounds. The members:"
+        },
+        {
+          "start": 167,
+          "end": 217,
+          "quote": "- Meet regularly and save a small amount of money."
+        },
+        {
+          "start": 218,
+          "end": 330,
+          "quote": "- Pool their savings and lend to members who need financial assistance, mainly for income-generating activities."
+        },
+        {
+          "start": 475,
+          "end": 536,
+          "quote": "- Take decisions through mutual discussion and participation."
+        },
+        {
+          "start": 664,
+          "end": 739,
+          "quote": "Eventually, the SHG may obtain loans from banks and become self-sufficient."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s4-q33"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8a2794883e8432f343db3a7446a941abfd20787553e69a40f7261a2d07c94334",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "099971a911074a2f8712d21c6d15569836470a4d694c6722b75ae29c08753bf3",
+      "answer_sha256": "272e56ea9fd32105df9af626ea2d47d9835a9085248f0a7942814905032c0aa1",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "523389a98a4d7fd4c8195b4c95e99d54879109780f9ef7f8f52e0bf8116a66c4",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "87b8dc3988ef0e7145d74f84bc6bdddc02921b2813ba6fafe250e0a21ac6f920"
+    }
+  },
+  "response": {
+    "id": "gen_01MARS69N2NT0NBD46CG3SE95A",
+    "object": "chat.completion",
+    "created": 1798275563,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"SHG described as formed mainly by women; partially covers 'especially women'. REVIEW: rural poor aspect not explicit.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States 15-20 members.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Meet regularly and save.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of saving amount Rs 25-100.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Lend to members needing assistance; E0005 adds low interest.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"SHG may obtain loans from banks.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Loan in name of group for self-employment not stated (income-generating activities is close but group-name sanction absent).\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Decisions through mutual discussion and participation.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Group responsible for repayment not stated; only timely repayment encouraged.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Non-repayment follow-up by members absent.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Loans without collateral not mentioned.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Platform for social issues not mentioned.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) not attempted.\"},{\"item\":21,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Other relevant: maintaining records/accounts; also training and reducing dependence on moneylenders.\"}]}]}",
+          "reasoning": "Case 1: choice (a) answered. Evaluate items 0-11 for choice a, 12-20 not attempted, 21 other relevant.\n\nE0002: 15-20 members \u2192 item 1. \"mainly women\" \u2192 item 0 (works with rural poor especially women \u2014 \"similar economic backgrounds\" not exactly rural poor; but \"mainly women\" partially; item 0 says organization works with rural poor especially women. E0002 mentions women; award? I'll award item 0 with REVIEW maybe. Actually \"formed by 15\u201320 members, mainly women\" \u2014 covers women aspect. Award.\nE0003: meet and save regularly \u2192 item 2.\nE0004: lend to members \u2192 item 4 partially (small loans to meet needs). Award item 4.\nE0005: low rate of interest \u2192 supports item 4; item 4 already. \nE0007: decisions by members \u2192 item 7.\nE0009: obtain loans from banks \u2192 item 5 (eligible for bank loans if regular savings). \"Eventually may obtain loans from banks\" \u2014 award item 5.\nItem 21 other relevant: E0006/E0008/E0014 etc. Award 1.\n\nItems 3,6,8,9,10,11 not present. Items 12-20 not attempted (choice b not answered).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1: choice (a) answered. Evaluate items 0-11 for choice a, 12-20 not attempted, 21 other relevant.\n\nE0002: 15-20 members \u2192 item 1. \"mainly women\" \u2192 item 0 (works with rural poor especially women \u2014 \"similar economic backgrounds\" not exactly rural poor; but \"mainly women\" partially; item 0 says organization works with rural poor especially women. E0002 mentions women; award? I'll award item 0 with REVIEW maybe. Actually \"formed by 15\u201320 members, mainly women\" \u2014 covers women aspect. Award.\nE0003: meet and save regularly \u2192 item 2.\nE0004: lend to members \u2192 item 4 partially (small loans to meet needs). Award item 4.\nE0005: low rate of interest \u2192 supports item 4; item 4 already. \nE0007: decisions by members \u2192 item 7.\nE0009: obtain loans from banks \u2192 item 5 (eligible for bank loans if regular savings). \"Eventually may obtain loans from banks\" \u2014 award item 5.\nItem 21 other relevant: E0006/E0008/E0014 etc. Award 1.\n\nItems 3,6,8,9,10,11 not present. Items 12-20 not attempted (choice b not answered).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275540773,
+                        "endTime": 1798275563628,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fbad3e7934af2cdfdebbdcfdc32977db",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000378993",
+              "marketCost": "0.000378993",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000378993",
+              "inferenceCost": "0.000378993",
+              "inputInferenceCost": "0.00012532",
+              "outputInferenceCost": "0.000253673",
+              "generationId": "gen_01MARS69N2NT0NBD46CG3SE95A"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1928,
+      "completion_tokens": 1169,
+      "total_tokens": 3097,
+      "cost": 0.000378993,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 285,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000378993,
+      "gateway_cost": 0.000378993
+    },
+    "system_fingerprint": "fp_d4txhpd886",
+    "generationId": "gen_01MARS69N2NT0NBD46CG3SE95A"
+  }
+}

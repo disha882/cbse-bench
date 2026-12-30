@@ -1,0 +1,315 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s3-q27",
+    "job": "955166ea328cb1a4726636d646fc18f4b20cc2792a22e7feec757374544b5243",
+    "candidate": "d8d1c3121d9eab0f7cdb5d80e571ef0c5d0e4456dff94274da78b6e122ada0ee",
+    "prompt_sha256": "1b005d9e8a63838543b41f67475c56a5af25f5432fe4ecd011a3ecd01292ea0c",
+    "request": "7615fe51c48e65dfb836f3d1533bf65f4f6147b0bd587d1f79ff8db908de215b",
+    "reserved": 5849,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q27",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "a",
+        "step": "When acid is added to water, it does not cause excessive local heating/ does not splash out and cause burns.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explains local heating/splashing avoided when acid added to water"
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "Because dry HCl does not ionize/produce H+ ions whereas in dilute HCl, H+ ions are present.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Dry HCl lacks H+ ions; dilute HCl dissociates to H+"
+      },
+      {
+        "step_index": 2,
+        "part": "(iii)",
+        "choice": "a",
+        "step": "Because of loss of 5 molecules of water of crystallisation.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Loss of five water molecules of crystallisation on heating"
+      },
+      {
+        "step_index": 3,
+        "part": "(i)",
+        "choice": "b",
+        "step": "2NaCl(aq) + 2H2O(l) --electricity--> 2NaOH(aq) + H2(g) + Cl2(g)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "NaCl + H2O + NH3 + CO2 ----> NaHCO3 + NH4Cl",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "CaSO4.2H2O --373K--> CaSO4.1/2H2O + 1 1/2 H2O",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1709,
+      "completion_tokens": 272,
+      "total_tokens": 1981,
+      "cost": 0.000170109,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000170109,
+      "gateway_cost": 0.000170109
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:10:46Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explains local heating/splashing avoided when acid added to water\",\"evidence\":\"If water is poured into concentrated acid, the heat released is concentrated in a small volume, causing a rapid temperature rise that can lead to splattering or violent boiling. Hence acid is added to water for safety.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Dry HCl lacks H+ ions; dilute HCl dissociates to H+\",\"evidence\":\"Dry HCl gas is essentially pure HCl molecules; it does not contain water and therefore does not form the hydronium ion (H\u2083O\u207a) required to protonate the phenolphthalein\u2011type indicator in blue litmus.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Loss of five water molecules of crystallisation on heating\",\"evidence\":\"CuSO\u2084\u00b75H\u2082O (blue) loses its five water molecules of crystallisation when heated (dehydration).\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 262,
+          "end": 480,
+          "quote": "If water is poured into concentrated acid, the heat released is concentrated in a small volume, causing a rapid temperature rise that can lead to splattering or violent boiling. Hence acid is added to water for safety."
+        },
+        {
+          "start": 522,
+          "end": 720,
+          "quote": "Dry HCl gas is essentially pure HCl molecules; it does not contain water and therefore does not form the hydronium ion (H\u2083O\u207a) required to protonate the phenolphthalein\u2011type indicator in blue litmus."
+        },
+        {
+          "start": 882,
+          "end": 976,
+          "quote": "CuSO\u2084\u00b75H\u2082O (blue) loses its five water molecules of crystallisation when heated (dehydration)."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "52352911fc6f35f8fbcfaee856a543a64c1a610fd116633dc15805870b958b73",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "85e5ec7b37e49db0c7b0c283f97f1568464f839f09814a5003d6eaa05a54e850",
+      "answer_sha256": "f6582ac8445e938f8fc4eaea662adce231dedb2f4233ddbd73d4a353216d9a17",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7615fe51c48e65dfb836f3d1533bf65f4f6147b0bd587d1f79ff8db908de215b",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c36088d15cbb3dba27a7a9900de7ef5f669870ce52e6df69d3582bf5bb0fc040"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD3DVP8HX62RRQVQ17S9K3",
+    "object": "chat.completion",
+    "created": 1798128647,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Explains local heating/splashing avoided when acid added to water\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Dry HCl lacks H+ ions; dilute HCl dissociates to H+\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Loss of five water molecules of crystallisation on heating\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"}]}]}",
+          "reasoning": "All three (a) items correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All three (a) items correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128646025,
+                        "endTime": 1798128647788,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2257d329f9fb994c5fab96264f346aa7",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000170109",
+              "marketCost": "0.000170109",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000170109",
+              "inferenceCost": "0.000170109",
+              "inputInferenceCost": "0.000111085",
+              "outputInferenceCost": "0.000059024",
+              "generationId": "gen_01MAMD3DVP8HX62RRQVQ17S9K3"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1709,
+      "completion_tokens": 272,
+      "total_tokens": 1981,
+      "cost": 0.000170109,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000170109,
+      "gateway_cost": 0.000170109
+    },
+    "system_fingerprint": "fp_lz8hhug2dj",
+    "generationId": "gen_01MAMD3DVP8HX62RRQVQ17S9K3"
+  }
+}

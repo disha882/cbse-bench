@@ -1,0 +1,76 @@
+{
+  "provider": "cloudflare",
+  "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "data\\benchmark\\v3_full2000\\benchmark.jsonl",
+  "benchmark_hash": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+  "started_at": "2026-12-12T04:18:16.200157+00:00",
+  "max_output_tokens": 4096,
+  "max_retries": 3,
+  "temperature": 0.0,
+  "reasoning_effort": null,
+  "thinking_level": null,
+  "generation_config": {
+    "provider": "cloudflare",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "temperature": 0.0,
+    "max_output_tokens": 4096,
+    "reasoning_effort": null,
+    "base_url": null
+  },
+  "zero_budget": true,
+  "track_usage_only": true,
+  "quota_limits": null,
+  "neuron_rates": {
+    "@cf/zai-org/glm-4.7-flash": {
+      "input": 5500,
+      "output": 36400
+    },
+    "@cf/nvidia/nemotron-3-120b-a12b": {
+      "input": 45455,
+      "output": 136364
+    },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": {
+      "input": 24545,
+      "output": 77273
+    },
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+      "input": 31876,
+      "output": 50488
+    }
+  },
+  "finished_at": "2026-12-12T04:54:41.205076+00:00",
+  "processed_this_run": 172,
+  "completed_total": 176,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 115561,
+  "usage_totals": {
+    "questions": 176,
+    "requests": 176,
+    "successes": 176,
+    "errors": 0,
+    "empties": 0,
+    "prompt_tokens": 40374,
+    "completion_tokens": 75187,
+    "total_tokens": 115561,
+    "latency_ms": 1339607,
+    "finish_reasons": {
+      "stop": 176
+    },
+    "estimated_neurons": {
+      "input": 1286.9616239999998,
+      "output": 3796.041256000001,
+      "total": 5083.002880000001
+    }
+  },
+  "cumulative_neurons": 5083.002880000001,
+  "stopped_reason": "daily_quota_exhausted",
+  "successful_total": 176,
+  "failed_total": 0,
+  "missing_total": 1494,
+  "truncated_total": 0
+}

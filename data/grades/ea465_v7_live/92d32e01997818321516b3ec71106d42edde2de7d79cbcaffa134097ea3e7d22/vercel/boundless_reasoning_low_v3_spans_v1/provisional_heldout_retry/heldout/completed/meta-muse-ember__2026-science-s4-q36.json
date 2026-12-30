@@ -1,0 +1,225 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_retry",
+    "name": "meta-muse-ember__2026-science-s4-q36",
+    "candidate": "933cd7042fd241469803b93db98719df0264c9f29171b4029e4cf57af83a6743",
+    "request": "8a3c8287b835ff9702f7117d593e38e4c867505c59d10da2f17b9e1abcb69d46",
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q36",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rainbow is caused by dispersion of sunlight by tiny water droplets, present in the atmosphere. The water droplets act like small prisms. They refract and disperse the incident sunlight, then reflect it internally, and finally refract it again when it comes out of the raindrop.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Explains dispersion by water droplets acting as prisms, internal reflection, and refraction out of droplet."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Labelled ray diagram showing dispersion, internal reflection, and refraction in raindrop.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "ASCII ray diagram shows droplet with refraction+dispersion, TIR, and refraction out, with labels. REVIEW: diagram is schematic ASCII, verify acceptability."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1357,
+      "completion_tokens": 197,
+      "total_tokens": 1554,
+      "cost": 0.000130954,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000130954,
+      "gateway_cost": 0.000130954
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T07:07:08Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Explains dispersion by water droplets acting as prisms, internal reflection, and refraction out of droplet.\",\"evidence\":\"1. **Refraction and dispersion:** Sunlight enters a droplet, refracts and disperses into its constituent colours VIBGYOR.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"ASCII ray diagram shows droplet with refraction+dispersion, TIR, and refraction out, with labels. REVIEW: diagram is schematic ASCII, verify acceptability.\",\"evidence\":\"Sunlight\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ebaa59ff9ee2bab79be09cf84ab6c103f3d1a1cca1b69e74a3d25faa00d3545a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2e30fef09a5ff3ba78fbdc5bc2b387abf7a8bb44530b17eba82bb4e79d91ac95",
+      "answer_sha256": "119192aa7a486c8c2cd1203ba95fb6ba2ff9c01254a0107e520ef1662e7aa906",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8a3c8287b835ff9702f7117d593e38e4c867505c59d10da2f17b9e1abcb69d46",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "de01226dc08f20b79971748201e7f6143b31de6737d7a6422218f137e18305e8"
+    }
+  },
+  "response": {
+    "id": "gen_01MARJSC30Y2WSP6N6KTVVSFAE",
+    "object": "chat.completion",
+    "created": 1798268829,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Explains dispersion by water droplets acting as prisms, internal reflection, and refraction out of droplet.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"ASCII ray diagram shows droplet with refraction+dispersion, TIR, and refraction out, with labels. REVIEW: diagram is schematic ASCII, verify acceptability.\"}]}]}",
+          "reasoning": "Item 0: explanation covered \u2014 dispersion, internal reflection, refraction. Award 2. Item 1: ASCII diagram shows droplet, dispersion, TIR, refraction, labelled. It's a rough ASCII but demonstrates a ray diagram with labels. Award 1.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: explanation covered \u2014 dispersion, internal reflection, refraction. Award 2. Item 1: ASCII diagram shows droplet, dispersion, TIR, refraction, labelled. It's a rough ASCII but demonstrates a ray diagram with labels. Award 1.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798268825719,
+                        "endTime": 1798268829083,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "aa240bbb6511c264396bd0050979b47c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000130954",
+              "marketCost": "0.000130954",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000130954",
+              "inferenceCost": "0.000130954",
+              "inputInferenceCost": "0.000088205",
+              "outputInferenceCost": "0.000042749",
+              "generationId": "gen_01MARJSC30Y2WSP6N6KTVVSFAE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1357,
+      "completion_tokens": 197,
+      "total_tokens": 1554,
+      "cost": 0.000130954,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000130954,
+      "gateway_cost": 0.000130954
+    },
+    "system_fingerprint": "fp_n2pdxhknwg",
+    "generationId": "gen_01MARJSC30Y2WSP6N6KTVVSFAE"
+  }
+}

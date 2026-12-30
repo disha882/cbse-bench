@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s4-q25",
+    "job": "a356c870639ce548253f0c34ff7641abf3d79b6328dc111488c4f846814f3926",
+    "candidate": "fcd9da6a0db611923c608831c4b94f35bdf9f77b386156aa36848be75dff1314",
+    "prompt_sha256": "404f5747526749b2cf606a5aa959a85a5f1627257b53a5f50e4091dab7ecd59a",
+    "request": "3f1f79cdcb902789b5dd192f2df54911b8994ba253dd16dd9f2a7b1a1d9fb9ca",
+    "reserved": 5663,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q25",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: It is a form of Government where people elect their leaders. / Dictatorship: A form of government where people have no role in selecting the ruler.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Definition given but not framed as people electing leaders vs no role in selecting ruler; covered by other points"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Government is accountable to the citizens. / Dictatorship: Government is not accountable to the citizens.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Accountability mentioned but only two points can be credited; not among first two distinct differences"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Power lies with the people / Dictatorship: Power lies with one person or small group of people.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Power vested in people (E0002) vs one person/small group (E0009) - equivalent to point 2"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Free & fair elections are held at regular intervals. / Dictatorship: Either elections are not held or they are nor free and fair.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Regular free and fair elections (democracy) vs no meaningful elections (E0009) - matches point 3"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: People enjoy rights and freedom / Dictatorship: People do not get rights and freedom.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Rights and freedoms mentioned but cap of 2 points already reached"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1326,
+      "completion_tokens": 414,
+      "total_tokens": 1740,
+      "cost": 0.000176028,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 99,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000176028,
+      "gateway_cost": 0.000176028
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:17:53Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Definition given but not framed as people electing leaders vs no role in selecting ruler; covered by other points\",\"evidence\":\"- **Definition:** A system of government where power is vested in the people, who rule either directly or through freely elected representatives.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Accountability mentioned but only two points can be credited; not among first two distinct differences\",\"evidence\":\"- Rule of law and accountability of leaders.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Power vested in people (E0002) vs one person/small group (E0009) - equivalent to point 2\",\"evidence\":\"- **Definition:** A system of government where power is vested in the people, who rule either directly or through freely elected representatives.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Regular free and fair elections (democracy) vs no meaningful elections (E0009) - matches point 3\",\"evidence\":\"- Regular free and fair elections.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Rights and freedoms mentioned but cap of 2 points already reached\",\"evidence\":\"- Protection of individual rights and freedoms.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional other-relevant point beyond capped two; cap enforced\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a9f15ab8ff8ef1ab509a74520f75f9ab84befadab0a1e565d80664a456ad1179",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "26036fc8d60d3db6e73f862455911c94e2af5fd4c2e1dfa4b2c2f1493db49413",
+      "answer_sha256": "9f998a61bad553eb11546e833c3313d9e87cd367a2df5f428b10f10385d0b86a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3f1f79cdcb902789b5dd192f2df54911b8994ba253dd16dd9f2a7b1a1d9fb9ca",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "04b39a0b93f868ccdf3eab6386fee6785a96992af1c58fceec1d4f28b4e43d40"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMMC3Y00JTKPSD391BQVMP9",
+    "object": "chat.completion",
+    "created": 1798136274,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Definition given but not framed as people electing leaders vs no role in selecting ruler; covered by other points\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Accountability mentioned but only two points can be credited; not among first two distinct differences\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Power vested in people (E0002) vs one person/small group (E0009) - equivalent to point 2\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Regular free and fair elections (democracy) vs no meaningful elections (E0009) - matches point 3\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Rights and freedoms mentioned but cap of 2 points already reached\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional other-relevant point beyond capped two; cap enforced\"}]}]}",
+          "reasoning": "Points: [0] election of leaders vs no role \u2014 E0002/E0009 cover power vested in people vs one person/small group \u2014 that's point [2]. [3] free & fair elections \u2014 E0004. [4] rights/freedom \u2014 E0005/E0012. [1] accountability \u2014 E0006/E0014. Any 2 capped at 2. Award [2] and [3] (earliest substantive). Attempted all.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Points: [0] election of leaders vs no role \u2014 E0002/E0009 cover power vested in people vs one person/small group \u2014 that's point [2]. [3] free & fair elections \u2014 E0004. [4] rights/freedom \u2014 E0005/E0012. [1] accountability \u2014 E0006/E0014. Any 2 capped at 2. Award [2] and [3] (earliest substantive). Attempted all.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798136270808,
+                        "endTime": 1798136274133,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "af2a65f7ddb340458319bbd05350d7ad",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000176028",
+              "marketCost": "0.000176028",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000176028",
+              "inferenceCost": "0.000176028",
+              "inputInferenceCost": "0.00008619",
+              "outputInferenceCost": "0.000089838",
+              "generationId": "gen_01MAMMC3Y00JTKPSD391BQVMP9"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1326,
+      "completion_tokens": 414,
+      "total_tokens": 1740,
+      "cost": 0.000176028,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 99,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000176028,
+      "gateway_cost": 0.000176028
+    },
+    "system_fingerprint": "fp_8vhd50n3z0",
+    "generationId": "gen_01MAMMC3Y00JTKPSD391BQVMP9"
+  }
+}

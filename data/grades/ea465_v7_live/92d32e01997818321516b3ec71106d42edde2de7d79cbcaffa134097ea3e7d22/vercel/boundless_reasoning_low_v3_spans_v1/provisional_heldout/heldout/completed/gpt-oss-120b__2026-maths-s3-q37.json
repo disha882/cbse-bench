@@ -1,0 +1,366 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-maths-s3-q37",
+    "job": "8aa5acab6f4f3747a0a553a9ff9e4eafde85ca1f439ec1fcc254538b50d921f2",
+    "candidate": "c037b9a41b359cf09c289dc6f5b04782d0b2f9364f1d265402fa174093df6335",
+    "prompt_sha256": "14797b161dd146a819b61f81979f073fce4fc398bd1fe3853b9dbad087b0f2b3",
+    "request": "ba7de6499400ab52da02870dbbd036f31252b10412232a7b2f0b97af069735af",
+    "reserved": 5798,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q37",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "i",
+        "choice": "",
+        "step": "Total number of cards = 2 \\times 52 \u2013 3 = 101. P(a face card) = \\frac{23}{101}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Used 104 cards and 24 face cards; ignored 3 dropped cards, answer 3/13 incorrect."
+      },
+      {
+        "step_index": 1,
+        "part": "ii",
+        "choice": "",
+        "step": "P(either a king or a queen) = \\frac{15}{101}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Used 16 kings/queens over 104; ignored dropped cards, 2/13 incorrect."
+      },
+      {
+        "step_index": 2,
+        "part": "iii",
+        "choice": "a",
+        "step": "Yes. P(queen without drop) = \\frac{8}{104}, P(queen with drop) = \\frac{7}{101}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "P(queen without drop)=8/104 correct, but with-drop probability 7.7692/101 is wrong (should be 7/101)."
+      },
+      {
+        "step_index": 3,
+        "part": "iii",
+        "choice": "a",
+        "step": "\\frac{8}{104} > \\frac{7}{101} as 808 > 728. Higher if none dropped.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Concluded probabilities are the same; incorrect comparison."
+      },
+      {
+        "step_index": 4,
+        "part": "iii",
+        "choice": "b",
+        "step": "P(jack with drop) = \\frac{8}{101}, P(jack without drop) = \\frac{8}{104}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Claims jack probability 1/13 in both cases; incorrect values."
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "b",
+        "step": "\\frac{8}{101} > \\frac{8}{104}. Probability is higher when 3 cards dropped.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "States probability unchanged; incorrect comparison."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1709,
+      "completion_tokens": 440,
+      "total_tokens": 2149,
+      "cost": 0.000206565,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 129,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000206565,
+      "gateway_cost": 0.000206565
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:33:14Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Used 104 cards and 24 face cards; ignored 3 dropped cards, answer 3/13 incorrect.\",\"evidence\":\"Total cards = \\\\(2\\\\times52 = 104\\\\).\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Used 16 kings/queens over 104; ignored dropped cards, 2/13 incorrect.\",\"evidence\":\"Kings + Queens = \\\\(2\\\\times4\\\\times2 = 16\\\\).\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"P(queen without drop)=8/104 correct, but with-drop probability 7.7692/101 is wrong (should be 7/101).\",\"evidence\":\"\\\\frac{8}{104}= \\\\frac{1}{13}.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Concluded probabilities are the same; incorrect comparison.\",\"evidence\":\"Hence, the probability of getting a queen is **not higher** when no cards are dropped; it remains the same.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Claims jack probability 1/13 in both cases; incorrect values.\",\"evidence\":\"*(If option (iii\u202fb) is chosen, the same reasoning shows the probability of a jack is also unchanged, i.e., \\\\(1/13\\\\) in both cases.)*\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"States probability unchanged; incorrect comparison.\",\"evidence\":\"*(If option (iii\u202fb) is chosen, the same reasoning shows the probability of a jack is also unchanged, i.e., \\\\(1/13\\\\) in both cases.)*\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 332,
+          "end": 360,
+          "quote": "\\frac{8}{104}= \\frac{1}{13}."
+        },
+        {
+          "start": 588,
+          "end": 695,
+          "quote": "Hence, the probability of getting a queen is **not higher** when no cards are dropped; it remains the same."
+        }
+      ],
+      "b": [
+        {
+          "start": 699,
+          "end": 831,
+          "quote": "*(If option (iii\u202fb) is chosen, the same reasoning shows the probability of a jack is also unchanged, i.e., \\(1/13\\) in both cases.)*"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_incorrectly",
+      "b": "attempted_incorrectly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Used 104 cards and 24 face cards; ignored 3 dropped cards, answer 3/13 incorrect.",
+        "evidence": "Total cards = \\(2\\times52 = 104\\)."
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Used 16 kings/queens over 104; ignored dropped cards, 2/13 incorrect.",
+        "evidence": "Kings + Queens = \\(2\\times4\\times2 = 16\\)."
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "P(queen without drop)=8/104 correct, but with-drop probability 7.7692/101 is wrong (should be 7/101).",
+        "evidence": "\\frac{8}{104}= \\frac{1}{13}."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Concluded probabilities are the same; incorrect comparison.",
+        "evidence": "Hence, the probability of getting a queen is **not higher** when no cards are dropped; it remains the same."
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Claims jack probability 1/13 in both cases; incorrect values.",
+        "evidence": "*(If option (iii\u202fb) is chosen, the same reasoning shows the probability of a jack is also unchanged, i.e., \\(1/13\\) in both cases.)*"
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": true,
+        "reason": "States probability unchanged; incorrect comparison.",
+        "evidence": "*(If option (iii\u202fb) is chosen, the same reasoning shows the probability of a jack is also unchanged, i.e., \\(1/13\\) in both cases.)*"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "fbb9b756793056525a5c364c0a29186a10d85f0d42e9ea7a562df3e0df39d5b1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "7791fb31d132bc7d2231671d0b0812e7dbc2e7d7f4d1c583a4251441085f8c6a",
+      "answer_sha256": "de7c46efc738e4a5b6f035f65d7570f617eaf799ab021cd343ca74e024589757",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ba7de6499400ab52da02870dbbd036f31252b10412232a7b2f0b97af069735af",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "be3d2d047af65bb896d9ddcdb4a2e7ab5c81d42648e6815dc0b19c76db0f5996"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMAYMZ7XM4A8X14P8TGRTG0",
+    "object": "chat.completion",
+    "created": 1798126395,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Used 104 cards and 24 face cards; ignored 3 dropped cards, answer 3/13 incorrect.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Used 16 kings/queens over 104; ignored dropped cards, 2/13 incorrect.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"P(queen without drop)=8/104 correct, but with-drop probability 7.7692/101 is wrong (should be 7/101).\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Concluded probabilities are the same; incorrect comparison.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Claims jack probability 1/13 in both cases; incorrect values.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"States probability unchanged; incorrect comparison.\"}]}]}",
+          "reasoning": "Candidate ignored the 3 dropped cards in (i) and (ii), used 104 and 24/16. Item 0: incorrect. Item 1: incorrect. Items 2-3 (iii a): candidate computed 8/104 correctly but with-drop probability wrong (7.7692/101, same). Step 2 requires P(queen with drop)=7/101 \u2014 not awarded. Step 3: comparison 8/104 > 7/101 \u2014 candidate says same, not awarded. Items 4-5 (iii b): candidate only says jack unchanged 1/13 both \u2014 incorrect.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate ignored the 3 dropped cards in (i) and (ii), used 104 and 24/16. Item 0: incorrect. Item 1: incorrect. Items 2-3 (iii a): candidate computed 8/104 correctly but with-drop probability wrong (7.7692/101, same). Step 2 requires P(queen with drop)=7/101 \u2014 not awarded. Step 3: comparison 8/104 > 7/101 \u2014 candidate says same, not awarded. Items 4-5 (iii b): candidate only says jack unchanged 1/13 both \u2014 incorrect.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126392336,
+                        "endTime": 1798126395884,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "79667e0459434dd8dafa6218ef611939",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000206565",
+              "marketCost": "0.000206565",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000206565",
+              "inferenceCost": "0.000206565",
+              "inputInferenceCost": "0.000111085",
+              "outputInferenceCost": "0.00009548",
+              "generationId": "gen_01MAMAYMZ7XM4A8X14P8TGRTG0"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1709,
+      "completion_tokens": 440,
+      "total_tokens": 2149,
+      "cost": 0.000206565,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 129,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000206565,
+      "gateway_cost": 0.000206565
+    },
+    "system_fingerprint": "fp_wy7yim7tzv",
+    "generationId": "gen_01MAMAYMZ7XM4A8X14P8TGRTG0"
+  }
+}

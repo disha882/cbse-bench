@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s1-q30",
+    "job": "3731dead484b01b5f3969f1bb36de84ec9f7a66e49532f809198ca2c12fc5d22",
+    "candidate": "1d64c9f8a12ba93696b67866a3a24781e57aa67a4d1138fd113cceb60d93ebd7",
+    "prompt_sha256": "60ccc43b3b94a3aa186895944a31d65c3535ef860acc9e3c106de4f105069959",
+    "request": "92b034ea945479f7dac4521d43c261bc6da8d6e6f244013940f7fd6f3acc02b1",
+    "reserved": 5741,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s1-q30",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Radius of cylinder = radius of hemisphere = \\frac{7}{2}\\text{ cm}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Radius 7/2 = 3.5 cm stated."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Total height of solid = 20 cm, Height of cylinder = \\left(20 - \\frac{7}{2} - \\frac{7}{2}\\right)\\text{ cm} = 13\\text{ cm}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Height of cylinder = 20 - 7 = 13 cm correctly computed."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Total volume of solid = \\left[\\frac{22}{7} \\times \\left(\\frac{7}{2}\\right)^2 \\times 13 + 2 \\times \\frac{2}{3} \\times \\frac{22}{7} \\times \\left(\\frac{7}{2}\\right)^3\\right] = \\frac{22}{7} \\times \\left(\\frac{7}{2}\\right)^2 \\times \\left(13 + \\frac{14}{3}\\right)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct total volume expression: cylinder + 2 hemispheres with correct values."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{4081}{6} = 680.1\\text{ cm}^3 \\text{ (approx.)}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Final volume 842.17 cm\u00b3 is incorrect (hemisphere volume miscomputed); correct is ~680.1 cm\u00b3."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1728,
+      "completion_tokens": 368,
+      "total_tokens": 2096,
+      "cost": 0.000192176,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 148,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000192176,
+      "gateway_cost": 0.000192176
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:57:45Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Radius 7/2 = 3.5 cm stated.\",\"evidence\":\"*   Radius ($r$) = $\\\\frac{7}{2} = 3.5\\\\text{ cm}$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Height of cylinder = 20 - 7 = 13 cm correctly computed.\",\"evidence\":\"*   $h = 20 - 7 = 13\\\\text{ cm}$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct total volume expression: cylinder + 2 hemispheres with correct values.\",\"evidence\":\"$$V = \\\\left( \\\\frac{22}{7} \\\\times (3.5)^2 \\\\times 13 \\\\right) + \\\\left( \\\\frac{4}{3} \\\\times \\\\frac{22}{7} \\\\times (3.5)^3 \\\\right)$$\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Final volume 842.17 cm\u00b3 is incorrect (hemisphere volume miscomputed); correct is ~680.1 cm\u00b3.\",\"evidence\":\"$$V = 842.166... \\\\text{ cm}^3$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q30"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "bd92baeb2cffc00fc68736d39664686730c80c9237a78ad919b505378f8507b1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "99145616001bf3ee31fa63c14ac1a91fb8dc632dfa0763631bf6b1f767969da2",
+      "answer_sha256": "54053e05e5982a82d420cc5100f31313741c20463cd181944716eb31ccdcc1c6",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "92b034ea945479f7dac4521d43c261bc6da8d6e6f244013940f7fd6f3acc02b1",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ef17e7476189d5a9c1fd1e0e36d28ec66fcef829b9d7cf93303ff526b2689284"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM8XP4MAN6HB5AM7R98GA05",
+    "object": "chat.completion",
+    "created": 1798124266,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Radius 7/2 = 3.5 cm stated.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Height of cylinder = 20 - 7 = 13 cm correctly computed.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Correct total volume expression: cylinder + 2 hemispheres with correct values.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Final volume 842.17 cm\u00b3 is incorrect (hemisphere volume miscomputed); correct is ~680.1 cm\u00b3.\"}]}]}",
+          "reasoning": "Radius correct (0.5). Height: 20-7=13 correct (0.5). Volume setup correct (1.0). Final: 842.17 wrong (should be 680.1... wait check: cylinder 423.5, hemispheres 2/3\u00b722/7\u00b742.875\u00b72 = 4/3\u00b722/7\u00b742.875 = 179.67? Actually 4/3\u00b722/7\u00b742.875 = 4\u00b722\u00b742.875/21 = 3773/21 \u2248 179.67. Candidate got 418.67 \u2014 error. So final wrong.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Radius correct (0.5). Height: 20-7=13 correct (0.5). Volume setup correct (1.0). Final: 842.17 wrong (should be 680.1... wait check: cylinder 423.5, hemispheres 2/3\u00b722/7\u00b742.875\u00b72 = 4/3\u00b722/7\u00b742.875 = 179.67? Actually 4/3\u00b722/7\u00b742.875 = 4\u00b722\u00b742.875/21 = 3773/21 \u2248 179.67. Candidate got 418.67 \u2014 error. So final wrong.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124263589,
+                        "endTime": 1798124266533,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2dedb9404bb6bb7500e88f107dc982e9",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000192176",
+              "marketCost": "0.000192176",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000192176",
+              "inferenceCost": "0.000192176",
+              "inputInferenceCost": "0.00011232",
+              "outputInferenceCost": "0.000079856",
+              "generationId": "gen_01MAM8XP4MAN6HB5AM7R98GA05"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1728,
+      "completion_tokens": 368,
+      "total_tokens": 2096,
+      "cost": 0.000192176,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 148,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000192176,
+      "gateway_cost": 0.000192176
+    },
+    "system_fingerprint": "fp_fi3434qfaw",
+    "generationId": "gen_01MAM8XP4MAN6HB5AM7R98GA05"
+  }
+}

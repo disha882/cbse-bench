@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s4-q26",
+    "job": "508b05da3287ea3dcf9e1272b8229682898b949659bb293c5564b993cf716ebb",
+    "candidate": "7075a33261da3ca5513dfd6c4006e3dd2d4afeed136005622ba54ed843fc01e4",
+    "prompt_sha256": "cda5ae7dc6abcf71b875c8fccaedd59ae06bee41866b0bf630c3b9e031b082aa",
+    "request": "05b148fd60170a298ed04c84429cab28c5a6decfd2ca8a54a1cce58f2f5a9c4d",
+    "reserved": 5855,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q26",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(i) Union List includes subjects of national importance, such as defence of the country, foreign affairs, banking, communications and currency.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Union List subjects of national importance with examples given"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "(ii) The Union Government alone can make laws relating to the subjects mentioned in the Union List as we need a uniform policy on these matters throughout the country.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States Union Government has exclusive powers over Union List subjects"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(iii) State List contains subjects of State and local importance, such as police, trade, commerce, education, forest, trade unions, marriage, adoption and succession.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "State List subjects of local importance with examples"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "(iv) State government makes the laws relating to the subjects mentioned in this list.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States have exclusive powers over State List subjects; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "(v) Concurrent List includes subjects of the common interest to both the Union as well as the state governments, such as education, forest, trade unions, marriage, adoption and succession.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Concurrent List common interest subjects with examples; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "(vi) Both the Union as well as the State governments can make laws on the subjects mentioned in this list. If their laws conflict with each other, the law made by the Union Government will prevail.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both can legislate; Central law prevails on conflict; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "(vii) There are some subjects like computer software that came up after the Constitution was made. Our Constitution has given the power to make laws on these \u2018residuary\u2019 subjects to the Union Government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Residuary subjects not mentioned"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1494,
+      "completion_tokens": 402,
+      "total_tokens": 1896,
+      "cost": 0.000184344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000184344,
+      "gateway_cost": 0.000184344
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:17:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Union List subjects of national importance with examples given\",\"evidence\":\"1.  **Union List (List I):** The Union Government has exclusive powers over subjects of national importance, such as defence, foreign affairs, banking, and currency.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States Union Government has exclusive powers over Union List subjects\",\"evidence\":\"1.  **Union List (List I):** The Union Government has exclusive powers over subjects of national importance, such as defence, foreign affairs, banking, and currency.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"State List subjects of local importance with examples\",\"evidence\":\"2.  **State List (List II):** The State Governments have exclusive powers over subjects of local and state importance, such as police, agriculture, and health.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States have exclusive powers over State List subjects\",\"evidence\":\"2.  **State List (List II):** The State Governments have exclusive powers over subjects of local and state importance, such as police, agriculture, and health.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Concurrent List common interest subjects with examples\",\"evidence\":\"3.  **Concurrent List (List III):** Both the Centre and the States can make laws on subjects of common interest, such as education, forests, and trade unions.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Both can legislate; Central law prevails on conflict\",\"evidence\":\"**Note:** In case of a conflict between a Central law and a State law on a Concurrent subject, the **Central law prevails**.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Residuary subjects not mentioned\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4dceeb0dad9cf5c7107207d304857aaa9db08947328aa2d5551a62fc0132351a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "e960cd7e0831ea59cbde18a47ea757bf402165d528d418c3368ac1fab692dc6c",
+      "answer_sha256": "3ba210b8600865ff5a742d2e4e7c4aa25c9c0b8c20ce187b4aab5b9917c2f946",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "05b148fd60170a298ed04c84429cab28c5a6decfd2ca8a54a1cce58f2f5a9c4d",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "187a6517a4bc32023294698cf7b80c3bb03c6beaf93fab267c46e955522fbf2a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMA1HJVCY3RH4BTZG7WJE8S",
+    "object": "chat.completion",
+    "created": 1798125441,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Union List subjects of national importance with examples given\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States Union Government has exclusive powers over Union List subjects\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"State List subjects of local importance with examples\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"States have exclusive powers over State List subjects\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Concurrent List common interest subjects with examples\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Both can legislate; Central law prevails on conflict\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Residuary subjects not mentioned\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme\"}]}]}",
+          "reasoning": "Award items 0,1 (Union list + exclusive), 2,3 (State list + exclusive), 4,5 (Concurrent + conflict). Any 3, cap 3. Evidence: E0002 (i), E0004 (ii/iii), E0006 (iv/v).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award items 0,1 (Union list + exclusive), 2,3 (State list + exclusive), 4,5 (Concurrent + conflict). Any 3, cap 3. Evidence: E0002 (i), E0004 (ii/iii), E0006 (iv/v).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798125438601,
+                        "endTime": 1798125441706,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "5a1d80623520b01b24af86cb01104a62",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000184344",
+              "marketCost": "0.000184344",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000184344",
+              "inferenceCost": "0.000184344",
+              "inputInferenceCost": "0.00009711",
+              "outputInferenceCost": "0.000087234",
+              "generationId": "gen_01MAMA1HJVCY3RH4BTZG7WJE8S"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1494,
+      "completion_tokens": 402,
+      "total_tokens": 1896,
+      "cost": 0.000184344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000184344,
+      "gateway_cost": 0.000184344
+    },
+    "system_fingerprint": "fp_0zbo37tjsl",
+    "generationId": "gen_01MAMA1HJVCY3RH4BTZG7WJE8S"
+  }
+}

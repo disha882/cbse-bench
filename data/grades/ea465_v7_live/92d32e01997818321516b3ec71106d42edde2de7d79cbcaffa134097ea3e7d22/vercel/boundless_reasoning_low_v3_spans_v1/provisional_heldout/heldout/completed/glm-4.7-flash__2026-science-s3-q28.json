@@ -1,0 +1,363 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s3-q28",
+    "job": "328a2f6b5afaed966143909ddd4af3240db887f78a44cb41ca9aaf5b3dd8d629",
+    "candidate": "692ff9e38ddbd8c7c5247d809bb7135a5dd28f78bf302e32c4985f50232b06bc",
+    "prompt_sha256": "fd9c495bfd6c4d4f35b308f07c80eb66017a5cacbff49e5d67f5b6b4299ebf26",
+    "request": "4afac8761ea3613f1c926e5646c8138c27ed957ff145ad14b3fa90c32950b8dd",
+    "reserved": 5846,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s3-q28",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "During electrolytic refining of a metal, the insoluble impurities which settle down at the bottom of the anode is called anode mud.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Insoluble impurities settling at bottom of anode during refining described"
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Anode: Impure copper rod",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Anode: impure copper"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Cathode: Pure copper strip",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cathode: pure copper strip"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "2Cu2S + 3O2(g) --heat--> 2Cu2O (s) + 2SO2(g)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct roasting equation; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "2Cu2O + Cu2S --heat--> 6Cu(s) + SO2(g)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct self-reduction equation; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Diagram showing electrolytic refining of copper (Diagram- 1 mark, Labelling-1 mark)",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "REVIEW: only a text description of diagram, no actual figure drawn; also electrolyte stated as dilute H2SO4 instead of copper sulphate"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1728,
+      "completion_tokens": 280,
+      "total_tokens": 2008,
+      "cost": 0.00017308,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00017308,
+      "gateway_cost": 0.00017308
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:06:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Insoluble impurities settling at bottom of anode during refining described\",\"evidence\":\"**(a) Anode mud** is the blackish-brown residue that settles at the bottom of the anode during the electrolytic refining of copper. It contains impurities like gold, silver, and selenium that are insoluble in the electrolyte.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Anode: impure copper\",\"evidence\":\"*   **Anode:** Impure copper (blister copper)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cathode: pure copper strip\",\"evidence\":\"*   **Cathode:** Pure copper strip\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct roasting equation\",\"evidence\":\"$$2\\\\text{Cu}_2\\\\text{S} + 3\\\\text{O}_2 \\\\xrightarrow{\\\\text{heat}} 2\\\\text{Cu}_2\\\\text{O} + 2\\\\text{SO}_2$$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct self-reduction equation\",\"evidence\":\"$$2\\\\text{Cu}_2\\\\text{O} + \\\\text{Cu}_2\\\\text{S} \\\\xrightarrow{\\\\text{heat}} 6\\\\text{Cu} + \\\\text{SO}_2$$\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: only a text description of diagram, no actual figure drawn; also electrolyte stated as dilute H2SO4 instead of copper sulphate\",\"evidence\":\"*Diagram Description:*\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 352,
+          "end": 452,
+          "quote": "$$2\\text{Cu}_2\\text{S} + 3\\text{O}_2 \\xrightarrow{\\text{heat}} 2\\text{Cu}_2\\text{O} + 2\\text{SO}_2$$"
+        },
+        {
+          "start": 500,
+          "end": 597,
+          "quote": "$$2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\xrightarrow{\\text{heat}} 6\\text{Cu} + \\text{SO}_2$$"
+        }
+      ],
+      "b": [
+        {
+          "start": 623,
+          "end": 645,
+          "quote": "*Diagram Description:*"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_incorrectly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Insoluble impurities settling at bottom of anode during refining described",
+        "evidence": "**(a) Anode mud** is the blackish-brown residue that settles at the bottom of the anode during the electrolytic refining of copper. It contains impurities like gold, silver, and selenium that are insoluble in the electrolyte."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Anode: impure copper",
+        "evidence": "*   **Anode:** Impure copper (blister copper)"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Cathode: pure copper strip",
+        "evidence": "*   **Cathode:** Pure copper strip"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct roasting equation",
+        "evidence": "$$2\\text{Cu}_2\\text{S} + 3\\text{O}_2 \\xrightarrow{\\text{heat}} 2\\text{Cu}_2\\text{O} + 2\\text{SO}_2$$"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct self-reduction equation",
+        "evidence": "$$2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\xrightarrow{\\text{heat}} 6\\text{Cu} + \\text{SO}_2$$"
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": true,
+        "reason": "REVIEW: only a text description of diagram, no actual figure drawn; also electrolyte stated as dilute H2SO4 instead of copper sulphate",
+        "evidence": "*Diagram Description:*"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "285c07d8419e2173e98ebb728c5424b6b9d139d37f1a4c4c3c85bdaa6da0aa56",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "64d5e16eb8405b021af70aef7dc4be675a6154ee9f2d7bdffc8accc30207ef52",
+      "answer_sha256": "3ced14a11a52a2e81c3029c1a09732f7bd2faf3c14f85c114ce71e1b9113e93c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "4afac8761ea3613f1c926e5646c8138c27ed957ff145ad14b3fa90c32950b8dd",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "87893b208ffe3e4d34a694ef2ddc42e074dedbfb3f1b16c15adbb01d6c593bc9"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9DS258W7148YSR8T2F0BN",
+    "object": "chat.completion",
+    "created": 1798124792,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Insoluble impurities settling at bottom of anode during refining described\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Anode: impure copper\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Cathode: pure copper strip\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Correct roasting equation\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Correct self-reduction equation\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"REVIEW: only a text description of diagram, no actual figure drawn; also electrolyte stated as dilute H2SO4 instead of copper sulphate\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124790884,
+                        "endTime": 1798124792719,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ab307383758fbf7ae172f0049f0dead3",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00017308",
+              "marketCost": "0.00017308",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00017308",
+              "inferenceCost": "0.00017308",
+              "inputInferenceCost": "0.00011232",
+              "outputInferenceCost": "0.00006076",
+              "generationId": "gen_01MAM9DS258W7148YSR8T2F0BN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1728,
+      "completion_tokens": 280,
+      "total_tokens": 2008,
+      "cost": 0.00017308,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00017308,
+      "gateway_cost": 0.00017308
+    },
+    "system_fingerprint": "fp_pax81fkdpl",
+    "generationId": "gen_01MAM9DS258W7148YSR8T2F0BN"
+  }
+}

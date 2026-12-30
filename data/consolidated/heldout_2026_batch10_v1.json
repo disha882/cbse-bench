@@ -1,0 +1,146 @@
+{
+  "version": "v3_provisional_heldout_v1",
+  "phase": "provisional_heldout_2026",
+  "config": "boundless_reasoning_low_v3_spans_v1",
+  "label": "PROVISIONAL",
+  "scope": "2026 held-out ONLY (first batch of 10, 1 per model); strictly separate from main and official heldout.",
+  "count": 10,
+  "oversized_excluded": [
+    {
+      "name": "mistral-small-3.1__2026-maths-s4-q35",
+      "reason": "source-span prompt exceeds the safe token budget"
+    }
+  ],
+  "items": [
+    {
+      "name": "gemini-3.5-flash-lite__2026-english-s1-q1",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "7e1330a1742b86b0c4272341bb2ac376c72f84a9a6a21d169b840a469d9fc6e6",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5683,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1398470
+    },
+    {
+      "name": "gemma-4-26b__2026-english-s1-q1",
+      "model": "gemma-4-26b",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "8d570a0fc0ff61d7e9bb8f4696219f62f6e0b46b4530bfe0d4c438201a03afb5",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5708,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1405610
+    },
+    {
+      "name": "glm-4.7-flash__2026-english-s1-q1",
+      "model": "glm-4.7-flash",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "c52f6af659c838757628a5e5e1feafb3dede299c9ff738d697268530e9731fd8",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5683,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1398400
+    },
+    {
+      "name": "gpt-oss-120b__2026-english-s1-q1",
+      "model": "gpt-oss-120b",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "577d8dc74d7e09c76975710515625259926fe5deaa7f07256e003e43550f36b3",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5693,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1401410
+    },
+    {
+      "name": "gpt-oss-20b__2026-english-s1-q1",
+      "model": "gpt-oss-20b",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "dcbbd25f75fe10d21f240fd1e0453c786eb25a2eaf8c39225cd4707283370032",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5686,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1399380
+    },
+    {
+      "name": "llama-4-scout__2026-english-s1-q1",
+      "model": "llama-4-scout",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "be1f41469277417df1a64b9729d238d4cc48b7c90bd45493967073ae3fa779fa",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5682,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1398260
+    },
+    {
+      "name": "meta-muse-ember__2026-english-s1-q1",
+      "model": "meta-muse-ember",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "1b0dcc759c3146eea66e2985b93cfd54fbe252777ea79dc63a46dfaf93172062",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5687,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1399660
+    },
+    {
+      "name": "minimax-m3.1-flash__2026-english-s1-q1",
+      "model": "minimax-m3.1-flash",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "cf05adbe066b13bb84fc7accd6e33dd0d651fc3ebd0011657f666d702174f66d",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 6000,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1488560
+    },
+    {
+      "name": "mistral-small-3.1__2026-english-s1-q1",
+      "model": "mistral-small-3.1",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "8b261c3654975d4f7ea2f21b5adaf321dd481044081a244fa069f79ca93548a5",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5683,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1398330
+    },
+    {
+      "name": "nemotron-lightning__2026-english-s1-q1",
+      "model": "nemotron-lightning",
+      "question_id": "2026-english-s1-q1",
+      "v7_status": "pending_glm",
+      "max_marks": 10,
+      "previously_exposed_in_pilot": false,
+      "answer_sha256": "e184b591a0bf68a7ad673a0f6fe3aed1acb6bd21c4abdff4b7f3ade966a2265b",
+      "rubric_sha256": "17d4c28106a5dc95dc028152e05e350dd311cb1daf6334407da43d80d4ef5446",
+      "est_prompt_tokens": 5676,
+      "max_tokens": 4096,
+      "reserve_cost_nanodollars": 1396580
+    }
+  ]
+}

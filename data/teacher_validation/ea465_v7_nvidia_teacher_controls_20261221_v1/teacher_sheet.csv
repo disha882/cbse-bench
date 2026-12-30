@@ -1,0 +1,208 @@
+﻿eval_id,subject,year,series,question_number,question_type,question,max_marks,official_marking_scheme,official_reference_answer,official_scheme_rule,official_rules,candidate_answer,teacher_awarded_marks,teacher_evidence_by_marking_point,teacher_notes,teacher_confidence
+TV01,maths,2025,6,5,mcq,"The distance of the point $A(-3, -4)$ from x-axis is
+(A) 3
+(B) 4
+(C) 5
+(D) 7",1,"[{""part"": """", ""choice"": """", ""step"": ""Sol. (B) 4"", ""marks"": 1.0}]",B,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]",(B) 4,,[],,
+TV02,maths,2024,3,11,mcq,"If the diagonals of a quadrilateral divide each other proportionally, then it is a :
+(A) parallelogram
+(B) rectangle
+(C) square
+(D) trapezium",1,"[{""part"": """", ""choice"": """", ""step"": ""(D) trapezium"", ""marks"": 1.0}]",(D) trapezium,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1}]",The correct answer is **(A) parallelogram**.,,[],,
+TV03,maths,2022,1,6,very_short,Two concentric circles are of radii 4 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.,2,"[{""part"": """", ""choice"": """", ""step"": ""For correct figure"", ""marks"": 0.5}, {""part"": """", ""choice"": """", ""step"": ""Here $OB = 3\\text{ cm}, OA = 4\\text{ cm}$, $OB \\perp AC$, $\\therefore AB = \\sqrt{4^2 - 3^2} = \\sqrt{7}\\text{ cm}$"", ""marks"": 1.0}, {""part"": """", ""choice"": """", ""step"": ""Hence $AC = 2\\sqrt{7}\\text{ cm}$"", ""marks"": 0.5}]",2√7 cm,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 2, ""kind"": """"}]","The length of the chord is \(2\sqrt{7}\) cm.
+
+**Working:**
+
+- Let O be the common center of the two concentric circles.  
+- Radii: larger circle \(R = 4\) cm, smaller circle \(r = 3\) cm.  
+- Let AB be a chord of the larger circle that touches the smaller circle at T.  
+- Since the chord is tangent to the smaller circle, OT ⟂ AB and OT = r = 3 cm.  
+- Also, OA = OB = R = 4 cm.  
+
+In right triangle OTA:  
+\[
+AT = \sqrt{OA^2 - OT^2} = \sqrt{4^2 - 3^2} = \sqrt{16 - 9} = \sqrt{7} \text{ cm}.
+\]
+
+OT is the perpendicular from the center to the chord, so it bisects the chord. Hence,  
+\[
+AB = 2 \times AT = 2\sqrt{7} \text{ cm}.
+\]",,[],,
+TV04,maths,2023,4,29,short,"(a) Prove that \frac{\sin A - 2\sin^3 A}{2\cos^3 A - \cos A} = \tan A
+OR
+(b) Prove that \sec A (1 – \sin A) (\sec A + \tan A) = 1.",3,"[{""part"": """", ""choice"": ""a"", ""step"": ""LHS = \\frac{\\sin A - 2\\sin^3 A}{2\\cos^3 A - \\cos A} = \\frac{\\sin A (1 - 2\\sin^2 A)}{\\cos A (2\\cos^2 A - 1)}"", ""marks"": 1.0}, {""part"": """", ""choice"": ""a"", ""step"": ""= \\frac{\\sin A [1 - 2(1 - \\cos^2 A)]}{\\cos A [2\\cos^2 A - 1]} = \\frac{\\sin A [1 - 2 + 2\\cos^2 A]}{\\cos A [2\\cos^2 A - 1]}"", ""marks"": 1.0}, {""part"": """", ""choice"": ""a"", ""step"": ""= \\frac{\\sin A [2\\cos^2 A - 1]}{\\cos A [2\\cos^2 A - 1]} = \\tan A = RHS"", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""LHS = \\sec A (1 – \\sin A) (\\sec A + \\tan A)\n= \\frac{1}{\\cos A} (1 – \\sin A) \\left(\\frac{1}{\\cos A} + \\frac{\\sin A}{\\cos A}\\right)"", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""= \\frac{1}{\\cos A} (1 – \\sin A) \\frac{(1 + \\sin A)}{\\cos A}"", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""= \\frac{1 - \\sin^2 A}{\\cos^2 A} = \\frac{\\cos^2 A}{\\cos^2 A} = 1 = RHS"", ""marks"": 1.0}]",Proof established using trigonometric identities.,,"[{""part"": """", ""choice"": ""a"", ""any_n"": null, ""cap"": 3, ""kind"": """"}, {""part"": """", ""choice"": ""b"", ""any_n"": null, ""cap"": 3, ""kind"": """"}]","(a) To prove: $\dfrac{\sin A - 2\sin^3 A}{2\cos^3 A - \cos A} = \tan A$
+
+LHS $= \dfrac{\sin A - 2\sin^3 A}{2\cos^3 A - \cos A}$
+
+Taking common factors from numerator and denominator,
+
+$$= \frac{\sin A\,(1 - 2\sin^2 A)}{\cos A\,(2\cos^2 A - 1)}$$
+
+Now, $1 - 2\sin^2 A = 1 - 2(1 - \cos^2 A)$
+$$= 1 - 2 + 2\cos^2 A = 2\cos^2 A - 1$$
+
+Substituting this in LHS,
+
+$$= \frac{\sin A}{\cos A} \cdot \frac{2\cos^2 A - 1}{2\cos^2 A - 1}$$
+
+$$= \frac{\sin A}{\cos A} = \tan A = \text{RHS}$$
+
+Hence proved.",,[],,
+TV05,maths,2024,5,11,mcq,"The number of terms in the A.P. 3, 6, 9, 12, …, 111 is :
+(A) 36
+(B) 40
+(C) 37
+(D) 30",1,"[{""part"": """", ""choice"": """", ""step"": ""(C) 37"", ""marks"": 1.0}]",(C),,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1.0, ""kind"": """"}]","**Answer:**
+
+To find the number of terms in the given Arithmetic Progression (A.P.): 3, 6, 9, 12, …, 111
+
+* First term ($a$) = $3$
+* Common difference ($d$) = $6 - 3 = 3$
+* Last term ($a_n$) = $111$
+
+The formula for the $n^{\text{th}}$ term of an A.P. is:
+$$a_n = a + (n - 1)d$$
+
+Substitute the given values into the formula:
+$$111 = 3 + (n - 1)3$$
+
+Subtract 3 from both sides:
+$$108 = (n - 1)3$$
+
+Divide by 3:
+$$36 = n - 1$$
+
+Add 1 to both sides:
+$$n = 37$$
+
+Therefore, the correct option is **(C)**.",,[],,
+TV06,science,2024,1,6,mcq,"Oxides of aluminium and zinc are :
+(a) acidic
+(b) basic
+(c) amphoteric
+(d) neutral",1,"[{""part"": """", ""choice"": """", ""step"": ""amphoteric"", ""marks"": 1.0}]",c,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]",(c) amphoteric,,[],,
+TV07,science,2023,6,16,mcq,"In human eye the part which allows light to enter into the eye is -
+(a) Retina
+(b) Pupil
+(c) Eye lens
+(d) Cornea",1,"[{""part"": """", ""choice"": """", ""step"": ""(d)"", ""marks"": 1.0}]",d,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]",(b) Pupil,,[],,
+TV08,science,2022,1,4,short,Which one of the two multicellular organisms — Spirogyra and Planaria reproduces by regeneration and why ? Give an example of any other organism which can also reproduce by the same process.,2,"[{""part"": """", ""choice"": """", ""step"": ""Planaria"", ""marks"": 0.5}, {""part"": """", ""choice"": """", ""step"": ""Regeneration is carried out by specialised cells which are not present in spirogyra."", ""marks"": 1.0}, {""part"": """", ""choice"": """", ""step"": ""Hydra"", ""marks"": 0.5}]",Planaria reproduces by regeneration because it has specialised cells which Spirogyra lacks. Another example is Hydra.,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 2.0, ""kind"": """"}]","**Answer:**
+
+Planaria reproduces by regeneration. This is because it has the ability to regrow its lost or damaged body parts. An example of another organism that can also reproduce by regeneration is the starfish.",,[],,
+TV09,science,2023,5,23,very_short,"(a) List the events in proper sequence that take place during the process of photosynthesis.
+OR
+(b) Explain in brief two ways by which leaves of a plant help in excretion.",2,"[{""part"": """", ""choice"": ""a"", ""step"": ""Absorption of light energy by chlorophyll."", ""marks"": 0.5}, {""part"": """", ""choice"": ""a"", ""step"": ""Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen."", ""marks"": 1.0}, {""part"": """", ""choice"": ""a"", ""step"": ""Reduction of carbon dioxide to carbohydrates."", ""marks"": 0.5}, {""part"": """", ""choice"": ""b"", ""step"": ""Excess water is excreted by transpiration."", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""Oxygen as waste product of photosynthesis is excreted through stomata."", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""Shedding of leaves."", ""marks"": 1.0}]","(a) Absorption of light, water splitting/energy conversion, and CO2 reduction. OR (b) Transpiration of excess water and excretion of oxygen/shedding leaves.",any two,"[{""part"": """", ""choice"": ""a"", ""any_n"": null, ""cap"": 2, ""kind"": """"}, {""part"": """", ""choice"": ""b"", ""any_n"": 2, ""cap"": 2, ""kind"": """"}]","**(a) Events during photosynthesis in proper sequence:**
+
+1. **Absorption of light energy** by chlorophyll present in the chloroplasts of leaves.
+
+2. **Conversion of light energy into chemical energy** and splitting of water molecules into hydrogen and oxygen.
+   $$2H_2O \rightarrow 4H^+ + O_2 + 4e^-$$
+   Oxygen is released out through stomata.
+
+3. **Reduction of carbon dioxide** to carbohydrates (glucose) using the chemical energy.
+
+Overall reaction:
+$$6CO_2 + 12H_2O \xrightarrow[\text{Chlorophyll}]{\text{Sunlight}} C_6H_{12}O_6 + 6O_2 + 6H_2O$$
+
+**OR**
+
+**(b) Role of leaves in excretion:**
+
+1. **Removal of excess water:** Excess water is removed by transpiration through stomata present in leaves.
+
+2. **Storage of waste products:** Waste products like resins, gums, tannins and alkaloids are stored in leaves. When these leaves fall off, the waste is removed from the plant.",,[],,
+TV10,science,2023,4,11,mcq,"In plants the role of cytokinin is :
+(a) Promote cell division.
+(b) Wilting of leaves.
+(c) Promote the opening of stomatal pore.
+(d) Help in the growth of stem.",1,"[{""part"": """", ""choice"": """", ""step"": ""(a)"", ""marks"": 1.0}]",(a),,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]","**Correct option: (a) Promote cell division.**
+
+Cytokinins are plant hormones whose main role is to stimulate **cell division (cytokinesis)** in growing tissues, such as shoots and roots. They also help delay leaf senescence.
+
+- (b) Wilting of leaves → caused mainly by **abscisic acid (ABA)**.
+- (c) Opening of stomatal pore → promoted by **auxins/gibberellins**; ABA causes closure.
+- (d) Growth of stem → mainly due to **auxins and gibberellins** (cell elongation).
+
+Hence, the correct answer is **(a)**.",,[],,
+TV11,sst,2023,1,20,mcq,(D) Finance,1,"[{""part"": """", ""choice"": """", ""step"": ""(D) Finance"", ""marks"": 1.0}]",D,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]",**(D) Finance**,,[],,
+TV12,sst,2023,2,9,mcq,"Which one of the following is an example of ‘Coming Together’ federation ?
+(a) India
+(b) USA
+(c) Belgium
+(d) Spain",1,"[{""part"": """", ""choice"": """", ""step"": ""United State of America (USA)"", ""marks"": 1.0}]",(b),,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]",**Answer: (c) Belgium**,,[],,
+TV13,sst,2023,5,22,very_short,“Communalism is harmful for the nation”. Explain.,2,"[{""part"": """", ""choice"": """", ""step"": ""When beliefs of one religion are presented as superior to those of other religions"", ""marks"": 1.0}, {""part"": """", ""choice"": """", ""step"": ""Communal politics is based on the idea that religion is the principal basis of social community."", ""marks"": 1.0}, {""part"": """", ""choice"": """", ""step"": ""Communalism leads to the belief that people belonging to different religions cannot live as equal citizens in a nation."", ""marks"": 1.0}, {""part"": """", ""choice"": """", ""step"": ""People of one religion do not have the same interest and aspirations in every context"", ""marks"": 1.0}, {""part"": """", ""choice"": """", ""step"": ""Religious prejudices ,stereotypes of religious communities and belief in the superiority of one's religions over other religions"", ""marks"": 1.0}]",Communalism divides society by asserting religious superiority and hindering citizens of different faiths from living equally.,Any two points to be explained,"[{""part"": """", ""choice"": """", ""any_n"": 2, ""cap"": 2, ""kind"": """"}]","Communalism is harmful for the nation because:
+
+**1. It divides society on religious lines:** It creates mistrust, hatred and hostility between different religious communities. This leads to communal riots and violence, causing loss of life and property and disturbing peace in the country.
+
+**2. It undermines national unity and development:** It weakens the secular and democratic fabric of the nation, threatens its unity and integrity, and hinders social harmony and economic progress.",,[],,
+TV14,sst,2023,5,23,very_short,"(a) “Energy saved is energy produced”. Support the statement.
+OR
+(b) Why is there a pressing need to use non-conventional energy resources ? Explain.",2,"[{""part"": """", ""choice"": ""a"", ""step"": ""There is an urgent need to develop a sustainable path of development."", ""marks"": 1.0}, {""part"": """", ""choice"": ""a"", ""step"": ""Promotion of energy conservation and increased use of renewable energy resources are twin planks of energy conservation."", ""marks"": 1.0}, {""part"": """", ""choice"": ""a"", ""step"": ""Judicious use of limited energy resources."", ""marks"": 1.0}, {""part"": """", ""choice"": ""a"", ""step"": ""Reduce, reuse and recycling of resources."", ""marks"": 1.0}, {""part"": """", ""choice"": ""a"", ""step"": ""Stoppage of wastage of resources"", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""Limited availability of resources"", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""The growing consumption of energy has resulted in depletion of fossil fuels."", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""Rising prices of oil and gas and their potential shortages have raised uncertainties."", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""Increasing use of fossil fuel has caused serious environmental problems."", ""marks"": 1.0}, {""part"": """", ""choice"": ""b"", ""step"": ""Urbanization and industrialization"", ""marks"": 1.0}]",(a) Conserving energy and reducing wastage directly adds to available energy supply; OR (b) Depletion of fossil fuels and rising environmental concerns make non-conventional energy essential.,Any two points to be explained,"[{""part"": """", ""choice"": ""a"", ""any_n"": 2, ""cap"": 2, ""kind"": """"}, {""part"": """", ""choice"": ""b"", ""any_n"": 2, ""cap"": 2, ""kind"": """"}]","**(a) “Energy saved is energy produced”**
+
+This statement is supported as follows:
+
+1.  **Energy saved is available for use:** Every unit of electricity or fuel saved by using efficient appliances, switching off unused lights and fans, using LED bulbs, or using public transport remains in the grid and can be used by another person. It is equivalent to producing that unit of energy afresh.
+
+2.  **Saves resources and cost:** Saved energy reduces the demand for new power plants and saves exhaustible fuels like coal and petroleum. It also reduces cost and pollution, which would otherwise occur in producing new energy.
+
+Hence, saving energy is as useful as producing it.",,[],,
+TV15,sst,2023,1,18,mcq,(D) Democratic Government,1,"[{""part"": """", ""choice"": """", ""step"": ""(D) Democratic Government"", ""marks"": 1.0}]",D,,"[{""part"": """", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]","Since the prompt only provides a partial question snippet ""(D) Democratic Government"" without the actual question statement, I will provide the standard textbook response associated with this common CBSE Class 10 Civics (Political Science) multiple-choice question format.
+
+If this corresponds to the standard question: *""Which of the following governments is best suited to accommodate social diversity?""* or *""Which form of government is considered the best for ensuring dignity and freedom of the citizens?""*
+
+**Answer:**
+
+**(D) Democratic Government**",,[],,
+TV16,english,2022,3,5,very_short,"Read the conversation below and complete the passage that follows :
+
+Doctor : You must exercise daily to keep your heart fit.
+Patient : Is it enough if I go for a daily morning walk and do some breathing exercises ?
+
+The doctor advised the patient that he (a) _________ to keep his heart fit. The patient questioned whether it was enough if he (b) _________ and did some breathing exercises.",2,"[{""part"": ""(a)"", ""choice"": """", ""step"": ""must exercise daily"", ""marks"": 1.0}, {""part"": ""(b)"", ""choice"": """", ""step"": ""went for a daily morning walk"", ""marks"": 1.0}]",(a) must exercise daily (b) went for a daily morning walk,1 mark for each correct answer. No partial credit. Marks to be awarded if passage is completed using any grammatically correct structure,"[{""part"": ""(a)"", ""choice"": """", ""any_n"": null, ""cap"": 1.0}, {""part"": ""(b)"", ""choice"": """", ""any_n"": null, ""cap"": 1.0}]","(a) had to exercise daily
+(b) went for a daily morning walk",,[],,
+TV17,english,2022,4,5,short,"Read the following conversation and complete the passage that follows :
+Neha : I'm really looking forward to the class picnic tomorrow.
+Namita : Yes, after a long time we will be meeting our friends and teachers.
+
+Neha told Namita (1) ____________ looking forward to the class picnic ____________. Namita agreed that after a long time. (2) ____________ friends and teachers.",2,"[{""part"": ""(1)"", ""choice"": """", ""step"": ""that she was really"", ""marks"": 0.5}, {""part"": ""(1)"", ""choice"": """", ""step"": ""the next day / the following day"", ""marks"": 0.5}, {""part"": ""(2)"", ""choice"": """", ""step"": ""they would be meeting their"", ""marks"": 1.0}]",(1) that she was really [looking forward to the class picnic] the next day / the following day (2) they would be meeting their,1 mark for each correct answer. No partial credit. Note: Marks to be awarded if passage is completed using any grammatically correct structure,"[{""part"": ""(1)"", ""choice"": """", ""any_n"": null, ""cap"": 1.0, ""kind"": """"}, {""part"": ""(2)"", ""choice"": """", ""any_n"": null, ""cap"": 1.0, ""kind"": """"}]","(1) **that she was really** ... **the next day / the following day**
+(2) **they would be meeting their**
+
+**Completed Passage:**
+Neha told Namita **that she was really** looking forward to the class picnic **the next day**. Namita agreed that after a long time **they would be meeting their** friends and teachers.",,[],,
+TV18,english,2022,3,4,short,"The following paragraph has not been edited. There is one error in each line. Identify the error and write its correction against the correct blank number. Remember to underline the correction. The first one has been done for you.
+
+Discipline at public life ensures (e.g.) at -> in
+peace and harmony, who in turn (a) ________ ________
+offer the required impetous (b) ________ ________
+from the nation’s progress. (c) ________ ________",3,"[{""part"": ""(a)"", ""choice"": """", ""step"": ""Error: who"", ""marks"": 0.5}, {""part"": ""(a)"", ""choice"": """", ""step"": ""Correction: which"", ""marks"": 0.5}, {""part"": ""(b)"", ""choice"": """", ""step"": ""Error: offer / impetous"", ""marks"": 0.5}, {""part"": ""(b)"", ""choice"": """", ""step"": ""Correction: offers / impetus"", ""marks"": 0.5}, {""part"": ""(c)"", ""choice"": """", ""step"": ""Error: from"", ""marks"": 0.5}, {""part"": ""(c)"", ""choice"": """", ""step"": ""Correction: to"", ""marks"": 0.5}]",(a) who -> which; (b) offer/impetous -> offers/impetus; (c) from -> to,"1 mark for each correct answer (½ mark for identification of the error, ½ mark for the writing of the correction)","[{""part"": ""(a)"", ""choice"": """", ""any_n"": null, ""cap"": 1.0}, {""part"": ""(b)"", ""choice"": """", ""any_n"": null, ""cap"": 1.0}, {""part"": ""(c)"", ""choice"": """", ""any_n"": null, ""cap"": 1.0}]","(a) who $\rightarrow$ <u>which</u>
+(b) impetous $\rightarrow$ <u>impetus</u>
+(c) from $\rightarrow$ <u>for</u>",,[],,
+TV19,english,2024,4,5,long,"Attempt any one from (a) and (b) given below :
+(a) Co-curricular activities help to enhance holistic development and assist in inculcating critical skills and abilities to be successful and happy in the 21st century life and workplace.
+Based on the table given below, write an analytical paragraph, in about 120 words, on how co-curricular activities supplement the theoretical curriculum.
+ESSENTIAL SKILLS AND VALUES THAT CAN BE DEVELOPED THROUGH CO-CURRICULAR ACTIVITIES
+- logical and analytical thinking
+- creative and critical thinking
+- problem-solving skills
+- leadership skills
+- social, emotional and communication skills
+- recreational value
+- enhanced technology skills
+
+OR
+
+(b) Tourism has grown substantially in India over the past few years. The following table provides an insight into the multifaceted impact and positive contributions of tourism. Write an analytical paragraph in about 120 words assessing the significance of tourism.
+IMPACT OF TOURISM
+- contributes to GDP and foreign exchange
+- boosts local markets and businesses
+- creates employment
+- preserves culture
+- promotes infrastructural development",5,"[{""part"": """", ""choice"": ""a"", ""step"": ""introduction"", ""marks"": 0}, {""part"": """", ""choice"": ""a"", ""step"": ""skills and values developed through co-curricular activities"", ""marks"": 0}, {""part"": """", ""choice"": ""a"", ""step"": ""how these help in theoretical curriculum: (makes one mentally alert, tech savvy, enables better comprehension and expression)"", ""marks"": 0}, {""part"": """", ""choice"": ""b"", ""step"": ""introduction"", ""marks"": 0}, {""part"": """", ""choice"": ""b"", ""step"": ""positive contributions of tourism"", ""marks"": 0}, {""part"": """", ""choice"": ""b"", ""step"": ""how these help in development of the nation: better standard of living, improved image of country, etc."", ""marks"": 0}]","Analytical paragraph evaluating given data with introduction, body analysis, and concluding statement.","four trends/ points to be included, well developed with sustained clarity. Any other relevant point to be accepted.","[{""part"": """", ""choice"": ""a"", ""kind"": ""rubric"", ""label"": ""Organisation"", ""marks"": 2}, {""part"": """", ""choice"": ""a"", ""kind"": ""rubric"", ""label"": ""Accuracy"", ""marks"": 1}, {""part"": """", ""choice"": ""b"", ""kind"": ""rubric"", ""label"": ""Organisation"", ""marks"": 2}, {""part"": """", ""choice"": ""b"", ""kind"": ""rubric"", ""label"": ""Accuracy"", ""marks"": 1}, {""part"": """", ""choice"": ""a"", ""kind"": ""rubric"", ""label"": ""Content"", ""marks"": 2.0}, {""part"": """", ""choice"": ""b"", ""kind"": ""rubric"", ""label"": ""Content"", ""marks"": 2.0}]","**Analytical Paragraph (≈120 words)**  
+
+Tourism has emerged as a pivotal driver of India’s socio‑economic development. By attracting both domestic and international visitors, it injects substantial revenue into the national economy, thereby boosting GDP and generating valuable foreign exchange. The influx of tourists stimulates local markets and businesses—hotels, restaurants, handicraft shops, and transport services—creating a ripple effect that supports livelihoods across rural and urban areas. Employment opportunities proliferate, ranging from direct roles in hospitality to indirect jobs in supply chains and tourism‑related services. Moreover, tourism acts as a catalyst for preserving cultural heritage; heritage sites, festivals, and traditional crafts receive renewed attention and funding. Finally, the sector propels infrastructural development—improved roads, airports, and communication networks—benefiting both visitors and residents alike. Thus, tourism’s multifaceted impact underscores its significance as a sustainable growth engine for India.",,[],,
+TV20,english,2022,2,5,very_short,"Read the conversation and complete the passage that follows :
+Ritika : Can I borrow your Math book for a couple of days ?
+Mohit : Yes certainly, I have already studied for the test tomorrow.
+
+Ritika asked Mohit (1) ____________________ for a couple of days. Mohit agreed and said that (2) ____________________.",2,"[{""part"": ""(1)"", ""choice"": """", ""step"": ""if/whether she could borrow his Math book"", ""marks"": 1.0}, {""part"": ""(2)"", ""choice"": """", ""step"": ""he had already studied for the test the next day / he had already studied for the test the following day / he had already studied for the next day’s test / he had already studied for the following day’s test"", ""marks"": 1.0}]",(1) if/whether she could borrow his Math book (2) he had already studied for the test the next/following day,Marking: 1 mark for each correct answer. No partial credit. Note: Marks to be awarded if passage is completed using any grammatically correct structure.,"[{""part"": ""(1)"", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}, {""part"": ""(2)"", ""choice"": """", ""any_n"": null, ""cap"": 1, ""kind"": """"}]","(1) if she could borrow his Math book
+(2) he had already studied for the test the next day (or the following day).",,[],,

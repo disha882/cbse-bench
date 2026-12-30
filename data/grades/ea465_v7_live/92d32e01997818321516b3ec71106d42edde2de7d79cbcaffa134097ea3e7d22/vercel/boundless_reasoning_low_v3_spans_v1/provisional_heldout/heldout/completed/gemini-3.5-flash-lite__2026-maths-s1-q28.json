@@ -1,0 +1,332 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-maths-s1-q28",
+    "job": "aea2067d70d3ae4410f0900e88820e14ac7e4a9aa307537b8b6fbc0c2cd46813",
+    "candidate": "de2602340b0e855e3e4a2d75a1a325d152901c5d3a7de685141563a56990926b",
+    "prompt_sha256": "f554ee758c3afecbd34bd5d34b124ff9f9b33f6eec6ade8d7898979fe06b930d",
+    "request": "c2c4bfada7ec041f8ff5116e72316c7429ca885480c7b491ead62c8943148d1d",
+    "reserved": 5631,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s1-q28",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "x = h + a \\cos \\theta \\implies \\frac{x-h}{a} = \\cos \\theta",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted; candidate chose OR part (b)."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "y = k + b \\sin \\theta \\implies \\frac{y-k}{b} = \\sin \\theta",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "\\therefore \\text{LHS} = \\left(\\frac{x-h}{a}\\right)^2 + \\left(\\frac{y-k}{b}\\right)^2 = \\cos^2 \\theta + \\sin^2 \\theta = 1 = \\text{RHS}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "\\text{LHS} = \\frac{\\tan A}{1+\\sec A} - \\frac{\\tan A}{1-\\sec A} = \\frac{\\frac{\\sin A}{\\cos A}}{1+\\frac{1}{\\cos A}} - \\frac{\\frac{\\sin A}{\\cos A}}{1-\\frac{1}{\\cos A}}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "LHS correctly written and rewritten via valid alternative (combining fractions); equivalent to scheme's first step. REVIEW: alternative route used instead of sin/cos conversion."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "= \\frac{\\sin A}{\\cos A + 1} - \\frac{\\sin A}{\\cos A - 1}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Numerator simplified to -2sec A over 1-sec^2 A, equivalent intermediate simplification."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "= \\sin A \\left(\\frac{-2}{-\\sin^2 A}\\right)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Used 1-sec^2 A = -tan^2 A to simplify to 2sec A/tan A, equivalent to scheme's key simplification."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "= \\frac{2}{\\sin A} = 2 \\csc A = \\text{RHS}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Obtained 2/sin A = 2 csc A = RHS (E0009-E0011)."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 657,
+      "total_tokens": 2321,
+      "cost": 0.000250729,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 281,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250729,
+      "gateway_cost": 0.000250729
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T12:14:33Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted; candidate chose OR part (b).\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"LHS correctly written and rewritten via valid alternative (combining fractions); equivalent to scheme's first step. REVIEW: alternative route used instead of sin/cos conversion.\",\"evidence\":\"LHS = $\\\\frac{\\\\tan A}{1+\\\\sec A} - \\\\frac{\\\\tan A}{1-\\\\sec A}$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Numerator simplified to -2sec A over 1-sec^2 A, equivalent intermediate simplification.\",\"evidence\":\"$= \\\\tan A \\\\left[ \\\\frac{1 - \\\\sec A - 1 - \\\\sec A}{1 - \\\\sec^2 A} \\\\right]$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Used 1-sec^2 A = -tan^2 A to simplify to 2sec A/tan A, equivalent to scheme's key simplification.\",\"evidence\":\"$= \\\\tan A \\\\left[ \\\\frac{-2 \\\\sec A}{-\\\\tan^2 A} \\\\right]$ ($\\\\because 1 - \\\\sec^2 A = -\\\\tan^2 A$)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Obtained 2/sin A = 2 csc A = RHS (E0009-E0011).\",\"evidence\":\"$= \\\\frac{2}{\\\\sin A}$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 26,
+          "end": 83,
+          "quote": "LHS = $\\frac{\\tan A}{1+\\sec A} - \\frac{\\tan A}{1-\\sec A}$"
+        },
+        {
+          "start": 173,
+          "end": 243,
+          "quote": "$= \\tan A \\left[ \\frac{1 - \\sec A - 1 - \\sec A}{1 - \\sec^2 A} \\right]$"
+        },
+        {
+          "start": 245,
+          "end": 336,
+          "quote": "$= \\tan A \\left[ \\frac{-2 \\sec A}{-\\tan^2 A} \\right]$ ($\\because 1 - \\sec^2 A = -\\tan^2 A$)"
+        },
+        {
+          "start": 418,
+          "end": 438,
+          "quote": "$= \\frac{2}{\\sin A}$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 3.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ccdcc3c2a1ddf1c9eef8a2204d9a0961d12e7ac8a3a513ee5262d1668b36d041",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "855e7bc81e335adf4f536ed225aeb462cf236edaf496c2b0741c6f2c6ca48540",
+      "answer_sha256": "18cd4cacb0553bf23b92df628da5f4799a76174bd4e6187650cf2d10e65338f8",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c2c4bfada7ec041f8ff5116e72316c7429ca885480c7b491ead62c8943148d1d",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "70d760c3be597d9e4041e94bb8cfba6db783e85870664f888dfdba27f6d3a988"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKZJQNBPDMNHBW3VGKJ4TFQ",
+    "object": "chat.completion",
+    "created": 1798114473,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted; candidate chose OR part (b).\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"LHS correctly written and rewritten via valid alternative (combining fractions); equivalent to scheme's first step. REVIEW: alternative route used instead of sin/cos conversion.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Numerator simplified to -2sec A over 1-sec^2 A, equivalent intermediate simplification.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Used 1-sec^2 A = -tan^2 A to simplify to 2sec A/tan A, equivalent to scheme's key simplification.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Obtained 2/sin A = 2 csc A = RHS (E0009-E0011).\"}]}]}",
+          "reasoning": "Part b only. Steps 3-6: candidate used alternative valid method. Step 3 (writing LHS with tan/sec) \u2014 E0003-E0004 shows start. Step 3 objective: express in sin/cos \u2014 candidate didn't, but alternative combining fractions is valid equivalent route? Step 3 marks=1 for converting to sin/cos; candidate's method avoids that. Steps 4 (0.5): = sin/(cos+1) - sin/(cos-1) \u2014 candidate's equivalent: combining over common denominator, E0004-E0005. Step 5 (1): sin A(-2/-sin\u00b2A) \u2014 candidate: tan A(-2sec A/-tan\u00b2A) = 2sec/tan \u2014 equivalent simplification. Step 6 (0.5): 2/sin A = 2csc A \u2014 E0009-E0010 yes.\n\nStep 3: candidate didn't convert to sin/cos but did valid alternative first step (combining fractions). Award as equivalent? The objective of step 3 is rewriting LHS; candidate did rewrite LHS. I'll award step 3 (E0003/E0004), step 4 (E0005), step 5 (E0006-E0007), step 6 (E0009-E0010). Part a items not attempted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part b only. Steps 3-6: candidate used alternative valid method. Step 3 (writing LHS with tan/sec) \u2014 E0003-E0004 shows start. Step 3 objective: express in sin/cos \u2014 candidate didn't, but alternative combining fractions is valid equivalent route? Step 3 marks=1 for converting to sin/cos; candidate's method avoids that. Steps 4 (0.5): = sin/(cos+1) - sin/(cos-1) \u2014 candidate's equivalent: combining over common denominator, E0004-E0005. Step 5 (1): sin A(-2/-sin\u00b2A) \u2014 candidate: tan A(-2sec A/-tan\u00b2A) = 2sec/tan \u2014 equivalent simplification. Step 6 (0.5): 2/sin A = 2csc A \u2014 E0009-E0010 yes.\n\nStep 3: candidate didn't convert to sin/cos but did valid alternative first step (combining fractions). Award as equivalent? The objective of step 3 is rewriting LHS; candidate did rewrite LHS. I'll award step 3 (E0003/E0004), step 4 (E0005), step 5 (E0006-E0007), step 6 (E0009-E0010). Part a items not attempted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798114467537,
+                        "endTime": 1798114473386,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "863380e496879483bedecc7e56593adc",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000250729",
+              "marketCost": "0.000250729",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000250729",
+              "inferenceCost": "0.000250729",
+              "inputInferenceCost": "0.00010816",
+              "outputInferenceCost": "0.000142569",
+              "generationId": "gen_01MAKZJQNBPDMNHBW3VGKJ4TFQ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 657,
+      "total_tokens": 2321,
+      "cost": 0.000250729,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 281,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250729,
+      "gateway_cost": 0.000250729
+    },
+    "system_fingerprint": "fp_hkx851kbqo",
+    "generationId": "gen_01MAKZJQNBPDMNHBW3VGKJ4TFQ"
+  }
+}

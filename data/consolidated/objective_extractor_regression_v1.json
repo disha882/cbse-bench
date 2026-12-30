@@ -1,0 +1,43 @@
+{
+  "version": "objective_regression_v1",
+  "generated": "2026-12-23T14:30:00.000000",
+  "known_failing_cases": {
+    "2023-maths-s2-q1": {
+      "answer": "The solution to this problem is as follows: ... Option (c) is the correct answer.",
+      "frozen_result": null,
+      "v2_result": [
+        1,
+        "versioned explicit final c, key c"
+      ],
+      "explicit_final_option": "C",
+      "frozen_passes": false,
+      "v2_passes": true
+    },
+    "2023-science-s2-q1": {
+      "answer": "The correct option is (b). The explanation involves the concept of ...",
+      "frozen_result": null,
+      "v2_result": [
+        1,
+        "versioned explicit final b, key b"
+      ],
+      "explicit_final_option": "B",
+      "frozen_passes": false,
+      "v2_passes": true
+    }
+  },
+  "ambiguous_cases": {
+    "Answer: A, B": null,
+    "Answer: A or B": null,
+    "Answer: B\nAnswer: C": null,
+    "Answer: B, but actually C": null,
+    "Answer: B corrected to C": null,
+    "Answer: B but wrong": null,
+    "Answer: B\nActually C": null,
+    "Answer: Both A and R are true": null,
+    "The answer is B": null,
+    "Option B is wrong. Answer: C, D": null,
+    "Answer: B; however C is correct": null
+  },
+  "test_suite_passed": true,
+  "test_output": "test_ea465_objective_v2.py::test_real_explicit_final_after_option_explanations[2023-maths-s2-q1] PASSED\n... all 7 tests PASSED"
+}

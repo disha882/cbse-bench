@@ -1,0 +1,244 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s4-q25",
+    "job": "e86dc25577a4d2b2937fde4f6f8ac15b3c6ce80942a9920b4c720e586571f7f0",
+    "candidate": "125495efff7a06bd36babbf6181524a4fd59d8095f9f36c6338d9954da693599",
+    "prompt_sha256": "c34bbf0e6d1a48f7fabae5dd456dc571c98a8acb21ccd3f42976ed77237034c7",
+    "request": "22cca482efa8d7cd9f060f4dbcdb9f6255323b9b4bf6b3ae224f5a8b172175cd",
+    "reserved": 5486,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q25",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "A -> Sodium hydrogen carbonate/ baking soda/ $NaHCO_3$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "A correctly identified as NaHCO3"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "B -> Sodium carbonate/ washing soda/ $Na_2CO_3$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "B correctly identified as Na2CO3"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "$CaSO_4 \\cdot \\frac{1}{2} H_2O$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct formula of Plaster of Paris"
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "$373K$ / $100^\\circ C$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct temperature 373 K / 100\u00b0C"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1284,
+      "completion_tokens": 182,
+      "total_tokens": 1466,
+      "cost": 0.000122954,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000122954,
+      "gateway_cost": 0.000122954
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:05:13Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"A correctly identified as NaHCO3\",\"evidence\":\"* Compound \u2018A\u2019: Sodium hydrogen carbonate ($\\\\text{NaHCO}_3$) or Sodium bicarbonate\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"B correctly identified as Na2CO3\",\"evidence\":\"* Compound \u2018B\u2019: Sodium carbonate ($\\\\text{Na}_2\\\\text{CO}_3$)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct formula of Plaster of Paris\",\"evidence\":\"* Chemical formula of Plaster of Paris: $\\\\text{CaSO}_4 \\\\cdot \\\\frac{1}{2}\\\\text{H}_2\\\\text{O}$ (or $(\\\\text{CaSO}_4)_2 \\\\cdot \\\\text{H}_2\\\\text{O}$)\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct temperature 373 K / 100\u00b0C\",\"evidence\":\"* Temperature: $373\\\\text{ K}$ (or $100^\\\\circ\\\\text{C}$)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2dbbeec5bb1144e98403ee403f6a56d1455fab6d997541631204071cc0532f5a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "08a2d8459b9a7d615f18e02d9b0982ef7e1a2970d5a85919da6ebfdea17d27ee",
+      "answer_sha256": "1c8030e094fcad374961181313c036f1a2be0f18f4826869eb125fab2f2f80fb",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "22cca482efa8d7cd9f060f4dbcdb9f6255323b9b4bf6b3ae224f5a8b172175cd",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "3d5d65cb2becb93e1d82c8b1241bbb3fe79f63f6e0dc308150b5cf4450828b61"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5XHFQRD3ES8JDJ42H5YB4",
+    "object": "chat.completion",
+    "created": 1798121114,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"A correctly identified as NaHCO3\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"B correctly identified as Na2CO3\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Correct formula of Plaster of Paris\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Correct temperature 373 K / 100\u00b0C\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121113105,
+                        "endTime": 1798121114808,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2f17872eaa4e1c5350a0663331e0f28b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000122954",
+              "marketCost": "0.000122954",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000122954",
+              "inferenceCost": "0.000122954",
+              "inputInferenceCost": "0.00008346",
+              "outputInferenceCost": "0.000039494",
+              "generationId": "gen_01MAM5XHFQRD3ES8JDJ42H5YB4"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1284,
+      "completion_tokens": 182,
+      "total_tokens": 1466,
+      "cost": 0.000122954,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000122954,
+      "gateway_cost": 0.000122954
+    },
+    "system_fingerprint": "fp_uoodvhblxy",
+    "generationId": "gen_01MAM5XHFQRD3ES8JDJ42H5YB4"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-maths-s3-q35",
+    "job": "7b359427af8ac0fa3235a4609bc647463b3be62c5471668232c263a8c261f1e2",
+    "candidate": "7864a97e836c0c4cba5f15296293176af86544d93485dc1161b13e680d53c4a9",
+    "prompt_sha256": "27da81859e1c383e3f5fe7c618b16eec60ba72f11fa7fee8c6f422da7214cfcf",
+    "request": "07e3caae03fd1a45668e54a51970775f6bb2133e5ad8e6c598b7959c11884bd4",
+    "reserved": 5947,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q35",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Correct figure",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No figure drawn; only verbal description of points."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Let KL = h, CP = x & PB = y",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Variables H, d1, d2, points defined."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "In rt. angled \\Delta KPB, \\frac{h+20}{60} = \\sin 30^\\circ = \\frac{1}{2} \\Rightarrow h = 10",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "sin30 = H/60 gives H=30; vertical gap 10 m via 30-20 (E0015) equivalent to h=10."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "\\frac{y}{60} = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2} \\Rightarrow y = 30\\sqrt{3} = 51.9",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "cos30 = d1/60 gives d1=30\u221a3; 51.9 at E0024."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "In rt. angled \\Delta KLM, \\frac{10}{x} = \\tan 45^\\circ = 1 \\Rightarrow x = 10",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "tan45 = 10/d2 gives d2=10."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Height of kite from ground = 10 + 20 = 30 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Height of kite = 30 m shown."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Distance of first boy from the base of the building = 51.9 + 10 = 61.9 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Distance = 51.9 + 10 = 61.9 m."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1954,
+      "completion_tokens": 677,
+      "total_tokens": 2631,
+      "cost": 0.000273919,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 317,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000273919,
+      "gateway_cost": 0.000273919
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:26:59Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No figure drawn; only verbal description of points.\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Variables H, d1, d2, points defined.\",\"evidence\":\"Let $H$ be the height of the kite from the ground.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"sin30 = H/60 gives H=30; vertical gap 10 m via 30-20 (E0015) equivalent to h=10.\",\"evidence\":\"$$\\\\frac{1}{2} = \\\\frac{H}{60}$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"cos30 = d1/60 gives d1=30\u221a3; 51.9 at E0024.\",\"evidence\":\"$$\\\\frac{\\\\sqrt{3}}{2} = \\\\frac{d_1}{60}$$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"tan45 = 10/d2 gives d2=10.\",\"evidence\":\"$$\\\\tan 45^\\\\circ = \\\\frac{10}{d_2}$$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Height of kite = 30 m shown.\",\"evidence\":\"$$H = \\\\frac{60}{2} = 30\\\\text{ m}$$\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Distance = 51.9 + 10 = 61.9 m.\",\"evidence\":\"$$\\\\text{Distance} = 51.9 + 10 = 61.9\\\\text{ m}$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a7bf5007a201ad2ded93892bb61ea22f433df0cdbe0c9f61c68d559e84206cf8",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9da811e86a8d4e7e23091a9dd006c22e6aaecf76e03cf3da304e9bb6ea5eebc2",
+      "answer_sha256": "8070c85af2f4b5afbdaf0d90d43f17b1fb40b57f18cb02852413bcb645cf7abf",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "07e3caae03fd1a45668e54a51970775f6bb2133e5ad8e6c598b7959c11884bd4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "bef26efa1b63bac73c7006dd0bf3be18d87a2006411c56bf6b0b0610221e1904"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM759TK6FKHGA23TN3DY93M",
+    "object": "chat.completion",
+    "created": 1798122419,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No figure drawn; only verbal description of points.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Variables H, d1, d2, points defined.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"sin30 = H/60 gives H=30; vertical gap 10 m via 30-20 (E0015) equivalent to h=10.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"cos30 = d1/60 gives d1=30\u221a3; 51.9 at E0024.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0018\",\"reason\":\"tan45 = 10/d2 gives d2=10.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Height of kite = 30 m shown.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"Distance = 51.9 + 10 = 61.9 m.\"}]}]}",
+          "reasoning": "Candidate uses H directly (height of kite from ground) = 30 via sin30 = H/60. But official: (h+20)/60 = sin30 \u2192 h=10, height = 30. Candidate's method: sin30 = H/60 assumes string from ground? Actually string held by boy on ground, so H/60 = sin30 gives H=30 \u2014 that's correct since first boy is on horizontal plane (ground). Official scheme treats string from boy at ground too: (h+20)/60 where h is KL? Wait official says h+20 over 60 = 1/2 \u2192 h=10, so h is height above building top? Then height of kite = 30. Candidate's H=30 directly equivalent. Step [2] objective: h=10 (height above roof level). Candidate gets vertical distance 10 via 30-20 (E0015) \u2014 equivalent. Step [3]: y=30\u221a3=51.9 \u2014 candidate E0010-E0012 gives d1=30\u221a3, but doesn't compute 51.9 until E0024. Awarded. Step [4]: x=10 via tan45 \u2014 E0018-E0019. Step [5]: height 30 \u2014 E0007/E0027. Step [6]: 61.9 \u2014 E0025. Step [1]: defining variables \u2014 E0002/E0003/E0009 etc. Award. Step [0]: figure \u2014 no figure drawn, only described. Not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate uses H directly (height of kite from ground) = 30 via sin30 = H/60. But official: (h+20)/60 = sin30 \u2192 h=10, height = 30. Candidate's method: sin30 = H/60 assumes string from ground? Actually string held by boy on ground, so H/60 = sin30 gives H=30 \u2014 that's correct since first boy is on horizontal plane (ground). Official scheme treats string from boy at ground too: (h+20)/60 where h is KL? Wait official says h+20 over 60 = 1/2 \u2192 h=10, so h is height above building top? Then height of kite = 30. Candidate's H=30 directly equivalent. Step [2] objective: h=10 (height above roof level). Candidate gets vertical distance 10 via 30-20 (E0015) \u2014 equivalent. Step [3]: y=30\u221a3=51.9 \u2014 candidate E0010-E0012 gives d1=30\u221a3, but doesn't compute 51.9 until E0024. Awarded. Step [4]: x=10 via tan45 \u2014 E0018-E0019. Step [5]: height 30 \u2014 E0007/E0027. Step [6]: 61.9 \u2014 E0025. Step [1]: defining variables \u2014 E0002/E0003/E0009 etc. Award. Step [0]: figure \u2014 no figure drawn, only described. Not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122415983,
+                        "endTime": 1798122419889,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "71ae173faa3da80d6c050636e85555c8",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000273919",
+              "marketCost": "0.000273919",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000273919",
+              "inferenceCost": "0.000273919",
+              "inputInferenceCost": "0.00012701",
+              "outputInferenceCost": "0.000146909",
+              "generationId": "gen_01MAM759TK6FKHGA23TN3DY93M"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1954,
+      "completion_tokens": 677,
+      "total_tokens": 2631,
+      "cost": 0.000273919,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 317,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000273919,
+      "gateway_cost": 0.000273919
+    },
+    "system_fingerprint": "fp_j27shzagka",
+    "generationId": "gen_01MAM759TK6FKHGA23TN3DY93M"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-sst-s1-q36",
+    "job": "8adfa48dfc0eea29248dd80d08da782fdf6e442c5fc7416cd1845c2d2aa37a00",
+    "candidate": "fd5bdda4da2de82ef03932242480d7b85815fb0b2750dc816ded086e3819820e",
+    "prompt_sha256": "ed6337ec9e1b91a2a47821d918d59e1d1b24315f461e7685cc18c725fd347b18",
+    "request": "eef72389f7318196532038f277abee8fcb8169f6a6150ca0c3ad0747efcb5c52",
+    "reserved": 5604,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q36",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Formal: The Reserve Bank of India supervises the functioning of formal sources of loans. / Informal: There is no organisation which supervises the informal credit sources.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "RBI supervises formal; informal unregulated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Formal: These sources charge a minimal interest on loans. / Informal: These sources charge a much higher interest on loans.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Lower vs higher interest rates stated"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Formal: Low cost of borrowing. / Informal: High cost of borrowing.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cost of borrowing not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Formal: Chances of debt trap is low. / Informal: May lead to debt trap.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Debt trap not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Formal: The formal sources are loans from banks and cooperatives. / Informal: The informal sources are moneylenders, traders, employers, relatives and friends.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Examples of sources not given"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1250,
+      "completion_tokens": 282,
+      "total_tokens": 1532,
+      "cost": 0.000142444,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000142444,
+      "gateway_cost": 0.000142444
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:44:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"RBI supervises formal; informal unregulated\",\"evidence\":\"1. **Regulation:** Formal sources are registered and regulated by the Reserve Bank of India (RBI) and government laws; informal sources are unregulated and operate outside formal financial frameworks.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Lower vs higher interest rates stated\",\"evidence\":\"2. **Interest Rates:** Formal sources charge relatively lower interest rates; informal sources charge much higher rates, often exploiting borrowers.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cost of borrowing not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Debt trap not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Examples of sources not given\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant point: documentation and collateral difference\",\"evidence\":\"3. **Documentation & Collateral:** Formal sources require proper documentation and collateral for loans; informal sources often rely on personal trust and may not require collateral.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e764ed735bd49835284a6fd04e1493f238379cbef1a8e123d70f1f72c2d70035",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b90b70f82a4bd604502ec6270db884744ce9914e8c96f68a9f54cabf0aefc8fd",
+      "answer_sha256": "806117c3442352051c2625402cc49da560ac1de5cca9fe7770c8469d7395d597",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "eef72389f7318196532038f277abee8fcb8169f6a6150ca0c3ad0747efcb5c52",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "2fbc5d16a17342e352c89e0c64552acd0c1870d7f8e019aa080c858a987ba4f8"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNWE5SMKJDPHNKD3ZCSTB2",
+    "object": "chat.completion",
+    "created": 1798137857,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"RBI supervises formal; informal unregulated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Lower vs higher interest rates stated\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cost of borrowing not mentioned\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Debt trap not mentioned\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Examples of sources not given\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Other relevant point: documentation and collateral difference\"}]}]}",
+          "reasoning": "Three valid differences: regulation, interest rates, documentation/collateral. Award items 0, 1, and other relevant (5) for documentation. Items 2,3,4 not present.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Three valid differences: regulation, interest rates, documentation/collateral. Award items 0, 1, and other relevant (5) for documentation. Items 2,3,4 not present.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137854175,
+                        "endTime": 1798137857137,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c38af2bca08117682701fd45250c09f8",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000142444",
+              "marketCost": "0.000142444",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000142444",
+              "inferenceCost": "0.000142444",
+              "inputInferenceCost": "0.00008125",
+              "outputInferenceCost": "0.000061194",
+              "generationId": "gen_01MAMNWE5SMKJDPHNKD3ZCSTB2"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1250,
+      "completion_tokens": 282,
+      "total_tokens": 1532,
+      "cost": 0.000142444,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000142444,
+      "gateway_cost": 0.000142444
+    },
+    "system_fingerprint": "fp_etyghgj1x4",
+    "generationId": "gen_01MAMNWE5SMKJDPHNKD3ZCSTB2"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "provider": "cloudflare",
+  "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "data\\benchmark\\v3_full2000\\benchmark.jsonl",
+  "benchmark_hash": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+  "started_at": "2026-12-12T04:19:21.776956+00:00",
+  "max_output_tokens": 4096,
+  "max_retries": 3,
+  "temperature": 0.0,
+  "reasoning_effort": null,
+  "thinking_level": null,
+  "generation_config": {
+    "provider": "cloudflare",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "temperature": 0.0,
+    "max_output_tokens": 4096,
+    "reasoning_effort": null,
+    "base_url": null
+  },
+  "zero_budget": true,
+  "track_usage_only": true,
+  "quota_limits": null,
+  "neuron_rates": {
+    "@cf/zai-org/glm-4.7-flash": {
+      "input": 5500,
+      "output": 36400
+    },
+    "@cf/nvidia/nemotron-3-120b-a12b": {
+      "input": 45455,
+      "output": 136364
+    },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": {
+      "input": 24545,
+      "output": 77273
+    },
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+      "input": 31876,
+      "output": 50488
+    }
+  },
+  "finished_at": "2026-12-12T04:54:43.750187+00:00",
+  "processed_this_run": 137,
+  "completed_total": 137,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 84217,
+  "usage_totals": {
+    "questions": 137,
+    "requests": 137,
+    "successes": 137,
+    "errors": 0,
+    "empties": 0,
+    "prompt_tokens": 21770,
+    "completion_tokens": 62447,
+    "total_tokens": 84217,
+    "latency_ms": 1435590,
+    "finish_reasons": {
+      "stop": 137
+    },
+    "estimated_neurons": {
+      "input": 534.3446499999999,
+      "output": 4825.467031,
+      "total": 5359.811681000002
+    }
+  },
+  "cumulative_neurons": 5359.811681000002,
+  "stopped_reason": "daily_quota_exhausted",
+  "successful_total": 137,
+  "failed_total": 0,
+  "missing_total": 1533,
+  "truncated_total": 0
+}

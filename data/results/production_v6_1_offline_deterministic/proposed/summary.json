@@ -1,0 +1,73 @@
+{
+  "completed": {
+    "blank": 15,
+    "by_model": {
+      "gemma-4-26b": 117,
+      "glm-4.7-flash": 112,
+      "meta-muse-ember": 28,
+      "minimax-m3.1-flash": 99,
+      "nemotron-lightning": 101
+    },
+    "mcq": 442,
+    "total": 457
+  },
+  "current_totals": {
+    "eligible": 4870,
+    "excluded": 1188,
+    "pending": 3195,
+    "processed": 2863,
+    "unprocessed": 2007,
+    "valid": 1675
+  },
+  "dataset_sha256": "a29aeb051ae07f8af1e170cd45ec01eadd4bf68a90732299bbb0268436ef1730",
+  "executed": true,
+  "generated_at": "2026-12-19T18:26:33Z",
+  "historical_files_changed": false,
+  "judge_model": "z-ai/glm-5.3-flash",
+  "judge_prompt_version": "auto_marker_v6_evidence_any_n_attempts",
+  "judge_provider": "nvidia",
+  "marking_sha256": "de8f525d439a0870818e7fd5cb6bc6ae712ed63c1d69cea8396dca930db7d189",
+  "network_calls": 0,
+  "notes": [
+    "New grades use only existing deterministic auto_marker rules for blank answers and unambiguous MCQ/assertion-reason answers.",
+    "GLM 5.3 Flash remains the only configured LLM judge; no API calls were made.",
+    "Historical grade and result files were not modified.",
+    "Two pending blank records had old failed_request rows; in the proposed aggregation the new isolated blank_answer grades supersede them."
+  ],
+  "output_paths": {
+    "isolated_grades": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\grades\\production_v6_1_offline_deterministic",
+    "proposed_results": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_offline_deterministic\\proposed"
+  },
+  "phase": "scored",
+  "proposed_totals": {
+    "eligible": 4870,
+    "excluded": 1186,
+    "pending": 2738,
+    "processed": 3318,
+    "unprocessed": 1552,
+    "valid": 2132
+  },
+  "rejected": {
+    "by_model": {
+      "gemini-3.5-flash-lite": 200,
+      "gemma-4-26b": 349,
+      "glm-4.7-flash": 341,
+      "gpt-oss-120b": 195,
+      "gpt-oss-20b": 199,
+      "llama-4-scout": 255,
+      "meta-muse-ember": 226,
+      "minimax-m3.1-flash": 388,
+      "mistral-small-3.1": 199,
+      "nemotron-lightning": 386
+    },
+    "by_reason": {
+      "ambiguous_mcq": 311,
+      "candidate_status_error": 83,
+      "missing_candidate_answer": 15,
+      "not_deterministic_subjective_or_other": 2329
+    },
+    "total": 2738
+  },
+  "release": "v6_verified_1",
+  "scoring_engine_version": "scoring_engine_v6_1_verified_or"
+}

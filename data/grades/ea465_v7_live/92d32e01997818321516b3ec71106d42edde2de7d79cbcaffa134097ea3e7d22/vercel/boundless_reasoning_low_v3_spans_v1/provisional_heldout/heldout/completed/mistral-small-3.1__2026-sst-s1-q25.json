@@ -1,0 +1,244 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s1-q25",
+    "job": "69e370e276d399416de9e692814095f822933f132d758528d9eb61d6b0365a82",
+    "candidate": "571b85c83a182ce4e921af24d9ca6cec879268dcf595e77e94b854184f882bb4",
+    "prompt_sha256": "767a0b3ba93c61a3a4680f4b7aab4ba06235723818325c12370bf97790712c5d",
+    "request": "b68e0784cc97be7514ccec4cd8efffce18086ad52e0630759a9c236d13c8adf2",
+    "reserved": 5541,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q25",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "There is no official religion for the Indian state.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No state religion not mentioned"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution provides to all individuals and communities freedom to profess, practice and propagate any religion.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Freedom to profess, practice, propagate religion explained"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution prohibits discrimination on grounds of religion.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Prohibition of discrimination on religion explained"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The Constitution allows the state to intervene in the matters of religion in order to ensure equality within religious communities. For example, it bans untouchability.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1179,
+      "completion_tokens": 199,
+      "total_tokens": 1378,
+      "cost": 0.000119818,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000119818,
+      "gateway_cost": 0.000119818
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:10:21Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No state religion not mentioned\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Freedom to profess, practice, propagate religion explained\",\"evidence\":\"1. **Freedom of Religion**: The Indian Constitution guarantees the freedom to practice, profess, and propagate any religion. This is enshrined in Article 25, which states that all persons are equally entitled to freedom of conscience and the right to freely profess, practice, and propagate religion.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Prohibition of discrimination on religion explained\",\"evidence\":\"2. **Non-discrimination on Grounds of Religion**: Article 15 prohibits discrimination on grounds of religion, race, caste, sex, or place of birth. This ensures that no citizen is discriminated against by the state on the basis of their religious beliefs, promoting equality and secularism.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant point beyond cap\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "57f2bad5affc84e669edb193d500d957ab1857f50288b92921379ffaae5649e1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "786470fec39172f73773bae0b3ccfbb6be3b13c5f3d26a95407c9d9d9674fe3b",
+      "answer_sha256": "e4cd058cba94007c5665f0abed2afbada7629ed70dd1dd456123fc11776823d2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b68e0784cc97be7514ccec4cd8efffce18086ad52e0630759a9c236d13c8adf2",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "64cb6395f5f4cbe8ea58243ab43249d1dd68df94e79236223d21cb7d7b8e0b62"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKYBTG0XC245A5EKKW9H9H",
+    "object": "chat.completion",
+    "created": 1798135822,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No state religion not mentioned\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Freedom to profess, practice, propagate religion explained\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Prohibition of discrimination on religion explained\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant point beyond cap\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135820139,
+                        "endTime": 1798135822763,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fc875f64f8892eca7182deea031a638d",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000119818",
+              "marketCost": "0.000119818",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000119818",
+              "inferenceCost": "0.000119818",
+              "inputInferenceCost": "0.000076635",
+              "outputInferenceCost": "0.000043183",
+              "generationId": "gen_01MAMKYBTG0XC245A5EKKW9H9H"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1179,
+      "completion_tokens": 199,
+      "total_tokens": 1378,
+      "cost": 0.000119818,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000119818,
+      "gateway_cost": 0.000119818
+    },
+    "system_fingerprint": "fp_3eyrov036l",
+    "generationId": "gen_01MAMKYBTG0XC245A5EKKW9H9H"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "glm-4.7-flash__2026-maths-s3-q15",
+    "job": "7333c5c2c8078c4f3f6e7c1f35fc6df1a0037ceccafaf2a9c03de4cf2cb77274",
+    "candidate": "3c8e112ede0fb06971578d0806876b232c8538ad92b6dfdfb78e9dc6b92a96d3",
+    "rubric_sha256": "52b4bf026a4c557ad761dbda490e8260c42c81c2a0dd29d6a1b3f24a9eb1d606",
+    "request": "3c332e252f2fc8ccee69092fbedeaa5a16013c6fa57eecddfadbfc95dd445c62",
+    "reserved": 1370260,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q15",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(C) 1",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Final choice (C) matches scheme; however working derives sin3\u03b1=0, contradicting the choice. REVIEW: inconsistent working vs stated option."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1531,
+      "completion_tokens": 297,
+      "total_tokens": 1828,
+      "cost": 0.000163964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 219,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000163964,
+      "gateway_cost": 0.000163964
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:17:29Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Final choice (C) matches scheme; however working derives sin3\u03b1=0, contradicting the choice. REVIEW: inconsistent working vs stated option.\",\"evidence\":\"**Option (C)**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "5dac2b7205796ae5c82c79c6232df903f2a8be6b1a8ae37170a83eaee793e529",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "52b4bf026a4c557ad761dbda490e8260c42c81c2a0dd29d6a1b3f24a9eb1d606",
+      "answer_sha256": "cd7b820271a9baf1c6473f1d22298e26233cc44f0646b5ec8e99a7c06b208399",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3c332e252f2fc8ccee69092fbedeaa5a16013c6fa57eecddfadbfc95dd445c62",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "bc7d9d1c508912a825c39c5203a0b05336e8b6a8fc2c59505b63fcf778675b0a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPJ4WMQ5K46NCM3DHPZ1H67",
+    "object": "chat.completion",
+    "created": 1798201049,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Final choice (C) matches scheme; however working derives sin3\u03b1=0, contradicting the choice. REVIEW: inconsistent working vs stated option.\"}]}]}",
+          "reasoning": "Candidate got 0, not 1; answer (C) claimed but reasoning wrong. Item 0: correct answer (C) 1 \u2014 but bare answer with wrong working. The scheme is just the answer (MCQ, 1 mark). For MCQ, correct choice gets mark even without working? Marking policy: \"A correct bare final answer must not automatically receive marks allocated to missing working.\" But for MCQ, the answer IS the item. Candidate selected (C) but computed 0 \u2014 inconsistent. The final answer stated is (C). Hmm, candidate's work gives 0, then claims option (C). The credited answer is (C). For MCQ with only answer in scheme, selecting (C) earns the mark typically. But working contradicts. I'd award since final choice is (C)? The computation is wrong though. Ambiguous \u2014 flag REVIEW. I'll award with REVIEW note? Actually the answer (C) is stated; MCQ marking awards the choice. Award true, evidence E0014, reason notes inconsistent working, REVIEW.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate got 0, not 1; answer (C) claimed but reasoning wrong. Item 0: correct answer (C) 1 \u2014 but bare answer with wrong working. The scheme is just the answer (MCQ, 1 mark). For MCQ, correct choice gets mark even without working? Marking policy: \"A correct bare final answer must not automatically receive marks allocated to missing working.\" But for MCQ, the answer IS the item. Candidate selected (C) but computed 0 \u2014 inconsistent. The final answer stated is (C). Hmm, candidate's work gives 0, then claims option (C). The credited answer is (C). For MCQ with only answer in scheme, selecting (C) earns the mark typically. But working contradicts. I'd award since final choice is (C)? The computation is wrong though. Ambiguous \u2014 flag REVIEW. I'll award with REVIEW note? Actually the answer (C) is stated; MCQ marking awards the choice. Award true, evidence E0014, reason notes inconsistent working, REVIEW.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798201045688,
+                        "endTime": 1798201049251,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "d81b2fcbd102ff5676f700f926392b92",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000163964",
+              "marketCost": "0.000163964",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000163964",
+              "inferenceCost": "0.000163964",
+              "inputInferenceCost": "0.000099515",
+              "outputInferenceCost": "0.000064449",
+              "generationId": "gen_01MAPJ4WMQ5K46NCM3DHPZ1H67"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1531,
+      "completion_tokens": 297,
+      "total_tokens": 1828,
+      "cost": 0.000163964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 219,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000163964,
+      "gateway_cost": 0.000163964
+    },
+    "system_fingerprint": "fp_9i0v31p03w",
+    "generationId": "gen_01MAPJ4WMQ5K46NCM3DHPZ1H67"
+  }
+}

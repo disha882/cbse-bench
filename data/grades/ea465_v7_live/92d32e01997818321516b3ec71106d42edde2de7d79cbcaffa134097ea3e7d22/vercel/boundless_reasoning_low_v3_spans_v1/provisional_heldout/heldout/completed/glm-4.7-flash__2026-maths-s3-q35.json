@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s3-q35",
+    "job": "57f9c92eacbb291b6c37d4146645c49360c74e6e8f87702c382a76bced2d0282",
+    "candidate": "5b5d2b179b463f0f9bf5ed44dced3ad6dd2bfcb80ea8a4dfbd463e28641fdb5c",
+    "prompt_sha256": "a1eef06801a4fab843ea9555bee173c1746e59def57e2827fa5ad9a3632c6012",
+    "request": "060b42b1a8436b12cee43aeca7eb0f530bd7a20e2614b8048b436c144edc6f34",
+    "reserved": 5760,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q35",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Correct figure",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No figure or diagram provided"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Let KL = h, CP = x & PB = y",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Defines h and x but not y; x meaning differs from scheme"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "In rt. angled \\Delta KPB, \\frac{h+20}{60} = \\sin 30^\\circ = \\frac{1}{2} \\Rightarrow h = 10",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sine relation in string triangle correctly used; equivalent route gives kite height 30 (REVIEW: h defined as kite height, not h=10)"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "\\frac{y}{60} = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2} \\Rightarrow y = 30\\sqrt{3} = 51.9",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Horizontal distance 30\u221a3=51.9 never computed"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "In rt. angled \\Delta KLM, \\frac{10}{x} = \\tan 45^\\circ = 1 \\Rightarrow x = 10",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "tan45=(30-20)/x gives x=10, matching scheme objective"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Height of kite from ground = 10 + 20 = 30 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Height of kite from ground = 30 m correctly obtained via valid direct method"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Distance of first boy from the base of the building = 51.9 + 10 = 61.9 m",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Gives 10 m instead of 61.9 m; second boy's distance mislabeled as first boy's"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1644,
+      "completion_tokens": 1594,
+      "total_tokens": 3238,
+      "cost": 0.000452758,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1242,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000452758,
+      "gateway_cost": 0.000452758
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:59:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No figure or diagram provided\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Defines h and x but not y; x meaning differs from scheme\",\"evidence\":\"Let the height of the kite from the ground be $h$ meters.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sine relation in string triangle correctly used; equivalent route gives kite height 30 (REVIEW: h defined as kite height, not h=10)\",\"evidence\":\"$$ \\\\frac{1}{2} = \\\\frac{h}{60} $$\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Horizontal distance 30\u221a3=51.9 never computed\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"tan45=(30-20)/x gives x=10, matching scheme objective\",\"evidence\":\"$$ 1 = \\\\frac{30 - 20}{x} $$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Height of kite from ground = 30 m correctly obtained via valid direct method\",\"evidence\":\"$$ h = 30\\\\text{ m} $$\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Gives 10 m instead of 61.9 m; second boy's distance mislabeled as first boy's\",\"evidence\":\"The distance of the first boy from the base of the building is **$10\\\\text{ m}$**.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8790a1136623314376bb2d2e7f7023ba8f683cf5c9af93373e3a79f8b648c74d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9da811e86a8d4e7e23091a9dd006c22e6aaecf76e03cf3da304e9bb6ea5eebc2",
+      "answer_sha256": "e671379560e653a0fa54879ab979ec0b467557fa7e3b220b23a2ebb0ddb49eae",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "060b42b1a8436b12cee43aeca7eb0f530bd7a20e2614b8048b436c144edc6f34",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "32515c297821c9328cb01f83407808037d7d80821ea9b2c13f5ea4d25c4a87f7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM905J68WAYS409GE4Y1EFX",
+    "object": "chat.completion",
+    "created": 1798124359,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No figure or diagram provided\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Defines h and x but not y; x meaning differs from scheme\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Sine relation in string triangle correctly used; equivalent route gives kite height 30 (REVIEW: h defined as kite height, not h=10)\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Horizontal distance 30\u221a3=51.9 never computed\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"tan45=(30-20)/x gives x=10, matching scheme objective\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Height of kite from ground = 30 m correctly obtained via valid direct method\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Gives 10 m instead of 61.9 m; second boy's distance mislabeled as first boy's\"}]}]}",
+          "reasoning": "Candidate misreads: uses sin30 to get h=30 directly (wrong\u2014should be h+20=30, h=10). No figure. Let h defined as height of kite... E0006-E0008: sin30 = h/60 \u2192 h=30. That's wrong (should be h+20). Step [2] objective: h=10 \u2014 not achieved. Step [3]: y=30\u221a3 \u2014 not present. Step [4]: x=10 via tan45 \u2014 candidate got x=10 but with wrong setup (used height of kite 30, distance of second boy labeled x but question asks first boy). Actually candidate's x is \"distance of first boy from base\" but computed using second boy's geometry \u2014 inconsistent. Step [4] objective: x=10 from tan45 in \u0394KLM. Candidate computed 10 via tan45 = (30-20)/x. Mathematically the equation tan45=10/x gives x=10, but the 10 came from wrong h. Hmm, the step's objective is x=10 via tan45 \u2014 candidate demonstrates tan45 = (h-20)/x = 10/x \u2192 x=10. The value 10 is wrong (should be h=10, so h-20 negative). Actually correct: kite height 30, building 20, so kite is 10 above building top \u2014 wait correct h=30? Let's check: string 60 at 30\u00b0: vertical component = 30 = height of kite. Yes! Height of kite = 30 m. Official scheme says h+20=30 \u2192 h=10, height of kite = 30. Wait scheme [5]: height = 10+20=30. So kite height is 30 m. Candidate got h=30 correctly via direct sin30 (kite height = 30, no +20 needed since boy on ground). Actually official setup: second boy on roof, kite on other side; KL=h where... scheme says h+20 over 60 = sin30, so h=10 is height above building? Then height of kite = 30. Candidate's h = height of kite = 30 directly \u2014 correct and valid! sin30 = height/60 = 30/60. Valid.\n\nStep [2] objective: h=10 (height above building level). Candidate doesn't compute that. But equivalent? Candidate's route avoids it. Step [2] marks 0.5 for getting h=10 in \u0394KPB. Candidate's working sin30=h/60 gives kite height directly \u2014 that's a valid alternative achieving the same as steps [2]+[5] combined? Step [5] is height of kite = 30. Candidate demonstrates that. Award [5]? Candidate's method: sin30 = kite height/60 \u2192 30. Valid. So [5] awarded (1 mark). [2]: h=10 not computed; candidate's alternative avoids it \u2014 but [2]'s objective is intermediate h=10. Per rules, don't require unnecessary intermediates. But [2] and [5] are separate marks; candidate's route achieves [5]'s objective. [2]'s objective (h=10) not demonstrated. Hmm, could award [2] as equivalent? The candidate's equation sin30=h/60 is essentially the same equation with h meaning kite height. I'd award [2]? The scheme's [2] is (h+20)/60=1/2 \u2192 h=10. Candidate's is h/60=1/2 \u2192 h=30. Different but both valid given different h definitions. The marking objective of [2] is using sine in the string triangle. Candidate does that. I'll award [2] as equivalent (REVIEW maybe). Actually safer: award [2] since sine relation correctly used. But then [5] also awarded \u2014 double counting? [5] is final height 30 m, candidate states it. Both objectives met. OK.\n\n[3]: y=30\u221a3=51.9 horizontal distance of first boy \u2014 not computed. Not awarded.\n[4]: x=10 via tan45: candidate computes distance of second boy =10, but labels it as first boy's distance. The computation tan45=(30-20)/x \u2192 x=10 is the second boy's distance from base, which matches scheme's x=10 (\u0394KLM, first boy? scheme: KL=h=10, x = distance... scheme [4] x=10, [6] total = 51.9+10). Actually scheme's x is first boy's distance from building base? KLM: K kite, L below kite on ground, M... h=10 above building? Confusing. Scheme [4]: 10/x = tan45 \u2192 x=10, that's horizontal distance from kite's vertical foot to... the second boy? Then [6] distance of first boy = 51.9+10 = 61.9. Hmm, first boy is at 51.9 from kite foot; building is 10 from kite foot on other side; so first boy's distance from building base = 51.9+10=61.9. So scheme's x=10 is second boy's distance from building base. Candidate computed exactly that: tan45=(30-20)/x \u2192 x=10. Correct! Award [4].\n\n[6]: 61.9 \u2014 candidate says 10. Not awarded.\n[1]: variables defined: candidate defines h and x but not y, and h/x meanings differ. Partial? \"Let KL=h, CP=x & PB=y\" \u2014 candidate defines two of three. Award partial? Marking point 0.5; candidate defined h and x (though x misassigned). I'd say attempted, not fully awarded \u2014 award? Definitions h (kite height) and x present, y missing. Strictly not matching. Not awarded, attempted true.\n[0]: no figure. Not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate misreads: uses sin30 to get h=30 directly (wrong\u2014should be h+20=30, h=10). No figure. Let h defined as height of kite... E0006-E0008: sin30 = h/60 \u2192 h=30. That's wrong (should be h+20). Step [2] objective: h=10 \u2014 not achieved. Step [3]: y=30\u221a3 \u2014 not present. Step [4]: x=10 via tan45 \u2014 candidate got x=10 but with wrong setup (used height of kite 30, distance of second boy labeled x but question asks first boy). Actually candidate's x is \"distance of first boy from base\" but computed using second boy's geometry \u2014 inconsistent. Step [4] objective: x=10 from tan45 in \u0394KLM. Candidate computed 10 via tan45 = (30-20)/x. Mathematically the equation tan45=10/x gives x=10, but the 10 came from wrong h. Hmm, the step's objective is x=10 via tan45 \u2014 candidate demonstrates tan45 = (h-20)/x = 10/x \u2192 x=10. The value 10 is wrong (should be h=10, so h-20 negative). Actually correct: kite height 30, building 20, so kite is 10 above building top \u2014 wait correct h=30? Let's check: string 60 at 30\u00b0: vertical component = 30 = height of kite. Yes! Height of kite = 30 m. Official scheme says h+20=30 \u2192 h=10, height of kite = 30. Wait scheme [5]: height = 10+20=30. So kite height is 30 m. Candidate got h=30 correctly via direct sin30 (kite height = 30, no +20 needed since boy on ground). Actually official setup: second boy on roof, kite on other side; KL=h where... scheme says h+20 over 60 = sin30, so h=10 is height above building? Then height of kite = 30. Candidate's h = height of kite = 30 directly \u2014 correct and valid! sin30 = height/60 = 30/60. Valid.\n\nStep [2] objective: h=10 (height above building level). Candidate doesn't compute that. But equivalent? Candidate's route avoids it. Step [2] marks 0.5 for getting h=10 in \u0394KPB. Candidate's working sin30=h/60 gives kite height directly \u2014 that's a valid alternative achieving the same as steps [2]+[5] combined? Step [5] is height of kite = 30. Candidate demonstrates that. Award [5]? Candidate's method: sin30 = kite height/60 \u2192 30. Valid. So [5] awarded (1 mark). [2]: h=10 not computed; candidate's alternative avoids it \u2014 but [2]'s objective is intermediate h=10. Per rules, don't require unnecessary intermediates. But [2] and [5] are separate marks; candidate's route achieves [5]'s objective. [2]'s objective (h=10) not demonstrated. Hmm, could award [2] as equivalent? The candidate's equation sin30=h/60 is essentially the same equation with h meaning kite height. I'd award [2]? The scheme's [2] is (h+20)/60=1/2 \u2192 h=10. Candidate's is h/60=1/2 \u2192 h=30. Different but both valid given different h definitions. The marking objective of [2] is using sine in the string triangle. Candidate does that. I'll award [2] as equivalent (REVIEW maybe). Actually safer: award [2] since sine relation correctly used. But then [5] also awarded \u2014 double counting? [5] is final height 30 m, candidate states it. Both objectives met. OK.\n\n[3]: y=30\u221a3=51.9 horizontal distance of first boy \u2014 not computed. Not awarded.\n[4]: x=10 via tan45: candidate computes distance of second boy =10, but labels it as first boy's distance. The computation tan45=(30-20)/x \u2192 x=10 is the second boy's distance from base, which matches scheme's x=10 (\u0394KLM, first boy? scheme: KL=h=10, x = distance... scheme [4] x=10, [6] total = 51.9+10). Actually scheme's x is first boy's distance from building base? KLM: K kite, L below kite on ground, M... h=10 above building? Confusing. Scheme [4]: 10/x = tan45 \u2192 x=10, that's horizontal distance from kite's vertical foot to... the second boy? Then [6] distance of first boy = 51.9+10 = 61.9. Hmm, first boy is at 51.9 from kite foot; building is 10 from kite foot on other side; so first boy's distance from building base = 51.9+10=61.9. So scheme's x=10 is second boy's distance from building base. Candidate computed exactly that: tan45=(30-20)/x \u2192 x=10. Correct! Award [4].\n\n[6]: 61.9 \u2014 candidate says 10. Not awarded.\n[1]: variables defined: candidate defines h and x but not y, and h/x meanings differ. Partial? \"Let KL=h, CP=x & PB=y\" \u2014 candidate defines two of three. Award partial? Marking point 0.5; candidate defined h and x (though x misassigned). I'd say attempted, not fully awarded \u2014 award? Definitions h (kite height) and x present, y missing. Strictly not matching. Not awarded, attempted true.\n[0]: no figure. Not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124344925,
+                        "endTime": 1798124359870,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "71ae173faa3da80d6c050636e85555c8",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000452758",
+              "marketCost": "0.000452758",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000452758",
+              "inferenceCost": "0.000452758",
+              "inputInferenceCost": "0.00010686",
+              "outputInferenceCost": "0.000345898",
+              "generationId": "gen_01MAM905J68WAYS409GE4Y1EFX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1644,
+      "completion_tokens": 1594,
+      "total_tokens": 3238,
+      "cost": 0.000452758,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1242,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000452758,
+      "gateway_cost": 0.000452758
+    },
+    "system_fingerprint": "fp_z5zj1mpncy",
+    "generationId": "gen_01MAM905J68WAYS409GE4Y1EFX"
+  }
+}

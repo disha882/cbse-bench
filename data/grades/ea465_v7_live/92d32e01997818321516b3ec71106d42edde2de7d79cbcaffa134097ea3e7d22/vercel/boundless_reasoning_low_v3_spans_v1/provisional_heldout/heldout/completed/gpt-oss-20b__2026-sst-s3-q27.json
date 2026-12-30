@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-sst-s3-q27",
+    "job": "f3318d67001fe08264841c8fe50d5382820316ecdf5425ac6b88c8fe0e996e6e",
+    "candidate": "78c8075a8a0c59875d2fe72b049c0c218601b5a7b926945425a0f419aa89bf43",
+    "prompt_sha256": "5a26b0289b0df830f7936d132a8b3286f7262033949c949f3dfacfbd7152331c",
+    "request": "e29f27662026cc7a431c750a33799e7b7fc6048c1e5105ac564af1a76b9fbb0e",
+    "reserved": 5036,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s3-q27",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "27.1",
+        "choice": "",
+        "step": "The basic principles of democracy believe in power sharing, so power should be shared.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of democracy's principle of power sharing; only abuse/tyranny argued."
+      },
+      {
+        "step_index": 1,
+        "part": "27.1",
+        "choice": "",
+        "step": "It might lead to dictatorship.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Concentration of power leads to tyranny (dictatorship) \u2014 equivalent."
+      },
+      {
+        "step_index": 2,
+        "part": "27.2",
+        "choice": "",
+        "step": "To accommodate social diversity.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Protects minority rights \u2248 accommodating social diversity. REVIEW: borderline mapping."
+      },
+      {
+        "step_index": 3,
+        "part": "27.2",
+        "choice": "",
+        "step": "To avoid conflicts.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Stability mentioned but conflict avoidance not explicit; cap of 1 for 27.2 already used."
+      },
+      {
+        "step_index": 4,
+        "part": "27.3",
+        "choice": "",
+        "step": "It strengthens the right of the people.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Strengthens rights of people not stated."
+      },
+      {
+        "step_index": 5,
+        "part": "27.3",
+        "choice": "",
+        "step": "It makes govt more accountable.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Institutionalised checks and balances imply greater accountability."
+      },
+      {
+        "step_index": 6,
+        "part": "27.3",
+        "choice": "",
+        "step": "Local people have better knowledge of problems in their localities.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Local knowledge of local problems not mentioned."
+      },
+      {
+        "step_index": 7,
+        "part": "27.3",
+        "choice": "",
+        "step": "It helps people to directly participate in decision making.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Avenues for citizen participation in policy/decision making."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1697,
+      "completion_tokens": 617,
+      "total_tokens": 2314,
+      "cost": 0.000244194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 200,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000244194,
+      "gateway_cost": 0.000244194
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:18:25Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of democracy's principle of power sharing; only abuse/tyranny argued.\",\"evidence\":\"Because concentration of power in a single person or group leads to abuse, tyranny, and lack of accountability. It also stifles diverse viewpoints, reduces checks and balances, and hampers the ability of the state to respond to the needs of a plural society.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Concentration of power leads to tyranny (dictatorship) \u2014 equivalent.\",\"evidence\":\"Because concentration of power in a single person or group leads to abuse, tyranny, and lack of accountability. It also stifles diverse viewpoints, reduces checks and balances, and hampers the ability of the state to respond to the needs of a plural society.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Protects minority rights \u2248 accommodating social diversity. REVIEW: borderline mapping.\",\"evidence\":\"Power sharing distributes authority among multiple institutions or groups, ensuring that no single entity can dominate. It promotes accountability, protects minority rights, encourages participation, and enhances stability by preventing the concentration of power that can lead to autocracy.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Stability mentioned but conflict avoidance not explicit; cap of 1 for 27.2 already used.\",\"evidence\":\"Power sharing distributes authority among multiple institutions or groups, ensuring that no single entity can dominate. It promotes accountability, protects minority rights, encourages participation, and enhances stability by preventing the concentration of power that can lead to autocracy.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Strengthens rights of people not stated.\",\"evidence\":\"Institutions of self\u2011government (e.g., elected legislatures, local bodies, independent judiciary) provide structured avenues for citizen participation. They institutionalise checks and balances, allow for representation of diverse interests, and enable citizens to influence policy through elections and deliberation. This decentralised, participatory framework deepens democratic legitimacy and\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Institutionalised checks and balances imply greater accountability.\",\"evidence\":\"Institutions of self\u2011government (e.g., elected legislatures, local bodies, independent judiciary) provide structured avenues for citizen participation. They institutionalise checks and balances, allow for representation of diverse interests, and enable citizens to influence policy through elections and deliberation. This decentralised, participatory framework deepens democratic legitimacy and\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Local knowledge of local problems not mentioned.\",\"evidence\":\"Institutions of self\u2011government (e.g., elected legislatures, local bodies, independent judiciary) provide structured avenues for citizen participation. They institutionalise checks and balances, allow for representation of diverse interests, and enable citizens to influence policy through elections and deliberation. This decentralised, participatory framework deepens democratic legitimacy and\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Avenues for citizen participation in policy/decision making.\",\"evidence\":\"Institutions of self\u2011government (e.g., elected legislatures, local bodies, independent judiciary) provide structured avenues for citizen participation. They institutionalise checks and balances, allow for representation of diverse interests, and enable citizens to influence policy through elections and deliberation. This decentralised, participatory framework deepens democratic legitimacy and\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond capped items.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "954fc4ae23b9e914c3091efe1289cf75ac34beda5d39936bdf99248563f55bf7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "51a74c9e824ed7a899bb046b3c7b356b31cea4ec3f5b32c34942bb170375994b",
+      "answer_sha256": "3ebd8546199f2eb25c3c5367645d83aac85fee51bc6af13f630888528303bcff",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "e29f27662026cc7a431c750a33799e7b7fc6048c1e5105ac564af1a76b9fbb0e",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "baa25fdc8d6c20ece43a9c3879c15bfe08ac4e00889864766f41722e8caf75a9"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMDHCXTWJNTFEEQQ1WBHWX4",
+    "object": "chat.completion",
+    "created": 1798129106,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"No mention of democracy's principle of power sharing; only abuse/tyranny argued.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Concentration of power leads to tyranny (dictatorship) \u2014 equivalent.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Protects minority rights \u2248 accommodating social diversity. REVIEW: borderline mapping.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Stability mentioned but conflict avoidance not explicit; cap of 1 for 27.2 already used.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Strengthens rights of people not stated.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Institutionalised checks and balances imply greater accountability.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Local knowledge of local problems not mentioned.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Avenues for citizen participation in policy/decision making.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond capped items.\"}]}]}",
+          "reasoning": "27.1: E0002 mentions tyranny/dictatorship \u2192 item 1. Item 0 (democracy believes in power sharing)? E0002 mentions stifles diverse viewpoints... not really. Award item 1 only (cap 1).\n27.2: E0004: prevents autocracy/conflict? \"enhances stability by preventing concentration\" \u2014 to avoid conflicts? Not explicit. \"protects minority rights\" ~ accommodate diversity? Weak. Stability/avoid autocracy could map to avoid conflicts \u2014 REVIEW. I'll award item 3 (avoid conflicts via stability) \u2014 hmm. \"protects minority rights\" \u2248 accommodate social diversity \u2014 award item 2. Cap 1. Choose item 2 with REVIEW maybe. I'll award item 2.\n27.3: E0006: citizen participation \u2192 item 7 (direct participation in decision making) and accountability via checks and balances \u2192 item 5. Cap 2. Award 7 and 5.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "27.1: E0002 mentions tyranny/dictatorship \u2192 item 1. Item 0 (democracy believes in power sharing)? E0002 mentions stifles diverse viewpoints... not really. Award item 1 only (cap 1).\n27.2: E0004: prevents autocracy/conflict? \"enhances stability by preventing concentration\" \u2014 to avoid conflicts? Not explicit. \"protects minority rights\" ~ accommodate diversity? Weak. Stability/avoid autocracy could map to avoid conflicts \u2014 REVIEW. I'll award item 3 (avoid conflicts via stability) \u2014 hmm. \"protects minority rights\" \u2248 accommodate social diversity \u2014 award item 2. Cap 1. Choose item 2 with REVIEW maybe. I'll award item 2.\n27.3: E0006: citizen participation \u2192 item 7 (direct participation in decision making) and accountability via checks and balances \u2192 item 5. Cap 2. Award 7 and 5.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798129103829,
+                        "endTime": 1798129106658,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "43c30fd7a48ede6ee54ba91bed5de9ee",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000244194",
+              "marketCost": "0.000244194",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000244194",
+              "inferenceCost": "0.000244194",
+              "inputInferenceCost": "0.000110305",
+              "outputInferenceCost": "0.000133889",
+              "generationId": "gen_01MAMDHCXTWJNTFEEQQ1WBHWX4"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1697,
+      "completion_tokens": 617,
+      "total_tokens": 2314,
+      "cost": 0.000244194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 200,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000244194,
+      "gateway_cost": 0.000244194
+    },
+    "system_fingerprint": "fp_aem6zliu27",
+    "generationId": "gen_01MAMDHCXTWJNTFEEQQ1WBHWX4"
+  }
+}

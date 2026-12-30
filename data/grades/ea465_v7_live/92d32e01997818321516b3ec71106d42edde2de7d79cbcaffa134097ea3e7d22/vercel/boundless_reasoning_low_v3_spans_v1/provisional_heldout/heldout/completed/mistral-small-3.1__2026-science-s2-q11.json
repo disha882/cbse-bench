@@ -1,0 +1,230 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s2-q11",
+    "job": "5d8868f2d38280571e1a8e43570a204e0e3a4d70ab19c95eb78efaa6f41920ab",
+    "candidate": "4ac7f0f4a447dfb0f5f99ad42704319b3069aaf486508c8d18d58dc92b9b8fd7",
+    "prompt_sha256": "db9806d4b1bccdaa4981c449443927c4d7517fc4a0f7d60b1208610161b79abd",
+    "request": "e6e95abf825559c04631a6fc91c97221359b183c5af029c5b5579509a8db19d8",
+    "reserved": 5587,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q11",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Variation provides chance for species to survive under unfavourable / changing environmental conditions.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States variation allows survival under changing environmental conditions."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "e.g. if there were a population of bacteria living in temperate waters and if water temperature increased by global warming, most of these bacteria would die but the few variants resistant to heat would survive and grow further.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Beetle example is a valid alternative example, but official step requires the bacteria/heat example; credit goes under other relevant instead."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1203,
+      "completion_tokens": 166,
+      "total_tokens": 1369,
+      "cost": 0.000114217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000114217,
+      "gateway_cost": 0.000114217
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:03:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States variation allows survival under changing environmental conditions.\",\"evidence\":\"Variation is crucial for the survival of species over time because it allows organisms to adapt to changing environments. This is a key principle of natural selection, as proposed by Charles Darwin.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Beetle example is a valid alternative example, but official step requires the bacteria/heat example; credit goes under other relevant instead.\",\"evidence\":\"Consider a population of beetles living in a forest. Some beetles are green, while others are brown. If a fire occurs and the forest becomes predominantly blackened and brown, the green beetles will be more visible to predators and thus have a lower survival rate. In contrast, the brown beetles will blend in better with the new environment, increasing their chances of survival and reproduction.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid alternative example (beetles/camouflage) illustrating survival of variants.\",\"evidence\":\"Consider a population of beetles living in a forest. Some beetles are green, while others are brown. If a fire occurs and the forest becomes predominantly blackened and brown, the green beetles will be more visible to predators and thus have a lower survival rate. In contrast, the brown beetles will blend in better with the new environment, increasing their chances of survival and reproduction.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4534f9d61e5b6489a6109ad9cbf91a1360127577e7537b434f4270abf98572ac",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b0197ce6d79d947da1cd74a4f79a8c7177972a77c25dd7adee038849726812f2",
+      "answer_sha256": "9e1701fd1f51490dc7ee29ae877f8040f1ddf7a9957742b9a28d85caf70ddc03",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "e6e95abf825559c04631a6fc91c97221359b183c5af029c5b5579509a8db19d8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1d5c9b576bfe8b9dd42cf102c6ca51330f1cf3f8ff2462c686766981bc3afb4d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKHG32F9E39G5RCHT92SNA",
+    "object": "chat.completion",
+    "created": 1798135400,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States variation allows survival under changing environmental conditions.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Beetle example is a valid alternative example, but official step requires the bacteria/heat example; credit goes under other relevant instead.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Valid alternative example (beetles/camouflage) illustrating survival of variants.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135398529,
+                        "endTime": 1798135400674,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "06bca79d84cbb9e5ecc9142326e0591a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000114217",
+              "marketCost": "0.000114217",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000114217",
+              "inferenceCost": "0.000114217",
+              "inputInferenceCost": "0.000078195",
+              "outputInferenceCost": "0.000036022",
+              "generationId": "gen_01MAMKHG32F9E39G5RCHT92SNA"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1203,
+      "completion_tokens": 166,
+      "total_tokens": 1369,
+      "cost": 0.000114217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000114217,
+      "gateway_cost": 0.000114217
+    },
+    "system_fingerprint": "fp_lt45xrlapc",
+    "generationId": "gen_01MAMKHG32F9E39G5RCHT92SNA"
+  }
+}

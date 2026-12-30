@@ -1,0 +1,275 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s3-q36",
+    "job": "d1227b46daa3ccd0a70b2ba283ed660bdb876e7fedc47d377a1c445799d940ff",
+    "candidate": "082791acf4a9715d46458c66fa8ffc3c1dece952908a2bfebf66c0c41550a25d",
+    "prompt_sha256": "257d4fb3ebd8c913e30203fc2a2f2fd82fad2abe2911bfee61720ee5dec98794",
+    "request": "67f9ebfdbe224e5083cf323e1fa91f21c7fac8320ab0e81b1afde2fefec56d4c",
+    "reserved": 5627,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q36",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Globalisation is the process of rapid integration or interconnection between countries.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No definition of globalisation as integration/interconnection between countries given."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "MNC's have been looking for locations around the world which would be cheap for their production. Foreign investment by MNC's in these countries has been rising",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "MNCs set up production in locations with cheap labour/resources; foreign investment implied."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "MNC's setup production jointly with some of the local companies.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Joint production with local companies not mentioned."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "They sell their products across the globe.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Selling products across the globe not stated."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "A large part of the foreign trade is also controlled by the MNCs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "MNC control of foreign trade not mentioned."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1269,
+      "completion_tokens": 415,
+      "total_tokens": 1684,
+      "cost": 0.00017254,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 146,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00017254,
+      "gateway_cost": 0.00017254
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:42:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No definition of globalisation as integration/interconnection between countries given.\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"MNCs set up production in locations with cheap labour/resources; foreign investment implied.\",\"evidence\":\"1.  **Role of MNCs:** Multinational Corporations (MNCs) spread their production processes across different countries to reduce costs and increase efficiency. They set up offices and factories in locations where they can access cheap labor and resources.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Joint production with local companies not mentioned.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Selling products across the globe not stated.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"MNC control of foreign trade not mentioned.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Interconnected production chains linking national economies is a valid relevant point.\",\"evidence\":\"2.  **Integration of Production Chains:** By designing products in one country, manufacturing components in another, and assembling them in a third, MNCs create a complex, interconnected web of production that links various national economies.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3d0d2b0df24d3d558c1385e46797f926a04110fa162556a6448eb804aa00696a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d2342ac8b8126bd5f425906a64eadf0e2b270f929c76604f05240e1589df85f8",
+      "answer_sha256": "e3b0fd047d20d5e97e4c7fb26152f25d9dbe60ef755bbfee0575b739f3c05ef6",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "67f9ebfdbe224e5083cf323e1fa91f21c7fac8320ab0e81b1afde2fefec56d4c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "fdf6a76dc1a264bc2fe49930f7ec1c6a2a8294dcb74cc47547c9c48e109c4ae7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM81A2YHJDWVJ2XZD8XHKQK",
+    "object": "chat.completion",
+    "created": 1798123337,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No definition of globalisation as integration/interconnection between countries given.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"MNCs set up production in locations with cheap labour/resources; foreign investment implied.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Joint production with local companies not mentioned.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Selling products across the globe not stated.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"MNC control of foreign trade not mentioned.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Interconnected production chains linking national economies is a valid relevant point.\"}]}]}",
+          "reasoning": "Award 3 points: E0002 (MNCs cheap locations ~item1), E0003 (interconnected production ~item2 or other), E0004 (flow of capital/investment ~item1/other). Items: 0 definition not given; 1 MNCs cheap locations \u2014 yes E0002; 2 setup production jointly with local companies \u2014 not exactly; 3 sell products across globe \u2014 not stated; 4 foreign trade controlled by MNCs \u2014 no; 5 other relevant \u2014 E0003/E0004. Any 3: items 1, 5 (two other points? only one other point allowed). So award item1 and item5 = 2 marks.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award 3 points: E0002 (MNCs cheap locations ~item1), E0003 (interconnected production ~item2 or other), E0004 (flow of capital/investment ~item1/other). Items: 0 definition not given; 1 MNCs cheap locations \u2014 yes E0002; 2 setup production jointly with local companies \u2014 not exactly; 3 sell products across globe \u2014 not stated; 4 foreign trade controlled by MNCs \u2014 no; 5 other relevant \u2014 E0003/E0004. Any 3: items 1, 5 (two other points? only one other point allowed). So award item1 and item5 = 2 marks.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123333771,
+                        "endTime": 1798123337446,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "dc4ccb5bee74ada91c05d752e1c2b411",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00017254",
+              "marketCost": "0.00017254",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00017254",
+              "inferenceCost": "0.00017254",
+              "inputInferenceCost": "0.000082485",
+              "outputInferenceCost": "0.000090055",
+              "generationId": "gen_01MAM81A2YHJDWVJ2XZD8XHKQK"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1269,
+      "completion_tokens": 415,
+      "total_tokens": 1684,
+      "cost": 0.00017254,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 146,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00017254,
+      "gateway_cost": 0.00017254
+    },
+    "system_fingerprint": "fp_zw1e56do5a",
+    "generationId": "gen_01MAM81A2YHJDWVJ2XZD8XHKQK"
+  }
+}

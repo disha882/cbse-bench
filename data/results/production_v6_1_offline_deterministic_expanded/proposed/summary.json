@@ -1,0 +1,79 @@
+{
+  "completed": {
+    "blank": 6,
+    "by_model": {
+      "gemini-3.5-flash-lite": 658,
+      "gemma-4-26b": 301,
+      "glm-4.7-flash": 509,
+      "gpt-oss-120b": 686,
+      "gpt-oss-20b": 684,
+      "llama-4-scout": 247,
+      "meta-muse-ember": 708,
+      "minimax-m3.1-flash": 631,
+      "mistral-small-3.1": 620,
+      "nemotron-lightning": 584
+    },
+    "mcq": 5622,
+    "total": 5628
+  },
+  "current_totals": {
+    "eligible": 16700,
+    "excluded": 2604,
+    "pending": 16700,
+    "processed": 2604,
+    "unprocessed": 14096,
+    "valid": 0
+  },
+  "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+  "executed": true,
+  "generated_at": "2026-12-20T12:48:53Z",
+  "historical_files_changed": false,
+  "judge_model": "z-ai/glm-5.3-flash",
+  "judge_prompt_version": "auto_marker_v6_evidence_any_n_attempts",
+  "judge_provider": "nvidia",
+  "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+  "network_calls": 0,
+  "notes": [
+    "New grades use only existing deterministic auto_marker rules for blank answers and unambiguous MCQ/assertion-reason answers.",
+    "GLM 5.3 Flash remains the only configured LLM judge; no API calls were made.",
+    "Historical grade and result files were not modified.",
+    "Two pending blank records had old failed_request rows; in the proposed aggregation the new isolated blank_answer grades supersede them."
+  ],
+  "output_paths": {
+    "isolated_grades": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\grades\\production_v6_1_offline_deterministic_expanded",
+    "proposed_results": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_offline_deterministic_expanded\\proposed"
+  },
+  "phase": "expanded",
+  "proposed_totals": {
+    "eligible": 16700,
+    "excluded": 2077,
+    "pending": 11072,
+    "processed": 7705,
+    "unprocessed": 8995,
+    "valid": 5628
+  },
+  "rejected": {
+    "by_model": {
+      "gemini-3.5-flash-lite": 1012,
+      "gemma-4-26b": 1369,
+      "glm-4.7-flash": 1161,
+      "gpt-oss-120b": 984,
+      "gpt-oss-20b": 986,
+      "llama-4-scout": 1423,
+      "meta-muse-ember": 962,
+      "minimax-m3.1-flash": 1039,
+      "mistral-small-3.1": 1050,
+      "nemotron-lightning": 1086
+    },
+    "by_reason": {
+      "ambiguous_mcq": 1370,
+      "candidate_status_error": 4,
+      "missing_candidate_answer": 1356,
+      "not_deterministic_subjective_or_other": 8285,
+      "provenance_mismatch": 57
+    },
+    "total": 11072
+  },
+  "release": "v6_verified_1",
+  "scoring_engine_version": "scoring_engine_v6_1_verified_or"
+}

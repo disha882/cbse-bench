@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-sst-s4-q5",
+    "job": "2a5107abc1d1e67a24fe262b6bf257704658094cbcd27aca8a70cb2fb044af8a",
+    "candidate": "9977304f947e6d07d27bda3502b8ba1174b6dc9c6700444d9813b6abfb83a542",
+    "prompt_sha256": "77b22c30d709e25a6a47229d0200c9274e70b1783439ee274b346024417b31a5",
+    "request": "9ecac51be1ddef1935172fd51121d6684947d3e79b4c7fb6242ab48327a6e299",
+    "reserved": 5857,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q5",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "(i) Common food such as potatoes, soya, groundnuts, maize, tomatoes, chillies, sweet potatoes etc. are believed to be introduced in Europe and Asia from America.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Potatoes from South America introduced to Europe \u2014 matches scheme point (i)."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "(ii) Spaghetti and noodles travelled west from China.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Noodles from China spread through trade routes \u2014 matches scheme point (ii)."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "(i) The silk routes are example of pre-modern trade and cultural links between distant parts of the world.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "(ii) Chinese silk, pottery and textiles from India and Southeast Asia travelled to Europe and precious metals flowed from Europe to Asia.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "(iii) Early Christian missionaries and Muslim preachers travelled this route to Asia.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "(iv) Buddhism emerged from eastern India and spread in several directions through intersecting points on the silk routes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1507,
+      "completion_tokens": 304,
+      "total_tokens": 1811,
+      "cost": 0.000163923,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000163923,
+      "gateway_cost": 0.000163923
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:49:43Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Potatoes from South America introduced to Europe \u2014 matches scheme point (i).\",\"evidence\":\"The introduction of potatoes from South America to Europe is a significant example. Potatoes, native to the Andean region of South America, were introduced to Europe in the 16th century. They became a staple crop in many European countries, particularly in Ireland and Germany, transforming their cuisines and agricultural practices.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Noodles from China spread through trade routes \u2014 matches scheme point (ii).\",\"evidence\":\"Another example is the spread of spices and noodles. Spices like pepper and cinnamon from India and Southeast Asia were traded extensively with Europe. Similarly, noodles, originating from China, spread to other parts of Asia and beyond through trade routes, influencing local cuisines.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No extra other-relevant point needed; two scheme points already credited.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 244,
+          "end": 577,
+          "quote": "The introduction of potatoes from South America to Europe is a significant example. Potatoes, native to the Andean region of South America, were introduced to Europe in the 16th century. They became a staple crop in many European countries, particularly in Ireland and Germany, transforming their cuisines and agricultural practices."
+        },
+        {
+          "start": 626,
+          "end": 912,
+          "quote": "Another example is the spread of spices and noodles. Spices like pepper and cinnamon from India and Southeast Asia were traded extensively with Europe. Similarly, noodles, originating from China, spread to other parts of Asia and beyond through trade routes, influencing local cuisines."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q5"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c7a23210f379af192054dc39aa58d2dcc04cc5bf390a34e21caa67e8043e2c7f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "54bf67746764cd359fdda816f7df6b85d3111b52b7b5b100f15e026902ee3776",
+      "answer_sha256": "287c6d4919e3fab9e69c11d07c551291091a7919f19f749ec13447cae2472b44",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "9ecac51be1ddef1935172fd51121d6684947d3e79b4c7fb6242ab48327a6e299",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f9171de1e9d6822ae2ec9d623504c62ca84a10373fa7087db8f8695a58c88be6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMFAPZJ70YCR5VAXB55GJ4D",
+    "object": "chat.completion",
+    "created": 1798130984,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Potatoes from South America introduced to Europe \u2014 matches scheme point (i).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Noodles from China spread through trade routes \u2014 matches scheme point (ii).\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No extra other-relevant point needed; two scheme points already credited.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130981898,
+                        "endTime": 1798130984357,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "4a0a655017e0fe4dad2dec4b561a192a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000163923",
+              "marketCost": "0.000163923",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000163923",
+              "inferenceCost": "0.000163923",
+              "inputInferenceCost": "0.000097955",
+              "outputInferenceCost": "0.000065968",
+              "generationId": "gen_01MAMFAPZJ70YCR5VAXB55GJ4D"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1507,
+      "completion_tokens": 304,
+      "total_tokens": 1811,
+      "cost": 0.000163923,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000163923,
+      "gateway_cost": 0.000163923
+    },
+    "system_fingerprint": "fp_5yqrycy2z4",
+    "generationId": "gen_01MAMFAPZJ70YCR5VAXB55GJ4D"
+  }
+}

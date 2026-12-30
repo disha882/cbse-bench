@@ -1,0 +1,359 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s1-q24",
+    "job": "03ae649743336cbd835db7aba9ee2e6240fca2a9ae80a6f712707db0b51feeed",
+    "candidate": "3f6b4c4004a1d9642918eff4475e20cd94d9bb2af376ecead7d90f6107691b12",
+    "prompt_sha256": "e7c1f72b8438e718cd211fd72d7211572fe450ba53627b06604f46ff09447bf3",
+    "request": "f33ed55f912bd622deb76d8841ea581880acffcb6e72fd91c4980bfbbd99ef02",
+    "reserved": 5833,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s1-q24",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "\\tan \\theta = \\frac{24}{7} = \\frac{P}{B} \\text{ Getting, } \\sin \\theta = \\frac{24}{25} \\text{ and } \\cos \\theta = \\frac{7}{25}",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Right triangle with hypotenuse 25, sin=24/25, cos=7/25 shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\therefore \\sin \\theta + \\cos \\theta = \\frac{24}{25} + \\frac{7}{25} = \\frac{31}{25}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sum computed as 31/25; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "\\frac{(1+\\sin \\theta)(1-\\sin \\theta)}{(1+\\cos \\theta)(1-\\cos \\theta)} = \\frac{1-\\sin^2 \\theta}{1-\\cos^2 \\theta}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Expression rewritten as (1-sin^2)/(1-cos^2); not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "= \\frac{\\cos^2 \\theta}{\\sin^2 \\theta} = \\cot^2 \\theta",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Reduced to cot^2 theta via identity; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "= \\left(\\frac{7}{8}\\right)^2 = \\frac{49}{64}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Substituted cot=7/8 giving 49/64; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1902,
+      "completion_tokens": 302,
+      "total_tokens": 2204,
+      "cost": 0.000189164,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189164,
+      "gateway_cost": 0.000189164
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:42:47Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Right triangle with hypotenuse 25, sin=24/25, cos=7/25 shown\",\"evidence\":\"$$h = \\\\sqrt{7^2 + 24^2} = \\\\sqrt{49 + 576} = \\\\sqrt{625} = 25$$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sum computed as 31/25\",\"evidence\":\"$$\\\\sin \\\\theta + \\\\cos \\\\theta = \\\\frac{24}{25} + \\\\frac{7}{25} = \\\\frac{31}{25}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Expression rewritten as (1-sin^2)/(1-cos^2)\",\"evidence\":\"$$\\\\frac{(1+\\\\sin \\\\theta)(1-\\\\sin \\\\theta)}{(1+\\\\cos \\\\theta)(1-\\\\cos \\\\theta)} = \\\\frac{1 - \\\\sin^2 \\\\theta}{1 - \\\\cos^2 \\\\theta}$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Reduced to cot^2 theta via identity\",\"evidence\":\"$$= \\\\frac{\\\\cos^2 \\\\theta}{\\\\sin^2 \\\\theta} = \\\\cot^2 \\\\theta$$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Substituted cot=7/8 giving 49/64\",\"evidence\":\"$$= \\\\left(\\\\frac{7}{8}\\\\right)^2 = \\\\frac{49}{64}$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 201,
+          "end": 262,
+          "quote": "$$h = \\sqrt{7^2 + 24^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25$$"
+        },
+        {
+          "start": 451,
+          "end": 527,
+          "quote": "$$\\sin \\theta + \\cos \\theta = \\frac{24}{25} + \\frac{7}{25} = \\frac{31}{25}$$"
+        }
+      ],
+      "b": [
+        {
+          "start": 1002,
+          "end": 1121,
+          "quote": "$$\\frac{(1+\\sin \\theta)(1-\\sin \\theta)}{(1+\\cos \\theta)(1-\\cos \\theta)} = \\frac{1 - \\sin^2 \\theta}{1 - \\cos^2 \\theta}$$"
+        },
+        {
+          "start": 1231,
+          "end": 1288,
+          "quote": "$$= \\frac{\\cos^2 \\theta}{\\sin^2 \\theta} = \\cot^2 \\theta$$"
+        },
+        {
+          "start": 1335,
+          "end": 1383,
+          "quote": "$$= \\left(\\frac{7}{8}\\right)^2 = \\frac{49}{64}$$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "attempted": true,
+        "reason": "Right triangle with hypotenuse 25, sin=24/25, cos=7/25 shown",
+        "evidence": "$$h = \\sqrt{7^2 + 24^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25$$"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Sum computed as 31/25",
+        "evidence": "$$\\sin \\theta + \\cos \\theta = \\frac{24}{25} + \\frac{7}{25} = \\frac{31}{25}$$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Expression rewritten as (1-sin^2)/(1-cos^2)",
+        "evidence": "$$\\frac{(1+\\sin \\theta)(1-\\sin \\theta)}{(1+\\cos \\theta)(1-\\cos \\theta)} = \\frac{1 - \\sin^2 \\theta}{1 - \\cos^2 \\theta}$$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Reduced to cot^2 theta via identity",
+        "evidence": "$$= \\frac{\\cos^2 \\theta}{\\sin^2 \\theta} = \\cot^2 \\theta$$"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Substituted cot=7/8 giving 49/64",
+        "evidence": "$$= \\left(\\frac{7}{8}\\right)^2 = \\frac{49}{64}$$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1980dec25cf368ba2296d38b4c13eb453c58ac6e044152333686fc174357df58",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d5c0d2f478632dcdc3574faad1069a69d57da0551448cd801f8fa6508e30c238",
+      "answer_sha256": "6d10042019256ac97501d648b882cab5bed8a4981909393ab145a1acfdcd59db",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "f33ed55f912bd622deb76d8841ea581880acffcb6e72fd91c4980bfbbd99ef02",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6d7eee9260a575da81d11480bc9b6f3983e7f6f28a5de1cee1efaf44e84bbeab"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXRN4M0TD302SDA67JY3YY",
+    "object": "chat.completion",
+    "created": 1798112567,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Right triangle with hypotenuse 25, sin=24/25, cos=7/25 shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Sum computed as 31/25\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"Expression rewritten as (1-sin^2)/(1-cos^2)\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"Reduced to cot^2 theta via identity\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0026\",\"reason\":\"Substituted cot=7/8 giving 49/64\"}]}]}",
+          "reasoning": "Both parts attempted; only one should be credited? Rules cap 2 per choice; typically best answer counts, but Python enforces. Evaluate both. Part (a): steps 0,1 correct. Part (b): steps 2,3,4 correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both parts attempted; only one should be credited? Rules cap 2 per choice; typically best answer counts, but Python enforces. Evaluate both. Part (a): steps 0,1 correct. Part (b): steps 2,3,4 correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112564510,
+                        "endTime": 1798112567603,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "038f9dc2c22b0b7221738d5b90f899a6",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000189164",
+              "marketCost": "0.000189164",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000189164",
+              "inferenceCost": "0.000189164",
+              "inputInferenceCost": "0.00012363",
+              "outputInferenceCost": "0.000065534",
+              "generationId": "gen_01MAKXRN4M0TD302SDA67JY3YY"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1902,
+      "completion_tokens": 302,
+      "total_tokens": 2204,
+      "cost": 0.000189164,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189164,
+      "gateway_cost": 0.000189164
+    },
+    "system_fingerprint": "fp_l6t7280zdg",
+    "generationId": "gen_01MAKXRN4M0TD302SDA67JY3YY"
+  }
+}

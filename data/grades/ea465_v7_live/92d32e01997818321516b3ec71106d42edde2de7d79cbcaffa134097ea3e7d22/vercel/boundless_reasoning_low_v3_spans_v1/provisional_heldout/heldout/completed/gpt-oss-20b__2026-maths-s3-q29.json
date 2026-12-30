@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-maths-s3-q29",
+    "job": "8f49cc4c53a2288271a36efb6117bb01e2f3ca57ac19e0dcd86ceb2e2bb86893",
+    "candidate": "1cba8d1f41224cf939237e6794ee5d7de0b908bfa8d434dc29f8c4b3d67896fe",
+    "prompt_sha256": "893902c00d82ed416d124ecbff439742c91015430aa09747626898b77d630920",
+    "request": "1689c8252ad45c48c542539a274ca04cf7d9b803e0be527449c095dcb2595682",
+    "reserved": 5469,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q29",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Let two consecutive negative integers be x and (x + 1)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Let integers be n and n+1"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "x^2 + (x + 1)^2 = 481 \\Rightarrow x^2 + x \u2013 240 = 0",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Forms n^2+n-240=0 equivalent to scheme"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(x + 16)(x \u2013 15) = 0 \\Rightarrow x = \u201316 or 15",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Solves quadratic, roots -16 and 15 via formula"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "x = 15 does not satisfy. So, required integers are \u2013 16 and \u2013 15.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Selects negative solution, answers -16 and -15"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1320,
+      "completion_tokens": 273,
+      "total_tokens": 1593,
+      "cost": 0.000145041,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 81,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000145041,
+      "gateway_cost": 0.000145041
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:05:14Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Let integers be n and n+1\",\"evidence\":\"Let the two consecutive negative integers be \\\\(n\\\\) and \\\\(n+1\\\\).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Forms n^2+n-240=0 equivalent to scheme\",\"evidence\":\"n^2+n-240=0\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Solves quadratic, roots -16 and 15 via formula\",\"evidence\":\"n=\\\\frac{-1\\\\pm31}{2}\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Selects negative solution, answers -16 and -15\",\"evidence\":\"Hence the consecutive negative integers are **\\\\(-16\\\\) and \\\\(-15\\\\)**.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "16c4a4193dadb1e36649ce0cc4d2533f08bac901b2f36e3cc15bccbad6374eb6",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "ab59944d982690b2d53a992ee95dcf9ed880660b24b577fa0f941aab8e8b1fea",
+      "answer_sha256": "5bb422ec6b73e2ebde999dc2db06f434012758dbf104f9cbfe423ff70bdeac39",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1689c8252ad45c48c542539a274ca04cf7d9b803e0be527449c095dcb2595682",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "887af4417c7c0825c307cc30a78d5f914a1fad49f3ee8aae638a8719c33aeffd"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMCS93NYZQZVA0B9NYXGJ4C",
+    "object": "chat.completion",
+    "created": 1798128315,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Let integers be n and n+1\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Forms n^2+n-240=0 equivalent to scheme\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Solves quadratic, roots -16 and 15 via formula\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"Selects negative solution, answers -16 and -15\"}]}]}",
+          "reasoning": "All steps demonstrated: variable definition E0001, equation E0003/E0010, solving gives n=-16 (only negative root; x=15 rejected implicitly by taking negative solution), final answer E0023. Step 2: factorization equivalent \u2014 quadratic solved via formula giving roots -16 and 15 (the +31 root gives 15). E0017 shows both roots. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps demonstrated: variable definition E0001, equation E0003/E0010, solving gives n=-16 (only negative root; x=15 rejected implicitly by taking negative solution), final answer E0023. Step 2: factorization equivalent \u2014 quadratic solved via formula giving roots -16 and 15 (the +31 root gives 15). E0017 shows both roots. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128313486,
+                        "endTime": 1798128315648,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "eaa6f2630dfda30b5b4b01f9253d0ecd",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000145041",
+              "marketCost": "0.000145041",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000145041",
+              "inferenceCost": "0.000145041",
+              "inputInferenceCost": "0.0000858",
+              "outputInferenceCost": "0.000059241",
+              "generationId": "gen_01MAMCS93NYZQZVA0B9NYXGJ4C"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1320,
+      "completion_tokens": 273,
+      "total_tokens": 1593,
+      "cost": 0.000145041,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 81,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000145041,
+      "gateway_cost": 0.000145041
+    },
+    "system_fingerprint": "fp_ole9kd4dhs",
+    "generationId": "gen_01MAMCS93NYZQZVA0B9NYXGJ4C"
+  }
+}

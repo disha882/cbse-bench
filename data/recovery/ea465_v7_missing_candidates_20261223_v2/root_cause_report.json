@@ -1,0 +1,75 @@
+{
+  "total_missing_candidate_main": 282,
+  "offline_recoverable": 22,
+  "genuinely_missing": 260,
+  "by_model": {
+    "gemini-3.5-flash-lite": {
+      "missing_total": 24,
+      "offline_recovered": 8,
+      "genuinely_missing": 16,
+      "original_root_causes": {
+        "truncated_response": 24
+      }
+    },
+    "gemma-4-26b": {
+      "missing_total": 46,
+      "offline_recovered": 5,
+      "genuinely_missing": 41,
+      "original_root_causes": {
+        "missing_response": 38,
+        "truncated_response": 6,
+        "failed_generation": 2
+      }
+    },
+    "glm-4.7-flash": {
+      "missing_total": 7,
+      "offline_recovered": 0,
+      "genuinely_missing": 7,
+      "original_root_causes": {
+        "truncated_response": 7
+      }
+    },
+    "gpt-oss-120b": {
+      "missing_total": 3,
+      "offline_recovered": 3,
+      "genuinely_missing": 0,
+      "original_root_causes": {
+        "truncated_response": 3
+      }
+    },
+    "gpt-oss-20b": {
+      "missing_total": 5,
+      "offline_recovered": 4,
+      "genuinely_missing": 1,
+      "original_root_causes": {
+        "truncated_response": 5
+      }
+    },
+    "minimax-m3.1-flash": {
+      "missing_total": 190,
+      "offline_recovered": 0,
+      "genuinely_missing": 190,
+      "original_root_causes": {
+        "failed_generation": 2,
+        "missing_response": 185,
+        "truncated_response": 3
+      }
+    },
+    "mistral-small-3.1": {
+      "missing_total": 2,
+      "offline_recovered": 0,
+      "genuinely_missing": 2,
+      "original_root_causes": {
+        "truncated_response": 2
+      }
+    },
+    "nemotron-lightning": {
+      "missing_total": 5,
+      "offline_recovered": 2,
+      "genuinely_missing": 3,
+      "original_root_causes": {
+        "truncated_response": 5
+      }
+    }
+  }
+}

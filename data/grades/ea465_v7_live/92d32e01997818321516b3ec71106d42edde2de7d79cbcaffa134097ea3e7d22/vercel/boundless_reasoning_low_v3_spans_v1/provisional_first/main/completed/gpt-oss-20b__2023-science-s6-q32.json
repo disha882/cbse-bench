@@ -1,0 +1,246 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "gpt-oss-20b__2023-science-s6-q32",
+    "job": "2f44789308cbdcbf87fa085ddb24fd2ee3cca8b8b27e714aa4d4f6a378df669f",
+    "candidate": "c226a025285582944d44d0d71f633ed260f56b0f4085ca8415074d5fc3d1c303",
+    "prompt_sha256": "e72606122d683b4161d610296505531a15c5c6db313ed6967e294907c825348a",
+    "request": "1619cf3e1e86307a963e15af3fc51f6b9db445a17d5cff0bbbc93c4ec5d64bb9",
+    "reserved": 1587,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261221_v1/gpt-oss-20b/main/answers.jsonl",
+    "answer_sha256": "78679fa124ef6a36d909293005fa00c593cf82db4204bda2c93a165e892536e7",
+    "candidate_row_sha256": "c226a025285582944d44d0d71f633ed260f56b0f4085ca8415074d5fc3d1c303",
+    "rubric_sha256": "fbaa84f3916080f94bbe29ffd6ef5d44ceabae5c1eb0446140055985ec41662c",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2023-science-s6-q32",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "A solenoid is a coil of many turns of insulated copper wires wrapped closely in the shape of a cylinder",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Describes solenoid as long coil of wire wound helically; equivalent to coil of many turns wrapped closely in cylinder shape."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "When electric current is passed through it",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States solenoid behaves as magnet when current passes through it."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Diagram showing magnetic field pattern inside a solenoid with directions. (Deduct \u00bd mark if direction of current or magnetic field is not marked.)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only a verbal description; no actual diagram with field lines and directions is drawn. REVIEW: text description may be accepted at discretion."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1358,
+      "completion_tokens": 302,
+      "total_tokens": 1660,
+      "cost": 0.000153804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 123,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153804,
+      "gateway_cost": 0.000153804
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:45:26Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Describes solenoid as long coil of wire wound helically; equivalent to coil of many turns wrapped closely in cylinder shape.\",\"evidence\":\"A *solenoid* is a long coil of wire wound in a helical shape. When an electric current flows through the coil, it produces a magnetic field along the axis of the coil.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States solenoid behaves as magnet when current passes through it.\",\"evidence\":\"The solenoid behaves as a magnet only when a current is passing through it.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only a verbal description; no actual diagram with field lines and directions is drawn. REVIEW: text description may be accepted at discretion.\",\"evidence\":\"(If drawn, the lines would be straight, parallel, and pointing from one end of the coil to the other, indicating a uniform magnetic field inside.)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2023-science-s6-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a8c9bb428e9c3054685128bfe38abb1b48fa9fe2f2257192fea800f977ff37ee",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "fbaa84f3916080f94bbe29ffd6ef5d44ceabae5c1eb0446140055985ec41662c",
+      "answer_sha256": "78679fa124ef6a36d909293005fa00c593cf82db4204bda2c93a165e892536e7",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1619cf3e1e86307a963e15af3fc51f6b9db445a17d5cff0bbbc93c4ec5d64bb9",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e32f277bdd68838488e47d3db0294d34e7de34259c6d25bfc4581f861f111147"
+    }
+  },
+  "response": {
+    "id": "gen_01MARRDAMRG047JBY3CFSQWF0N",
+    "object": "chat.completion",
+    "created": 1798274727,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Describes solenoid as long coil of wire wound helically; equivalent to coil of many turns wrapped closely in cylinder shape.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"States solenoid behaves as magnet when current passes through it.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Only a verbal description; no actual diagram with field lines and directions is drawn. REVIEW: text description may be accepted at discretion.\"}]}]}",
+          "reasoning": "Definition: \"long coil of wire wound in helical shape\" \u2014 missing \"insulated copper wire, many turns, cylinder shape\"? It's a coil of wire wound helically \u2014 arguably equivalent. Marking scheme: coil of many turns of insulated copper wire wrapped closely in cylinder. Candidate says \"long coil of wire wound in helical shape\" \u2014 close enough? Helical implies many turns closely. I'd award with slight uncertainty \u2014 award. Item 1: current passed \u2014 yes. Item 2: no actual diagram, only description; \"(If drawn...)\" \u2014 not a figure. Not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Definition: \"long coil of wire wound in helical shape\" \u2014 missing \"insulated copper wire, many turns, cylinder shape\"? It's a coil of wire wound helically \u2014 arguably equivalent. Marking scheme: coil of many turns of insulated copper wire wrapped closely in cylinder. Candidate says \"long coil of wire wound in helical shape\" \u2014 close enough? Helical implies many turns closely. I'd award with slight uncertainty \u2014 award. Item 1: current passed \u2014 yes. Item 2: no actual diagram, only description; \"(If drawn...)\" \u2014 not a figure. Not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798274722489,
+                        "endTime": 1798274727552,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "832e056d8d29e1eb54ee3af0c6b9166f",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000153804",
+              "marketCost": "0.000153804",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000153804",
+              "inferenceCost": "0.000153804",
+              "inputInferenceCost": "0.00008827",
+              "outputInferenceCost": "0.000065534",
+              "generationId": "gen_01MARRDAMRG047JBY3CFSQWF0N"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1358,
+      "completion_tokens": 302,
+      "total_tokens": 1660,
+      "cost": 0.000153804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 123,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153804,
+      "gateway_cost": 0.000153804
+    },
+    "system_fingerprint": "fp_31c1he1egt",
+    "generationId": "gen_01MARRDAMRG047JBY3CFSQWF0N"
+  }
+}

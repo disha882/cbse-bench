@@ -1,0 +1,128 @@
+{
+  "mode": "proposal_only_no_migration",
+  "records": 1542,
+  "counts": {
+    "unaffected_reusable": 60,
+    "deterministically_recoverable_offline": 0,
+    "recoverable_after_batch_identity_verification": 115,
+    "requires_manual_review": 1176,
+    "requires_fresh_judge_evaluation": 191
+  },
+  "by_scope": {
+    "archive": {
+      "unaffected_reusable": 14,
+      "deterministically_recoverable_offline": 0,
+      "recoverable_after_batch_identity_verification": 0,
+      "requires_manual_review": 48,
+      "requires_fresh_judge_evaluation": 21
+    },
+    "consistency": {
+      "unaffected_reusable": 15,
+      "deterministically_recoverable_offline": 0,
+      "recoverable_after_batch_identity_verification": 0,
+      "requires_manual_review": 118,
+      "requires_fresh_judge_evaluation": 44
+    },
+    "controlled": {
+      "unaffected_reusable": 8,
+      "deterministically_recoverable_offline": 0,
+      "recoverable_after_batch_identity_verification": 0,
+      "requires_manual_review": 12,
+      "requires_fresh_judge_evaluation": 12
+    },
+    "mock": {
+      "unaffected_reusable": 6,
+      "deterministically_recoverable_offline": 0,
+      "recoverable_after_batch_identity_verification": 0,
+      "requires_manual_review": 27,
+      "requires_fresh_judge_evaluation": 0
+    },
+    "other_judge": {
+      "unaffected_reusable": 17,
+      "deterministically_recoverable_offline": 0,
+      "recoverable_after_batch_identity_verification": 6,
+      "requires_manual_review": 104,
+      "requires_fresh_judge_evaluation": 90
+    },
+    "pilot": {
+      "unaffected_reusable": 0,
+      "deterministically_recoverable_offline": 0,
+      "recoverable_after_batch_identity_verification": 0,
+      "requires_manual_review": 30,
+      "requires_fresh_judge_evaluation": 9
+    },
+    "primary_initial": {
+      "unaffected_reusable": 0,
+      "deterministically_recoverable_offline": 0,
+      "recoverable_after_batch_identity_verification": 109,
+      "requires_manual_review": 837,
+      "requires_fresh_judge_evaluation": 15
+    }
+  },
+  "reasons": {
+    "Missing validated OR attempt evidence": 1141,
+    "Confirmed blank candidate; deterministic zero unchanged": 14,
+    "Review flag in judge evidence or historical grade": 13,
+    "Matching evaluation signature; verify original CASE-to-answer mapping": 115,
+    "Verified criteria differ from original judge items": 29,
+    "Mock or truncated input; quarantine, do not rejudge automatically": 14,
+    "Verified replay reproduces score": 46,
+    "No stored judge response for nonblank candidate": 156,
+    "Invalid or incomplete judge evaluations": 6,
+    "No unique batch match; do not assign by position": 8
+  },
+  "heldout": 35,
+  "pending": 1482,
+  "pending_originally_counted": 1205,
+  "aggregation_test": {
+    "grades_total": 1483,
+    "valid_grades": 1,
+    "marks_earned": 1.5,
+    "max_marks": 3.0,
+    "score_pct": 50.0,
+    "failed_unresolved": 1482,
+    "manual_review": 0,
+    "subject_breakdown": {
+      "unknown": {
+        "questions": 1483,
+        "valid": 1,
+        "marks_earned": 1.5,
+        "max_marks": 3.0,
+        "score_pct": 50.0
+      }
+    },
+    "type_breakdown": {
+      "unknown": {
+        "questions": 1483,
+        "valid": 1,
+        "marks_earned": 1.5,
+        "max_marks": 3.0,
+        "score_pct": 50.0
+      }
+    }
+  },
+  "identity": {
+    "unique_step_reasons": 1000,
+    "no_response": 184,
+    "direct": 93,
+    "explicit_id": 257,
+    "no_unique_match": 8
+  },
+  "source_hashes": {
+    "data/affected_grades_classified.json": "1faa463b7a531d45c93b6a79b776815a2459ecd410c1f10ad149e20a8dc548bb",
+    "data/grade_recovery_proposal.json": "8795280f7b767d5dd9acd229b32b7717314a88b7bdd3009babaa814ebef5b3ce",
+    "auto_marker.py": "ec3e077818e63d3997c1bafacb1dc5a9a459e481748d06e2df26f586a734d136",
+    "aggregate_production_evaluation.py": "d4e5992ff3b45e7e78732bf5565e2f8061db08241b8b5925df68b39d50e1c9d4",
+    "data\\benchmark\\v6_verified_1\\v6_full2000\\marking_schemes.jsonl": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f"
+  },
+  "manifest_sha256": "cc42942030cc5d86e30105b468a832f72f9a227e4722f546183bcc72a759bebd",
+  "runs_sha256": "4f1dae6f9a608bfda2c5b82d0ec42b77dc0f62c68bbcdcdf95115aacbb8d2051",
+  "notes": [
+    "One-based audit row and grade line. Grade, verified scheme and evaluation hashes use sorted compact JSON UTF-8. Answer and response hashes use exact UTF-8 strings. Source file hashes use raw bytes.",
+    "Unchanged deterministic blanks are reusable in their original scope. Offline recovery denotes a verified score correction. Never pool archives, mocks, controlled, consistency, pilot, held-out or distinct judge runs.",
+    "CASE labels matched by unique step reasons are conditional. Require original request mapping, candidate hash, and unique case binding before release. Never assume position or infer attempts from credit.",
+    "Manual OR review requires candidate work, supporting excerpts and order. Count compulsory parts once. Unresolved OR credit stays provisional. Confirm batch identity before using conditional evidence.",
+    "Fresh evaluation is a technical requirement for automated scoring only, not authorization. Recheck eligibility, remove duplicates and isolate held-out records before considering any further work.",
+    "No proposals are live. All performance flags are false. The aggregation fixture injects full credit into every unresolved row plus one valid 1.5/3 control. Historical source flags remain unchanged."
+  ]
+}

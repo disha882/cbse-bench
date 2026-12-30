@@ -1,0 +1,229 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s4-q34",
+    "job": "8d0eb42214d9fa3e3688f74eaf5a53516e342e6c937087d44b0ee54ce1a02b2a",
+    "candidate": "83d6b761aed2c37dcd107a97ca049ba2d45d3d01de28b36598f88bb806d6f085",
+    "prompt_sha256": "9e53b42f0c6d585a447c1c11a4d71c0fac595d4bcdda7a94d7db5669fe6e3790",
+    "request": "72d3f07e31e7dd427c26871f884421d219caa46d274ba6b692d96d0b4cf73068",
+    "reserved": 5543,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q34",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "1 Volt is the potential difference between two points in a current carrying conductor when one Joule work is done to move a charge of 1Coulomb from one point to the other. / 1V = 1 J / 1 C",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Defines volt as 1 W/A, equivalent to 1 J/C; valid alternative definition. REVIEW: differs in wording from scheme."
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "$V = \\frac{W}{Q} \\implies W = Q \\times V = 1.6 \\times 10^{-19} \\times 100 = 1.6 \\times 10^{-17}\\text{ J}$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Uses W=qV with q=1.6e-19 C and V=100 V, obtaining 1.6e-17 J (sign convention acceptable)."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 276,
+      "total_tokens": 1594,
+      "cost": 0.000145562,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 132,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000145562,
+      "gateway_cost": 0.000145562
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:08:00Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Defines volt as 1 W/A, equivalent to 1 J/C; valid alternative definition. REVIEW: differs in wording from scheme.\",\"evidence\":\"(a) **Volt**: The volt (V) is the unit of potential difference. One volt is the potential difference between two points in a conductor when an electric current of one ampere dissipates one watt of power between those points.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Uses W=qV with q=1.6e-19 C and V=100 V, obtaining 1.6e-17 J (sign convention acceptable).\",\"evidence\":\"\\\\[ W = (-1.6 \\\\times 10^{-19}) \\\\times 100 \\\\]\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "35c7acb305a848cb7b0797ba69546bcbe717bcd98232934ac9e1aaf6293dd2a7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "544df65ed6605272cfec90bd7d84d0e29f05eb358e7f2b540e63fdd07c8ef21a",
+      "answer_sha256": "d88f53ff4f42c97dc777b6dd03481b28a6c9a2f040e03a17fdc140279f7d8957",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "72d3f07e31e7dd427c26871f884421d219caa46d274ba6b692d96d0b4cf73068",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "23c8ecf29347dae1cf8068507c5e713f35ef584dd7fa7f337366a197ec7563d5"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKT00BED6CGZPGZ24R6YPM",
+    "object": "chat.completion",
+    "created": 1798135681,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Defines volt as 1 W/A, equivalent to 1 J/C; valid alternative definition. REVIEW: differs in wording from scheme.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Uses W=qV with q=1.6e-19 C and V=100 V, obtaining 1.6e-17 J (sign convention acceptable).\"}]}]}",
+          "reasoning": "(a) definition given is watt/ampere definition, not 1 J/1 C \u2014 not equivalent? Actually 1 V = 1 W/A = 1 J/(C\u00b7s)/... 1 W/A = 1 J/s / A = 1 J/C. Semantically equivalent? The marking scheme wants 1 J per 1 C. The candidate's definition is a valid alternative definition of volt. It's mathematically equivalent. I'd award with REVIEW? It's a correct definition of volt. Award true.\n\n(b) W = qV, correct calculation, magnitude 1.6e-17 J. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "(a) definition given is watt/ampere definition, not 1 J/1 C \u2014 not equivalent? Actually 1 V = 1 W/A = 1 J/(C\u00b7s)/... 1 W/A = 1 J/s / A = 1 J/C. Semantically equivalent? The marking scheme wants 1 J per 1 C. The candidate's definition is a valid alternative definition of volt. It's mathematically equivalent. I'd award with REVIEW? It's a correct definition of volt. Award true.\n\n(b) W = qV, correct calculation, magnitude 1.6e-17 J. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135676975,
+                        "endTime": 1798135681633,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "89600f1ba5f3710986cf5f865dc5756f",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000145562",
+              "marketCost": "0.000145562",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000145562",
+              "inferenceCost": "0.000145562",
+              "inputInferenceCost": "0.00008567",
+              "outputInferenceCost": "0.000059892",
+              "generationId": "gen_01MAMKT00BED6CGZPGZ24R6YPM"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 276,
+      "total_tokens": 1594,
+      "cost": 0.000145562,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 132,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000145562,
+      "gateway_cost": 0.000145562
+    },
+    "system_fingerprint": "fp_o80x81jnnc",
+    "generationId": "gen_01MAMKT00BED6CGZPGZ24R6YPM"
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-sst-s1-q26",
+    "job": "3d6a14acfe77577ac18a3557882ab29e0a99d085ba1e86db23c142c07ac0f651",
+    "candidate": "1be152b0f97a99775b1a0d72eb0908520bbcae74d4c58de92a0cf5f4192ce9db",
+    "prompt_sha256": "97237410b498352d741fb1c293d23c2ec2dc874c3d24e3d9e77896ed47ec260f",
+    "request": "214282d31ee2f40a0607a3f3bc0aa16ca4cda5d2851e426b37cc9b440b435bde",
+    "reserved": 5805,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q26",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Parties contest elections.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Contesting elections not explained; only voter mobilization mentioned"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Parties put forward different policies and programmes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Policy formulation with example (healthcare) matches putting forward policies and programmes"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "They group a variety of public opinions into a few basic positions, providing direction for government policy-making.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Grouping public opinion into basic positions not explained"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Parties play a decisive role in making laws.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Role in law-making not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Parties recruit leaders, train them, and make them ministers to run the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Recruiting/training leaders and forming government not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Parties that lose elections act as the opposition. They voice alternative views, criticise government failures or wrong policies and mobilise public opinion against government decisions when necessary.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Opposition role not mentioned"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Parties raise and highlight issues, often launching movement. They help to crystallise societal opinions along the lines parties support.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Raising issues/launching movements not explained"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "Parties help people access government machinery and benefit from welfare schemes implemented by the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Access to government machinery/welfare schemes not mentioned"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1386,
+      "completion_tokens": 510,
+      "total_tokens": 1896,
+      "cost": 0.00020076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 136,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00020076,
+      "gateway_cost": 0.00020076
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:43:30Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Contesting elections not explained; only voter mobilization mentioned\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Policy formulation with example (healthcare) matches putting forward policies and programmes\",\"evidence\":\"1. **Policy Formulation and Implementation**: Parties formulate and implement policies that address the needs and concerns of the citizens. For example, a party may campaign on improving healthcare, and once in power, work to implement new healthcare policies.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Grouping public opinion into basic positions not explained\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Role in law-making not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Recruiting/training leaders and forming government not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Opposition role not mentioned\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Raising issues/launching movements not explained\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Access to government machinery/welfare schemes not mentioned\",\"evidence\":null},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Political socialization and mobilization is a valid other relevant function with example\",\"evidence\":\"3. **Political Socialization and Mobilization**: Parties help in political socialization by educating citizens about political issues and mobilizing them to participate in the electoral process. An example is organizing rallies and campaigns to increase voter turnout.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "95752a4e9081099ffdd844c2d0ac835528393bf668d18d4eff865e47440e6727",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f88a773bdeaf1ea0ce6c80aaf21b1680facaff023e2e874dd28a4ca1ab58fa5b",
+      "answer_sha256": "d28be22de2196811a1f21fabdd1bab747c0b1ebca0a21e3629935b4613f73b28",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "214282d31ee2f40a0607a3f3bc0aa16ca4cda5d2851e426b37cc9b440b435bde",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6696520253f2ccf9a76432612c34fb8aa7c37bcd66e380274bc75c742908fa9b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEZ9QR988WJFDSK1SGA4MK",
+    "object": "chat.completion",
+    "created": 1798130611,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Contesting elections not explained; only voter mobilization mentioned\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Policy formulation with example (healthcare) matches putting forward policies and programmes\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Grouping public opinion into basic positions not explained\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Role in law-making not mentioned\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Recruiting/training leaders and forming government not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Opposition role not mentioned\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Raising issues/launching movements not explained\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Access to government machinery/welfare schemes not mentioned\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Political socialization and mobilization is a valid other relevant function with example\"}]}]}",
+          "reasoning": "Map: E0003 \u2192 policies/programmes [1]. E0004 \u2192 representation of views... could map to [2] shaping public opinion? Partially. E0005 \u2192 mobilization, contest elections? \"mobilizing them to participate in electoral process\" \u2014 not exactly contesting elections. Other relevant [8] for mobilization/socialization. Award [1] and [8]. Maybe [2] via representation? [2] is about grouping public opinions into positions \u2014 representation is close but not same. I'll award [1] and [8], flag [2] REVIEW? Keep simple: award [1], [8]; others not attempted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Map: E0003 \u2192 policies/programmes [1]. E0004 \u2192 representation of views... could map to [2] shaping public opinion? Partially. E0005 \u2192 mobilization, contest elections? \"mobilizing them to participate in electoral process\" \u2014 not exactly contesting elections. Other relevant [8] for mobilization/socialization. Award [1] and [8]. Maybe [2] via representation? [2] is about grouping public opinions into positions \u2014 representation is close but not same. I'll award [1] and [8], flag [2] REVIEW? Keep simple: award [1], [8]; others not attempted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130607896,
+                        "endTime": 1798130611861,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "4000db15a29185d70fbaeffb519c7d12",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00020076",
+              "marketCost": "0.00020076",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00020076",
+              "inferenceCost": "0.00020076",
+              "inputInferenceCost": "0.00009009",
+              "outputInferenceCost": "0.00011067",
+              "generationId": "gen_01MAMEZ9QR988WJFDSK1SGA4MK"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1386,
+      "completion_tokens": 510,
+      "total_tokens": 1896,
+      "cost": 0.00020076,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 136,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00020076,
+      "gateway_cost": 0.00020076
+    },
+    "system_fingerprint": "fp_60fssek39n",
+    "generationId": "gen_01MAMEZ9QR988WJFDSK1SGA4MK"
+  }
+}

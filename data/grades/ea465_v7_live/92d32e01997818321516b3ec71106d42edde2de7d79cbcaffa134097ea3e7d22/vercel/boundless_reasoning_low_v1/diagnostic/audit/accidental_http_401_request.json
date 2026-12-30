@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-21T08:30:26.254592+00:00",
+  "event": "accidental_http_401_diagnostic_attempt",
+  "route": "vercel/boundless_reasoning_low_v1",
+  "ticket": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/boundless_reasoning_low_v1/diagnostic/2022-science-s1-q1__full_correct",
+  "inflight_binding_sha256": "1dc4db0a4e99f0d0344ea246f3df46052620e2aa5b1c04817962d6f9c1aeb9e5",
+  "inflight_binding": {
+    "config_version": "boundless_reasoning_low_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "diagnostic",
+    "name": "2022-science-s1-q1__full_correct",
+    "job": "c9194f0e5fc6121e4c28421997a30cd6eeb8a4111ad83f64934e6c68dca69bce",
+    "candidate": "4bcaef0d45dbf0e818e12a0850d8df713f51601fa59e20140a8fe3c8a7ad259b",
+    "prompt_sha256": "f61962c9ff62786ad4f995e348b6ee60b79f68d81f5f3b2483eda7576c0c7249",
+    "request": "5b2ae5b5dcf3cc8a3dce8baf924cd232f001a3fc1dde384e3e44ceb19516e41e",
+    "reserved": 5434,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "ledger_entry_before_removal": {
+    "state": "reserved",
+    "amount": 1321820,
+    "phase": "diagnostic",
+    "request": "5b2ae5b5dcf3cc8a3dce8baf924cd232f001a3fc1dde384e3e44ceb19516e41e",
+    "failure": "ValueError",
+    "reason": "gateway HTTP 401, Retry-After None"
+  },
+  "http_status": 401,
+  "charge_occurred": false,
+  "charge_verification": "Ledger entry remained state=reserved with failure=ValueError; no settled, billed_pending_validation, or billed_failed state and no reported cost was recorded. The reservation was removed and no completion checkpoint was created.",
+  "actions": [
+    "Removed unresolved inflight receipt vercel/boundless_reasoning_low_v1/diagnostic/inflight/2022-science-s1-q1__full_correct.json",
+    "Removed reserved ledger entry without charging the budget"
+  ],
+  "budget_reset_performed": false
+}

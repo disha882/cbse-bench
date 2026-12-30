@@ -1,0 +1,263 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-sst-s5-q35",
+    "job": "f8ffeab17e668916e1552ae70b223555946e203f3841d8dc215e942281bcc4ea",
+    "candidate": "d03f445686d71cfe23983fbd1488c4af062517522303a40caafdc5749cef06af",
+    "prompt_sha256": "cc118e1a3e2e12d2da71ce1a32777abc066ee5e09e953d62325c7eec4e5a056b",
+    "request": "8af4c9e15e296d66cae50f62a6ebe845695d8f2cbce31b741d6d1301be125c06",
+    "reserved": 5688,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q35",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rapid improvement in technology has stimulated the globalisation process. For instance, the past fifty years have seen several improvements in transportation technology. This has made much faster delivery of goods across long distances possible at lower costs.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Transport technology improvements reducing time/cost of moving goods explained."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Telecommunication facilities (tele graph, telephone including mobile phones, fax) are used to contact one another around the world, to access information instantly, and to communicate from remote areas.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Communication technology enabling instant global exchange of information explained."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Support by satellite communication devices has further facilitated information and communication technology.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Satellites only mentioned in passing within communication point, not separately explained; same span already credited for item 1."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The internet has transformed the way we obtain and share information. The Internet also allows us to send instant electronic mail (e-mail) and talk (voice-mail) across the world at negligible costs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Internet only named within communication point, not separately explained; no double-counting of E0003."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1272,
+      "completion_tokens": 496,
+      "total_tokens": 1768,
+      "cost": 0.000190312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 239,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000190312,
+      "gateway_cost": 0.000190312
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:54:39Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Transport technology improvements reducing time/cost of moving goods explained.\",\"evidence\":\"1. **Advancements in transport technology** \u2014 Containers, aircraft, and efficient shipping routes have drastically reduced the time and cost of moving goods and people across borders, making global trade seamless and rapid.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Communication technology enabling instant global exchange of information explained.\",\"evidence\":\"2. **Advancements in communication technology** \u2014 The internet, satellites, and smartphones enable instant exchange of information, facilitating real-time business operations, financial transactions, and cultural interaction across the world.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Satellites only mentioned in passing within communication point, not separately explained; same span already credited for item 1.\",\"evidence\":\"2. **Advancements in communication technology** \u2014 The internet, satellites, and smartphones enable instant exchange of information, facilitating real-time business operations, financial transactions, and cultural interaction across the world.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Internet only named within communication point, not separately explained; no double-counting of E0003.\",\"evidence\":\"2. **Advancements in communication technology** \u2014 The internet, satellites, and smartphones enable instant exchange of information, facilitating real-time business operations, financial transactions, and cultural interaction across the world.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"E-commerce/digital platforms as other relevant point deepening globalisation.\",\"evidence\":\"3. **Digital and e-commerce platforms** \u2014 Online marketplaces and digital payment systems allow businesses and individuals to produce, market, and sell goods/services globally without physical presence, deepening economic integration and interdependence.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "85112cf878a7b28b34652ab2c6f6bd90812f301116cdbfc51b55e47a77c51010",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bf1d0e14bc340ea7e1f3b20b558006de29760783b50dc758ed8dfa46816e93eb",
+      "answer_sha256": "2d60e63226e865033abe642cae0092e518351a26da57cbfb5759940c27f72909",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8af4c9e15e296d66cae50f62a6ebe845695d8f2cbce31b741d6d1301be125c06",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "fe9b3f9672d2b609a28e2733b9d08da8e75b6838edba734ae1ec25a0e5b8f802"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMPF6JQDYH77FZJDAZMDD8J",
+    "object": "chat.completion",
+    "created": 1798138480,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Transport technology improvements reducing time/cost of moving goods explained.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Communication technology enabling instant global exchange of information explained.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Satellites only mentioned in passing within communication point, not separately explained; same span already credited for item 1.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Internet only named within communication point, not separately explained; no double-counting of E0003.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"E-commerce/digital platforms as other relevant point deepening globalisation.\"}]}]}",
+          "reasoning": "Item0: transport \u2014 E0002 yes. Item1: telecommunication \u2014 E0003 covers internet/satellites/smartphones; telegraph/telephone... communication point yes. Item2: satellite \u2014 E0003 mentions satellites. Item3: internet \u2014 E0003 mentions internet. But no double-counting across steps? Rule says don't double-count same evidence. E0003 covers items 1,2,3 \u2014 but each is a distinct point mentioned. Policy: preserve partial credit, don't double-count same evidence. The scheme says any three points. Candidate gives three points: transport, communication, e-commerce. Items 0,1,4(other relevant: e-commerce). Items 2 and 3 are sub-parts of communication \u2014 E0003 mentions satellites and internet briefly. I'd award item1 (communication), item2 (satellite mentioned), item3 (internet mentioned) \u2014 but that's triple-counting one span. Safer: award 0 (E0002), 1 (E0003), 4 (E0003/E0004 e-commerce as other relevant). Items 2,3 not separately explained. Cap 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item0: transport \u2014 E0002 yes. Item1: telecommunication \u2014 E0003 covers internet/satellites/smartphones; telegraph/telephone... communication point yes. Item2: satellite \u2014 E0003 mentions satellites. Item3: internet \u2014 E0003 mentions internet. But no double-counting across steps? Rule says don't double-count same evidence. E0003 covers items 1,2,3 \u2014 but each is a distinct point mentioned. Policy: preserve partial credit, don't double-count same evidence. The scheme says any three points. Candidate gives three points: transport, communication, e-commerce. Items 0,1,4(other relevant: e-commerce). Items 2 and 3 are sub-parts of communication \u2014 E0003 mentions satellites and internet briefly. I'd award item1 (communication), item2 (satellite mentioned), item3 (internet mentioned) \u2014 but that's triple-counting one span. Safer: award 0 (E0002), 1 (E0003), 4 (E0003/E0004 e-commerce as other relevant). Items 2,3 not separately explained. Cap 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798138468985,
+                        "endTime": 1798138480158,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "91b8e9ac904a06b38c57b528bfb13a83",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000190312",
+              "marketCost": "0.000190312",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000190312",
+              "inferenceCost": "0.000190312",
+              "inputInferenceCost": "0.00008268",
+              "outputInferenceCost": "0.000107632",
+              "generationId": "gen_01MAMPF6JQDYH77FZJDAZMDD8J"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1272,
+      "completion_tokens": 496,
+      "total_tokens": 1768,
+      "cost": 0.000190312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 239,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000190312,
+      "gateway_cost": 0.000190312
+    },
+    "system_fingerprint": "fp_7k8kcspi4y",
+    "generationId": "gen_01MAMPF6JQDYH77FZJDAZMDD8J"
+  }
+}

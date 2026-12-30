@@ -1,0 +1,364 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-english-s1-q11",
+    "job": "6c3f0e498e1fb112cda02f130437af8dbb88f0d1bcb805e838f1dcadbd58e137",
+    "candidate": "7abf26009a4c5ec576cc4a1f507484abe7b37dd23c33c238b455ca7f2e1e7df0",
+    "prompt_sha256": "d8c0e4763d0827b5e3d48ef1ff06028b55f5a4b4032177c87a481e09b0286c04",
+    "request": "5ed702240c26b89694422dbe812909c0d397f7f970f283b71118005d71aac76b",
+    "reserved": 5978,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-english-s1-q11",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": 6.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "I",
+        "choice": "a",
+        "step": "Pumphrey's excessive love nearly kills Tricki / She mistakes indulgence for care- Tricki becomes 'a bloated sausage' with 'rheumy eyes'",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part I not attempted; candidate chose II"
+      },
+      {
+        "step_index": 1,
+        "part": "I",
+        "choice": "a",
+        "step": "At surgery too, she continued to send eggs, brandy, and other treats / She ignores Dr. Herriot's advice of giving him exercise and cutting down on chocolates / Love without discipline is harmful",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part I not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "I",
+        "choice": "a",
+        "step": "Real care means setting clear boundaries- importance of saying NO / Spoiling children with excess damages them",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part I not attempted"
+      },
+      {
+        "step_index": 3,
+        "part": "II",
+        "choice": "b",
+        "step": "Matilda borrows a diamond necklace to look rich-loses it / Spends ten years in poverty repaying the debt for its replacement",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Borrowed necklace to fit in at ball, lost it, decade of poverty repaying replacement"
+      },
+      {
+        "step_index": 4,
+        "part": "II",
+        "choice": "b",
+        "step": "Final twist- the original necklace was fake / Matilda sacrificed her youth and health for one night of pretending / She equated worth with wealth/ physical appearance and social status",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Loss of the fake necklace; equated material luxury with self-worth"
+      },
+      {
+        "step_index": 5,
+        "part": "II",
+        "choice": "b",
+        "step": "Irony \u2013 the very thing she desired(the necklace) was fake / The chapter critiques how chasing social status leads to ruin / Pride and superficiality leads to misery / True worth lies in contentment",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Irony of false superficial status; critique of chasing status leading to ruin"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "I",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "I",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "II",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "II",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1713,
+      "completion_tokens": 638,
+      "total_tokens": 2351,
+      "cost": 0.000249791,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 167,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000249791,
+      "gateway_cost": 0.000249791
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:39:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part I not attempted; candidate chose II\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part I not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part I not attempted\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Borrowed necklace to fit in at ball, lost it, decade of poverty repaying replacement\",\"evidence\":\"Her fixation on projecting wealth drives her to borrow a diamond necklace just to fit in at a high-society ministerial ball, prioritizing fleeting social validation over honesty and financial prudence. This obsession proves catastrophic; the loss of the fake necklace forces Matilda and her husband into a decade of debilitating poverty to pay for its replacement.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Loss of the fake necklace; equated material luxury with self-worth\",\"evidence\":\"Her fixation on projecting wealth drives her to borrow a diamond necklace just to fit in at a high-society ministerial ball, prioritizing fleeting social validation over honesty and financial prudence. This obsession proves catastrophic; the loss of the fake necklace forces Matilda and her husband into a decade of debilitating poverty to pay for its replacement.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Irony of false superficial status; critique of chasing status leading to ruin\",\"evidence\":\"Ultimately, the story delivers a powerful irony: the pursuit of a false, superficial status destroys their actual peace and happiness, highlighting how dangerous and ruinous it is to value social appearance over genuine contentment.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part I rubric not applicable\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part I rubric not applicable\",\"evidence\":null},{\"item\":8,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Coherent, well-organised expression within word limit\",\"evidence\":\"'The Necklace' by Guy de Maupassant is a sharp critique of the obsession with appearances and social status, embodied primarily by its protagonist, Matilda Loisel. Matilda\u2019s relentless desire to belong to the upper class blinds her to simple realities, leading her to believe that material luxury defines self-worth.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Accurate content matching the text\",\"evidence\":\"Her fixation on projecting wealth drives her to borrow a diamond necklace just to fit in at a high-society ministerial ball, prioritizing fleeting social validation over honesty and financial prudence. This obsession proves catastrophic; the loss of the fake necklace forces Matilda and her husband into a decade of debilitating poverty to pay for its replacement.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Additional relevant insight on material luxury defining self-worth; REVIEW: subject to 3-point cap\",\"evidence\":\"'The Necklace' by Guy de Maupassant is a sharp critique of the obsession with appearances and social status, embodied primarily by its protagonist, Matilda Loisel. Matilda\u2019s relentless desire to belong to the upper class blinds her to simple realities, leading her to believe that material luxury defines self-worth.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 10,
+          "end": 326,
+          "quote": "'The Necklace' by Guy de Maupassant is a sharp critique of the obsession with appearances and social status, embodied primarily by its protagonist, Matilda Loisel. Matilda\u2019s relentless desire to belong to the upper class blinds her to simple realities, leading her to believe that material luxury defines self-worth."
+        },
+        {
+          "start": 329,
+          "end": 693,
+          "quote": "Her fixation on projecting wealth drives her to borrow a diamond necklace just to fit in at a high-society ministerial ball, prioritizing fleeting social validation over honesty and financial prudence. This obsession proves catastrophic; the loss of the fake necklace forces Matilda and her husband into a decade of debilitating poverty to pay for its replacement."
+        },
+        {
+          "start": 696,
+          "end": 928,
+          "quote": "Ultimately, the story delivers a powerful irony: the pursuit of a false, superficial status destroys their actual peace and happiness, highlighting how dangerous and ruinous it is to value social appearance over genuine contentment."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 6.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s1-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "209de53640cd7a3210f785c0c48a36adfd1400dbc1e5c7465aeb932505af92ba",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "93ca02de0ddb424ffe6f5bcfb2faa5499f377b6251a150bf7bddd501d7883f72",
+      "answer_sha256": "c4c8940bb1e38e02b00c299d9e8bd822ae4c3bccec66ccc9a04c0e961e8a2427",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "5ed702240c26b89694422dbe812909c0d397f7f970f283b71118005d71aac76b",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "b9f2fc97f67a99ad7a106d30100496206cf0a37346c85c17ccd10d0ea476b3d2"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXJ7HEA8NZXXAQP12K5401",
+    "object": "chat.completion",
+    "created": 1798112359,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part I not attempted; candidate chose II\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part I not attempted\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part I not attempted\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Borrowed necklace to fit in at ball, lost it, decade of poverty repaying replacement\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Loss of the fake necklace; equated material luxury with self-worth\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Irony of false superficial status; critique of chasing status leading to ruin\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part I rubric not applicable\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part I rubric not applicable\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Coherent, well-organised expression within word limit\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Accurate content matching the text\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Additional relevant insight on material luxury defining self-worth; REVIEW: subject to 3-point cap\"}]}]}",
+          "reasoning": "Chose II. Items 0-2 (part I) not attempted. Items 3,4,5: E0003 covers borrowing, losing, ten years poverty (item 3). Item 4: fake necklace, sacrificed youth/health \u2014 E0003 mentions fake necklace and decade poverty; \"equated worth with wealth\" in E0002. Award item 4. Item 5: irony, critiques chasing status leads to ruin \u2014 E0004. Award. Rubric 8,9: expression 2, accuracy 1 \u2014 award. Item 10 other relevant: 1 mark \u2014 E0002/E0004 fine, but cap 3 already reached; still report. Awarded? Other relevant point \u2014 content is good; award true? Cap enforced by Python. I'll award true.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Chose II. Items 0-2 (part I) not attempted. Items 3,4,5: E0003 covers borrowing, losing, ten years poverty (item 3). Item 4: fake necklace, sacrificed youth/health \u2014 E0003 mentions fake necklace and decade poverty; \"equated worth with wealth\" in E0002. Award item 4. Item 5: irony, critiques chasing status leads to ruin \u2014 E0004. Award. Rubric 8,9: expression 2, accuracy 1 \u2014 award. Item 10 other relevant: 1 mark \u2014 E0002/E0004 fine, but cap 3 already reached; still report. Awarded? Other relevant point \u2014 content is good; award true? Cap enforced by Python. I'll award true.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112353862,
+                        "endTime": 1798112359902,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bfc81ecaaf25f889e284c1e1fa1272cf",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000249791",
+              "marketCost": "0.000249791",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000249791",
+              "inferenceCost": "0.000249791",
+              "inputInferenceCost": "0.000111345",
+              "outputInferenceCost": "0.000138446",
+              "generationId": "gen_01MAKXJ7HEA8NZXXAQP12K5401"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1713,
+      "completion_tokens": 638,
+      "total_tokens": 2351,
+      "cost": 0.000249791,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 167,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000249791,
+      "gateway_cost": 0.000249791
+    },
+    "system_fingerprint": "fp_ycdxokhtxk",
+    "generationId": "gen_01MAKXJ7HEA8NZXXAQP12K5401"
+  }
+}

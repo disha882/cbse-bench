@@ -1,0 +1,272 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s3-q35",
+    "job": "8e237db1167d377e7f613e0beb154b70c14c26dd2430136df0a1d8ef99563e44",
+    "candidate": "6f14d50704cb401e415d429d3ecbed0f454bb0b549977c44321ca32cdcd4c32c",
+    "prompt_sha256": "525b205cfb26f282cf4c5d99626dd88fd74e5fd0ed54f27ea9db4d11ec2f066e",
+    "request": "f8d2761e0937562e50d1a5eba6393e115efadf03d2e85c47396619a087e223ee",
+    "reserved": 1579,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "d9ce45dca9666742c403d2ca41a3c5411f68dbdc993cb609b3c7a3df59928165",
+    "candidate_row_sha256": "6f14d50704cb401e415d429d3ecbed0f454bb0b549977c44321ca32cdcd4c32c",
+    "rubric_sha256": "27fbc35ead31221764d3a7f811c7d6b64e64ecae64c0feafc6536eb441ad492d",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-sst-s3-q35",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "35.1",
+        "choice": "",
+        "step": "Magnetite",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly answers Magnetite."
+      },
+      {
+        "step_index": 1,
+        "part": "35.2",
+        "choice": "",
+        "step": "Hematite",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly answers Hematite."
+      },
+      {
+        "step_index": 2,
+        "part": "35.3",
+        "choice": "",
+        "step": "It is abundantly available.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of abundant availability."
+      },
+      {
+        "step_index": 3,
+        "part": "35.3",
+        "choice": "",
+        "step": "India is rich in good quality iron ore.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of good quality iron ore in India."
+      },
+      {
+        "step_index": 4,
+        "part": "35.3",
+        "choice": "",
+        "step": "It is important for various industries.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States iron ore is essential raw material for industries/industrial development."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1409,
+      "completion_tokens": 321,
+      "total_tokens": 1730,
+      "cost": 0.000161242,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 66,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000161242,
+      "gateway_cost": 0.000161242
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:55:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correctly answers Magnetite.\",\"evidence\":\"(35.1) **Magnetite** \u2014 it contains up to 70% iron.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correctly answers Hematite.\",\"evidence\":\"(35.2) **Hematite** is the most important industrial iron ore in terms of quantity used.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of abundant availability.\",\"evidence\":\"(35.3) Iron ore is considered a basic mineral because it is the essential raw material for producing iron and steel, which are indispensable for infrastructure, machinery, transport and overall industrial development.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of good quality iron ore in India.\",\"evidence\":\"(35.3) Iron ore is considered a basic mineral because it is the essential raw material for producing iron and steel, which are indispensable for infrastructure, machinery, transport and overall industrial development.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"States iron ore is essential raw material for industries/industrial development.\",\"evidence\":\"(35.3) Iron ore is considered a basic mineral because it is the essential raw material for producing iron and steel, which are indispensable for infrastructure, machinery, transport and overall industrial development.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Only one valid point given; no second distinct point.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s3-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "16b0ae75d760b66ce8c69395303e463c14f0db6cd71936508a1c2ec8e718fa8e",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "27fbc35ead31221764d3a7f811c7d6b64e64ecae64c0feafc6536eb441ad492d",
+      "answer_sha256": "d9ce45dca9666742c403d2ca41a3c5411f68dbdc993cb609b3c7a3df59928165",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "f8d2761e0937562e50d1a5eba6393e115efadf03d2e85c47396619a087e223ee",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7b5d2909455789cfd7b1d4512b60d618146c84eb7fe4999720def898e554f9b1"
+    }
+  },
+  "response": {
+    "id": "gen_01MARRZ7KXQ33EBFPXE3CKCPW8",
+    "object": "chat.completion",
+    "created": 1798275320,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correctly answers Magnetite.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correctly answers Hematite.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No mention of abundant availability.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No mention of good quality iron ore in India.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States iron ore is essential raw material for industries/industrial development.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Only one valid point given; no second distinct point.\"}]}]}",
+          "reasoning": "35.3: candidate gives one point (important for industries/industrial development). \"essential raw material for iron and steel\" \u2014 could count as \"important for various industries\" (step 4). Only one point \u2192 1 mark. Item 5 other relevant? No second distinct point. Award step 4 only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "35.3: candidate gives one point (important for industries/industrial development). \"essential raw material for iron and steel\" \u2014 could count as \"important for various industries\" (step 4). Only one point \u2192 1 mark. Item 5 other relevant? No second distinct point. Award step 4 only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275309220,
+                        "endTime": 1798275320148,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2347d6ef957d15c73cb38a1730b32d3a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000161242",
+              "marketCost": "0.000161242",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000161242",
+              "inferenceCost": "0.000161242",
+              "inputInferenceCost": "0.000091585",
+              "outputInferenceCost": "0.000069657",
+              "generationId": "gen_01MARRZ7KXQ33EBFPXE3CKCPW8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1409,
+      "completion_tokens": 321,
+      "total_tokens": 1730,
+      "cost": 0.000161242,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 66,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000161242,
+      "gateway_cost": 0.000161242
+    },
+    "system_fingerprint": "fp_gs3yg3c77d",
+    "generationId": "gen_01MARRZ7KXQ33EBFPXE3CKCPW8"
+  }
+}

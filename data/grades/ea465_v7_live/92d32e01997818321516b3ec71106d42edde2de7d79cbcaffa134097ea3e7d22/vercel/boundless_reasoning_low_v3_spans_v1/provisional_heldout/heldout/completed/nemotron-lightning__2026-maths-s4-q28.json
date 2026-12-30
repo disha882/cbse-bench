@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-maths-s4-q28",
+    "job": "2c7434c8db592814647428d7ac513da1d997d3f92f46272fcc4312b3c1d9b03d",
+    "candidate": "0bb730680ca3a69e05c6a75df22532a86284b42134a5832486f72701e03de137",
+    "prompt_sha256": "606235808d22238c1827df0656620b26cd798424262691e67f0b371f2ccbec37",
+    "request": "77e2fe2a477c1327d0907ba70090643ce4e6e6d3f11967a4a50362bda7af55cd",
+    "reserved": 5655,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s4-q28",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Dividing Numerator and denominator by cos \\theta, we get = \\frac{\\tan \\theta - 1 + \\sec \\theta}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Divides num and denom by cos\u03b8 giving (tan\u03b8\u22121+sec\u03b8)/(tan\u03b8+1\u2212sec\u03b8)"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta) - (\\sec^2 \\theta - \\tan^2 \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Uses sec\u00b2\u03b8\u2212tan\u00b2\u03b8=1 identity, equivalent to scheme's rewrite; REVIEW: alternative route"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta)(1 - \\sec \\theta + \\tan \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Substitution x=sec+tan legitimately avoids factorisation; reduces LHS to sec\u03b8+tan\u03b8"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\sec \\theta + \\tan \\theta = (\\sec \\theta + \\tan \\theta) \\times \\frac{\\sec \\theta - \\tan \\theta}{\\sec \\theta - \\tan \\theta}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "LHS shown equal to sec\u03b8+tan\u03b8"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sec^2 \\theta - \\tan^2 \\theta}{\\sec \\theta - \\tan \\theta} = \\frac{1}{\\sec \\theta - \\tan \\theta} = R.H.S.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "RHS shown as 1/(sec\u2212tan)=x, concluding LHS=RHS"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1602,
+      "completion_tokens": 581,
+      "total_tokens": 2183,
+      "cost": 0.000230207,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 302,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000230207,
+      "gateway_cost": 0.000230207
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:35:03Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Divides num and denom by cos\u03b8 giving (tan\u03b8\u22121+sec\u03b8)/(tan\u03b8+1\u2212sec\u03b8)\",\"evidence\":\"= \\\\frac{\\\\tan \\\\theta - 1 + \\\\sec \\\\theta}{\\\\tan \\\\theta + 1 - \\\\sec \\\\theta}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Uses sec\u00b2\u03b8\u2212tan\u00b2\u03b8=1 identity, equivalent to scheme's rewrite; REVIEW: alternative route\",\"evidence\":\"Let \\\\(x = \\\\sec \\\\theta + \\\\tan \\\\theta\\\\). Then \\\\(\\\\sec \\\\theta - \\\\tan \\\\theta = \\\\frac{1}{x}\\\\) (since \\\\((\\\\sec \\\\theta + \\\\tan \\\\theta)(\\\\sec \\\\theta - \\\\tan \\\\theta) = \\\\sec^2 \\\\theta - \\\\tan^2 \\\\theta = 1\\\\)).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Substitution x=sec+tan legitimately avoids factorisation; reduces LHS to sec\u03b8+tan\u03b8\",\"evidence\":\"Thus, LHS = \\\\(\\\\frac{x - 1}{(x - 1)/x} = x = \\\\sec \\\\theta + \\\\tan \\\\theta\\\\)\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"LHS shown equal to sec\u03b8+tan\u03b8\",\"evidence\":\"Thus, LHS = \\\\(\\\\frac{x - 1}{(x - 1)/x} = x = \\\\sec \\\\theta + \\\\tan \\\\theta\\\\)\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"RHS shown as 1/(sec\u2212tan)=x, concluding LHS=RHS\",\"evidence\":\"RHS = \\\\(\\\\frac{1}{\\\\sec \\\\theta - \\\\tan \\\\theta} = \\\\frac{1}{1/x} = x = \\\\sec \\\\theta + \\\\tan \\\\theta\\\\)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "642dbb2e33268a13460304a95e64e70d0f3897c2a1feaaadfa281911bddf9861",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "3116279738066bb1a7ae5b18b39eabcb1f011a8458781c57be4e1a48fab5a0f5",
+      "answer_sha256": "7033c7aa3f49ee3657163d15e64860ba39f279d3ae575d767374d458abb2158a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "77e2fe2a477c1327d0907ba70090643ce4e6e6d3f11967a4a50362bda7af55cd",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "18356a5a96c4d2531cb7a06d25415029e7bfddfc89737c9dc030580da7ca1b84"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNBGR84N1AFQECD0ECMYRE",
+    "object": "chat.completion",
+    "created": 1798137304,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Divides num and denom by cos\u03b8 giving (tan\u03b8\u22121+sec\u03b8)/(tan\u03b8+1\u2212sec\u03b8)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Uses sec\u00b2\u03b8\u2212tan\u00b2\u03b8=1 identity, equivalent to scheme's rewrite; REVIEW: alternative route\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Substitution x=sec+tan legitimately avoids factorisation; reduces LHS to sec\u03b8+tan\u03b8\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"LHS shown equal to sec\u03b8+tan\u03b8\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"RHS shown as 1/(sec\u2212tan)=x, concluding LHS=RHS\"}]}]}",
+          "reasoning": "Step 0: dividing by cos \u2014 E0003/E0005 \u2713. Step 1: rewriting numerator as (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2)? Candidate instead uses x-substitution. Step 1 objective: express numerator as (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2). Candidate's E0008 shows (sec+tan)(sec\u2212tan)=1, equivalent identity use. Step 1's objective is rewriting numerator using identity \u2014 candidate doesn't do that rewrite but uses equivalent identity. Hmm. Step 2: factorization \u2014 candidate avoids via substitution; valid alternative. Step 3: LHS = sec+tan \u2014 E0011 \u2713. Step 4: RHS = 1/(sec\u2212tan) = x \u2014 E0012 \u2713.\n\nStep 1: candidate shows sec\u00b2\u2212tan\u00b2=1 identity (E0008), which underlies step 1's rewrite. I'd award step 1 as equivalent (identity demonstrated). Step 2: factorization avoided legitimately by substitution; objective (reducing to sec+tan) achieved via E0011 \u2014 but that's step 3's evidence. Step 2's objective is factoring to cancel; alternative method avoids it. Award step 2? The substitution legitimately avoids it \u2014 \"do not require unnecessary intermediate calculations when a valid alternative method legitimately avoids them\". The objective of step 2 is cancellation leading to sec+tan; achieved. Award with E0011.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Step 0: dividing by cos \u2014 E0003/E0005 \u2713. Step 1: rewriting numerator as (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2)? Candidate instead uses x-substitution. Step 1 objective: express numerator as (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2). Candidate's E0008 shows (sec+tan)(sec\u2212tan)=1, equivalent identity use. Step 1's objective is rewriting numerator using identity \u2014 candidate doesn't do that rewrite but uses equivalent identity. Hmm. Step 2: factorization \u2014 candidate avoids via substitution; valid alternative. Step 3: LHS = sec+tan \u2014 E0011 \u2713. Step 4: RHS = 1/(sec\u2212tan) = x \u2014 E0012 \u2713.\n\nStep 1: candidate shows sec\u00b2\u2212tan\u00b2=1 identity (E0008), which underlies step 1's rewrite. I'd award step 1 as equivalent (identity demonstrated). Step 2: factorization avoided legitimately by substitution; objective (reducing to sec+tan) achieved via E0011 \u2014 but that's step 3's evidence. Step 2's objective is factoring to cancel; alternative method avoids it. Award step 2? The substitution legitimately avoids it \u2014 \"do not require unnecessary intermediate calculations when a valid alternative method legitimately avoids them\". The objective of step 2 is cancellation leading to sec+tan; achieved. Award with E0011.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137299739,
+                        "endTime": 1798137304943,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0a5b43debc03cc7e65736429af9a139b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000230207",
+              "marketCost": "0.000230207",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000230207",
+              "inferenceCost": "0.000230207",
+              "inputInferenceCost": "0.00010413",
+              "outputInferenceCost": "0.000126077",
+              "generationId": "gen_01MAMNBGR84N1AFQECD0ECMYRE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1602,
+      "completion_tokens": 581,
+      "total_tokens": 2183,
+      "cost": 0.000230207,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 302,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000230207,
+      "gateway_cost": 0.000230207
+    },
+    "system_fingerprint": "fp_8ub6ko3kp1",
+    "generationId": "gen_01MAMNBGR84N1AFQECD0ECMYRE"
+  }
+}

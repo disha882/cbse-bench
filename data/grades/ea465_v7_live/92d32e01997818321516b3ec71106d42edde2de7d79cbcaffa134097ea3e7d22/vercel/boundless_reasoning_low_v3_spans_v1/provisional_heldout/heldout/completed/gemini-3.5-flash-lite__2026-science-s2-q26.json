@@ -1,0 +1,370 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s2-q26",
+    "job": "5dc9e5cfbe6dd38dda55bde8fe1ab805daa0c0b4a2dd81fdbe31ec033067782c",
+    "candidate": "741db3469ddbeb7155df338cc7bb7ece0e431c0ae02854aaf78e87d0acbb7bc7",
+    "prompt_sha256": "51b21bcdeeed0e1e9fb6ac7bce23b70880efcc9ac90586cb463a226b9c0950ec",
+    "request": "0228fbc60496d3c7d52554c5a2f98f8cb1dc2939c0858ba2d4df20134eeba6e1",
+    "reserved": 5917,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q26",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Lithium (Li) / Sodium (Na) / Potassium (K)",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sodium given as soft metal; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Graphite",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Graphite given as conducting non-metal; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "a.ii",
+        "choice": "a",
+        "step": "Mg (2,8,2) $\\rightarrow$ $Mg^{2+}$ + 2e- ; O (2,6) + 2e- $\\rightarrow$ $O^{2-}$ ; $Mg^{2+} + O^{2-} \\rightarrow MgO$ (or electron transfer diagram)",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Full electron transfer shown: Mg\u2192Mg2++2e-, O+2e-\u2192O2-, MgO formed; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "b.i",
+        "choice": "b",
+        "step": "It is easier to obtain metal from its metal oxide / It is easier to reduce metal oxide to metal.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Easier to reduce metal oxide to metal; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Aluminium oxide can react with both acids as well as bases to form salt and water.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Reacts with both acids and bases to form salt and water; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "As they are highly reactive metals so exist in combined state.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Highly reactive, exist in combined state; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1785,
+      "completion_tokens": 281,
+      "total_tokens": 2066,
+      "cost": 0.000177002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000177002,
+      "gateway_cost": 0.000177002
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:02:24Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sodium given as soft metal\",\"evidence\":\"(i) Metal: Sodium (Na) [or Potassium (K)]; Non-metal: Graphite.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Graphite given as conducting non-metal\",\"evidence\":\"(i) Metal: Sodium (Na) [or Potassium (K)]; Non-metal: Graphite.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Full electron transfer shown: Mg\u2192Mg2++2e-, O+2e-\u2192O2-, MgO formed\",\"evidence\":\"* $\\\\text{Mg} \\\\rightarrow \\\\text{Mg}^{2+} + 2e^-$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Easier to reduce metal oxide to metal\",\"evidence\":\"(i) It is easier to reduce a metal oxide to its free metal than metal sulphides and carbonates.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Reacts with both acids and bases to form salt and water\",\"evidence\":\"(ii) Aluminium oxide reacts with both acids as well as bases to produce salt and water.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Highly reactive, exist in combined state\",\"evidence\":\"(iii) These metals are very reactive and easily combine with oxygen, moisture, and other elements present in nature to form stable compounds.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 9,
+          "end": 72,
+          "quote": "(i) Metal: Sodium (Na) [or Potassium (K)]; Non-metal: Graphite."
+        },
+        {
+          "start": 513,
+          "end": 560,
+          "quote": "* $\\text{Mg} \\rightarrow \\text{Mg}^{2+} + 2e^-$"
+        }
+      ],
+      "b": [
+        {
+          "start": 798,
+          "end": 893,
+          "quote": "(i) It is easier to reduce a metal oxide to its free metal than metal sulphides and carbonates."
+        },
+        {
+          "start": 894,
+          "end": 981,
+          "quote": "(ii) Aluminium oxide reacts with both acids as well as bases to produce salt and water."
+        },
+        {
+          "start": 982,
+          "end": 1123,
+          "quote": "(iii) These metals are very reactive and easily combine with oxygen, moisture, and other elements present in nature to form stable compounds."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 3.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Sodium given as soft metal",
+        "evidence": "(i) Metal: Sodium (Na) [or Potassium (K)]; Non-metal: Graphite."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Graphite given as conducting non-metal",
+        "evidence": "(i) Metal: Sodium (Na) [or Potassium (K)]; Non-metal: Graphite."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Full electron transfer shown: Mg\u2192Mg2++2e-, O+2e-\u2192O2-, MgO formed",
+        "evidence": "* $\\text{Mg} \\rightarrow \\text{Mg}^{2+} + 2e^-$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Easier to reduce metal oxide to metal",
+        "evidence": "(i) It is easier to reduce a metal oxide to its free metal than metal sulphides and carbonates."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Reacts with both acids and bases to form salt and water",
+        "evidence": "(ii) Aluminium oxide reacts with both acids as well as bases to produce salt and water."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Highly reactive, exist in combined state",
+        "evidence": "(iii) These metals are very reactive and easily combine with oxygen, moisture, and other elements present in nature to form stable compounds."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "df26c326d3445110c41d4a60a91b86f05356fc283f8ac206d22bb2622b9bafe8",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f4f6abd892502a51c9b0b6b7529a63234f482864e63f9ecd71148b822da619d4",
+      "answer_sha256": "4c09d8e2a3bec3a4cc25d1ba186cf230fa496ec29499b7161bf1b64b8643fe91",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0228fbc60496d3c7d52554c5a2f98f8cb1dc2939c0858ba2d4df20134eeba6e1",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7d0b372b29b8a107b4bb7506531179c56a384ede03c7153d40f4a0674a9aaa80"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5RBGE099VW1VBXK3R3J77",
+    "object": "chat.completion",
+    "created": 1798120945,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Sodium given as soft metal\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Graphite given as conducting non-metal\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Full electron transfer shown: Mg\u2192Mg2++2e-, O+2e-\u2192O2-, MgO formed\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Easier to reduce metal oxide to metal\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Reacts with both acids and bases to form salt and water\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Highly reactive, exist in combined state\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120943137,
+                        "endTime": 1798120945297,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f4853ca417467273ece5df4ab59b9bfb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000177002",
+              "marketCost": "0.000177002",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000177002",
+              "inferenceCost": "0.000177002",
+              "inputInferenceCost": "0.000116025",
+              "outputInferenceCost": "0.000060977",
+              "generationId": "gen_01MAM5RBGE099VW1VBXK3R3J77"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1785,
+      "completion_tokens": 281,
+      "total_tokens": 2066,
+      "cost": 0.000177002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000177002,
+      "gateway_cost": 0.000177002
+    },
+    "system_fingerprint": "fp_doyioa9ibj",
+    "generationId": "gen_01MAM5RBGE099VW1VBXK3R3J77"
+  }
+}

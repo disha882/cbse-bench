@@ -1,0 +1,435 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s5-q28",
+    "job": "8f9deaf0802a6a15c976f5f6fde73418f83897d59fc585a2afbe13653e343022",
+    "candidate": "8b3953f45bc5e00594a82dc3c8d108d70b5d71e57d6248908e18bf224c4ecb43",
+    "prompt_sha256": "4502d9f38ca30a4539d6d512580e130fdfc3953b88a07f593d100beb171dda9f",
+    "request": "0f722a6407b2f027740a4c36ec4816cd82163b854f09669125a30da4ba99a6e0",
+    "reserved": 5177,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q28",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{CH}_2 - \\text{CH}_2 - \\text{OH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct structural formula CH3CH2CH2CH2OH given."
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Butanol",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Named butan-1-ol (butanol)."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Ethanol gets oxidised to form ethanoic acid.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States ethanol oxidised to carboxylic acid (ethanoic acid)."
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{OH} \\xrightarrow{\\text{alkaline KMnO}_4 + \\text{heat}} \\text{CH}_3\\text{COOH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation showing ethanol to CH3COOH with alkaline KMnO4."
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "$\\text{CH}_3\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4} \\text{CH}_3\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct esterification equation with conc. H2SO4.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Esterification reaction.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Named esterification (Fischer esterification).; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Ethanol will get dehydrated to form ethene.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States dehydration to form ethene (equation shows CH2=CH2).; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "(c)",
+        "choice": "b",
+        "step": "$\\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4\\text{ at 443K}} \\text{CH}_2=\\text{CH}_2 + \\text{H}_2\\text{O}$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct equation with conc. H2SO4 at 443 K giving ethene + water.; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Dehydrating agent/ Catalyst",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Role: dehydrating agent stated.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2427,
+      "completion_tokens": 441,
+      "total_tokens": 2868,
+      "cost": 0.000253452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000253452,
+      "gateway_cost": 0.000253452
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:44:00Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct structural formula CH3CH2CH2CH2OH given.\",\"evidence\":\"\\\\boxed{\\\\mathrm{CH_{3}\\\\!-\\\\!CH_{2}\\\\!-\\\\!CH_{2}\\\\!-\\\\!CH_{2}\\\\!-\\\\!OH}}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Named butan-1-ol (butanol).\",\"evidence\":\"Name \u2013 **butan\u20111\u2011ol** (commonly called *1\u2011butanol*).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States ethanol oxidised to carboxylic acid (ethanoic acid).\",\"evidence\":\"In alkaline medium, a primary alcohol is oxidised completely to the corresponding carboxylic acid.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation showing ethanol to CH3COOH with alkaline KMnO4.\",\"evidence\":\"3\\\\,\\\\mathrm{CH_{3}CH_{2}OH} \\\\;+\\\\; 2\\\\,\\\\mathrm{KMnO_{4}} \\\\;\\\\longrightarrow\\\\;\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct esterification equation with conc. H2SO4.\",\"evidence\":\"\\\\mathrm{CH_{3}COOH} \\\\;+\\\\; \\\\mathrm{CH_{3}CH_{2}OH}\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Named esterification (Fischer esterification).\",\"evidence\":\"**Name of the reaction:** *Fischer esterification* (acid\u2011catalysed ester formation).\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States dehydration to form ethene (equation shows CH2=CH2).\",\"evidence\":\"**(c) Dehydration of ethanol with excess concentrated \\\\(\\\\mathbf{H_{2}SO_{4}}\\\\) at 443\u202fK**\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct equation with conc. H2SO4 at 443 K giving ethene + water.\",\"evidence\":\"\\\\mathrm{CH_{3}CH_{2}OH} \\\\;\\\\xrightarrow[\\\\;443\\\\ \\\\text{K}\\\\;]{\\\\text{conc. } \\\\mathrm{H_{2}SO_{4}}}\\\\;\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Role: dehydrating agent stated.\",\"evidence\":\"**Role of concentrated \\\\(\\\\mathbf{H_{2}SO_{4}}\\\\):** It acts as a strong dehydrating agent and provides \\\\(\\\\mathrm{H^{+}}\\\\) ions that protonate the \u2013OH group, facilitating loss of water and formation of the alkene (ethene).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 947,
+          "end": 996,
+          "quote": "\\mathrm{CH_{3}COOH} \\;+\\; \\mathrm{CH_{3}CH_{2}OH}"
+        },
+        {
+          "start": 1118,
+          "end": 1202,
+          "quote": "**Name of the reaction:** *Fischer esterification* (acid\u2011catalysed ester formation)."
+        }
+      ],
+      "b": [
+        {
+          "start": 1219,
+          "end": 1308,
+          "quote": "**(c) Dehydration of ethanol with excess concentrated \\(\\mathbf{H_{2}SO_{4}}\\) at 443\u202fK**"
+        },
+        {
+          "start": 1334,
+          "end": 1429,
+          "quote": "\\mathrm{CH_{3}CH_{2}OH} \\;\\xrightarrow[\\;443\\ \\text{K}\\;]{\\text{conc. } \\mathrm{H_{2}SO_{4}}}\\;"
+        },
+        {
+          "start": 1480,
+          "end": 1700,
+          "quote": "**Role of concentrated \\(\\mathbf{H_{2}SO_{4}}\\):** It acts as a strong dehydrating agent and provides \\(\\mathrm{H^{+}}\\) ions that protonate the \u2013OH group, facilitating loss of water and formation of the alkene (ethene)."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct structural formula CH3CH2CH2CH2OH given.",
+        "evidence": "\\boxed{\\mathrm{CH_{3}\\!-\\!CH_{2}\\!-\\!CH_{2}\\!-\\!CH_{2}\\!-\\!OH}}"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Named butan-1-ol (butanol).",
+        "evidence": "Name \u2013 **butan\u20111\u2011ol** (commonly called *1\u2011butanol*)."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "States ethanol oxidised to carboxylic acid (ethanoic acid).",
+        "evidence": "In alkaline medium, a primary alcohol is oxidised completely to the corresponding carboxylic acid."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Balanced equation showing ethanol to CH3COOH with alkaline KMnO4.",
+        "evidence": "3\\,\\mathrm{CH_{3}CH_{2}OH} \\;+\\; 2\\,\\mathrm{KMnO_{4}} \\;\\longrightarrow\\;"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct esterification equation with conc. H2SO4.",
+        "evidence": "\\mathrm{CH_{3}COOH} \\;+\\; \\mathrm{CH_{3}CH_{2}OH}"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Named esterification (Fischer esterification).",
+        "evidence": "**Name of the reaction:** *Fischer esterification* (acid\u2011catalysed ester formation)."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "States dehydration to form ethene (equation shows CH2=CH2).",
+        "evidence": "**(c) Dehydration of ethanol with excess concentrated \\(\\mathbf{H_{2}SO_{4}}\\) at 443\u202fK**"
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct equation with conc. H2SO4 at 443 K giving ethene + water.",
+        "evidence": "\\mathrm{CH_{3}CH_{2}OH} \\;\\xrightarrow[\\;443\\ \\text{K}\\;]{\\text{conc. } \\mathrm{H_{2}SO_{4}}}\\;"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Role: dehydrating agent stated.",
+        "evidence": "**Role of concentrated \\(\\mathbf{H_{2}SO_{4}}\\):** It acts as a strong dehydrating agent and provides \\(\\mathrm{H^{+}}\\) ions that protonate the \u2013OH group, facilitating loss of water and formation of the alkene (ethene)."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "17c7dacac630999293094d471a26d7238375ebd4c85292c373582f78c5db72f6",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "583b4ed6b0358de275c8aed046ed76b5b58bf9f0ad7cf603797c41c260d2f607",
+      "answer_sha256": "ade2370e8f77c0f73e286e565155713e8ff29cb753e8a856ef77577dbb98e13d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0f722a6407b2f027740a4c36ec4816cd82163b854f09669125a30da4ba99a6e0",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1c83daacc86aef6b00713b1480559ae5ed2e8e528c2a2a01bcb6fe25a05f9d4f"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBJAX0Z7QNPT81WZJBXHYB",
+    "object": "chat.completion",
+    "created": 1798127041,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Correct structural formula CH3CH2CH2CH2OH given.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Named butan-1-ol (butanol).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"States ethanol oxidised to carboxylic acid (ethanoic acid).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Balanced equation showing ethanol to CH3COOH with alkaline KMnO4.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"Correct esterification equation with conc. H2SO4.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0029\",\"reason\":\"Named esterification (Fischer esterification).\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0032\",\"reason\":\"States dehydration to form ethene (equation shows CH2=CH2).\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0035\",\"reason\":\"Correct equation with conc. H2SO4 at 443 K giving ethene + water.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0038\",\"reason\":\"Role: dehydrating agent stated.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798127037374,
+                        "endTime": 1798127041238,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a88f545b7c603cf9fc6afcf2d507a279",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000253452",
+              "marketCost": "0.000253452",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000253452",
+              "inferenceCost": "0.000253452",
+              "inputInferenceCost": "0.000157755",
+              "outputInferenceCost": "0.000095697",
+              "generationId": "gen_01MAMBJAX0Z7QNPT81WZJBXHYB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2427,
+      "completion_tokens": 441,
+      "total_tokens": 2868,
+      "cost": 0.000253452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000253452,
+      "gateway_cost": 0.000253452
+    },
+    "system_fingerprint": "fp_ua841o3a7g",
+    "generationId": "gen_01MAMBJAX0Z7QNPT81WZJBXHYB"
+  }
+}

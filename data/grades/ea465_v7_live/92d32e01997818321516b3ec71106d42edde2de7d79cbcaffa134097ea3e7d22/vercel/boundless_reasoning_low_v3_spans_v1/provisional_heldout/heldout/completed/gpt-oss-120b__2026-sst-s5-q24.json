@@ -1,0 +1,263 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-sst-s5-q24",
+    "job": "7d6a195f59d58c17db435200650c737767d1c7ce35c9cc8cecc53f2ae4a92ee5",
+    "candidate": "e45c61f9ba7e344e6f47a4b095508956106430cfba58fa0da4912d31fcabd806",
+    "prompt_sha256": "f89c0fab9f14c3fa292d60240c1fc72f149c0d9954becb7cf96d95c9263c8f70",
+    "request": "3061d635d621d1b32fad3b4da140a61a80706ec0dbc5b798fa2ac055555d80a3",
+    "reserved": 5483,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q24",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Women from the very beginning should be encouraged to participate in sports related events in school and college.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No point about early encouragement in school/college"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Educational institutions and government should organise regular sports related training programmes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Leadership development/training programs for women matches training programmes point"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Women should be provided a nutritious diet.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of nutritious diet"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Equal salaries for women along with that of men in any sport should be promoted.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of equal salaries"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1125,
+      "completion_tokens": 317,
+      "total_tokens": 1442,
+      "cost": 0.000141914,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 106,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000141914,
+      "gateway_cost": 0.000141914
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:54:49Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No point about early encouragement in school/college\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Leadership development/training programs for women matches training programmes point\",\"evidence\":\"2. **Establish dedicated mentorship and leadership development programs** for female athletes and coaches, providing training, networking opportunities, and pathways to transition into managerial and decision\u2011making roles.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of nutritious diet\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of equal salaries\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Gender quotas for leadership positions is another relevant valid suggestion\",\"evidence\":\"1. **Introduce mandatory gender\u2011quota policies** for coaching, administrative and board positions in sports federations and clubs, ensuring a minimum percentage of seats are reserved for women.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "07215bbf7e942bcf1054d8f772276d55c54a00e18447ad94cc71256171a03963",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "8ee820150dd7b3e85cde57fac386dc3dc414009cfecf491c62bc98893cf7bf10",
+      "answer_sha256": "31fef98343c489720e394ee70df93a812459b7395322c73fe5d1b2fa0d80af0f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3061d635d621d1b32fad3b4da140a61a80706ec0dbc5b798fa2ac055555d80a3",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "9ca4f5b9820b5623c5e31f36245a0a4603b2f911c4ed5a0749126c8b162408ae"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMC65N0Y0WTZ68DYK1W0JHP",
+    "object": "chat.completion",
+    "created": 1798127689,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No point about early encouragement in school/college\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Leadership development/training programs for women matches training programmes point\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of nutritious diet\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of equal salaries\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Gender quotas for leadership positions is another relevant valid suggestion\"}]}]}",
+          "reasoning": "Two valid other-relevant points. Award items 4 and one of 0-3? Rules: any_n=2, cap 2. Best: award [4] and... only one \"other relevant\" item exists. Two suggestions both fall under other relevant. Award [4] and one listed? They don't match listed steps. But cap 2 \u2014 could award [4] plus one closest? Mentorship/training programs \u2248 step [1] training programmes. Award [1] and [4].",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Two valid other-relevant points. Award items 4 and one of 0-3? Rules: any_n=2, cap 2. Best: award [4] and... only one \"other relevant\" item exists. Two suggestions both fall under other relevant. Award [4] and one listed? They don't match listed steps. But cap 2 \u2014 could award [4] plus one closest? Mentorship/training programs \u2248 step [1] training programmes. Award [1] and [4].",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798127687380,
+                        "endTime": 1798127689948,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0490dc773db201008709b98c7f43f71a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000141914",
+              "marketCost": "0.000141914",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000141914",
+              "inferenceCost": "0.000141914",
+              "inputInferenceCost": "0.000073125",
+              "outputInferenceCost": "0.000068789",
+              "generationId": "gen_01MAMC65N0Y0WTZ68DYK1W0JHP"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1125,
+      "completion_tokens": 317,
+      "total_tokens": 1442,
+      "cost": 0.000141914,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 106,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000141914,
+      "gateway_cost": 0.000141914
+    },
+    "system_fingerprint": "fp_ntlhubs8kq",
+    "generationId": "gen_01MAMC65N0Y0WTZ68DYK1W0JHP"
+  }
+}

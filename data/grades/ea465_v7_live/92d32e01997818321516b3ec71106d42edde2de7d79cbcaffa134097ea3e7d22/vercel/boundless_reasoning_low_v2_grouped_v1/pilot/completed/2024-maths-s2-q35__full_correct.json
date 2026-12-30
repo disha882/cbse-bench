@@ -1,0 +1,256 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v2_grouped_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "pilot",
+    "name": "2024-maths-s2-q35__full_correct",
+    "job": "1a7a5d876cf9dd4fff71759fd913e79bdcb7e194de64c85c080e32171d2c8ddd",
+    "candidate": "fb0897dde969392e8641cf8c907b36759bf03c05a0af9883fab209c9fbb3a280",
+    "prompt_sha256": "1b855ed68ba28a23f3ff5717317651d84e0eae92816efcd288d4eab85179bdab",
+    "request": "9b539cb1ef0cc0ac3751fc98cd46f64c591e9924517abcca08f29a2e1d560df0",
+    "reserved": 5611,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2024-maths-s2-q35",
+    "evaluated_model_id": "controlled",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "$\\frac{\\theta}{360} \\times 2 \\pi r + 2r = 20 \\implies \\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 5.6 + 11.2 = 20$",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Correct perimeter equation with arc length plus two radii."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Solving, we get $\\theta = 90^\\circ$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct angle obtained."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Area of sector $= \\frac{90}{360} \\times \\frac{22}{7} \\times 5.6 \\times 5.6$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct sector area formula applied."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= $24.64 \\text{ m}^2$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct final area."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1342,
+      "completion_tokens": 222,
+      "total_tokens": 1564,
+      "cost": 0.000135404,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000135404,
+      "gateway_cost": 0.000135404
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v7_figure_and_grouped_credit",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-21T09:52:03Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence\":\"theta/360 x 2 x 22/7 x 5.6 + 11.2 = 20\",\"reason\":\"Correct perimeter equation with arc length plus two radii.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence\":\"Solving gives theta = 90\",\"reason\":\"Correct angle obtained.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence\":\"Area = 90/360 x 22/7 x 5.6 x 5.6\",\"reason\":\"Correct sector area formula applied.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence\":\"= 24.64 m^2\",\"reason\":\"Correct final area.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2024-maths-s2-q35"
+    ],
+    "finish_reason": "stop",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "controlled",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "7aeabc91a194e805abf56ef473e81fa69e09f73e1a84f90f0894e1d72cae9bc7",
+      "answer_sha256": "b6d18b1a51d5b1c547f43d31626896dbb4ce994f322041a9cd1afa9c7e3e6f54",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v7_figure_and_grouped_credit",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "9b539cb1ef0cc0ac3751fc98cd46f64c591e9924517abcca08f29a2e1d560df0",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v2_grouped_v1",
+        "retry_config_sha256": "66e826b9c2df6b7566ff2b0feec811a988d03edb25a6c85979e35a5b356ff4ff"
+      },
+      "judge_config_sha256": "76c0c251e385e3d40fb6ce8348f687951d0642a3846e6159c9396cb7e8bdefc4"
+    }
+  },
+  "response": {
+    "id": "gen_01MABZ28R1FH2SW62XEX6YJGE0",
+    "object": "chat.completion",
+    "created": 1797845493,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence\":\"theta/360 x 2 x 22/7 x 5.6 + 11.2 = 20\",\"reason\":\"Correct perimeter equation with arc length plus two radii.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence\":\"Solving gives theta = 90\",\"reason\":\"Correct angle obtained.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence\":\"Area = 90/360 x 22/7 x 5.6 x 5.6\",\"reason\":\"Correct sector area formula applied.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence\":\"= 24.64 m^2\",\"reason\":\"Correct final area.\"}]}]}",
+          "reasoning": "All steps present.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps present.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1797845492516,
+                        "endTime": 1797845493825,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6fd85c35ab7a96586f12b1c73608bedf",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000135404",
+              "marketCost": "0.000135404",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000135404",
+              "inferenceCost": "0.000135404",
+              "inputInferenceCost": "0.00008723",
+              "outputInferenceCost": "0.000048174",
+              "generationId": "gen_01MABZ28R1FH2SW62XEX6YJGE0"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1342,
+      "completion_tokens": 222,
+      "total_tokens": 1564,
+      "cost": 0.000135404,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000135404,
+      "gateway_cost": 0.000135404
+    },
+    "system_fingerprint": "fp_tibsyyfo7x",
+    "generationId": "gen_01MABZ28R1FH2SW62XEX6YJGE0"
+  },
+  "offline_replay": {
+    "source_config": "boundless_reasoning_low_v2",
+    "source_response": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\grades\\ea465_v7_live\\92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22\\vercel\\boundless_reasoning_low_v2\\pilot\\responses\\2024-maths-s2-q35__full_correct.json",
+    "source_response_sha256": "06382d5922c5369cb4a535d52b54b3098792049c7420b55dcb23a6ca1d31f06c",
+    "source_request_sha256": "9b539cb1ef0cc0ac3751fc98cd46f64c591e9924517abcca08f29a2e1d560df0",
+    "source_ticket": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/boundless_reasoning_low_v2/pilot/2024-maths-s2-q35__full_correct",
+    "billed_cost_nanodollars": 135404,
+    "method": "strict_v7_offline_revalidation"
+  }
+}

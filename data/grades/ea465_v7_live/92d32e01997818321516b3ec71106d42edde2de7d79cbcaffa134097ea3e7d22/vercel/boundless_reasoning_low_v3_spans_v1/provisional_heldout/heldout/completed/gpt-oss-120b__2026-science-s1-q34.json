@@ -1,0 +1,359 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s1-q34",
+    "job": "0cbf09f1698e7673de38c9a8d9a3fff8d6ee070cf974a15cc86d935955238880",
+    "candidate": "1085b74d956afdbdc4f186725ea45f4a4c40916280965010f94e4cb31d8c16e1",
+    "prompt_sha256": "76aa6baefe322b8f6c88f8b530624417f1a3f84b99f913b31bed2f4ea0c6eed3",
+    "request": "f61530ae5e80ba226f6548a5273c63db7d038cc816a345d29ccb30579e1744c2",
+    "reserved": 5626,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q34",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "a",
+        "step": "r = 0.01 cm = 1 x 10^-4 m, l = 1 cm = 0.01 m, R = \u03c1 l / A",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Conversions and R=\u03c1L/A shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "a",
+        "step": "\u03c1 = RA / l = R x \u03c0r^2 / l",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "\u03c1=RA/L with A=\u03c0r\u00b2 used; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "a",
+        "choice": "a",
+        "step": "\u03c1 = (7 x 22 x 10^-8) / (7 x 0.01) = 22 x 10^-6 \u03a9m = 2.2 x 10^-5 \u03a9m",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "\u03c1\u22482.2\u00d710\u207b\u2075 \u03a9m correct; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "b",
+        "choice": "b",
+        "step": "Resistance of electric heater R = V / I = 220 / 11 = 20 \u03a9",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "R=220/11=20 \u03a9 shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "b",
+        "choice": "b",
+        "step": "P = V^2 / R = (200 x 200) / 20 = 2000W / 2 kW",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "P=200\u00b2/20=2000 W=2 kW; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1674,
+      "completion_tokens": 244,
+      "total_tokens": 1918,
+      "cost": 0.000161758,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000161758,
+      "gateway_cost": 0.000161758
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:37:55Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Conversions and R=\u03c1L/A shown\",\"evidence\":\"r =0.01\\\\ \\\\text{cm}=1\\\\times10^{-4}\\\\ \\\\text{m},\\\\; L =1.0\\\\ \\\\text{cm}=1\\\\times10^{-2}\\\\ \\\\text{m}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"\u03c1=RA/L with A=\u03c0r\u00b2 used\",\"evidence\":\"\\\\rho =\\\\frac{RA}{L}= \\\\frac{7\\\\;\\\\Omega \\\\times \\\\pi \\\\times10^{-8}}{1\\\\times10^{-2}}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"\u03c1\u22482.2\u00d710\u207b\u2075 \u03a9m correct\",\"evidence\":\"\\\\approx 2.2\\\\times10^{-5}\\\\ \\\\Omega\\\\!\\\\cdot\\\\!\\\\text{m}\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"R=220/11=20 \u03a9 shown\",\"evidence\":\"R=\\\\frac{V}{I}= \\\\frac{220\\\\ \\\\text{V}}{11\\\\ \\\\text{A}} = 20\\\\ \\\\Omega\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"P=200\u00b2/20=2000 W=2 kW\",\"evidence\":\"P=\\\\frac{V^{2}}{R}= \\\\frac{(200\\\\ \\\\text{V})^{2}}{20\\\\ \\\\Omega}= \\\\frac{40000}{20}=2000\\\\ \\\\text{W}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 69,
+          "end": 158,
+          "quote": "r =0.01\\ \\text{cm}=1\\times10^{-4}\\ \\text{m},\\; L =1.0\\ \\text{cm}=1\\times10^{-2}\\ \\text{m}"
+        },
+        {
+          "start": 233,
+          "end": 310,
+          "quote": "\\rho =\\frac{RA}{L}= \\frac{7\\;\\Omega \\times \\pi \\times10^{-8}}{1\\times10^{-2}}"
+        },
+        {
+          "start": 368,
+          "end": 417,
+          "quote": "\\approx 2.2\\times10^{-5}\\ \\Omega\\!\\cdot\\!\\text{m}"
+        }
+      ],
+      "b": [
+        {
+          "start": 484,
+          "end": 546,
+          "quote": "R=\\frac{V}{I}= \\frac{220\\ \\text{V}}{11\\ \\text{A}} = 20\\ \\Omega"
+        },
+        {
+          "start": 572,
+          "end": 662,
+          "quote": "P=\\frac{V^{2}}{R}= \\frac{(200\\ \\text{V})^{2}}{20\\ \\Omega}= \\frac{40000}{20}=2000\\ \\text{W}"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Conversions and R=\u03c1L/A shown",
+        "evidence": "r =0.01\\ \\text{cm}=1\\times10^{-4}\\ \\text{m},\\; L =1.0\\ \\text{cm}=1\\times10^{-2}\\ \\text{m}"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "\u03c1=RA/L with A=\u03c0r\u00b2 used",
+        "evidence": "\\rho =\\frac{RA}{L}= \\frac{7\\;\\Omega \\times \\pi \\times10^{-8}}{1\\times10^{-2}}"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "\u03c1\u22482.2\u00d710\u207b\u2075 \u03a9m correct",
+        "evidence": "\\approx 2.2\\times10^{-5}\\ \\Omega\\!\\cdot\\!\\text{m}"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "R=220/11=20 \u03a9 shown",
+        "evidence": "R=\\frac{V}{I}= \\frac{220\\ \\text{V}}{11\\ \\text{A}} = 20\\ \\Omega"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "P=200\u00b2/20=2000 W=2 kW",
+        "evidence": "P=\\frac{V^{2}}{R}= \\frac{(200\\ \\text{V})^{2}}{20\\ \\Omega}= \\frac{40000}{20}=2000\\ \\text{W}"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6dd5d60ba1c3abacf6ab9eaf5b4a4338ec5704f5f193c9e0130cf897e76be48f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "5569082025b0add6fa23ba50bac981960fded9cdd8d0ced8a324c0e9c1c24ecd",
+      "answer_sha256": "d2c15a2231d9d998c32cb1d0db28acd39ce0d8b4383df1c8b17c8794d336f2b8",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "f61530ae5e80ba226f6548a5273c63db7d038cc816a345d29ccb30579e1744c2",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1628808921ff7a23247d3b91f79efcbdc1377d982a0fc382f9d6bdee367d50e7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMB78C3ETR0Q4W269BS2ZSB",
+    "object": "chat.completion",
+    "created": 1798126676,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Conversions and R=\u03c1L/A shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"\u03c1=RA/L with A=\u03c0r\u00b2 used\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"\u03c1\u22482.2\u00d710\u207b\u2075 \u03a9m correct\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0020\",\"reason\":\"R=220/11=20 \u03a9 shown\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"P=200\u00b2/20=2000 W=2 kW\"}]}]}",
+          "reasoning": "All steps correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126674336,
+                        "endTime": 1798126676847,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "713526630324f2c567a0325ead8adcb8",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000161758",
+              "marketCost": "0.000161758",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000161758",
+              "inferenceCost": "0.000161758",
+              "inputInferenceCost": "0.00010881",
+              "outputInferenceCost": "0.000052948",
+              "generationId": "gen_01MAMB78C3ETR0Q4W269BS2ZSB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1674,
+      "completion_tokens": 244,
+      "total_tokens": 1918,
+      "cost": 0.000161758,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000161758,
+      "gateway_cost": 0.000161758
+    },
+    "system_fingerprint": "fp_xw7ttcvqjw",
+    "generationId": "gen_01MAMB78C3ETR0Q4W269BS2ZSB"
+  }
+}

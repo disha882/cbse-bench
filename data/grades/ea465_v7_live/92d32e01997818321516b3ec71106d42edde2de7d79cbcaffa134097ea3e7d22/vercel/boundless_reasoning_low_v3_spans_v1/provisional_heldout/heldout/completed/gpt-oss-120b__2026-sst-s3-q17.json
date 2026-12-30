@@ -1,0 +1,311 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-sst-s3-q17",
+    "job": "387e51ed71636d61c3da011f1ecf1913ce4f94592c0eae289fdea126ad31c526",
+    "candidate": "f95a81b874fd7c10c15ad62ce0c311542a1a5a25614aa0c1dda1b98b505a09c3",
+    "prompt_sha256": "522631bbad32abf27f50ff6873cd80da5507f5c253ee22415a5a4fc986004be2",
+    "request": "083de326ce03cbb7720cce225218255efd77f3c693b678bbc9b74411ac9533a1",
+    "reserved": 5089,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s3-q17",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "17.1",
+        "choice": "",
+        "step": "To maintain ecological balance",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Maintaining water cycles/biodiversity is equivalent to maintaining ecological balance."
+      },
+      {
+        "step_index": 1,
+        "part": "17.1",
+        "choice": "",
+        "step": "To conserve wildlife.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Biodiversity mentioned but wildlife conservation not specifically stated; cap of 1 for 17.1 already met."
+      },
+      {
+        "step_index": 2,
+        "part": "17.2",
+        "choice": "",
+        "step": "Degraded Forest.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Degraded forest lands correctly identified."
+      },
+      {
+        "step_index": 3,
+        "part": "17.3",
+        "choice": "",
+        "step": "In India, forests are home to some of the traditional communities.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of forests as home to traditional communities."
+      },
+      {
+        "step_index": 4,
+        "part": "17.3",
+        "choice": "",
+        "step": "The inhabitants of five villages in the Alwar district of Rajasthan have declared 1200 hectares of forests as 'Bhairavodev Dakav Sonchuri' declaring their own set of rules and regulations.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No Alwar/Bhairavodev Dakav Sonchuri example given."
+      },
+      {
+        "step_index": 5,
+        "part": "17.3",
+        "choice": "",
+        "step": "Local communities and the government can join hands in the conservation of forest.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Villagers form local institutions undertaking protection activities with forest department \u2013 equivalent to communities joining hands in conservation."
+      },
+      {
+        "step_index": 6,
+        "part": "17.3",
+        "choice": "",
+        "step": "Local communities can suggest methods of forest conservation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No suggestion of methods of forest conservation by communities."
+      },
+      {
+        "step_index": 7,
+        "part": "17.3",
+        "choice": "",
+        "step": "Local communities can organize protests and movements to sensitize public about the need of forest conservation viz. Chipko and Navdanya movement.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of protests/movements like Chipko."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1739,
+      "completion_tokens": 709,
+      "total_tokens": 2448,
+      "cost": 0.000266888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 279,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000266888,
+      "gateway_cost": 0.000266888
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:50:04Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Maintaining water cycles/biodiversity is equivalent to maintaining ecological balance.\",\"evidence\":\"- Forests protect soil from erosion, maintain water cycles, and preserve biodiversity.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Biodiversity mentioned but wildlife conservation not specifically stated; cap of 1 for 17.1 already met.\",\"evidence\":\"- Forests protect soil from erosion, maintain water cycles, and preserve biodiversity.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Degraded forest lands correctly identified.\",\"evidence\":\"- Degraded forest lands that are under the jurisdiction of the forest department.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of forests as home to traditional communities.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No Alwar/Bhairavodev Dakav Sonchuri example given.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Villagers form local institutions undertaking protection activities with forest department \u2013 equivalent to communities joining hands in conservation.\",\"evidence\":\"- Villagers form local institutions that carry out protection activities (patrolling, preventing illegal felling, fire control).\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No suggestion of methods of forest conservation by communities.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of protests/movements like Chipko.\",\"evidence\":null},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Benefits motivating sustainable stewardship is a valid other relevant point; REVIEW: equivalence to scheme points is close.\",\"evidence\":\"- In exchange, they receive benefits such as access to non\u2011timber forest products and a share of timber revenue, motivating sustainable stewardship.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q17"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0b2b39307fcbdeee2a1c38931bed6917242f1fc2fc62cb1510d300fedf04a4ef",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a8c1a688c74aee832e014ff8001e3662a5b58ac7f514dd823342eb99bb3aab16",
+      "answer_sha256": "34b242f1d1a5d0fabdd050beb64bb88323661f02bf4096241bb88e1403796c6c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "083de326ce03cbb7720cce225218255efd77f3c693b678bbc9b74411ac9533a1",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "2d64dcf30afc4d3938ce6b91b0ea79ef32ca571d6e733df2dd10e4220e1a8f18"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBXC2W3C7964GM9VCJ03QS",
+    "object": "chat.completion",
+    "created": 1798127404,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Maintaining water cycles/biodiversity is equivalent to maintaining ecological balance.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Biodiversity mentioned but wildlife conservation not specifically stated; cap of 1 for 17.1 already met.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Degraded forest lands correctly identified.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of forests as home to traditional communities.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No Alwar/Bhairavodev Dakav Sonchuri example given.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Villagers form local institutions undertaking protection activities with forest department \u2013 equivalent to communities joining hands in conservation.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No suggestion of methods of forest conservation by communities.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of protests/movements like Chipko.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Benefits motivating sustainable stewardship is a valid other relevant point; REVIEW: equivalence to scheme points is close.\"}]}]}",
+          "reasoning": "17.1: any 1 of ecological balance/wildlife \u2014 E0002 mentions biodiversity, water cycles \u2192 ecological balance equivalent. Award item 0. Item 1 (wildlife) not needed but report; cap 1. Item 1 attempted? Biodiversity ~ wildlife? Not exactly; mark not awarded, attempted true? Biodiversity is not wildlife conservation exactly. I'll say attempted true but not awarded? Cap 1 anyway. Actually rules cap 1 for 17.1, so only one awarded.\n\n17.2: degraded forest \u2014 E0006. Award item 2.\n\n17.3: any 2, cap 2. E0008: local institutions undertake protection \u2014 matches \"local communities and government join hands\"? Not exactly. Scheme points: traditional communities home; Alwar example; join hands with government; suggest methods; protests. E0008/E0009: communities form institutions for protection \u2014 equivalent to \"join hands in conservation\" (item 5)? Reasonably equivalent. E0009 benefits motivating stewardship \u2014 other relevant? Item 8 other relevant. Award items 5 and 8? Or 5 and 6? E0008 is protection activities \u2014 closest to item 5 (join hands in conservation). E0009/E0010 \u2014 stewardship motivation, other relevant. Award 5 and 8.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "17.1: any 1 of ecological balance/wildlife \u2014 E0002 mentions biodiversity, water cycles \u2192 ecological balance equivalent. Award item 0. Item 1 (wildlife) not needed but report; cap 1. Item 1 attempted? Biodiversity ~ wildlife? Not exactly; mark not awarded, attempted true? Biodiversity is not wildlife conservation exactly. I'll say attempted true but not awarded? Cap 1 anyway. Actually rules cap 1 for 17.1, so only one awarded.\n\n17.2: degraded forest \u2014 E0006. Award item 2.\n\n17.3: any 2, cap 2. E0008: local institutions undertake protection \u2014 matches \"local communities and government join hands\"? Not exactly. Scheme points: traditional communities home; Alwar example; join hands with government; suggest methods; protests. E0008/E0009: communities form institutions for protection \u2014 equivalent to \"join hands in conservation\" (item 5)? Reasonably equivalent. E0009 benefits motivating stewardship \u2014 other relevant? Item 8 other relevant. Award items 5 and 8? Or 5 and 6? E0008 is protection activities \u2014 closest to item 5 (join hands in conservation). E0009/E0010 \u2014 stewardship motivation, other relevant. Award 5 and 8.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798127399029,
+                        "endTime": 1798127404911,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c80a5ee561e171a22ac551c247505aed",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000266888",
+              "marketCost": "0.000266888",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000266888",
+              "inferenceCost": "0.000266888",
+              "inputInferenceCost": "0.000113035",
+              "outputInferenceCost": "0.000153853",
+              "generationId": "gen_01MAMBXC2W3C7964GM9VCJ03QS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1739,
+      "completion_tokens": 709,
+      "total_tokens": 2448,
+      "cost": 0.000266888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 279,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000266888,
+      "gateway_cost": 0.000266888
+    },
+    "system_fingerprint": "fp_vkd23n66hh",
+    "generationId": "gen_01MAMBXC2W3C7964GM9VCJ03QS"
+  }
+}

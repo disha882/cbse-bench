@@ -1,0 +1,326 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s3-q15",
+    "job": "c5ec1880326aaea951d983c15c0a56a0e1e3f0311edf4532f15a499dfb39549e",
+    "candidate": "be297550534b0e62d106b25c4f5785eb26821395fc63761cf34e112653b64d0b",
+    "prompt_sha256": "5759fe77533ca646dcc95980ff39b20f92f3205cd55a794a736dd814302dfe9a",
+    "request": "14b040f346f36644ee3c3617227946fd4b57275b162998904693f15339240215",
+    "reserved": 5831,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q15",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)(i)",
+        "choice": "a",
+        "step": "Opening of stomata during the day is minimised to prevent loss of water by evaporation. / Transpiration (loss of water in the form of water vapour) is minimised.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Opening of stomata minimised; matches scheme (transpiration minimised)."
+      },
+      {
+        "step_index": 1,
+        "part": "(a)(ii)",
+        "choice": "a",
+        "step": "Stomata",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Stomata identified as part responsible for gas exchange."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)(i)",
+        "choice": "b",
+        "step": "Absorption of light energy by Chlorophyll.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 3,
+        "part": "(b)(i)",
+        "choice": "b",
+        "step": "Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 4,
+        "part": "(b)(i)",
+        "choice": "b",
+        "step": "Reduction of Carbon Dioxide into Carbohydrates",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 5,
+        "part": "(b)(ii)",
+        "choice": "b",
+        "step": "At night.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 6,
+        "part": "(b)(iii)",
+        "choice": "b",
+        "step": "Diagram of Open stomatal pore (Diagram - 1 Mark, Labelling - 1 Mark)",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "(b)(i)",
+        "choice": "b",
+        "label": "Content",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1596,
+      "completion_tokens": 331,
+      "total_tokens": 1927,
+      "cost": 0.000175567,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000175567,
+      "gateway_cost": 0.000175567
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:10:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Opening of stomata minimised; matches scheme (transpiration minimised).\",\"evidence\":\"The opening of stomata (gas\u2011exchange through stomata) is minimised.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Stomata identified as part responsible for gas exchange.\",\"evidence\":\"The **stomata** (plural of stomata) on the leaf epidermis.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 47,
+          "end": 114,
+          "quote": "The opening of stomata (gas\u2011exchange through stomata) is minimised."
+        },
+        {
+          "start": 176,
+          "end": 234,
+          "quote": "The **stomata** (plural of stomata) on the leaf epidermis."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 4.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "289306b44f1dba0b8224f2d5f6e9bafdb477aa27d68fa083bb3f9dcf5c1ac490",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f68ebc893f0425e67a1951772c5933a0ca6b7b657cc53bac232f67ea12a0ecf1",
+      "answer_sha256": "9747ad27ba92997e7716328a80c9d8fd33c618d6e85c0a65515f7c1fed16b701",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "14b040f346f36644ee3c3617227946fd4b57275b162998904693f15339240215",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "0cfc2cba70f54a016098337457f361d7bdda7dac838438c9fb48f374719f78df"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD2Z7DRAM3XKXYM6CPJNP8",
+    "object": "chat.completion",
+    "created": 1798128632,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Opening of stomata minimised; matches scheme (transpiration minimised).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Stomata identified as part responsible for gas exchange.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128631047,
+                        "endTime": 1798128632697,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "841661a6bd90bf9609d615a13f625a1f",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000175567",
+              "marketCost": "0.000175567",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000175567",
+              "inferenceCost": "0.000175567",
+              "inputInferenceCost": "0.00010374",
+              "outputInferenceCost": "0.000071827",
+              "generationId": "gen_01MAMD2Z7DRAM3XKXYM6CPJNP8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1596,
+      "completion_tokens": 331,
+      "total_tokens": 1927,
+      "cost": 0.000175567,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000175567,
+      "gateway_cost": 0.000175567
+    },
+    "system_fingerprint": "fp_6rvdb74f3x",
+    "generationId": "gen_01MAMD2Z7DRAM3XKXYM6CPJNP8"
+  }
+}

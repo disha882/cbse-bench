@@ -1,0 +1,56 @@
+{
+  "provider": "nvidia",
+  "model": "minimaxai/minimax-m3.1-flash",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": true,
+  "limit": 10,
+  "benchmark": "data\\benchmark\\v2\\benchmark.jsonl",
+  "benchmark_hash": "5247e3847c864df780bef91b5499f6fa57d43bbf24617e599544d474304a5c70",
+  "started_at": "2026-12-11T05:32:49.514397+00:00",
+  "max_output_tokens": 8192,
+  "max_retries": 3,
+  "temperature": 0.0,
+  "reasoning_effort": null,
+  "generation_config": {
+    "provider": "nvidia",
+    "model": "minimaxai/minimax-m3.1-flash",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": null
+  },
+  "zero_budget": true,
+  "track_usage_only": true,
+  "quota_limits": null,
+  "finished_at": "2026-12-11T05:45:02.367659+00:00",
+  "processed_this_run": 10,
+  "completed_total": 10,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 16959,
+  "usage_totals": {
+    "questions": 10,
+    "requests": 16,
+    "successes": 8,
+    "errors": 2,
+    "empties": 0,
+    "prompt_tokens": 4627,
+    "completion_tokens": 11929,
+    "total_tokens": 16556,
+    "latency_ms": 206358,
+    "finish_reasons": {
+      "stop": 8
+    },
+    "estimated_neurons": {
+      "input": 0.0,
+      "output": 0.0,
+      "total": 0.0
+    }
+  },
+  "stopped_reason": null,
+  "successful_total": 8,
+  "failed_total": 2,
+  "missing_total": 0,
+  "truncated_total": 0
+}

@@ -1,0 +1,260 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s2-q34",
+    "job": "ec520e98aefed5be80a154994e5e86a5b2730192b2484923b4737dcf56a82c1e",
+    "candidate": "5737bf01fdaac8f32a3fdfb477f8daa09dcf3f3103eec75e5b6bb1b23a2c9a37",
+    "prompt_sha256": "3a019daed4ca8095bac862b8b0910cdd945394365d27d21cbb104e394b5f5f3e",
+    "request": "4278e245354eec5262ca6ed601aa62280aea534226c2d0c8f73d98ba97e28224",
+    "reserved": 5529,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q34",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "If the distance of the object from the eye is increased, ciliary muscles relax, lens becomes thin and so the focal length increases.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate chose (b); part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "If the distance between the object from the eye is decreased, the ciliary muscles contract, lens becomes thick and the focal length decreases.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate chose (b); part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "In myopic eye image is formed in front of the retina. A concave lens / diverging lens of suitable power will bring the image back on to the retina.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "States image forms in front of retina and concave/diverging lens brings image back onto retina (E0003-E0004)"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1219,
+      "completion_tokens": 156,
+      "total_tokens": 1375,
+      "cost": 0.000113087,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000113087,
+      "gateway_cost": 0.000113087
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:09:52Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Candidate chose (b); part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Candidate chose (b); part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"States image forms in front of retina and concave/diverging lens brings image back onto retina (E0003-E0004)\",\"evidence\":\"A myopic eye focuses light in front of the retina because its optical power is too high.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 18,
+          "end": 106,
+          "quote": "A myopic eye focuses light in front of the retina because its optical power is too high."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "959518ac81ce6193c315bb56dd9322f8a123fa8d1e2ead63b411ea9eab967154",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "de0a296d59fb54a8f8e096239ec7d0867ab963291d7a104f609e0227941c8003",
+      "answer_sha256": "d8419beaafd386a9755dad2676e3ccce2aa7fcf1590efca75c696c78056858ff",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "4278e245354eec5262ca6ed601aa62280aea534226c2d0c8f73d98ba97e28224",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "92fca282303f7c604f9aeea81448755eea59e1aa0e39c0d27105497901f0236e"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD1S0J4NER3MTQH80FF6EV",
+    "object": "chat.completion",
+    "created": 1798128593,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Candidate chose (b); part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Candidate chose (b); part (a) not attempted\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States image forms in front of retina and concave/diverging lens brings image back onto retina (E0003-E0004)\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128591919,
+                        "endTime": 1798128593056,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bcf604f9fbae8468cf4936ff6ca033e0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000113087",
+              "marketCost": "0.000113087",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000113087",
+              "inferenceCost": "0.000113087",
+              "inputInferenceCost": "0.000079235",
+              "outputInferenceCost": "0.000033852",
+              "generationId": "gen_01MAMD1S0J4NER3MTQH80FF6EV"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1219,
+      "completion_tokens": 156,
+      "total_tokens": 1375,
+      "cost": 0.000113087,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000113087,
+      "gateway_cost": 0.000113087
+    },
+    "system_fingerprint": "fp_ey8o0mcj71",
+    "generationId": "gen_01MAMD1S0J4NER3MTQH80FF6EV"
+  }
+}

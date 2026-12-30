@@ -1,0 +1,365 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-maths-s3-q36",
+    "job": "371d9db4a76a50551dd733f07840dc2bfdeb6d4be3a62298ee10608f28a8afbf",
+    "candidate": "79972adeb0c21719719bf3df79b427cf114430ac056a35593755d56f6eab8f07",
+    "prompt_sha256": "a907386313fc3c9a36d6911a35fb538e9d657e87ef60207cdd4e734894e26150",
+    "request": "2727db4093a629e470c6000f70b2066f942cfe50818beb88054ea7f0c09bd38c",
+    "reserved": 5983,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q36",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "i",
+        "choice": "",
+        "step": "p(1) = \u2013(1)^2 + 2(1) + 8 = 9. Height of the arch is 9 feet.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Vertex method gives p(1)=9 with working; equivalent route to height."
+      },
+      {
+        "step_index": 1,
+        "part": "ii",
+        "choice": "a",
+        "step": "p(x) = \u2013x^2 + 2x + 8 = \u2013(x \u2013 4)(x + 2). Zeroes are \u2013 2 and 4.",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Sets p(x)=0, factors (x-4)(x+2)=0, zeroes 4 and -2.; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "ii",
+        "choice": "a",
+        "step": "Points B and A on the graph represent the zeroes.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of points A/B on graph representing zeroes."
+      },
+      {
+        "step_index": 3,
+        "part": "ii",
+        "choice": "b",
+        "step": "Zeroes are \u2013 2 and 4. Coordinates of point A and B are (4, 0) and (\u2013 2, 0).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Coordinates (4,0) and (-2,0) not stated; only zeroes used."
+      },
+      {
+        "step_index": 4,
+        "part": "ii",
+        "choice": "b",
+        "step": "Span of the arch AB = 4 + 2 = 6 feet.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Span computed as 4-(-2)=6 with reasoning.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "",
+        "step": "p(0) = \u2013(0)^2 + 2(0) + 8 = 8. Intersects y-axis at (0, 8).",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "p(0)=8 shown, intersection (0,8) stated."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2070,
+      "completion_tokens": 407,
+      "total_tokens": 2477,
+      "cost": 0.000222869,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 101,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000222869,
+      "gateway_cost": 0.000222869
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:33:57Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Vertex method gives p(1)=9 with working; equivalent route to height.\",\"evidence\":\"To find the height of the arch, we need to find the maximum value of $p(x)$. This can be done by finding the vertex of the parabola given by $x = -\\\\frac{b}{2a}$. For $p(x) = -x^2 + 2x + 8$, $a = -1$ and $b = 2$. So, $x = -\\\\frac{2}{2(-1)} = 1$. Then, $p(1) = -(1)^2 + 2(1) + 8 = -1 + 2 + 8 = 9$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Sets p(x)=0, factors (x-4)(x+2)=0, zeroes 4 and -2.\",\"evidence\":\"To find the zeroes, set $p(x) = 0$ and solve for $x$. So, $-x^2 + 2x + 8 = 0$. Rearranging gives $x^2 - 2x - 8 = 0$. This can be factored as $(x - 4)(x + 2) = 0$. Therefore, $x = 4$ or $x = -2$.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of points A/B on graph representing zeroes.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Coordinates (4,0) and (-2,0) not stated; only zeroes used.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Span computed as 4-(-2)=6 with reasoning.\",\"evidence\":\"The span of the arch is the distance between the points where the arch intersects the x-axis, which are the zeroes of the polynomial. From Step 3, the zeroes are $x = 4$ and $x = -2$. So, the span is $4 - (-2) = 6$.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"p(0)=8 shown, intersection (0,8) stated.\",\"evidence\":\"The curve intersects the y-axis when $x = 0$. Substituting $x = 0$ into $p(x) = -x^2 + 2x + 8$ gives $p(0) = -0^2 + 2(0) + 8 = 8$. Therefore, the point of intersection with the y-axis is $(0, 8)$.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 667,
+          "end": 861,
+          "quote": "To find the zeroes, set $p(x) = 0$ and solve for $x$. So, $-x^2 + 2x + 8 = 0$. Rearranging gives $x^2 - 2x - 8 = 0$. This can be factored as $(x - 4)(x + 2) = 0$. Therefore, $x = 4$ or $x = -2$."
+        }
+      ],
+      "b": [
+        {
+          "start": 915,
+          "end": 1130,
+          "quote": "The span of the arch is the distance between the points where the arch intersects the x-axis, which are the zeroes of the polynomial. From Step 3, the zeroes are $x = 4$ and $x = -2$. So, the span is $4 - (-2) = 6$."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      5
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.5,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Vertex method gives p(1)=9 with working; equivalent route to height.",
+        "evidence": "To find the height of the arch, we need to find the maximum value of $p(x)$. This can be done by finding the vertex of the parabola given by $x = -\\frac{b}{2a}$. For $p(x) = -x^2 + 2x + 8$, $a = -1$ and $b = 2$. So, $x = -\\frac{2}{2(-1)} = 1$. Then, $p(1) = -(1)^2 + 2(1) + 8 = -1 + 2 + 8 = 9$."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "attempted": true,
+        "reason": "Sets p(x)=0, factors (x-4)(x+2)=0, zeroes 4 and -2.",
+        "evidence": "To find the zeroes, set $p(x) = 0$ and solve for $x$. So, $-x^2 + 2x + 8 = 0$. Rearranging gives $x^2 - 2x - 8 = 0$. This can be factored as $(x - 4)(x + 2) = 0$. Therefore, $x = 4$ or $x = -2$."
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No mention of points A/B on graph representing zeroes.",
+        "evidence": null
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Coordinates (4,0) and (-2,0) not stated; only zeroes used.",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Span computed as 4-(-2)=6 with reasoning.",
+        "evidence": "The span of the arch is the distance between the points where the arch intersects the x-axis, which are the zeroes of the polynomial. From Step 3, the zeroes are $x = 4$ and $x = -2$. So, the span is $4 - (-2) = 6$."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "p(0)=8 shown, intersection (0,8) stated.",
+        "evidence": "The curve intersects the y-axis when $x = 0$. Substituting $x = 0$ into $p(x) = -x^2 + 2x + 8$ gives $p(0) = -0^2 + 2(0) + 8 = 8$. Therefore, the point of intersection with the y-axis is $(0, 8)$."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "df057933cb7becee5afbe53c715c6f2a6caf84477d4293beab0991debbf2499d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "873e4e8739660a3ebab2a5dcc06b1c0134421015981e7511b5ef83f17268c77a",
+      "answer_sha256": "33a4aac1908ddf52f10a29758862d888442dad1afac4430838e0c83a507abadb",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2727db4093a629e470c6000f70b2066f942cfe50818beb88054ea7f0c09bd38c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a9e562a2dfdb3abc6fb97b351d6c3cd75363dbb95640794431608394009efd0a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEDSQPGR2JHGX0ACVF7H31",
+    "object": "chat.completion",
+    "created": 1798130038,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Vertex method gives p(1)=9 with working; equivalent route to height.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Sets p(x)=0, factors (x-4)(x+2)=0, zeroes 4 and -2.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of points A/B on graph representing zeroes.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Coordinates (4,0) and (-2,0) not stated; only zeroes used.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Span computed as 4-(-2)=6 with reasoning.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"p(0)=8 shown, intersection (0,8) stated.\"}]}]}",
+          "reasoning": "Item 0: p(1)=9 shown with working \u2014 award. Item 1: zeroes with factoring \u2014 award. Item 2: points B and A on graph \u2014 not shown, not attempted. Item 3: coordinates (4,0),(-2,0) \u2014 not explicitly given; span computed from zeroes. Not attempted. Item 4: span 6 with working \u2014 award. Item 5: p(0)=8, (0,8) \u2014 award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: p(1)=9 shown with working \u2014 award. Item 1: zeroes with factoring \u2014 award. Item 2: points B and A on graph \u2014 not shown, not attempted. Item 3: coordinates (4,0),(-2,0) \u2014 not explicitly given; span computed from zeroes. Not attempted. Item 4: span 6 with working \u2014 award. Item 5: p(0)=8, (0,8) \u2014 award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130034459,
+                        "endTime": 1798130038294,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f9ab355063b84471442fc0b94a993dd0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000222869",
+              "marketCost": "0.000222869",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000222869",
+              "inferenceCost": "0.000222869",
+              "inputInferenceCost": "0.00013455",
+              "outputInferenceCost": "0.000088319",
+              "generationId": "gen_01MAMEDSQPGR2JHGX0ACVF7H31"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2070,
+      "completion_tokens": 407,
+      "total_tokens": 2477,
+      "cost": 0.000222869,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 101,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000222869,
+      "gateway_cost": 0.000222869
+    },
+    "system_fingerprint": "fp_7557swk0cx",
+    "generationId": "gen_01MAMEDSQPGR2JHGX0ACVF7H31"
+  }
+}

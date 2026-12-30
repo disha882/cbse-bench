@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-sst-s1-q24",
+    "job": "53b113566393612f3ccf99cc357b2f1c3ae5047b1c574678c54d8f2933893b0e",
+    "candidate": "3b75c59f5bc8ebeadad9c67f476dd316915108f6d8a3b84a82cf4465df3f07ee",
+    "prompt_sha256": "b8dc343f7b45c2d198def4071740bbae8502e6ab9c9b0787ff188dac9d8a0d85",
+    "request": "95a7df84c5bf97a21a6198f29499dc17553cce81032954cf3aa1033f7f11e5c4",
+    "reserved": 5637,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q24",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "There are two or more levels (or tiers) of government.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States two or more levels of government (Union and State)."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Different tiers of government govern the same citizens, but each tier has its own jurisdiction in specific matters of legislation, taxation and administration.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Same citizens governed, each tier with own jurisdiction over legislation, administration, finances."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The jurisdictions of the respective levels or tiers of government are specified in the constitution. So, the existence and authority of each tier of government is constitutionally guaranteed.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Jurisdictions specified in constitution mentioned, but cap of two points already reached."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The fundamental provisions of the Constitution cannot be unilaterally changed by one level of government. Such changes require the consent of both the levels of government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Constitution cannot be unilaterally altered mentioned, but cap of two points already reached."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Courts have the power to interpret the Constitution and the powers of different levels of government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Courts' interpretation role not mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Sources of revenue for each level of government are clearly specified to ensure its financial autonomy.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Revenue sources specified mentioned, but cap of two points already reached."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "The federal system has dual objectives: to safeguard and promote unity of the country, while at the same time accommodate regional diversity.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Dual objectives not mentioned."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1259,
+      "completion_tokens": 477,
+      "total_tokens": 1736,
+      "cost": 0.000185344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185344,
+      "gateway_cost": 0.000185344
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:43:17Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States two or more levels of government (Union and State).\",\"evidence\":\"- Two or more levels of government (Union and State) govern the same citizens, each with its own distinct jurisdiction over legislation, administration, and finances.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Same citizens governed, each tier with own jurisdiction over legislation, administration, finances.\",\"evidence\":\"- Two or more levels of government (Union and State) govern the same citizens, each with its own distinct jurisdiction over legislation, administration, and finances.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Jurisdictions specified in constitution mentioned, but cap of two points already reached.\",\"evidence\":\"- The distribution of powers, functions, and revenue sources between these levels is clearly specified in the Constitution, which is the supreme law and cannot be unilaterally altered by any single level of government.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Constitution cannot be unilaterally altered mentioned, but cap of two points already reached.\",\"evidence\":\"- The distribution of powers, functions, and revenue sources between these levels is clearly specified in the Constitution, which is the supreme law and cannot be unilaterally altered by any single level of government.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Courts' interpretation role not mentioned.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Revenue sources specified mentioned, but cap of two points already reached.\",\"evidence\":\"- The distribution of powers, functions, and revenue sources between these levels is clearly specified in the Constitution, which is the supreme law and cannot be unilaterally altered by any single level of government.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Dual objectives not mentioned.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional other-relevant point beyond capped two.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8fddeb80818316bf2ab9fe9029d4405a01ac96858d1665a1c922743291447347",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "243a691ffe2b408a945b6c2018d9040e2ffbd2d34743ee51e9d5d6995a02c126",
+      "answer_sha256": "c9532f7fddc633f76e71c53ec36ddc95286b5358805bd5efb0a27bae466b2c04",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "95a7df84c5bf97a21a6198f29499dc17553cce81032954cf3aa1033f7f11e5c4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4af5270f499bb2573c7d0067b2177b25c7260fd957e6067c1c0b5fdfd6f35d7e"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNTJJDZ11B1FPAVX9814VS",
+    "object": "chat.completion",
+    "created": 1798137797,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States two or more levels of government (Union and State).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Same citizens governed, each tier with own jurisdiction over legislation, administration, finances.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Jurisdictions specified in constitution mentioned, but cap of two points already reached.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Constitution cannot be unilaterally altered mentioned, but cap of two points already reached.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Courts' interpretation role not mentioned.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Revenue sources specified mentioned, but cap of two points already reached.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Dual objectives not mentioned.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional other-relevant point beyond capped two.\"}]}]}",
+          "reasoning": "Two features explained: E0001 covers items 0+1 (combined), E0002 covers 2,3,5. Award any two points, cap 2. Award item 0 and item 1 (or 2). I'll award items 0 and 1, evidence E0001 for both? \"Do not double-count same evidence\" \u2014 but E0001 genuinely covers two points. Award item 0 (two or more levels) and item 1 (same citizens, own jurisdiction) both from E0001. Cap 2 anyway.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Two features explained: E0001 covers items 0+1 (combined), E0002 covers 2,3,5. Award any two points, cap 2. Award item 0 and item 1 (or 2). I'll award items 0 and 1, evidence E0001 for both? \"Do not double-count same evidence\" \u2014 but E0001 genuinely covers two points. Award item 0 (two or more levels) and item 1 (same citizens, own jurisdiction) both from E0001. Cap 2 anyway.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137793140,
+                        "endTime": 1798137797987,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fb439bbc2372435d32c1d8329b91c3d2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000185344",
+              "marketCost": "0.000185344",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000185344",
+              "inferenceCost": "0.000185344",
+              "inputInferenceCost": "0.000081835",
+              "outputInferenceCost": "0.000103509",
+              "generationId": "gen_01MAMNTJJDZ11B1FPAVX9814VS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1259,
+      "completion_tokens": 477,
+      "total_tokens": 1736,
+      "cost": 0.000185344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185344,
+      "gateway_cost": 0.000185344
+    },
+    "system_fingerprint": "fp_bh8dl1hk0n",
+    "generationId": "gen_01MAMNTJJDZ11B1FPAVX9814VS"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s4-q18",
+    "job": "e3a11a5c8434c137bb05e79c4bcba07215547437ec56d45ed9167cc4bfa9f587",
+    "candidate": "780891da017f3328a80a281b9e34b851a67dcff22a68da2607ad5b319c350d3e",
+    "prompt_sha256": "a6dd1fd14a8771e79f15876b8638007f7739ee877dbb9a648271156a01a370a3",
+    "request": "d82436f996b755b69ec25e04b7463f1e83c0436423643965e2fb47a9ecb53978",
+    "reserved": 5961,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q18",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "18.1",
+        "choice": "",
+        "step": "(i) Sardar Sarovar Project provides irrigation facilities to 18.45 lakh hectare of land, covering 3112 villages in 15 districts of Gujarat.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States irrigation to 18.45 lakh hectares, 3112 villages, 15 districts of Gujarat."
+      },
+      {
+        "step_index": 1,
+        "part": "18.2",
+        "choice": "",
+        "step": "(i) The Sardar Sarovar Project is designed to cover the requirement of water in drought prone and desert areas of all these four states.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Covers four states to meet water needs of drought-prone and desert areas."
+      },
+      {
+        "step_index": 2,
+        "part": "18.2",
+        "choice": "",
+        "step": "(ii) It is also aimed to provide irrigation facilities in some areas in Gujarat, Rajasthan and Maharashtra.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Irrigation in specific areas of Gujarat/Rajasthan/Maharashtra not stated; only one point needed for 18.2."
+      },
+      {
+        "step_index": 3,
+        "part": "18.3",
+        "choice": "",
+        "step": "(i) Sardar Sarovar Projects provides drinking water facilities to the draught prone areas of these states.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Assured water supply to drought-prone areas matches point (i)."
+      },
+      {
+        "step_index": 4,
+        "part": "18.3",
+        "choice": "",
+        "step": "(ii) It irrigates large areas of agricultural lands ensuring food security to large populations.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Water security for agriculture matches food/agricultural security point (ii)."
+      },
+      {
+        "step_index": 5,
+        "part": "18.3",
+        "choice": "",
+        "step": "(iii) It also generates hydro-electric energy which is renewable and clean energy source.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Hydro-electric energy not mentioned."
+      },
+      {
+        "step_index": 6,
+        "part": "18.3",
+        "choice": "",
+        "step": "(iv) It also ensures recharge of ground water supporting sustainable water management.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Groundwater recharge not mentioned."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1661,
+      "completion_tokens": 475,
+      "total_tokens": 2136,
+      "cost": 0.00021104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 84,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00021104,
+      "gateway_cost": 0.00021104
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:43:57Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States irrigation to 18.45 lakh hectares, 3112 villages, 15 districts of Gujarat.\",\"evidence\":\"**18.1** It is important for Gujarat because it provides irrigation facilities to 18.45 lakh hectares of land, covering 3112 villages in 15 districts, which helps address the needs of the 75% drought-prone command area in the state.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Covers four states to meet water needs of drought-prone and desert areas.\",\"evidence\":\"**18.2** It is designed to cover four states to meet the water requirements of drought-prone and desert areas across Maharashtra, Madhya Pradesh, Gujarat, and Rajasthan.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Irrigation in specific areas of Gujarat/Rajasthan/Maharashtra not stated; only one point needed for 18.2.\",\"evidence\":\"**18.2** It is designed to cover four states to meet the water requirements of drought-prone and desert areas across Maharashtra, Madhya Pradesh, Gujarat, and Rajasthan.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Assured water supply to drought-prone areas matches point (i).\",\"evidence\":\"**18.3** The project promotes sustainability by providing an assured water supply to drought-prone and desert regions, making them drought-proof and ensuring long-term water security for agriculture and human consumption.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Water security for agriculture matches food/agricultural security point (ii).\",\"evidence\":\"**18.3** The project promotes sustainability by providing an assured water supply to drought-prone and desert regions, making them drought-proof and ensuring long-term water security for agriculture and human consumption.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Hydro-electric energy not mentioned.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Groundwater recharge not mentioned.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme; cap for 18.3 already met.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q18"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "41008b9fa7d01f5d2c49505c32e033e735cb72673f6def1e264a2177c5814220",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "1c07330de3a7e65cfdff9ebf10311ae79abf2ad5f0e67641d4a8dafbd414ccc4",
+      "answer_sha256": "6f79e68792cba2d10695d24c1f63970815a8bab9306b0f458ce0955bda745ee2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d82436f996b755b69ec25e04b7463f1e83c0436423643965e2fb47a9ecb53978",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f0f648ba022512b6f9d56986d01a9e633060e0318d9b72c56aab379d0678838c"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM849HBHQW5JQVMWB927W2S",
+    "object": "chat.completion",
+    "created": 1798123438,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States irrigation to 18.45 lakh hectares, 3112 villages, 15 districts of Gujarat.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Covers four states to meet water needs of drought-prone and desert areas.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Irrigation in specific areas of Gujarat/Rajasthan/Maharashtra not stated; only one point needed for 18.2.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Assured water supply to drought-prone areas matches point (i).\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Water security for agriculture matches food/agricultural security point (ii).\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Hydro-electric energy not mentioned.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Groundwater recharge not mentioned.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme; cap for 18.3 already met.\"}]}]}",
+          "reasoning": "18.1: E0001 matches. 18.2: E0002 matches point (i). 18.3: E0003 covers drought-proofing/water security \u2014 matches (i) and (iv)? Assured water supply to drought-prone areas ~ (i); water security for agriculture ~ (ii)? Any two points: award 2. Item 7 other relevant: not needed.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "18.1: E0001 matches. 18.2: E0002 matches point (i). 18.3: E0003 covers drought-proofing/water security \u2014 matches (i) and (iv)? Assured water supply to drought-prone areas ~ (i); water security for agriculture ~ (ii)? Any two points: award 2. Item 7 other relevant: not needed.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123431558,
+                        "endTime": 1798123438243,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6bf409a9998d2729726a009638ea4819",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00021104",
+              "marketCost": "0.00021104",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00021104",
+              "inferenceCost": "0.00021104",
+              "inputInferenceCost": "0.000107965",
+              "outputInferenceCost": "0.000103075",
+              "generationId": "gen_01MAM849HBHQW5JQVMWB927W2S"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1661,
+      "completion_tokens": 475,
+      "total_tokens": 2136,
+      "cost": 0.00021104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 84,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00021104,
+      "gateway_cost": 0.00021104
+    },
+    "system_fingerprint": "fp_mjym9cd1pw",
+    "generationId": "gen_01MAM849HBHQW5JQVMWB927W2S"
+  }
+}

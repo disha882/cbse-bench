@@ -1,0 +1,330 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-sst-s2-q9",
+    "job": "c2e8f1895479052196de4d574db5b506453740b9d29202d221f83faf460fac9d",
+    "candidate": "d201484ae89c23fd51355c2f4b1b38f593c58c5f2f5f85fd906d3561c8652c95",
+    "prompt_sha256": "3e869e402fc11289a4710c89317884f6e676eccc6aea67a7d7e58f086774c7ba",
+    "request": "3d15b1f84d6c5c0b690007c1b9a175fd3866551cc3b585eff51aac5336e5cf4e",
+    "reserved": 5973,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q9",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "9.1",
+        "choice": "",
+        "step": "Irish Press Laws",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct: Irish Press Laws."
+      },
+      {
+        "step_index": 1,
+        "part": "9.2",
+        "choice": "",
+        "step": "The Indian newspapers were becoming assertively nationalist.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Newspapers becoming assertively nationalist stated."
+      },
+      {
+        "step_index": 2,
+        "part": "9.2",
+        "choice": "",
+        "step": "The colonial government debated measures of stringent control on Indian newspapers.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not needed; only one point required and not stated."
+      },
+      {
+        "step_index": 3,
+        "part": "9.2",
+        "choice": "",
+        "step": "After the revolt of 1857, the enraged Englishmen demanded a clamp down on the 'native press'.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not stated as a reason."
+      },
+      {
+        "step_index": 4,
+        "part": "9.2",
+        "choice": "",
+        "step": "The colonial government was afraid of spread of revolutionary ideas.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Fear of unrest mentioned but not clearly revolutionary ideas; only one point needed anyway."
+      },
+      {
+        "step_index": 5,
+        "part": "9.2",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Point 1 already credited."
+      },
+      {
+        "step_index": 6,
+        "part": "9.3",
+        "choice": "",
+        "step": "It provided the government with extensive rights to censor reports and editorials in the vernacular press.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Censorship power stated."
+      },
+      {
+        "step_index": 7,
+        "part": "9.3",
+        "choice": "",
+        "step": "The government began to keep a regular track of the newspapers.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Regular tracking not mentioned."
+      },
+      {
+        "step_index": 8,
+        "part": "9.3",
+        "choice": "",
+        "step": "The press was liable to be seized upon printing of a seditious report.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Press liable to be seized stated."
+      },
+      {
+        "step_index": 9,
+        "part": "9.3",
+        "choice": "",
+        "step": "The machinery could be confiscated.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Confiscation mentioned in same span but cap of 2 for 9.3 already reached."
+      },
+      {
+        "step_index": 10,
+        "part": "9.3",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1684,
+      "completion_tokens": 483,
+      "total_tokens": 2167,
+      "cost": 0.000214271,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000214271,
+      "gateway_cost": 0.000214271
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:39:08Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct: Irish Press Laws.\",\"evidence\":\"**9.1** The Irish Press Laws.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Newspapers becoming assertively nationalist stated.\",\"evidence\":\"**9.2** Because vernacular newspapers were becoming assertively nationalist and publishing reports and editorials that the colonial government considered seditious. Fearing that such writings would incite unrest and challenge colonial rule (as in the revolt of 1857), the government sought to suppress the 'native' press.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not needed; only one point required and not stated.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not stated as a reason.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Fear of unrest mentioned but not clearly revolutionary ideas; only one point needed anyway.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Point 1 already credited.\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Censorship power stated.\",\"evidence\":\"- The power to censor reports and editorials in the vernacular press, and to warn newspapers judged seditious.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Regular tracking not mentioned.\",\"evidence\":null},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Press liable to be seized stated.\",\"evidence\":\"- The power to seize such newspapers and confiscate their printing machinery if the warning was ignored.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Confiscation mentioned in same span but cap of 2 for 9.3 already reached.\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap reached.\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond cap.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q9"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "863606ecef1578fd93376839f8daa9db478938e29fede6094d963dadf6013e2f",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "513b924737d5b0475a1ad9fd40591e3e26f0c8991d1e65bb27f9e9df97041b4a",
+      "answer_sha256": "42f5009e00ff5cd0e84dcd873fe2dc631a36edd69e419c394f4ed49ba2f79a72",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3d15b1f84d6c5c0b690007c1b9a175fd3866551cc3b585eff51aac5336e5cf4e",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "63868754c4e00d14fb5968f4eacbe942339869303397ae6647f18ca669387f8b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMJ55T1Q8V8CP5PCSB3K3BW",
+    "object": "chat.completion",
+    "created": 1798133949,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correct: Irish Press Laws.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Newspapers becoming assertively nationalist stated.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not needed; only one point required and not stated.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not stated as a reason.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Fear of unrest mentioned but not clearly revolutionary ideas; only one point needed anyway.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Point 1 already credited.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Censorship power stated.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Regular tracking not mentioned.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Press liable to be seized stated.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Confiscation mentioned in same span but cap of 2 for 9.3 already reached.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap reached.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond cap.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133946212,
+                        "endTime": 1798133949314,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "108e67046553f1bbed5112fe7dd8a6c8",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000214271",
+              "marketCost": "0.000214271",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000214271",
+              "inferenceCost": "0.000214271",
+              "inputInferenceCost": "0.00010946",
+              "outputInferenceCost": "0.000104811",
+              "generationId": "gen_01MAMJ55T1Q8V8CP5PCSB3K3BW"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1684,
+      "completion_tokens": 483,
+      "total_tokens": 2167,
+      "cost": 0.000214271,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000214271,
+      "gateway_cost": 0.000214271
+    },
+    "system_fingerprint": "fp_40e58h5d6u",
+    "generationId": "gen_01MAMJ55T1Q8V8CP5PCSB3K3BW"
+  }
+}

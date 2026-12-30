@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-science-s4-q14",
+    "job": "0067a56c862b2f2c5867be1517dbb01bb14650834db762272f65543f41d0aa15",
+    "candidate": "bf2b5f2761b3a383a2b7ded7ce33f17386f7cc1e51430b44f8f6aebaa405bd6f",
+    "prompt_sha256": "a77eb365d38ba44bbae3eb22ee473592afd82c7b4847ef438c77484d7727b9a0",
+    "request": "6274c16bd56b87413db58da8b0fd4f3dab976f4073453c11d646d7f8b271f1ee",
+    "reserved": 5559,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q14",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.5,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Parents: RR (Red flowers) x rr (White flowers), Gametes: R, r, F1: Rr (All red)",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Parents RR x rr and F1 all Rr shown; gametes not explicitly listed but cross objective met"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Selfing F1: Rr x Rr, Gametes: R, r",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Selfing F1: Rr x Rr shown; gametes not listed but self-cross stated"
+      },
+      {
+        "step_index": 2,
+        "part": "(a)",
+        "choice": "",
+        "step": "F2 generation square / table showing RR, Rr, Rr, rr",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No F2 square/table showing RR, Rr, Rr, rr provided"
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "Phenotypic ratio / Showing external look of plants : 33 : 11 = 3 : 1 (Red : White)",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Phenotypic ratio 3 red : 1 white given"
+      },
+      {
+        "step_index": 4,
+        "part": "(b)",
+        "choice": "",
+        "step": "Genotypic Ratio : 1 : 2 : 1",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Genotypic ratio 1:2:1 given"
+      },
+      {
+        "step_index": 5,
+        "part": "(b)",
+        "choice": "",
+        "step": "Genotypes: RR : Rr : rr",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Genotypes RR : 2Rr : rr shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1373,
+      "completion_tokens": 560,
+      "total_tokens": 1933,
+      "cost": 0.000210765,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 257,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000210765,
+      "gateway_cost": 0.000210765
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:40:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Parents RR x rr and F1 all Rr shown; gametes not explicitly listed but cross objective met\",\"evidence\":\"**(a)** Parental cross: `RR` (red-flowered) \u00d7 `rr` (white-flowered)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Selfing F1: Rr x Rr shown; gametes not listed but self-cross stated\",\"evidence\":\"\u2192 `F\u2082` generation: `Rr` \u00d7 `Rr`\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No F2 square/table showing RR, Rr, Rr, rr provided\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Phenotypic ratio 3 red : 1 white given\",\"evidence\":\"**(b)** Phenotypic ratio (external look): `3 red : 1 white`\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Genotypic ratio 1:2:1 given\",\"evidence\":\"Genotypic ratio (genetic makeup): `1 RR : 2 Rr : 1 rr`\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Genotypes RR : 2Rr : rr shown\",\"evidence\":\"Genotypic ratio (genetic makeup): `1 RR : 2 Rr : 1 rr`\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "5dc7d37e36309fe0bdb108289beb4957f432923c88b22cafe7776921992b4da7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "424e83f6745c21b52d21c6cb888bd0bedf692ca157c9da2a4bad1b347f01611e",
+      "answer_sha256": "b4aa6cdff3296e3b2c9c2aebac5be025eaa3a1aeb19d6554c0b5a53b2c2b1ab8",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6274c16bd56b87413db58da8b0fd4f3dab976f4073453c11d646d7f8b271f1ee",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "50e51c6f001506b98ecca830d16bc8f6589cbd748bd1104288ca3457450613cf"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNNF8R0WN0M75GZQ266YAH",
+    "object": "chat.completion",
+    "created": 1798137632,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Parents RR x rr and F1 all Rr shown; gametes not explicitly listed but cross objective met\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Selfing F1: Rr x Rr shown; gametes not listed but self-cross stated\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No F2 square/table showing RR, Rr, Rr, rr provided\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Phenotypic ratio 3 red : 1 white given\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Genotypic ratio 1:2:1 given\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Genotypes RR : 2Rr : rr shown\"}]}]}",
+          "reasoning": "Item 0: parents RR x rr given, gametes not shown but F1 Rr shown \u2014 step includes gametes R, r. Partial? Awarded marks can be number; give 0.5? The step includes gametes; candidate omits gametes. Could award partial 0.25? Safer: award 0.5 since parents and F1 correct? Policy: award step only when demonstrated; gametes missing. I'll award 0.5 with note? Hmm. Marking scheme step bundles parents+gametes+F1. Candidate shows parents and F1, missing gametes. I'll award 0.5 (majority) \u2014 or 0.25. I'll award 0.5, reason notes gametes omitted but parents and F1 correct. Actually to be strict, award 0.25? Simpler: award true with 0.5. Item 1: Rr x Rr shown, gametes not \u2014 award 0.5. Item 2: no Punnett square \u2014 false. Item 3: 3:1 \u2014 true. Item 4: 1:2:1 \u2014 true. Item 5: genotypes RR:Rr:rr \u2014 true.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: parents RR x rr given, gametes not shown but F1 Rr shown \u2014 step includes gametes R, r. Partial? Awarded marks can be number; give 0.5? The step includes gametes; candidate omits gametes. Could award partial 0.25? Safer: award 0.5 since parents and F1 correct? Policy: award step only when demonstrated; gametes missing. I'll award 0.5 with note? Hmm. Marking scheme step bundles parents+gametes+F1. Candidate shows parents and F1, missing gametes. I'll award 0.5 (majority) \u2014 or 0.25. I'll award 0.5, reason notes gametes omitted but parents and F1 correct. Actually to be strict, award 0.25? Simpler: award true with 0.5. Item 1: Rr x Rr shown, gametes not \u2014 award 0.5. Item 2: no Punnett square \u2014 false. Item 3: 3:1 \u2014 true. Item 4: 1:2:1 \u2014 true. Item 5: genotypes RR:Rr:rr \u2014 true.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137625917,
+                        "endTime": 1798137632871,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c6b87b02e865bed02ee7c128cae24922",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000210765",
+              "marketCost": "0.000210765",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000210765",
+              "inferenceCost": "0.000210765",
+              "inputInferenceCost": "0.000089245",
+              "outputInferenceCost": "0.00012152",
+              "generationId": "gen_01MAMNNF8R0WN0M75GZQ266YAH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1373,
+      "completion_tokens": 560,
+      "total_tokens": 1933,
+      "cost": 0.000210765,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 257,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000210765,
+      "gateway_cost": 0.000210765
+    },
+    "system_fingerprint": "fp_szjl994u20",
+    "generationId": "gen_01MAMNNF8R0WN0M75GZQ266YAH"
+  }
+}

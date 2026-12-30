@@ -1,0 +1,234 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s4-q13",
+    "job": "f07c7437e870abb882d5829ba651037033ddfdaa1184525fd23c0aeda548f810",
+    "candidate": "d43fcfe22ba916bb730724dbd40a3350f4f43e1684dddc9f7a84d46694e466a0",
+    "prompt_sha256": "7625fb9cb964c80fef1c41a04c6308c12e4cfb032ef29eed33fee146ec8495a2",
+    "request": "52f882c16b805231706eedc3ae57af23cb73cfca722a470942199ba0fa701832",
+    "reserved": 5736,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q13",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Because adrenal gland secretes adrenaline hormone that enables the animal body to face a scary situation.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Adrenaline secreted enables body to face stress/fear situations"
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "To prevent female foeticide.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "To prevent female foeticide stated"
+      },
+      {
+        "step_index": 2,
+        "part": "(c)",
+        "choice": "",
+        "step": "Plants raised by vegetative propagation can bear flowers and fruits earlier than those produced from seeds / Such methods also make possible the propagation of plants such as banana, orange, rose and jasmine that have lost the capacity to produce seeds / All plants produced are genetically similar enough to the parent plant to have all its characteristics.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Genetically identical offspring retain parent characters; also plants without viable seeds"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1374,
+      "completion_tokens": 149,
+      "total_tokens": 1523,
+      "cost": 0.000121643,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000121643,
+      "gateway_cost": 0.000121643
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:30:29Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Adrenaline secreted enables body to face stress/fear situations\",\"evidence\":\"It secretes adrenaline and noradrenaline (from the adrenal medulla) in situations of stress, fear or danger. These hormones prepare the body for the \\\"fight-or-flight\\\" response by increasing heart rate, blood pressure and breathing rate, and supplying energy to the muscles.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"To prevent female foeticide stated\",\"evidence\":\"To prevent the misuse of sex-determination techniques, which leads to sex-selective abortion of female foetuses (female foeticide). The ban protects the life of the unborn girl child and helps maintain a balanced sex ratio in the population.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Genetically identical offspring retain parent characters; also plants without viable seeds\",\"evidence\":\"In vegetative propagation, new plants are raised from vegetative parts (roots, stems, leaves) of the parent plant. The offspring are genetically identical (clones) and therefore retain all the desirable characters of the parent, such as high yield, good quality and disease resistance, generation after generation. It also allows quick multiplication of plants that do not produce viable seeds.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q13"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "98c4ca526b036fdfaf4098540f0671271d2be031766ca3c2297e6963425140fb",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b430720acbd647a1e2224cb15297622bf8db746d78fd471dbae0a7e0f40534bf",
+      "answer_sha256": "9d642b35869ff8d614ebf2f926151273497a6ff52faa14c7bae0320b297d7549",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "52f882c16b805231706eedc3ae57af23cb73cfca722a470942199ba0fa701832",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "af9ab093816dd8f626b8817bebf2d88f297abf883ff176cc9d55f401512bb74d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHNCP128WVJTQZ49W6X0Q8",
+    "object": "chat.completion",
+    "created": 1798133430,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Adrenaline secreted enables body to face stress/fear situations\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"To prevent female foeticide stated\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Genetically identical offspring retain parent characters; also plants without viable seeds\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133428950,
+                        "endTime": 1798133430469,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "d844aa9c359b6f5935f8677739dc24ab",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000121643",
+              "marketCost": "0.000121643",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000121643",
+              "inferenceCost": "0.000121643",
+              "inputInferenceCost": "0.00008931",
+              "outputInferenceCost": "0.000032333",
+              "generationId": "gen_01MAMHNCP128WVJTQZ49W6X0Q8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1374,
+      "completion_tokens": 149,
+      "total_tokens": 1523,
+      "cost": 0.000121643,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000121643,
+      "gateway_cost": 0.000121643
+    },
+    "system_fingerprint": "fp_barq25ffbd",
+    "generationId": "gen_01MAMHNCP128WVJTQZ49W6X0Q8"
+  }
+}

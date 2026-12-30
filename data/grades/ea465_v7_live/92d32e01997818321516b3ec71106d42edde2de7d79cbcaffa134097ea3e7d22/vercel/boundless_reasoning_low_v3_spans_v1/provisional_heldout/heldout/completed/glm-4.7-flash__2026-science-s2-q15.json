@@ -1,0 +1,275 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s2-q15",
+    "job": "013fd0d4bf0433cc9e7713185388dabe534cf13e8af408c0e6fb0ced2714fa2b",
+    "candidate": "3ecd3e44877418b142e1bb2442ac4a94f9fcd1f233851e6a2fce21e1fd9e2f33",
+    "prompt_sha256": "67094e428d250825539985050a918ecc699bac7d0702be753f414e16155d5ce3",
+    "request": "00e608de514c3c4b39dc94a5db514dcc01b92ab1768bb1bdbbb6fcfb85e105d3",
+    "reserved": 5671,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": true,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q15",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Actions which are controlled by forebrain / Actions which are under our control and are performed according to our will.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Actions performed consciously under control of will matches scheme."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Cerebellum.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Cerebellum stated."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "Regulates involuntary functions like heart rate/ blood pressure/ breathing / sneezing/ vomiting.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Medulla controls breathing, heart rate, blood pressure."
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "b",
+        "step": "Animal muscles are made up of special proteins, that change both shape and arrangement in response to nervous electrical impulses, new arrangements of these proteins give the muscle cells a shorter form so, muscle cells move which help animals to move.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (ii) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1354,
+      "completion_tokens": 179,
+      "total_tokens": 1533,
+      "cost": 0.000126853,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000126853,
+      "gateway_cost": 0.000126853
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:05:00Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Actions performed consciously under control of will matches scheme.\",\"evidence\":\"(a) Voluntary actions are the actions that are performed consciously and under the control of our will, such as walking, talking, and writing.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Cerebellum stated.\",\"evidence\":\"(b) Cerebellum\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Medulla controls breathing, heart rate, blood pressure.\",\"evidence\":\"(c) (i) The medulla is the lower part of the brainstem. It controls autonomic functions of the body such as breathing, heart rate, and blood pressure, which are essential for the survival of the body.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (ii) not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 160,
+          "end": 360,
+          "quote": "(c) (i) The medulla is the lower part of the brainstem. It controls autonomic functions of the body such as breathing, heart rate, and blood pressure, which are essential for the survival of the body."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "06e2f73d4b1bdfb42764083d74f9e06e52a6539b25a09417f19320d246248414",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "467bad5301fc2f2be27f11ae315a3a38114010a13518b41751e62a6548cd962d",
+      "answer_sha256": "d13aa551e04836135370317c93bf74b819cf02e317ba7ec22672951eeabffec2",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "00e608de514c3c4b39dc94a5db514dcc01b92ab1768bb1bdbbb6fcfb85e105d3",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "14b39b95f1e0080d713a19e2bf5d2d0ff06bf51c62abe20d5e782ead85a988f2"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9AZVSSP6PQ5VZ9D06108X",
+    "object": "chat.completion",
+    "created": 1798124701,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Actions performed consciously under control of will matches scheme.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cerebellum stated.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Medulla controls breathing, heart rate, blood pressure.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (ii) not attempted.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124699549,
+                        "endTime": 1798124701077,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "676925055923ec4d39d68680a0b1e1eb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000126853",
+              "marketCost": "0.000126853",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000126853",
+              "inferenceCost": "0.000126853",
+              "inputInferenceCost": "0.00008801",
+              "outputInferenceCost": "0.000038843",
+              "generationId": "gen_01MAM9AZVSSP6PQ5VZ9D06108X"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1354,
+      "completion_tokens": 179,
+      "total_tokens": 1533,
+      "cost": 0.000126853,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000126853,
+      "gateway_cost": 0.000126853
+    },
+    "system_fingerprint": "fp_x70x4cgyyq",
+    "generationId": "gen_01MAM9AZVSSP6PQ5VZ9D06108X"
+  }
+}

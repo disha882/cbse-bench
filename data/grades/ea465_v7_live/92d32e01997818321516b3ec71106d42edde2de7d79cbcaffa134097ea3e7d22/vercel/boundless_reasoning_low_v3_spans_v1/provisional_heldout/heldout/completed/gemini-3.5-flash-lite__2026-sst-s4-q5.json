@@ -1,0 +1,305 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-sst-s4-q5",
+    "job": "ae860219971391031747ba60b34a918dc81239a51efae1f1acf8a839a3d4a6b4",
+    "candidate": "5e05c335c8afeb59601e18f0c1fe8dbc379082095730ca72f58b2b1ef8ed47da",
+    "prompt_sha256": "fb240fda57bb0c5819bb331df92c44b0b88c9e5b3853913024e77f1137305f0f",
+    "request": "cb5cf5822c8ae296ec26a5afb9639bf9043730aaed2bc3aa1d7eadde132d9006",
+    "reserved": 5708,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q5",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "(i) Common food such as potatoes, soya, groundnuts, maize, tomatoes, chillies, sweet potatoes etc. are believed to be introduced in Europe and Asia from America.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (a) not attempted; candidate chose OR (b)."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "(ii) Spaghetti and noodles travelled west from China.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (a) not attempted."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "(i) The silk routes are example of pre-modern trade and cultural links between distant parts of the world.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Silk routes as pre-modern trade and cultural links explained."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "(ii) Chinese silk, pottery and textiles from India and Southeast Asia travelled to Europe and precious metals flowed from Europe to Asia.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Goods flow mentioned but precious metals from Europe to Asia not stated; partial only."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "(iii) Early Christian missionaries and Muslim preachers travelled this route to Asia.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Christian and Islamic traditions spread via silk routes mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "(iv) Buddhism emerged from eastern India and spread in several directions through intersecting points on the silk routes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Buddhism spread from India via silk routes stated.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1381,
+      "completion_tokens": 651,
+      "total_tokens": 2032,
+      "cost": 0.000231032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 325,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000231032,
+      "gateway_cost": 0.000231032
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:15:27Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (a) not attempted; candidate chose OR (b).\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (a) not attempted.\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Silk routes as pre-modern trade and cultural links explained.\",\"evidence\":\"1. **Silk Routes:** Traders traveled along the Silk Routes carrying Chinese silk, pottery, and spices, which led to the simultaneous spread of Chinese culture, Indian Buddhism, and later Christian and Islamic traditions to distant regions.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Goods flow mentioned but precious metals from Europe to Asia not stated; partial only.\",\"evidence\":\"1. **Silk Routes:** Traders traveled along the Silk Routes carrying Chinese silk, pottery, and spices, which led to the simultaneous spread of Chinese culture, Indian Buddhism, and later Christian and Islamic traditions to distant regions.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Christian and Islamic traditions spread via silk routes mentioned.\",\"evidence\":\"1. **Silk Routes:** Traders traveled along the Silk Routes carrying Chinese silk, pottery, and spices, which led to the simultaneous spread of Chinese culture, Indian Buddhism, and later Christian and Islamic traditions to distant regions.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Buddhism spread from India via silk routes stated.\",\"evidence\":\"1. **Silk Routes:** Traders traveled along the Silk Routes carrying Chinese silk, pottery, and spices, which led to the simultaneous spread of Chinese culture, Indian Buddhism, and later Christian and Islamic traditions to distant regions.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Food/crop exchange via traders is other relevant point; cap of 2 applies.\",\"evidence\":\"2. **Spread of Food Items:** Traders and travelers introduced new crops to lands they traveled to. For example, traders carried noodles from China to become spaghetti in the West, and travelers introduced 'pasta' to Sicily (Italy), while Arab traders took potatoes, tomatoes, and chillies to the rest of the world.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 114,
+          "end": 353,
+          "quote": "1. **Silk Routes:** Traders traveled along the Silk Routes carrying Chinese silk, pottery, and spices, which led to the simultaneous spread of Chinese culture, Indian Buddhism, and later Christian and Islamic traditions to distant regions."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q5"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0b6e89c8d96fb18ac70b129eafaea141dce1d978d74532c28db39484182ac4f0",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "54bf67746764cd359fdda816f7df6b85d3111b52b7b5b100f15e026902ee3776",
+      "answer_sha256": "f5e6aabdde603684f09806b069472dc334feb51018979e961345608402d77e4d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cb5cf5822c8ae296ec26a5afb9639bf9043730aaed2bc3aa1d7eadde132d9006",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a8e22230411469fc3ad5c00cd9ed711eaecaa4c4311ead80eddb0be1222a3bf0"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM6G50J86B2WSDXRDX4XVDH",
+    "object": "chat.completion",
+    "created": 1798121728,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (a) not attempted; candidate chose OR (b).\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (a) not attempted.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Silk routes as pre-modern trade and cultural links explained.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Goods flow mentioned but precious metals from Europe to Asia not stated; partial only.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Christian and Islamic traditions spread via silk routes mentioned.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Buddhism spread from India via silk routes stated.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Food/crop exchange via traders is other relevant point; cap of 2 applies.\"}]}]}",
+          "reasoning": "Candidate chose (b). Items 0-1 (choice a) not attempted. Items 2-5: any 2. E0003 covers silk routes + spread of religions (items 2, 4, 5 partially). E0004 covers food (noodles/spaghetti item 1 is choice a; potatoes etc. is choice a item 0). But accepts other relevant. For choice b, two points: silk routes (item 2) and cultural spread via silk routes (items 4/5). Award item 2 and item 4 (or 5). E0003 mentions Buddhism spread and Christian/Islamic traditions \u2014 award item 4 and 5? Cap 2, any_n 2. Award items 2 and 5 (Buddhism spread via silk routes). E0004 food examples \u2014 could be other relevant but cap 2 already reached. Mark items 2, 4, 5 awarded? Cap enforced by Python; but \"do not double-count\" \u2014 E0003 supports 2, 4, 5. Award 2 and 5; item 4 also supported (missionaries/preachers travelled route). I'll award 2, 4, 5 (Python caps). Item 6 other relevant: E0004 food trade \u2014 but cap reached; still report. I'll award item 6 false since cap... Actually report honestly: E0004 is other relevant point; award true? Cap 2 enforced by Python. I'll mark item 6 true with evidence E0004, Python caps.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate chose (b). Items 0-1 (choice a) not attempted. Items 2-5: any 2. E0003 covers silk routes + spread of religions (items 2, 4, 5 partially). E0004 covers food (noodles/spaghetti item 1 is choice a; potatoes etc. is choice a item 0). But accepts other relevant. For choice b, two points: silk routes (item 2) and cultural spread via silk routes (items 4/5). Award item 2 and item 4 (or 5). E0003 mentions Buddhism spread and Christian/Islamic traditions \u2014 award item 4 and 5? Cap 2, any_n 2. Award items 2 and 5 (Buddhism spread via silk routes). E0004 food examples \u2014 could be other relevant but cap 2 already reached. Mark items 2, 4, 5 awarded? Cap enforced by Python; but \"do not double-count\" \u2014 E0003 supports 2, 4, 5. Award 2 and 5; item 4 also supported (missionaries/preachers travelled route). I'll award 2, 4, 5 (Python caps). Item 6 other relevant: E0004 food trade \u2014 but cap reached; still report. I'll award item 6 false since cap... Actually report honestly: E0004 is other relevant point; award true? Cap 2 enforced by Python. I'll mark item 6 true with evidence E0004, Python caps.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121722929,
+                        "endTime": 1798121728462,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "4a0a655017e0fe4dad2dec4b561a192a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000231032",
+              "marketCost": "0.000231032",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000231032",
+              "inferenceCost": "0.000231032",
+              "inputInferenceCost": "0.000089765",
+              "outputInferenceCost": "0.000141267",
+              "generationId": "gen_01MAM6G50J86B2WSDXRDX4XVDH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1381,
+      "completion_tokens": 651,
+      "total_tokens": 2032,
+      "cost": 0.000231032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 325,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000231032,
+      "gateway_cost": 0.000231032
+    },
+    "system_fingerprint": "fp_45yh03zo5w",
+    "generationId": "gen_01MAM6G50J86B2WSDXRDX4XVDH"
+  }
+}

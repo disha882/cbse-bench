@@ -1,0 +1,794 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-english-s2-q11",
+    "job": "ecff8baf03e8ad6b6767e080d956b3f9f68a77989394565061044ce115a364a7",
+    "candidate": "929b55a818010fd5c580037554f83b59e451a87b92e394ac6fa25ba9fa6786df",
+    "prompt_sha256": "a3f02a01e5e739ce865f3b2887014c536e0ae2030b18c5545416d4df3e18bdf8",
+    "request": "81db8d1220bf349484a8e22585e261b8829fdf23ee64e948dd79f2c6ab2012c7",
+    "reserved": 5247,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-english-s2-q11",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Hugely fat like bloated sausage",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Fat like bloated sausage not mentioned"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Eyes blood shot and rheumy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Bloodshot rheumy eyes not mentioned"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Moves lethargically",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "'lethargic' matches lethargic movement; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Overfed, suffers from vomiting",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "'suffered from vomiting' stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Problem in breathing",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Breathing problem not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: A lithe and hard muscled animal",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Lithe hard-muscled not stated"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: Active",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "'energetic' matches active; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: Glossy and shiny",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Glossy coat not mentioned"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: Alert and excited",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Alert and excited not clearly stated"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Controlled diet",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 3 content points reached"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: No overfeeding",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 3 content points reached"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Regular exercise",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Exercise not mentioned"
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Environment - as played with other dogs",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Playing with other dogs not mentioned"
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Used to fight to have his meal",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Fighting for meal not mentioned"
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Involved in friendly scrimmages",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Scrimmages not mentioned"
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Lost weight, became healthy, regained his health",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 3 content points reached"
+      },
+      {
+        "step_index": 16,
+        "part": "",
+        "choice": "b",
+        "step": "Think tank considered himself genius, most brilliant in universe",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Called himself genius not stated"
+      },
+      {
+        "step_index": 17,
+        "part": "",
+        "choice": "b",
+        "step": "Expected others to flatter him",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Expected flattery not mentioned"
+      },
+      {
+        "step_index": 18,
+        "part": "",
+        "choice": "b",
+        "step": "Looks down the people on the earth",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "'superior to the naked apes' shows looking down on Earthlings; not counted by enforced rule"
+      },
+      {
+        "step_index": 19,
+        "part": "",
+        "choice": "b",
+        "step": "Constantly boasts his technological superiority",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Boasts of technological superiority not mentioned"
+      },
+      {
+        "step_index": 20,
+        "part": "",
+        "choice": "b",
+        "step": "When misunderstood books as weapons panicked but refused to accept his fault.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Misread book, ordered eating soil, panicked on mistake; not counted by enforced rule"
+      },
+      {
+        "step_index": 21,
+        "part": "",
+        "choice": "b",
+        "step": "His arrogance collapses when misunderstands the rhymes, shows wisdom and wit are stronger than power",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 3 content points reached"
+      },
+      {
+        "step_index": 22,
+        "part": "",
+        "choice": "b",
+        "step": "Took credit away from Noodle for his intelligent outputs",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Taking credit from Noodle not mentioned"
+      },
+      {
+        "step_index": 23,
+        "part": "",
+        "choice": "b",
+        "step": "Shows arrogance and superiority but cannot win the power of mind or wit",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Wit over brute force theme explicitly stated; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2079,
+      "completion_tokens": 1412,
+      "total_tokens": 3491,
+      "cost": 0.000441539,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 291,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000441539,
+      "gateway_cost": 0.000441539
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:49:12Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Fat like bloated sausage not mentioned\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Bloodshot rheumy eyes not mentioned\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"'lethargic' matches lethargic movement\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"'suffered from vomiting' stated\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Breathing problem not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Lithe hard-muscled not stated\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"'energetic' matches active\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Glossy coat not mentioned\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Alert and excited not clearly stated\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 3 content points reached\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 3 content points reached\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Exercise not mentioned\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Playing with other dogs not mentioned\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Fighting for meal not mentioned\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Scrimmages not mentioned\",\"evidence\":null},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 3 content points reached\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Called himself genius not stated\",\"evidence\":null},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Expected flattery not mentioned\",\"evidence\":null},{\"item\":18,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"'superior to the naked apes' shows looking down on Earthlings\",\"evidence\":\"Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \\\"naked apes\\\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book.\"},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Boasts of technological superiority not mentioned\",\"evidence\":null},{\"item\":20,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Misread book, ordered eating soil, panicked on mistake\",\"evidence\":\"Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \\\"naked apes\\\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book.\"},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 3 content points reached\",\"evidence\":\"Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \\\"naked apes\\\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book.\"},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Taking credit from Noodle not mentioned\",\"evidence\":null},{\"item\":23,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Wit over brute force theme explicitly stated\",\"evidence\":\"Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \\\"naked apes\\\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book.\"},{\"item\":24,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Coherent, well-organised expression\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":25,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Content accurate within word limit\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"},{\"item\":26,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Coherent, well-organised expression\",\"evidence\":\"Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \\\"naked apes\\\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book.\"},{\"item\":27,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Content accurate within word limit\",\"evidence\":\"Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \\\"naked apes\\\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book.\"},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: 'ignored by owners' not a listed point; no clear extra relevant point\",\"evidence\":\"Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 17,
+          "end": 412,
+          "quote": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+        }
+      ],
+      "b": [
+        {
+          "start": 431,
+          "end": 820,
+          "quote": "Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \"naked apes\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 6.0,
+      "b": 6.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Fat like bloated sausage not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Bloodshot rheumy eyes not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "'lethargic' matches lethargic movement",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "'suffered from vomiting' stated",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Breathing problem not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Lithe hard-muscled not stated",
+        "evidence": null
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "'energetic' matches active",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Glossy coat not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Alert and excited not clearly stated",
+        "evidence": null
+      },
+      {
+        "item": 9,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Cap of 3 content points reached",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 10,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Cap of 3 content points reached",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 11,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Exercise not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 12,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Playing with other dogs not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 13,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Fighting for meal not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 14,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Scrimmages not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 15,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Cap of 3 content points reached",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 16,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Called himself genius not stated",
+        "evidence": null
+      },
+      {
+        "item": 17,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Expected flattery not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 18,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "'superior to the naked apes' shows looking down on Earthlings",
+        "evidence": "Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \"naked apes\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book."
+      },
+      {
+        "item": 19,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Boasts of technological superiority not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 20,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Misread book, ordered eating soil, panicked on mistake",
+        "evidence": "Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \"naked apes\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book."
+      },
+      {
+        "item": 21,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Cap of 3 content points reached",
+        "evidence": "Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \"naked apes\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book."
+      },
+      {
+        "item": 22,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Taking credit from Noodle not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 23,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Wit over brute force theme explicitly stated",
+        "evidence": "Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \"naked apes\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book."
+      },
+      {
+        "item": 24,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Coherent, well-organised expression",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 25,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Content accurate within word limit",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      },
+      {
+        "item": 26,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Coherent, well-organised expression",
+        "evidence": "Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \"naked apes\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book."
+      },
+      {
+        "item": 27,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Content accurate within word limit",
+        "evidence": "Think-Tank\u2019s arrogance and ignorance lead him to misinterpret the Earth book as a recipe book, causing him to order his army to eat soil. His belief that he is superior to the \"naked apes\" (humans) is shattered when he realizes his mistake. This irony underscores the theme that wit and intelligence are far more effective than brute force, as the Martians are outsmarted by a simple book."
+      },
+      {
+        "item": 28,
+        "awarded": false,
+        "attempted": true,
+        "reason": "REVIEW: 'ignored by owners' not a listed point; no clear extra relevant point",
+        "evidence": "Before the surgery, Tricki was lethargic, suffered from vomiting, and was ignored by his owners. After the treatment, he became energetic, healthy, and playful. This contrast highlights that a pet requires proper care, a disciplined diet, and a stimulating environment to thrive. It demonstrates that physical well-being is not just about food, but also about attention and a healthy atmosphere."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s2-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3f7f5d5f0a693558708f9026f2c7675a643e31d4bcfd3c27d88692835a3a5283",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9001cbce05173c2bb4966d787c6c2c2147194a2e957c8b670594df810b852ed7",
+      "answer_sha256": "8c3531bfd0177037c5dcfb90241e55ef687eec575076919e9235dbd2bf4944fc",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "81db8d1220bf349484a8e22585e261b8829fdf23ee64e948dd79f2c6ab2012c7",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "472b2b4968059a6ef3e7013c57250bff86fab54f411cef7a6f3778cedef421ce"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM8DRQMWEB549G0C3HW7NHN",
+    "object": "chat.completion",
+    "created": 1798123753,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Fat like bloated sausage not mentioned\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Bloodshot rheumy eyes not mentioned\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"'lethargic' matches lethargic movement\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"'suffered from vomiting' stated\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Breathing problem not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Lithe hard-muscled not stated\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"'energetic' matches active\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Glossy coat not mentioned\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Alert and excited not clearly stated\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cap of 3 content points reached\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cap of 3 content points reached\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Exercise not mentioned\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Playing with other dogs not mentioned\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Fighting for meal not mentioned\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Scrimmages not mentioned\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cap of 3 content points reached\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Called himself genius not stated\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Expected flattery not mentioned\"},{\"item\":18,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"'superior to the naked apes' shows looking down on Earthlings\"},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Boasts of technological superiority not mentioned\"},{\"item\":20,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Misread book, ordered eating soil, panicked on mistake\"},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Cap of 3 content points reached\"},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Taking credit from Noodle not mentioned\"},{\"item\":23,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Wit over brute force theme explicitly stated\"},{\"item\":24,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Coherent, well-organised expression\"},{\"item\":25,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Content accurate within word limit\"},{\"item\":26,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Coherent, well-organised expression\"},{\"item\":27,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Content accurate within word limit\"},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"REVIEW: 'ignored by owners' not a listed point; no clear extra relevant point\"}]}]}",
+          "reasoning": "Candidate answered both (a) and (b). Evaluate both branches? Rules say report both OR alternatives independently. Evaluate items 0-15 for (a), 16-23 for (b), rubrics 24-27, other 28.\n\n(a): lethargic (item 2 yes), vomiting (item 3 yes), after: energetic/healthy (item 6 active yes, item 15 regained health yes), controlled diet (item 9 yes \"disciplined diet\"). Cap 3 for content? Rule any_n=3 cap=3 \u2014 cap 3 marks for content points. So award first 3 valid: items 2,3,6? Cap applies to total. I'll award items 2,3,6 (or 9). Cap 3.\n\n(b): misinterpreted book (item 20 yes), considered superior/looks down on earth people (item 18 yes \"naked apes\"), theme wit over power (item 21/23 yes). Cap 3: award 18,20,23.\n\nRubrics: expression 2, accuracy 1 for chosen... both answered; award both? Typically only one counted, but evaluate independently. Award expression/accuracy for both.\n\nOther relevant: item 28 \u2014 no extra beyond scheme? accepts_other_relevant True. Candidate's \"ignored by owners\" not listed. Mark null/uncertain \u2014 I'll award false.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate answered both (a) and (b). Evaluate both branches? Rules say report both OR alternatives independently. Evaluate items 0-15 for (a), 16-23 for (b), rubrics 24-27, other 28.\n\n(a): lethargic (item 2 yes), vomiting (item 3 yes), after: energetic/healthy (item 6 active yes, item 15 regained health yes), controlled diet (item 9 yes \"disciplined diet\"). Cap 3 for content? Rule any_n=3 cap=3 \u2014 cap 3 marks for content points. So award first 3 valid: items 2,3,6? Cap applies to total. I'll award items 2,3,6 (or 9). Cap 3.\n\n(b): misinterpreted book (item 20 yes), considered superior/looks down on earth people (item 18 yes \"naked apes\"), theme wit over power (item 21/23 yes). Cap 3: award 18,20,23.\n\nRubrics: expression 2, accuracy 1 for chosen... both answered; award both? Typically only one counted, but evaluate independently. Award expression/accuracy for both.\n\nOther relevant: item 28 \u2014 no extra beyond scheme? accepts_other_relevant True. Candidate's \"ignored by owners\" not listed. Mark null/uncertain \u2014 I'll award false.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123741970,
+                        "endTime": 1798123753214,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f4ef4d5724ae0348cadc1420d8947598",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000441539",
+              "marketCost": "0.000441539",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000441539",
+              "inferenceCost": "0.000441539",
+              "inputInferenceCost": "0.000135135",
+              "outputInferenceCost": "0.000306404",
+              "generationId": "gen_01MAM8DRQMWEB549G0C3HW7NHN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2079,
+      "completion_tokens": 1412,
+      "total_tokens": 3491,
+      "cost": 0.000441539,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 291,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000441539,
+      "gateway_cost": 0.000441539
+    },
+    "system_fingerprint": "fp_haknq6lngd",
+    "generationId": "gen_01MAM8DRQMWEB549G0C3HW7NHN"
+  }
+}

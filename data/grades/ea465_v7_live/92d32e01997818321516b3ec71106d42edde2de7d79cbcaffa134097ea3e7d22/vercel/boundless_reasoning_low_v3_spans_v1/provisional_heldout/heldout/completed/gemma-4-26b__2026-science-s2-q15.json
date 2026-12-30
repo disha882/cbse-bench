@@ -1,0 +1,317 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-science-s2-q15",
+    "job": "fb711c2ccafc1df6b04e3c7c5cfdd240a41214b1cee5ac142f3b88b75154d42c",
+    "candidate": "5c61a2db31f08a4dfe4880932dfc90714e51f5ffa3fc3577e2191b9c1397b752",
+    "prompt_sha256": "506c8356f54b8e6dd7a334cf5abe55937fa0e55b84b8557b2b5e081178ac0a97",
+    "request": "ef85c17f4d4f69e51a20475966725ac26fccd8e691f417d8d3d79465bec90ea6",
+    "reserved": 5673,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": true,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q15",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Actions which are controlled by forebrain / Actions which are under our control and are performed according to our will.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States voluntary actions are under conscious control, equivalent to scheme."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Cerebellum.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct: cerebellum."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "Regulates involuntary functions like heart rate/ blood pressure/ breathing / sneezing/ vomiting.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Medulla regulates involuntary functions like blood pressure, vomiting.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "b",
+        "step": "Animal muscles are made up of special proteins, that change both shape and arrangement in response to nervous electrical impulses, new arrangements of these proteins give the muscle cells a shorter form so, muscle cells move which help animals to move.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "REVIEW: mentions contraction in response to impulses but omits protein shape/arrangement explanation; incomplete."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1354,
+      "completion_tokens": 197,
+      "total_tokens": 1551,
+      "cost": 0.000130759,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000130759,
+      "gateway_cost": 0.000130759
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:31:11Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States voluntary actions are under conscious control, equivalent to scheme.\",\"evidence\":\"(a) Voluntary actions are those actions that are performed under the conscious control of an individual.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct: cerebellum.\",\"evidence\":\"(b) Cerebellum.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Medulla regulates involuntary functions like blood pressure, vomiting.\",\"evidence\":\"(c) (i) The medulla controls involuntary actions such as blood pressure, salivation, and vomiting.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"REVIEW: mentions contraction in response to impulses but omits protein shape/arrangement explanation; incomplete.\",\"evidence\":\"(c) (ii) Animal muscles move by contraction and relaxation in response to electrical impulses received from the nervous system.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 123,
+          "end": 221,
+          "quote": "(c) (i) The medulla controls involuntary actions such as blood pressure, salivation, and vomiting."
+        }
+      ],
+      "b": [
+        {
+          "start": 227,
+          "end": 354,
+          "quote": "(c) (ii) Animal muscles move by contraction and relaxation in response to electrical impulses received from the nervous system."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_incorrectly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "States voluntary actions are under conscious control, equivalent to scheme.",
+        "evidence": "(a) Voluntary actions are those actions that are performed under the conscious control of an individual."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct: cerebellum.",
+        "evidence": "(b) Cerebellum."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Medulla regulates involuntary functions like blood pressure, vomiting.",
+        "evidence": "(c) (i) The medulla controls involuntary actions such as blood pressure, salivation, and vomiting."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "REVIEW: mentions contraction in response to impulses but omits protein shape/arrangement explanation; incomplete.",
+        "evidence": "(c) (ii) Animal muscles move by contraction and relaxation in response to electrical impulses received from the nervous system."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6305e44ef94c17aba1b572ce3d42be727a7d2a7dbd2fd1ccc1100ac92ff3f14d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "467bad5301fc2f2be27f11ae315a3a38114010a13518b41751e62a6548cd962d",
+      "answer_sha256": "6e48a44f5abd5689ce1538401161bec7f40e24cfc6a82283f817c00edb4a5db6",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ef85c17f4d4f69e51a20475966725ac26fccd8e691f417d8d3d79465bec90ea6",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "b545501848c3dfc21813df768c9a3f30a3f25e6e3749b7d5e0d871fa52a7f8f6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7D37J4NBVKH73N0QETFSJ",
+    "object": "chat.completion",
+    "created": 1798122672,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States voluntary actions are under conscious control, equivalent to scheme.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct: cerebellum.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Medulla regulates involuntary functions like blood pressure, vomiting.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"REVIEW: mentions contraction in response to impulses but omits protein shape/arrangement explanation; incomplete.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122671372,
+                        "endTime": 1798122672888,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "676925055923ec4d39d68680a0b1e1eb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000130759",
+              "marketCost": "0.000130759",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000130759",
+              "inferenceCost": "0.000130759",
+              "inputInferenceCost": "0.00008801",
+              "outputInferenceCost": "0.000042749",
+              "generationId": "gen_01MAM7D37J4NBVKH73N0QETFSJ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1354,
+      "completion_tokens": 197,
+      "total_tokens": 1551,
+      "cost": 0.000130759,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000130759,
+      "gateway_cost": 0.000130759
+    },
+    "system_fingerprint": "fp_11mixpbef3",
+    "generationId": "gen_01MAM7D37J4NBVKH73N0QETFSJ"
+  }
+}

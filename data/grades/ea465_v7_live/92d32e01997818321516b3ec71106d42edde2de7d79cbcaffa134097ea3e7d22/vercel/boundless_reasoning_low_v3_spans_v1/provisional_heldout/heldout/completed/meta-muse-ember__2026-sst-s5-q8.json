@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-sst-s5-q8",
+    "job": "e1ae375908b12c691f68df05f9bed535d5121a2620a816ae7f55cac7a2b2e8d9",
+    "candidate": "ff324473c51fd8b0e9220841d91b9603e1a85225fb0ce0b70daa165b93a901b4",
+    "prompt_sha256": "f1fa000b6b1060688f2ea656a77c71ba88c30e79e56cfd7164bfc130298ea5fb",
+    "request": "6c6f1bd81722eea352aad257384dedcc5afa972657d11ccd5c6f64a4c24aca5e",
+    "reserved": 5104,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q8",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "8.1",
+        "choice": "",
+        "step": "Devotion to an icon like Bharat Mata came to be seen as evidence of one\u2019s nationalism in India.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Icons/symbols inspired nationalism and collective belonging; matches step 0."
+      },
+      {
+        "step_index": 1,
+        "part": "8.1",
+        "choice": "",
+        "step": "Folk tradition in the form of songs, music and rhymes were encouraged in order to discover one\u2019s national identity and restore a sense of pride in one\u2019s past.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Folk tradition not mentioned."
+      },
+      {
+        "step_index": 2,
+        "part": "8.1",
+        "choice": "",
+        "step": "In carrying the national flag, holding it aloft, during marches became a symbol of defiance.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "National flag during marches not mentioned."
+      },
+      {
+        "step_index": 3,
+        "part": "8.2",
+        "choice": "",
+        "step": "The British through their writings saw Indians as backward and primitive, incapable of governing themselves. In response, Indians began looking into the past to discover India\u2019s great achievements.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "British view of Indians as backward/primitive; Indians looked to past achievements."
+      },
+      {
+        "step_index": 4,
+        "part": "8.2",
+        "choice": "",
+        "step": "These nationalist histories urged the readers to take pride in India\u2019s great achievements in the past and struggle to change the miserable conditions of life under British rule.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap 1 for 8.2; only one point needed."
+      },
+      {
+        "step_index": 5,
+        "part": "8.3",
+        "choice": "",
+        "step": "Nationalist historians wrote about the glorious developments in ancient times when art and architecture, science and mathematics, religion and culture, law and philosophy, crafts and trade had flourished.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Glorious ancient developments listed as in scheme."
+      },
+      {
+        "step_index": 6,
+        "part": "8.3",
+        "choice": "",
+        "step": "This glorious time, in their view, was followed by a history of decline, when India was colonised.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Glorious time followed by decline under colonisation."
+      },
+      {
+        "step_index": 7,
+        "part": "8.3",
+        "choice": "",
+        "step": "These nationalist histories urged the readers to take pride in India\u2019s great achievements in the past and struggle to change the miserable conditions of life under British rule.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Same evidence already credited to item 6; no double-count."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1726,
+      "completion_tokens": 537,
+      "total_tokens": 2263,
+      "cost": 0.000228719,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 146,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000228719,
+      "gateway_cost": 0.000228719
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:16:53Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Icons/symbols inspired nationalism and collective belonging; matches step 0.\",\"evidence\":\"(8.1) Icons and symbols unified people and inspired in them a feeling of nationalism and collective belonging.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Folk tradition not mentioned.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"National flag during marches not mentioned.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"British view of Indians as backward/primitive; Indians looked to past achievements.\",\"evidence\":\"(8.2) To instil a sense of pride in the nation and counter the British view of Indians as backward, primitive and incapable of governing themselves.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap 1 for 8.2; only one point needed.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Glorious ancient developments listed as in scheme.\",\"evidence\":\"(8.3) **Past:** Glorious ancient India, flourishing in art and architecture, science and mathematics, religion and culture, law and philosophy, crafts and trade.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Glorious time followed by decline under colonisation.\",\"evidence\":\"**Present:** A history of decline under colonisation, with miserable conditions of life under British rule, which Indians must struggle to change.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Same evidence already credited to item 6; no double-count.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q8"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3c08e1fe1fa48195f8db8b60d39980a218fd93271554a2715565c3b801f4e9d5",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "e3c146b65615d64dc870c955b73b5a7429e56379bac4c4d1f5d04e2b4bef9794",
+      "answer_sha256": "b529faf5de27c984c805680327f85e4c69b23762d1c86e6b57df53ff89053060",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6c6f1bd81722eea352aad257384dedcc5afa972657d11ccd5c6f64a4c24aca5e",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ea0e1316c1c8f5d74947a490f6a597447f5266a51e0f0751fe11688ea6e46f0f"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGWD2D7R46H17J8P50ECQM",
+    "object": "chat.completion",
+    "created": 1798132614,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Icons/symbols inspired nationalism and collective belonging; matches step 0.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Folk tradition not mentioned.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"National flag during marches not mentioned.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"British view of Indians as backward/primitive; Indians looked to past achievements.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap 1 for 8.2; only one point needed.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Glorious ancient developments listed as in scheme.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Glorious time followed by decline under colonisation.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Same evidence already credited to item 6; no double-count.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme.\"}]}]}",
+          "reasoning": "8.1: E0001 covers icons unifying \u2014 matches step 0 essentially (icons as evidence of nationalism). Step 0: devotion to icon as evidence of nationalism \u2014 E0001 close enough. Cap 1 for 8.1, any_n=1. Award item 0, not item 1/2.\n8.2: E0002 matches step 3. Cap 1, any_n=1. Award item 3, not 4.\n8.3: E0003 matches step 5, E0004 matches step 6 (and 7). Cap 2, any_n=2. Award 5 and 6, not 7 (no double count).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "8.1: E0001 covers icons unifying \u2014 matches step 0 essentially (icons as evidence of nationalism). Step 0: devotion to icon as evidence of nationalism \u2014 E0001 close enough. Cap 1 for 8.1, any_n=1. Award item 0, not item 1/2.\n8.2: E0002 matches step 3. Cap 1, any_n=1. Award item 3, not 4.\n8.3: E0003 matches step 5, E0004 matches step 6 (and 7). Cap 2, any_n=2. Award 5 and 6, not 7 (no double count).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132610157,
+                        "endTime": 1798132614256,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9e528e965df7c926246c1a4818dc44ab",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000228719",
+              "marketCost": "0.000228719",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000228719",
+              "inferenceCost": "0.000228719",
+              "inputInferenceCost": "0.00011219",
+              "outputInferenceCost": "0.000116529",
+              "generationId": "gen_01MAMGWD2D7R46H17J8P50ECQM"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1726,
+      "completion_tokens": 537,
+      "total_tokens": 2263,
+      "cost": 0.000228719,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 146,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000228719,
+      "gateway_cost": 0.000228719
+    },
+    "system_fingerprint": "fp_17vz1ndxtv",
+    "generationId": "gen_01MAMGWD2D7R46H17J8P50ECQM"
+  }
+}

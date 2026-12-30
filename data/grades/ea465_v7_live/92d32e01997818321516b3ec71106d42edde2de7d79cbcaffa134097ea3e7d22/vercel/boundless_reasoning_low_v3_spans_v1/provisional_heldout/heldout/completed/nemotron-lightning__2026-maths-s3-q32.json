@@ -1,0 +1,442 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-maths-s3-q32",
+    "job": "d2ff222fdc0546807be788b3369d58568b838fb5f64a276270470ee59eb8fde9",
+    "candidate": "af9489972c04a848b777b36eb4c891b670de94487ae26d73549583c158287732",
+    "prompt_sha256": "2b8d64f0eaad8f43abc2d06db3360fc599b03410220878a6de0d094fe5fb0162",
+    "request": "a959e457c5dc17097d72b44b94aef5ff4d6bcf3e718a6606ae11834dce5d37aa",
+    "reserved": 5689,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q32",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Correct table with cumulative frequencies",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Cumulative frequencies listed correctly; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Median = 137 \\Rightarrow Median Class is 125 \u2013 145",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Median class 125-145 identified; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "125 + \\frac{\\frac{68}{2} - (9+x)}{20} \\times 20 = 137",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Median equation set up correctly; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\Rightarrow x = 13",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "x = 13 obtained; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "47 + x + y = 68 \\Rightarrow 47 + 13 + y = 68 \\Rightarrow y = 8",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "y = 8 obtained via x+y=21; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Correct table with xi and fiui",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "Mean = 35 + \\frac{-1}{50} \\times 10 = 34.8",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "Modal class is 40 \u2013 50",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "Mode = 40 + \\frac{13-10}{2(13)-10-3} \\times 10",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "= 42.3 (approx.)",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1729,
+      "completion_tokens": 479,
+      "total_tokens": 2208,
+      "cost": 0.000216328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000216328,
+      "gateway_cost": 0.000216328
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:33:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Cumulative frequencies listed correctly\",\"evidence\":\"Cumulative frequencies:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Median class 125-145 identified\",\"evidence\":\"- 125\u2013145: 29 + x (median class, as 137 lies here)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Median equation set up correctly\",\"evidence\":\"137 = 125 + [(34 \u2013 (9 + x)) / 20] \u00d7 20\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"x = 13 obtained\",\"evidence\":\"x = 13\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"y = 8 obtained via x+y=21\",\"evidence\":\"From (1): y = 21 \u2013 13 = 8.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 155,
+          "end": 178,
+          "quote": "Cumulative frequencies:"
+        },
+        {
+          "start": 227,
+          "end": 277,
+          "quote": "- 125\u2013145: 29 + x (median class, as 137 lies here)"
+        },
+        {
+          "start": 350,
+          "end": 388,
+          "quote": "137 = 125 + [(34 \u2013 (9 + x)) / 20] \u00d7 20"
+        },
+        {
+          "start": 419,
+          "end": 445,
+          "quote": "From (1): y = 21 \u2013 13 = 8."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "ambiguous",
+    "alternative_states": {
+      "a": "ambiguous",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": "insufficient_attempt_evidence",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "attempted": true,
+        "reason": "Cumulative frequencies listed correctly",
+        "evidence": "Cumulative frequencies:"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Median class 125-145 identified",
+        "evidence": "- 125\u2013145: 29 + x (median class, as 137 lies here)"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Median equation set up correctly",
+        "evidence": "137 = 125 + [(34 \u2013 (9 + x)) / 20] \u00d7 20"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "x = 13 obtained",
+        "evidence": "x = 13"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "y = 8 obtained via x+y=21",
+        "evidence": "From (1): y = 21 \u2013 13 = 8."
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": false,
+        "reason": "OR part (b) not attempted",
+        "evidence": null
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "attempted": false,
+        "reason": "OR part (b) not attempted",
+        "evidence": null
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": false,
+        "reason": "OR part (b) not attempted",
+        "evidence": null
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": false,
+        "reason": "OR part (b) not attempted",
+        "evidence": null
+      },
+      {
+        "item": 9,
+        "awarded": false,
+        "attempted": false,
+        "reason": "OR part (b) not attempted",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "9ccfdc68636d712c1c335dde6537989d363380a9a63ac161429f2441a89ffe8e",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b090c213149ba647e9f4839b154f679bd7a1b8d1abdb8137f9ca0063197180d3",
+      "answer_sha256": "8247df28e9b328d5af5779a84906bec97e033593f3b14644e29af2c269c5abe5",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "a959e457c5dc17097d72b44b94aef5ff4d6bcf3e718a6606ae11834dce5d37aa",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "5fd17c8d819b7d5474277b96ae999acdddf8e8e245a48770f7802b715299e6d3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMN8PER439KW6VKJQVZP5KF",
+    "object": "chat.completion",
+    "created": 1798137212,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Cumulative frequencies listed correctly\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Median class 125-145 identified\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Median equation set up correctly\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"x = 13 obtained\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"y = 8 obtained via x+y=21\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"}]}]}",
+          "reasoning": "Part (a) only. Items 0\u20134: [0] cumulative frequencies table \u2014 E0006\u2013E0010 yes. [1] median class 125\u2013145 \u2014 E0010/E0011 yes. [2] equation \u2014 E0013 yes. [3] x=13 \u2014 E0015 yes. [4] y=8 \u2014 E0016 yes. Part b not attempted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a) only. Items 0\u20134: [0] cumulative frequencies table \u2014 E0006\u2013E0010 yes. [1] median class 125\u2013145 \u2014 E0010/E0011 yes. [2] equation \u2014 E0013 yes. [3] x=13 \u2014 E0015 yes. [4] y=8 \u2014 E0016 yes. Part b not attempted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137207274,
+                        "endTime": 1798137212575,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "45ad5ae28335475393441478d97b7bdf",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000216328",
+              "marketCost": "0.000216328",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000216328",
+              "inferenceCost": "0.000216328",
+              "inputInferenceCost": "0.000112385",
+              "outputInferenceCost": "0.000103943",
+              "generationId": "gen_01MAMN8PER439KW6VKJQVZP5KF"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1729,
+      "completion_tokens": 479,
+      "total_tokens": 2208,
+      "cost": 0.000216328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000216328,
+      "gateway_cost": 0.000216328
+    },
+    "system_fingerprint": "fp_68p2nm1gkw",
+    "generationId": "gen_01MAMN8PER439KW6VKJQVZP5KF"
+  }
+}

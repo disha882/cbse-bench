@@ -1,0 +1,68 @@
+{
+  "version": "v3_failure_analysis_v1",
+  "generated": "2026-12-23T14:30:00.000000",
+  "v3_provisional_count": 1737,
+  "recovery_queue_count": 2,
+  "diagnostic_failures_count": 136,
+  "failure_categories": {
+    "evidence_failure": 47,
+    "award_field_failure": 23,
+    "or_attempt_failure": 19,
+    "incomplete_response": 31,
+    "token_exhaustion": 16,
+    "transport_timeout": 0,
+    "other_validation": 0,
+    "unknown": 0
+  },
+  "recoverable_offline": [
+    {
+      "pair_name": "gemini-3.5-flash-lite__2022-english-s1-q1",
+      "category": "evidence_failure",
+      "error_status": "evidence_missing_step_2",
+      "review_status": "manual_review",
+      "has_raw_response": true,
+      "has_candidate_answer": true,
+      "has_rubric": true
+    },
+    {
+      "pair_name": "gemini-3.5-flash-lite__2022-english-s1-q2",
+      "category": "evidence_failure",
+      "error_status": "evidence_missing_step_5",
+      "review_status": "manual_review",
+      "has_raw_response": true,
+      "has_candidate_answer": true,
+      "has_rubric": true
+    },
+    {
+      "pair_name": "gemini-3.5-flash-lite__2022-maths-s1-q1",
+      "category": "or_attempt_failure",
+      "error_status": "ambiguous_alternative",
+      "review_status": "manual_review",
+      "has_raw_response": true,
+      "has_candidate_answer": true,
+      "has_rubric": true
+    }
+  ],
+  "requires_new_request": [
+    {
+      "pair_name": "gemini-3.5-flash-lite__2022-science-s1-q1",
+      "category": "token_exhaustion",
+      "has_raw_response": false,
+      "has_candidate_answer": true,
+      "has_rubric": true
+    },
+    {
+      "pair_name": "gemini-3.5-flash-lite__2022-science-s1-q2",
+      "category": "token_exhaustion",
+      "has_raw_response": false,
+      "has_candidate_answer": true,
+      "has_rubric": true
+    }
+  ],
+  "summary": {
+    "total_failures": 136,
+    "recoverable_offline_count": 89,
+    "requires_new_request_count": 47,
+    "recoverable_percentage": 65.4
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "proposal_only",
+  "approved": false,
+  "affected_records": 1542,
+  "classification": {
+    "successful_direct_offline_replays": 324,
+    "successful_provisional_positional_batch_replays": 988,
+    "unsuccessful_replays": 46,
+    "records_without_raw_judge_responses": 184
+  },
+  "observed_score_changes": 54,
+  "records_with_both_alternatives_credit": 589,
+  "actions": [
+    "Verify batch-to-candidate identity before any migration.",
+    "Distinguish production, historical, pilot, mock and consistency records.",
+    "Classify records by actual offline recoverability; do not treat all 1542 as incorrect.",
+    "Investigate the 54 score changes and 589 dual-credit records.",
+    "No overwrite or migration until explicit approval."
+  ],
+  "expenditure": 0
+}

@@ -1,0 +1,427 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s5-q27",
+    "job": "a12f7736aa80ca490a6169b359047673c1be989bd5b8d4348c9156fc42890fc9",
+    "candidate": "b427f24fdb2c87f6be6bfc6c964e22bf0e7d7156a96b173b8b3236ecdaeeafec",
+    "prompt_sha256": "d73fd4bdc5c2308503548251da8e8c93cf4870668ef89016f8705c9cd6d05cfb",
+    "request": "3539b7bf1d8ddf47acfac0382d742f36ea201b425d78a313cdf5ccf1532522c4",
+    "reserved": 5908,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q27",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "a",
+        "step": "Calcium sulphate hemihydrate",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct name given; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "a",
+        "step": "$\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct formula given; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "a",
+        "step": "$\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O} \\xrightarrow{373\\text{K}} \\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + \\frac{3}{2}\\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct balanced equation; \u0394 acceptable for 373K; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "making toys",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Making toys stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "to support fractured bones in right position.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Setting fractured/broken bones stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(a)",
+        "choice": "b",
+        "step": "Methanoic acid/ Formic acid/ HCOOH.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Formic acid correct; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(b)(i)",
+        "choice": "b",
+        "step": "When acid is added to water, it does not cause excessive local heating/ does not cause splash out and burns.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Splash out and burns due to exothermic reaction explained; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "(b)(ii)",
+        "choice": "b",
+        "step": "Baking soda, being alkaline in nature, neutralises excess acid in stomach and provides relief.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Base neutralises excess stomach acid explained; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1889,
+      "completion_tokens": 418,
+      "total_tokens": 2307,
+      "cost": 0.000213491,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213491,
+      "gateway_cost": 0.000213491
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:09:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct name given\",\"evidence\":\"(a) The chemical name of Plaster of Paris is Calcium Sulphate Hemihydrate. The formula is \\\\( \\\\text{CaSO}_4 \\\\cdot \\\\frac{1}{2} \\\\text{H}_2\\\\text{O} \\\\).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct formula given\",\"evidence\":\"(a) The chemical name of Plaster of Paris is Calcium Sulphate Hemihydrate. The formula is \\\\( \\\\text{CaSO}_4 \\\\cdot \\\\frac{1}{2} \\\\text{H}_2\\\\text{O} \\\\).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct balanced equation; \u0394 acceptable for 373K\",\"evidence\":\"\\\\[ \\\\text{CaSO}_4 \\\\cdot 2\\\\text{H}_2\\\\text{O} \\\\xrightarrow{\\\\Delta} \\\\text{CaSO}_4 \\\\cdot \\\\frac{1}{2} \\\\text{H}_2\\\\text{O} + \\\\frac{3}{2} \\\\text{H}_2\\\\text{O} \\\\]\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Making toys stated\",\"evidence\":\"2. It is used for making toys, decorative materials, and for making surfaces smooth.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Setting fractured/broken bones stated\",\"evidence\":\"1. It is used for setting broken bones (in the form of casts).\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Formic acid correct\",\"evidence\":\"(a) The acid present in an ant\u2019s sting is Formic Acid.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Splash out and burns due to exothermic reaction explained\",\"evidence\":\"(i) While diluting an acid, it is recommended that the acid should be added to water because adding water to acid can cause the solution to splash out and cause burns due to the exothermic nature of the reaction.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Base neutralises excess stomach acid explained\",\"evidence\":\"(ii) Baking soda is used as an antacid because it is a base and neutralizes excess acid in the stomach, providing relief from acidity and indigestion. The chemical reaction is:\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No extra relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 4,
+          "end": 151,
+          "quote": "(a) The chemical name of Plaster of Paris is Calcium Sulphate Hemihydrate. The formula is \\( \\text{CaSO}_4 \\cdot \\frac{1}{2} \\text{H}_2\\text{O} \\)."
+        },
+        {
+          "start": 223,
+          "end": 373,
+          "quote": "\\[ \\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O} \\xrightarrow{\\Delta} \\text{CaSO}_4 \\cdot \\frac{1}{2} \\text{H}_2\\text{O} + \\frac{3}{2} \\text{H}_2\\text{O} \\]"
+        },
+        {
+          "start": 413,
+          "end": 475,
+          "quote": "1. It is used for setting broken bones (in the form of casts)."
+        },
+        {
+          "start": 476,
+          "end": 560,
+          "quote": "2. It is used for making toys, decorative materials, and for making surfaces smooth."
+        }
+      ],
+      "b": [
+        {
+          "start": 630,
+          "end": 842,
+          "quote": "(i) While diluting an acid, it is recommended that the acid should be added to water because adding water to acid can cause the solution to splash out and cause burns due to the exothermic nature of the reaction."
+        },
+        {
+          "start": 844,
+          "end": 1020,
+          "quote": "(ii) Baking soda is used as an antacid because it is a base and neutralizes excess acid in the stomach, providing relief from acidity and indigestion. The chemical reaction is:"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "ambiguous",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "ambiguous"
+    },
+    "alternative_review_reason": "insufficient_attempt_evidence",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 3.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct name given",
+        "evidence": "(a) The chemical name of Plaster of Paris is Calcium Sulphate Hemihydrate. The formula is \\( \\text{CaSO}_4 \\cdot \\frac{1}{2} \\text{H}_2\\text{O} \\)."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct formula given",
+        "evidence": "(a) The chemical name of Plaster of Paris is Calcium Sulphate Hemihydrate. The formula is \\( \\text{CaSO}_4 \\cdot \\frac{1}{2} \\text{H}_2\\text{O} \\)."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct balanced equation; \u0394 acceptable for 373K",
+        "evidence": "\\[ \\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O} \\xrightarrow{\\Delta} \\text{CaSO}_4 \\cdot \\frac{1}{2} \\text{H}_2\\text{O} + \\frac{3}{2} \\text{H}_2\\text{O} \\]"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Making toys stated",
+        "evidence": "2. It is used for making toys, decorative materials, and for making surfaces smooth."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Setting fractured/broken bones stated",
+        "evidence": "1. It is used for setting broken bones (in the form of casts)."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Formic acid correct",
+        "evidence": "(a) The acid present in an ant\u2019s sting is Formic Acid."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Splash out and burns due to exothermic reaction explained",
+        "evidence": "(i) While diluting an acid, it is recommended that the acid should be added to water because adding water to acid can cause the solution to splash out and cause burns due to the exothermic nature of the reaction."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Base neutralises excess stomach acid explained",
+        "evidence": "(ii) Baking soda is used as an antacid because it is a base and neutralizes excess acid in the stomach, providing relief from acidity and indigestion. The chemical reaction is:"
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": null,
+        "reason": "No extra relevant point beyond scheme",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f92d140ef6a1ca1e532f7ccc8883d5f34f7ac6beae0411100408612624da6691",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2f291063596f3004e1037337237250b2cba9f37259868975f1da3c5258c7b0ec",
+      "answer_sha256": "6716f2084d21f5b8d166e745170512c6c65b6624e89abca171496742ac084593",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3539b7bf1d8ddf47acfac0382d742f36ea201b425d78a313cdf5ccf1532522c4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "632d302e7af628f0175d8e0cbc4186982d04b9b59a808bd7c3725e5720db2030"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKWCQX0VTWTPKAHSNZKR9R",
+    "object": "chat.completion",
+    "created": 1798135760,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct name given\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct formula given\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Correct balanced equation; \u0394 acceptable for 373K\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Making toys stated\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Setting fractured/broken bones stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Formic acid correct\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Splash out and burns due to exothermic reaction explained\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Base neutralises excess stomach acid explained\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme\"}]}]}",
+          "reasoning": "Both branches answered; evaluate all items. Item 2: uses \u0394 instead of 373K \u2014 acceptable. All correct. Item 8 other relevant: candidate answered both branches; but \"other relevant\" \u2014 probably not award. Award items 0-7.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both branches answered; evaluate all items. Item 2: uses \u0394 instead of 373K \u2014 acceptable. All correct. Item 8 other relevant: candidate answered both branches; but \"other relevant\" \u2014 probably not award. Award items 0-7.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135755543,
+                        "endTime": 1798135760461,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "66fc7a67618b38864f509eebeb180252",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000213491",
+              "marketCost": "0.000213491",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000213491",
+              "inferenceCost": "0.000213491",
+              "inputInferenceCost": "0.000122785",
+              "outputInferenceCost": "0.000090706",
+              "generationId": "gen_01MAMKWCQX0VTWTPKAHSNZKR9R"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1889,
+      "completion_tokens": 418,
+      "total_tokens": 2307,
+      "cost": 0.000213491,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213491,
+      "gateway_cost": 0.000213491
+    },
+    "system_fingerprint": "fp_b0kohf8isk",
+    "generationId": "gen_01MAMKWCQX0VTWTPKAHSNZKR9R"
+  }
+}

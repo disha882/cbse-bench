@@ -1,0 +1,30 @@
+{
+  "total_billed_failed": 269,
+  "recovery_status_distribution": {
+    "unrecoverable": 3,
+    "already-accounted": 266
+  },
+  "unrecoverable_total": 3,
+  "deduplicated_unrecoverable": 1,
+  "unrecoverable_cases": [
+    {
+      "ticket": "",
+      "model": "",
+      "question_id": "",
+      "recovery_status": "unrecoverable",
+      "recoverable_reason": "Method claims offline_saved_failed_response but no saved response found"
+    }
+  ],
+  "verification": {
+    "verified_at": "2026-12-23",
+    "method": "Classification of billed_failed entries from ea465_vercel_lifetime_budget.json",
+    "recovery_methods": {
+      "verified_billed_case_failure": "Already accounted for; no recovery needed",
+      "offline_saved_failed_response": "Has saved response, potentially recoverable",
+      "offline_reasoning_exhausted_adaptive_pilot_batch": "No recovery path",
+      "unrecoverable": "No saved response and no known recovery method"
+    },
+    "no_live_api_calls": true,
+    "no_grade_promotion": true
+  }
+}

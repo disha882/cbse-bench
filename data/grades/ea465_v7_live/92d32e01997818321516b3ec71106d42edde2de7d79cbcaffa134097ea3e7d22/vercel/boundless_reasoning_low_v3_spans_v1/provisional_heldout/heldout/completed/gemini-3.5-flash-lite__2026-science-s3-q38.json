@@ -1,0 +1,322 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s3-q38",
+    "job": "f16766488fbc406584587beaf0d4c47e968174607e2e42ce6770f81032b6ed6e",
+    "candidate": "06fdaa2417952306c8d4fa29271b1d0081533f1ca9b5b757da12d8b61aae5272",
+    "prompt_sha256": "14f7188db94e12e20ed61f61b9579bffb5a89cc332cd9cb504a8203f4b550e99",
+    "request": "93b6b404e21c86bd22cf85eef76e89a546c54377ae14c2ed056a4fb4bdc4defc",
+    "reserved": 5954,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q38",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "In observation no.3. The object distance is equal to image distance, which is only possible when the object is at 2F (C) = 50 cm. Therefore, the focal length is 25 cm.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Identifies observation 3, object at 2F=50, f=25 cm with justification."
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Observation no. 6",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States observation no. 6 is incorrect."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Because when object is kept between F and O, image formed by lens will be on same side of object. Hence, image distance(v) should be negative.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Shows v should be -37.5 cm; equivalent reasoning via lens formula."
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "m = v/u = 150 / (-30) = -5",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "m = 150/(-30) = -5 shown."
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Nature of image: Image will be real and inverted",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States image is real and inverted."
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Reason: because the value of m is negative.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Reason: negative magnification given."
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Labelled ray diagram for u = -30 cm and v = 150 cm",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR alternative (b) not attempted; no ray diagram."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1934,
+      "completion_tokens": 329,
+      "total_tokens": 2263,
+      "cost": 0.000197103,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000197103,
+      "gateway_cost": 0.000197103
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:04:26Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Identifies observation 3, object at 2F=50, f=25 cm with justification.\",\"evidence\":\"**Justification:** From observation 3, when the object distance $u = -50\\\\text{ cm}$, the image distance $v = +50\\\\text{ cm}$. This indicates that the object is placed at the center of curvature ($2f$). Therefore, $2f = 50\\\\text{ cm}$, which gives the focal length $f = 25\\\\text{ cm}$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States observation no. 6 is incorrect.\",\"evidence\":\"**Incorrect observation:** S.No. 6 ($u = -15\\\\text{ cm}$, $v = +37.5\\\\text{ cm}$)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Shows v should be -37.5 cm; equivalent reasoning via lens formula.\",\"evidence\":\"Thus, for $u = -15\\\\text{ cm}$, the image distance should be $-37.5\\\\text{ cm}$, not $+37.5\\\\text{ cm}$.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"m = 150/(-30) = -5 shown.\",\"evidence\":\"$$m = \\\\frac{+150}{-30} = -5$$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States image is real and inverted.\",\"evidence\":\"**Nature of the image:** Real and inverted.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Reason: negative magnification given.\",\"evidence\":\"**Reason:** The magnification has a negative value ($m = -5$), and the image distance is positive ($v = +150\\\\text{ cm}$), which indicates a real image formed on the other side of the lens.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR alternative (b) not attempted; no ray diagram.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 858,
+          "end": 887,
+          "quote": "$$m = \\frac{+150}{-30} = -5$$"
+        },
+        {
+          "start": 889,
+          "end": 932,
+          "quote": "**Nature of the image:** Real and inverted."
+        },
+        {
+          "start": 935,
+          "end": 1123,
+          "quote": "**Reason:** The magnification has a negative value ($m = -5$), and the image distance is positive ($v = +150\\text{ cm}$), which indicates a real image formed on the other side of the lens."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2
+    ],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q38"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b0e2abd751a62b1a654a7d8140e184d6922575ce4fa6c0eba657d153c10dc13f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f216c360f2e5bfc68848621ebf41edbedb09b1dc92e84349efac9ff3ae68b0af",
+      "answer_sha256": "114e991c0965236ca2bcde7426c067a1b01afddfba3101dc1858b5c383ca7397",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "93b6b404e21c86bd22cf85eef76e89a546c54377ae14c2ed056a4fb4bdc4defc",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4e819d6325ed8e364307760676cab80d0869d3b2703a6ba0181a4163feee5ce7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5W1RMSAMYAZ3ETKS5XJNC",
+    "object": "chat.completion",
+    "created": 1798121066,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Identifies observation 3, object at 2F=50, f=25 cm with justification.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"States observation no. 6 is incorrect.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Shows v should be -37.5 cm; equivalent reasoning via lens formula.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"m = 150/(-30) = -5 shown.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"States image is real and inverted.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Reason: negative magnification given.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR alternative (b) not attempted; no ray diagram.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121064290,
+                        "endTime": 1798121066911,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3409ba341ea41965940610ac66038c9e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000197103",
+              "marketCost": "0.000197103",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000197103",
+              "inferenceCost": "0.000197103",
+              "inputInferenceCost": "0.00012571",
+              "outputInferenceCost": "0.000071393",
+              "generationId": "gen_01MAM5W1RMSAMYAZ3ETKS5XJNC"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1934,
+      "completion_tokens": 329,
+      "total_tokens": 2263,
+      "cost": 0.000197103,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000197103,
+      "gateway_cost": 0.000197103
+    },
+    "system_fingerprint": "fp_6j89osat94",
+    "generationId": "gen_01MAM5W1RMSAMYAZ3ETKS5XJNC"
+  }
+}

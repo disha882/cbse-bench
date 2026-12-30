@@ -1,0 +1,349 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-maths-s4-q26",
+    "job": "969a2accae5d6e41902773bd4a8a68c01c2510b80576ecd190fb860f1678015f",
+    "candidate": "c6366766bb22b5bcf58b874bd7e862e88f4ad2520e956e8745653514fed857cf",
+    "prompt_sha256": "a1b1245e8ff704e778c08f9629d97ca21b34d0ac869514c01771840584d354ef",
+    "request": "137688e404f878c4ef84042a88798bb7ec6a42f11a0fbe44ad4b6869a6b75ac0",
+    "reserved": 5941,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s4-q26",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let the marks obtained by Veer and Kevin be V and K respectively. According to the question, V = 2K + 6 .... (i)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "V = 2K + 6 correctly formed; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "V + K + 4 = 40 .... (ii)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "V + K + 4 = 40 correctly formed; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Solving (i) and (ii) we get, V = 26 and K = 10. \\therefore Veer obtained 26 marks and Kevin obtained 10 marks.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Solved to V = 26, K = 10 with working; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "Correct graph of 3x + y = 14",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Correct graph of y = 2",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Correct solution: x = 4, y = 2",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1954,
+      "completion_tokens": 287,
+      "total_tokens": 2241,
+      "cost": 0.000189289,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189289,
+      "gateway_cost": 0.000189289
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:34:44Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"V = 2K + 6 correctly formed\",\"evidence\":\"1. $V = 2K + 6$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"V + K + 4 = 40 correctly formed\",\"evidence\":\"2. $V + K + 4 = 40$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Solved to V = 26, K = 10 with working\",\"evidence\":\"$V = 2(10) + 6 = 26$\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 1432,
+          "end": 1452,
+          "quote": "$V = 2(10) + 6 = 26$"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "ambiguous",
+    "alternative_states": {
+      "a": "ambiguous",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": "insufficient_attempt_evidence",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "V = 2K + 6 correctly formed",
+        "evidence": "1. $V = 2K + 6$"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "V + K + 4 = 40 correctly formed",
+        "evidence": "2. $V + K + 4 = 40$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Solved to V = 26, K = 10 with working",
+        "evidence": "$V = 2(10) + 6 = 26$"
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Part (b) not attempted",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Part (b) not attempted",
+        "evidence": null
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Part (b) not attempted",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "077c32f06cff534a5f0aab052988a6986d148e309534a4bf1154da6e889c8749",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "82d53971c582425c7de06408c1e4e412bf59374c9d8b3a58a813aade8605c297",
+      "answer_sha256": "85a53a9316c5271ba57e0e6f5aad831e1eda8452953b15ad1ff6a7be761664d8",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "137688e404f878c4ef84042a88798bb7ec6a42f11a0fbe44ad4b6869a6b75ac0",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "96b497873f72c8e1a780349dfe78cc02d00b84f800f1ff8ea09984c74f3c3544"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEF8RHBQHZ94SWZ4TVHK0Z",
+    "object": "chat.completion",
+    "created": 1798130085,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"V = 2K + 6 correctly formed\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"V + K + 4 = 40 correctly formed\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0036\",\"reason\":\"Solved to V = 26, K = 10 with working\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"}]}]}",
+          "reasoning": "Award (a) items 0,1,2. Item 2: solving shown, V=26, K=10 stated. Yes.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award (a) items 0,1,2. Item 2: solving shown, V=26, K=10 stated. Yes.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130082620,
+                        "endTime": 1798130085089,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "968f98f5cbea1b5dc22584b478b9ee08",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000189289",
+              "marketCost": "0.000189289",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000189289",
+              "inferenceCost": "0.000189289",
+              "inputInferenceCost": "0.00012701",
+              "outputInferenceCost": "0.000062279",
+              "generationId": "gen_01MAMEF8RHBQHZ94SWZ4TVHK0Z"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1954,
+      "completion_tokens": 287,
+      "total_tokens": 2241,
+      "cost": 0.000189289,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189289,
+      "gateway_cost": 0.000189289
+    },
+    "system_fingerprint": "fp_e8vh1skzab",
+    "generationId": "gen_01MAMEF8RHBQHZ94SWZ4TVHK0Z"
+  }
+}

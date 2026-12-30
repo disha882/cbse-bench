@@ -1,0 +1,500 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s5-q29",
+    "job": "eb2f6dfa32d21e74e8373816776f4b08bf4f8a27dc0c8f0bccc8aab3c998058f",
+    "candidate": "9e2a1fef0e4d70559c1b02656de4e61e1e23efc1a371b953609d99bc53031576",
+    "prompt_sha256": "51f4ea86427d8e6499bc8148f1bf87615eb2a6472bbe5444ea2e052a316c4e8a",
+    "request": "80ee6e0830aeb9a1410ae41667c187eaf8aff14cc657acc7be0604ac58423d22",
+    "reserved": 5552,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q29",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)(I)",
+        "choice": "a",
+        "step": "A considerable amount of energy is required to break strong inter-ionic attraction. [identification of the error]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Strong electrostatic forces, large energy needed"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)(I)",
+        "choice": "a",
+        "step": "A considerable amount of energy is required to break strong inter-ionic attraction. [correction]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correction of high mp/bp explained"
+      },
+      {
+        "step_index": 2,
+        "part": "(i)(II)",
+        "choice": "a",
+        "step": "Solder has low melting point. [identification of the error]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Solder has low melting point stated"
+      },
+      {
+        "step_index": 3,
+        "part": "(i)(II)",
+        "choice": "a",
+        "step": "Solder has low melting point. [correction]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Melts easily and joins wires"
+      },
+      {
+        "step_index": 4,
+        "part": "(i)(III)",
+        "choice": "a",
+        "step": "Because Na or Mg have more affinity for oxygen than carbon. [identification of the error]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Greater affinity for oxygen than carbon"
+      },
+      {
+        "step_index": 5,
+        "part": "(i)(III)",
+        "choice": "a",
+        "step": "Because Na or Mg have more affinity for oxygen than carbon. [correction]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Carbon cannot reduce their oxides"
+      },
+      {
+        "step_index": 6,
+        "part": "(ii)(I)",
+        "choice": "a",
+        "step": "$\\text{Fe}_2\\text{O}_3$/ Iron (III) oxide",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "X = Fe2O3 identified"
+      },
+      {
+        "step_index": 7,
+        "part": "(ii)(II)",
+        "choice": "a",
+        "step": "Thermit reaction",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Thermite reaction named"
+      },
+      {
+        "step_index": 8,
+        "part": "(ii)(III)",
+        "choice": "a",
+        "step": "$\\text{Fe}_2\\text{O}_3(s) + 2\\text{Al}(s) \\rightarrow 2\\text{Fe}(l) + \\text{Al}_2\\text{O}_3(s) + \\text{Heat}$ [identification of the error]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation given"
+      },
+      {
+        "step_index": 9,
+        "part": "(ii)(III)",
+        "choice": "a",
+        "step": "$\\text{Fe}_2\\text{O}_3(s) + 2\\text{Al}(s) \\rightarrow 2\\text{Fe}(l) + \\text{Al}_2\\text{O}_3(s) + \\text{Heat}$ [correction]",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equation correct with heat"
+      },
+      {
+        "step_index": 10,
+        "part": "(i)(I)",
+        "choice": "b",
+        "step": "$2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\rightarrow 6\\text{Cu}(s) + \\text{SO}_2(g)$ [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 11,
+        "part": "(i)(I)",
+        "choice": "b",
+        "step": "$2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\rightarrow 6\\text{Cu}(s) + \\text{SO}_2(g)$ [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 12,
+        "part": "(i)(II)",
+        "choice": "b",
+        "step": "$2\\text{ZnS}(s) + 3\\text{O}_2(g) \\rightarrow 2\\text{ZnO}(s) + 2\\text{SO}_2(g)$ [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 13,
+        "part": "(i)(II)",
+        "choice": "b",
+        "step": "$2\\text{ZnS}(s) + 3\\text{O}_2(g) \\rightarrow 2\\text{ZnO}(s) + 2\\text{SO}_2(g)$ [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 14,
+        "part": "(ii)(I)",
+        "choice": "b",
+        "step": "PVC provides insulation on the current carrying wires. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 15,
+        "part": "(ii)(I)",
+        "choice": "b",
+        "step": "PVC provides insulation on the current carrying wires. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 16,
+        "part": "(ii)(II)",
+        "choice": "b",
+        "step": "Copper does not react with cold water, hot water and steam. / Copper is a better conductor than steel. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 17,
+        "part": "(ii)(II)",
+        "choice": "b",
+        "step": "Copper does not react with cold water, hot water and steam. / Copper is a better conductor than steel. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 18,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "Electron dot structure representation showing transfer of 2 electrons from Ca to O to form $\\text{Ca}^{2+}\\text{O}^{2-}$. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      },
+      {
+        "step_index": 19,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "Electron dot structure representation showing transfer of 2 electrons from Ca to O to form $\\text{Ca}^{2+}\\text{O}^{2-}$. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2737,
+      "completion_tokens": 776,
+      "total_tokens": 3513,
+      "cost": 0.000346297,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000346297,
+      "gateway_cost": 0.000346297
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:33:44Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Strong electrostatic forces, large energy needed\",\"evidence\":\"**(I)** In ionic compounds, the oppositely charged ions are held together by strong electrostatic forces of attraction. A large amount of energy is needed to overcome these forces, so ionic compounds generally have high melting and boiling points.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correction of high mp/bp explained\",\"evidence\":\"**(I)** In ionic compounds, the oppositely charged ions are held together by strong electrostatic forces of attraction. A large amount of energy is needed to overcome these forces, so ionic compounds generally have high melting and boiling points.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Solder has low melting point stated\",\"evidence\":\"**(II)** Solder is a fusible alloy with a **low melting point** and is also a **good conductor of electricity**. On heating, it melts easily and joins the wires without damaging them.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Melts easily and joins wires\",\"evidence\":\"**(II)** Solder is a fusible alloy with a **low melting point** and is also a **good conductor of electricity**. On heating, it melts easily and joins the wires without damaging them.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Greater affinity for oxygen than carbon\",\"evidence\":\"**(III)** Sodium and magnesium are **more reactive than carbon** (they have a greater affinity for oxygen). Hence carbon cannot take oxygen away from their oxides and cannot reduce them.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Carbon cannot reduce their oxides\",\"evidence\":\"**(III)** Sodium and magnesium are **more reactive than carbon** (they have a greater affinity for oxygen). Hence carbon cannot take oxygen away from their oxides and cannot reduce them.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"X = Fe2O3 identified\",\"evidence\":\"**(I)** Compound **X = Iron(III) oxide, Fe\u2082O\u2083**\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Thermite reaction named\",\"evidence\":\"**(II)** **Thermite reaction** (aluminothermic reaction)\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation given\",\"evidence\":\"$$\\\\mathrm{Fe_2O_3 + 2Al \\\\xrightarrow{\\\\text{heat}} Al_2O_3 + 2Fe + heat}$$\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equation correct with heat\",\"evidence\":\"$$\\\\mathrm{Fe_2O_3 + 2Al \\\\xrightarrow{\\\\text{heat}} Al_2O_3 + 2Fe + heat}$$\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 32,
+          "end": 279,
+          "quote": "**(I)** In ionic compounds, the oppositely charged ions are held together by strong electrostatic forces of attraction. A large amount of energy is needed to overcome these forces, so ionic compounds generally have high melting and boiling points."
+        },
+        {
+          "start": 281,
+          "end": 464,
+          "quote": "**(II)** Solder is a fusible alloy with a **low melting point** and is also a **good conductor of electricity**. On heating, it melts easily and joins the wires without damaging them."
+        },
+        {
+          "start": 466,
+          "end": 652,
+          "quote": "**(III)** Sodium and magnesium are **more reactive than carbon** (they have a greater affinity for oxygen). Hence carbon cannot take oxygen away from their oxides and cannot reduce them."
+        },
+        {
+          "start": 664,
+          "end": 711,
+          "quote": "**(I)** Compound **X = Iron(III) oxide, Fe\u2082O\u2083**"
+        },
+        {
+          "start": 713,
+          "end": 769,
+          "quote": "**(II)** **Thermite reaction** (aluminothermic reaction)"
+        },
+        {
+          "start": 781,
+          "end": 854,
+          "quote": "$$\\mathrm{Fe_2O_3 + 2Al \\xrightarrow{\\text{heat}} Al_2O_3 + 2Fe + heat}$$"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "589a94f7c315de28e24b6e75e7f30dc45abd4409665560070bce1210f8f22d22",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "835220b614120f4203d3fd290108eb5ee3c4cceba9255f6695491a4b35faa0d8",
+      "answer_sha256": "b0a6f7dbae54289dce311bc15691a4538bebacd96314c908e6c2564a9fdddcec",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "80ee6e0830aeb9a1410ae41667c187eaf8aff14cc657acc7be0604ac58423d22",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "04947993916f2dde27abed109300e89d1d781d53533819f2c11ff099c27a83ec"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHTXXY4ZZFETY3SEKN4YXW",
+    "object": "chat.completion",
+    "created": 1798133625,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Strong electrostatic forces, large energy needed\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Correction of high mp/bp explained\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Solder has low melting point stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Melts easily and joins wires\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Greater affinity for oxygen than carbon\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Carbon cannot reduce their oxides\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"X = Fe2O3 identified\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Thermite reaction named\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Balanced equation given\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Equation correct with heat\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted\"}]}]}",
+          "reasoning": "Option A chosen. Items 0-9 for A; B items not attempted. Award 0-9 appropriately. Item 8/9: equation correct with heat \u2014 award both.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Option A chosen. Items 0-9 for A; B items not attempted. Award 0-9 appropriately. Item 8/9: equation correct with heat \u2014 award both.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133610481,
+                        "endTime": 1798133625866,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e6ed6a2ea3479aa117cbb8db382a5a2b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000346297",
+              "marketCost": "0.000346297",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000346297",
+              "inferenceCost": "0.000346297",
+              "inputInferenceCost": "0.000177905",
+              "outputInferenceCost": "0.000168392",
+              "generationId": "gen_01MAMHTXXY4ZZFETY3SEKN4YXW"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2737,
+      "completion_tokens": 776,
+      "total_tokens": 3513,
+      "cost": 0.000346297,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000346297,
+      "gateway_cost": 0.000346297
+    },
+    "system_fingerprint": "fp_sos0gv8bz8",
+    "generationId": "gen_01MAMHTXXY4ZZFETY3SEKN4YXW"
+  }
+}

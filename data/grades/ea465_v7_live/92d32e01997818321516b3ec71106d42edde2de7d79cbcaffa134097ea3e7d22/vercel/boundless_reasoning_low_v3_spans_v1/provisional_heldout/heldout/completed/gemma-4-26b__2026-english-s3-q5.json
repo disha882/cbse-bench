@@ -1,0 +1,467 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-english-s3-q5",
+    "job": "9939bb1d98620a11fee345a24c5514b60b386902670601af19843c2a05b7bd9f",
+    "candidate": "8bf9d5d6b6d05e46f6805d7dfeec5114e134a8c43ba806b3fab6e27749fab9db",
+    "prompt_sha256": "95e5f179c42862e111f41fd110fd660811bd005b3683db9aea20a8f45c1a26ca",
+    "request": "cd55f8d464f723090a6394ec22f3da3d30de953bbaa45d4c7ed519314f23ec11",
+    "reserved": 5086,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-english-s3-q5",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "restores energy",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States sleep restores energy"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "enhances immunity",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Enhancing immunity mentioned"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "promotes emotional well-being",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Promotes emotional well-being stated"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "benefits concentration and productivity",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Benefits concentration and productivity stated"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "oversleep leads to fatigue, weight gain and irritability",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Oversleeping leads to fatigue, weight gain; irritability in E0003; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "maintains physical health",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Physical health aspect addressed; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "affects mental well-being",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Mental well-being aspect addressed; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "impacts academic performance",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Academic performance impact addressed; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "Sowing season of both crops",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Harvesting season",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "Major crops",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "b",
+        "step": "Rainfall required",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "b",
+        "step": "Regions dominated by each crop",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "b",
+        "step": "Irrigation dependency",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "b",
+        "step": "Temperature required",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "",
+        "choice": "a",
+        "label": "Organization of ideas",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "",
+        "choice": "b",
+        "label": "Organization of ideas",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1844,
+      "completion_tokens": 967,
+      "total_tokens": 2811,
+      "cost": 0.000329699,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 188,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000329699,
+      "gateway_cost": 0.000329699
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:21:12Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States sleep restores energy\",\"evidence\":\"Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Enhancing immunity mentioned\",\"evidence\":\"Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Promotes emotional well-being stated\",\"evidence\":\"adequate rest promotes emotional well-being, whereas irregular sleep patterns can result in irritability. Furthermore, sleep is crucial for academic performance as it directly benefits concentration and productivity, enabling better focus and cognitive function. In conclusion, maintaining a disciplined sleep schedule is indispensable for overall holistic health and productivity.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Benefits concentration and productivity stated\",\"evidence\":\"adequate rest promotes emotional well-being, whereas irregular sleep patterns can result in irritability. Furthermore, sleep is crucial for academic performance as it directly benefits concentration and productivity, enabling better focus and cognitive function. In conclusion, maintaining a disciplined sleep schedule is indispensable for overall holistic health and productivity.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Oversleeping leads to fatigue, weight gain; irritability in E0003\",\"evidence\":\"Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Physical health aspect addressed\",\"evidence\":\"Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Mental well-being aspect addressed\",\"evidence\":\"Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Academic performance impact addressed\",\"evidence\":\"adequate rest promotes emotional well-being, whereas irregular sleep patterns can result in irritability. Furthermore, sleep is crucial for academic performance as it directly benefits concentration and productivity, enabling better focus and cognitive function. In conclusion, maintaining a disciplined sleep schedule is indispensable for overall holistic health and productivity.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":15,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Well-organized paragraph with logical flow and conclusion\",\"evidence\":\"Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Accurate use of given details\",\"evidence\":\"Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":19,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Concluding remark on disciplined sleep schedule adds value\",\"evidence\":\"adequate rest promotes emotional well-being, whereas irregular sleep patterns can result in irritability. Furthermore, sleep is crucial for academic performance as it directly benefits concentration and productivity, enabling better focus and cognitive function. In conclusion, maintaining a disciplined sleep schedule is indispensable for overall holistic health and productivity.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 29,
+          "end": 426,
+          "quote": "Sleep is a vital component of a healthy lifestyle, significantly impacting physical health, mental well-being, and academic success. Physically, sleep is essential for restoring energy and enhancing immunity, which helps the body function optimally and fight diseases. However, an imbalance such as oversleeping can be equally detrimental, leading to issues like fatigue and weight gain. Mentally,"
+        },
+        {
+          "start": 427,
+          "end": 808,
+          "quote": "adequate rest promotes emotional well-being, whereas irregular sleep patterns can result in irritability. Furthermore, sleep is crucial for academic performance as it directly benefits concentration and productivity, enabling better focus and cognitive function. In conclusion, maintaining a disciplined sleep schedule is indispensable for overall holistic health and productivity."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s3-q5"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f9b831b65989073908a5c118c5ce0b1a24294788e1dece7d301ac5aea85f3d2d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "985e78e399231a0a47335c4f2b9d82d24041e30fd9505696431319d4dd0373ea",
+      "answer_sha256": "d28ba0671f59dcace34a68056a38c9b65957e065fa0a03498fa9df1ebc24d771",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cd55f8d464f723090a6394ec22f3da3d30de953bbaa45d4c7ed519314f23ec11",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e65df39f8384cb702907f702125a3b156135f74a31ec6f8a1c1cc790e1fe414d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM6TP0ZWAZ2CP5CG1XP1TZB",
+    "object": "chat.completion",
+    "created": 1798122073,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States sleep restores energy\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Enhancing immunity mentioned\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Promotes emotional well-being stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Benefits concentration and productivity stated\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Oversleeping leads to fatigue, weight gain; irritability in E0003\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Physical health aspect addressed\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Mental well-being aspect addressed\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Academic performance impact addressed\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":15,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Well-organized paragraph with logical flow and conclusion\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Accurate use of given details\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Concluding remark on disciplined sleep schedule adds value\"}]}]}",
+          "reasoning": "Candidate chose (a). Items 0-7: check. E0002: restores energy \u2713, enhances immunity \u2713, oversleep fatigue/weight gain \u2713 (irritability in E0002? \"irritability\" appears in E0002? \"leading to issues like fatigue and weight gain. Mentally,\" \u2014 irritability in E0003 \"irregular sleep patterns can result in irritability\" \u2014 still covers oversleep\u2192irritability? Slightly split; award item 4. Emotional well-being \u2713 (E0003). Concentration/productivity \u2713. Physical health \u2713, mental well-being \u2713, academic performance \u2713. Rubric: organization 2, accuracy 1. Items 8-14 (choice b) not attempted. Item 19 other relevant: 1 mark \u2014 candidate covered all points; award? Other relevant point marks=1.0 \u2014 could award for conclusion. I'll award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate chose (a). Items 0-7: check. E0002: restores energy \u2713, enhances immunity \u2713, oversleep fatigue/weight gain \u2713 (irritability in E0002? \"irritability\" appears in E0002? \"leading to issues like fatigue and weight gain. Mentally,\" \u2014 irritability in E0003 \"irregular sleep patterns can result in irritability\" \u2014 still covers oversleep\u2192irritability? Slightly split; award item 4. Emotional well-being \u2713 (E0003). Concentration/productivity \u2713. Physical health \u2713, mental well-being \u2713, academic performance \u2713. Rubric: organization 2, accuracy 1. Items 8-14 (choice b) not attempted. Item 19 other relevant: 1 mark \u2014 candidate covered all points; award? Other relevant point marks=1.0 \u2014 could award for conclusion. I'll award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122068041,
+                        "endTime": 1798122073188,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "85dd128f707119aa21d3121bcef4a9ef",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000329699",
+              "marketCost": "0.000329699",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000329699",
+              "inferenceCost": "0.000329699",
+              "inputInferenceCost": "0.00011986",
+              "outputInferenceCost": "0.000209839",
+              "generationId": "gen_01MAM6TP0ZWAZ2CP5CG1XP1TZB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1844,
+      "completion_tokens": 967,
+      "total_tokens": 2811,
+      "cost": 0.000329699,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 188,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000329699,
+      "gateway_cost": 0.000329699
+    },
+    "system_fingerprint": "fp_yyynsvvbmv",
+    "generationId": "gen_01MAM6TP0ZWAZ2CP5CG1XP1TZB"
+  }
+}

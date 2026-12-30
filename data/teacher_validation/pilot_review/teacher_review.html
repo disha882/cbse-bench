@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBSE-Bench Teacher Review</title>
+<style>
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; background:#f6f7f9; color:#1f2937; }
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+.card { background:#fff; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,.08); padding:20px; margin-bottom:16px; }
+h1 { font-size:22px; margin:0 0 8px; }
+h2 { font-size:18px; margin:12px 0 6px; }
+h3 { font-size:15px; margin:10px 0 4px; color:#374151; }
+.meta { color:#6b7280; font-size:14px; margin-bottom:8px; }
+.section { margin-bottom:12px; }
+.pre { white-space: pre-wrap; background:#f3f4f6; padding:12px; border-radius:8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:13px; }
+.rendered { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size:15px; line-height:1.6; color:#1f2937; }
+.rendered h1,.rendered h2,.rendered h3 { margin:10px 0 6px; }
+.rendered p { margin:6px 0; }
+.rendered ul,.rendered ol { margin:6px 0 6px 20px; }
+.rendered table { border-collapse:collapse; margin:8px 0; }
+.rendered th,.rendered td { border:1px solid #d1d5db; padding:6px 10px; }
+button { padding:8px 14px; border:0; border-radius:8px; background:#2563eb; color:#fff; cursor:pointer; margin-right:8px; }
+button.secondary { background:#6b7280; }
+button:disabled { opacity:.5; cursor:not-allowed; }
+input, textarea { width:100%; padding:8px; border:1px solid #d1d5db; border-radius:8px; font-size:14px; box-sizing:border-box; }
+input.invalid { border:2px solid #dc2626 !important; background:#fef2f2; }
+.popup-overlay { position:fixed; inset:0; background:rgba(0,0,0,.45); display:none; align-items:center; justify-content:center; z-index:9999; }
+.popup-box { background:#fff; border-radius:12px; padding:20px; max-width:420px; box-shadow:0 10px 30px rgba(0,0,0,.25); }
+.popup-box p { margin:0 0 12px; font-size:15px; color:#1f2937; }
+textarea { min-height:80px; resize:vertical; }
+.progress { font-weight:600; margin-bottom:12px; }
+.error { color:#dc2626; font-size:13px; margin-top:4px; }
+.row { display:flex; gap:8px; align-items:center; }
+</style>
+<link rel="stylesheet" href="../assets/vendor/katex/0.19.1/katex.min.css">
+</head>
+<body>
+<div class="container">
+  <h1>CBSE-Bench Teacher Review</h1>
+  <p class="meta">Offline review. One question at a time. Progress is saved in this browser.</p>
+  <div class="progress" id="progress"></div>
+  <div class="card" id="content"></div>
+  <div class="row">
+    <button id="prevBtn" class="secondary">Previous</button>
+    <button id="nextBtn">Next</button>
+    <button id="exportBtn" class="secondary">Export CSV</button>
+  </div>
+  <div class="error" id="fatal"></div>
+</div>
+<div class="popup-overlay" id="popupOverlay">
+  <div class="popup-box">
+    <p id="popupMessage"></p>
+    <button id="popupClose">OK</button>
+  </div>
+</div>
+<script src="../assets/vendor/dompurify/3.5.1/purify.min.js"></script>
+<script src="../assets/vendor/marked/18.4.0/marked.umd.js"></script>
+<script src="../assets/vendor/katex/0.19.1/katex.min.js"></script>
+<script src="../assets/vendor/katex/0.19.1/auto-render.min.js"></script>
+<script>
+const DATA = [{"review_id": "R001", "question_id": "2026-science-s2-q1", "subject": "science", "year": 2026, "question_type": "mcq", "max_marks": 1.0, "question": "The genotype of green stemmed tomato plant is denoted by \u2018GG\u2019 and that of purple stemmed tomato plant as \u2018gg\u2019. Hybrid of a cross between these two were self-pollinated to obtain F2 progeny. What will be the ratio of GG, Gg and gg in this F2 progeny ?\n(A) 2 : 1 : 1\n(B) 3 : 1 : 0\n(C) 1 : 1 : 2\n(D) 1 : 2 : 1", "candidate_answer": "**Correct Option:** (D) 1 : 2 : 1\n\n**Working / Explanation:**\n\n1. **Parent generation ($P$):** \n   * Green stemmed plant = $GG$\n   * Purple stemmed plant = $gg$\n\n2. **First filial generation ($F_1$ hybrid):**\n   * A cross between $GG$ and $gg$ produces all heterozygous hybrids with the genotype **$Gg$**.\n\n3. **$F_2$ progeny (Self-pollination of $F_1$):**\n   * Crossing $Gg \\times Gg$ gives the following combinations in the Punnett square:\n     * $G$ (from parent 1) + $G$ (from parent 2) $\\rightarrow$ **$GG$** (1)\n     * $G$ (from parent 1) + $g$ (from parent 2) $\\rightarrow$ **$Gg$** (1)\n     * $g$ (from parent 1) + $G$ (from parent 2) $\\rightarrow$ **$Gg$** (1)\n     * $g$ (from parent 1) + $g$ (from parent 2) $\\rightarrow$ **$gg$** (1)\n\n4. **Genotypic Ratio:**\n   * $GG : Gg : gg$ = **1 : 2 : 1**", "marking_scheme": "[0] marks=1.0: (D) / 1 : 2 : 1\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"part\": \"\"}\nMaximum marks: 1"}, {"review_id": "R002", "question_id": "2024-maths-s2-q35", "subject": "maths", "year": 2024, "question_type": "long", "max_marks": 5.0, "question": "The perimeter of a certain sector of a circle of radius 5.6 m is 20.0 m. Find the area of the sector.", "candidate_answer": "**Answer:**\n\n**Given:**\n* Radius of the circle ($r$) = $5.6\\text{ m}$\n* Perimeter of the sector = $20.0\\text{ m}$\n\n**Formulae:**\n1. The perimeter of a sector of a circle is given by the sum of the arc length ($l$) and the two radii ($2r$):\n   $$\\text{Perimeter} = l + 2r$$\n\n2. The area of a sector in terms of its arc length ($l$) and radius ($r$) is given by:\n   $$\\text{Area} = \\frac{1}{2} \\times l \\times r$$\n\n**Step-by-step Working:**\n\n**Step 1: Find the length of the arc ($l$).**\n$$\\text{Perimeter} = l + 2r$$\n$$20.0 = l + 2(5.6)$$\n$$20.0 = l + 11.2$$\n$$l = 20.0 - 11.2$$\n$$l = 8.8\\text{ m}$$\n\n**Step 2: Calculate the area of the sector.**\n$$\\text{Area} = \\frac{1}{2} \\times l \\times r$$\n$$\\text{Area} = \\frac{1}{2} \\times 8.8 \\times 5.6$$\n$$\\text{Area} = 4.4 \\times 5.6$$\n$$\\text{Area} = 24.64\\text{ m}^2$$\n\n**Answer:**\nThe area of the sector is **$24.64\\text{ m}^2$**.", "marking_scheme": "[0] marks=2.0: $\\frac{\\theta}{360} \\times 2 \\pi r + 2r = 20 \\implies \\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 5.6 + 11.2 = 20$\n[1] marks=1.0: Solving, we get $\\theta = 90^\\circ$\n[2] marks=1.0: Area of sector $= \\frac{90}{360} \\times \\frac{22}{7} \\times 5.6 \\times 5.6$\n[3] marks=1.0: = $24.64 \\text{ m}^2$\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 5, \"choice\": \"\", \"part\": \"\"}\nMaximum marks: 5"}, {"review_id": "R003", "question_id": "2026-english-s2-q3", "subject": "english", "year": 2026, "question_type": "short", "max_marks": 10.0, "question": "Complete any ten of the following twelve tasks, as directed.\n(i) Fill in the blank by using the correct form of the word in the brackets, for the given portion of a report.\nThe group __________ (walk) for hours through forests and hills in Mexico before it reached the barbed wire fence, marking the boundary of the forest.\n(ii) Fill in the blank by choosing the correct option given in the brackets :\n____________ (Several/Both/All) people attended the convention because the entry was open to all at a very nominal fee.\n(iii) Read the given sentence from a story, identify the error and supply the correction in the sentence.\nThe farmer told his sons that he had hidden a treasure in the fields but he had forget the actual place.\nUse the given format for your response.\nError | Correction\n(iv) Report the dialogue between two friends by completing the sentence :\nHarry : Good morning Bobby, how do you do ?\nBobby : Quite well, thank you; but these are hard times.\nHarry wished Bobby good morning and enquired about his well-being. Bobby thanked him and said that he was quite well, but remarked ___________.\n(v) Select the option that identifies the error and supplies the correction for the line given below :\nI don\u2019t know what it is. It feel like an incredibly lucky day for me.\nOption No. | Error | Correction\n(A) don\u2019t | doesn\u2019t\n(B) is | have\n(C) feel | feels\n(D) lucky | luckily\n(vi) Select the correct option to complete the reporting of the dialogue given below :\nSahil said to Shekhar, \u201cWhich are your books ?\u201d\n(A) Sahil asked Shekhar which his books were.\n(B) Sahil asked Shekhar which books are yours.\n(C) Sahil asked Shekhar which has been his books.\n(D) Sahil asked Shekhar which are his books.\n(vii) Complete the given sentence with the correct form of the verb by selecting the correct option :\nA case ___________ against the unidentified truck driver for causing damage to the street poles due to negligence and rash driving.\n(A) was registered\n(B) is register\n(C) have been registered\n(D) may registered\n(viii) Fill in the blank by choosing the correct option from the brackets :\nAnita __________ (ought to/would/have to) likely complete the project on time as her team is collaborating effectively.\n(ix) Identify the error and supply the correction for the following note in a hair salon\u2019s instruction manual :\nAll tools and frequently touched surfaces must be disinfect after each client\u2019s treatment.\nUse the given format for your response.\nError | Correction\n(x) Suhani and Sneha decided to purchase books to focus on \u2018Reading Skills\u2019 in their summer vacations.\nReport the question asked by Suhani to Sneha.\nWhich books are we going to purchase today from the Book Fest ?\nSuhani asked Sneha ____________.\n(xi) Replace the underlined word used in the sentence with the best option given below :\nSince Sheenam study diligently for months, she will clear the competitive exam.\n(A) studying\n(B) was studied\n(C) has been studying\n(D) have been studied\n(xii) Identify the error and supply the correction for the following sentence.\nTrue tradition is not in celebrations, but in the culture we carries forward.\nUse the given format for your response.\nError | Correction", "candidate_answer": "Here are the answers to the tasks:\n\n**(i)** had walked *(or walked)*\n\n**(ii)** Several\n\n**(iii)** \nError | Correction\n--- | ---\nforget | forgotten\n\n**(iv)** that those were hard times.\n\n**(v)** \n**Option No. | Error | Correction**\n(C) | feel | feels\n\n**(vi)** \n**(A)** Sahil asked Shekhar which his books were.\n\n**(vii)** \n**(A)** was registered\n\n**(viii)** would *(Note: \"is likely\" pairs with \"would\" in hypothetical/predictive contexts here, or alternatively, if the blank directly precedes \"likely\", 'would' fits best grammatically).*\n\n**(ix)** \nError | Correction\n--- | ---\ndisinfect | disinfected\n\n**(x)** which books they were going to purchase that day from the Book Fest.\n\n**(xi)** \n**(C)** has been studying\n\n**(xii)** \nError | Correction\n--- | ---\ncarries | carry", "marking_scheme": "[0] part=(i) marks=1.0: Walked/had been walking/had walked\n[1] part=(ii) marks=1.0: Several\n[2] part=(iii) marks=1.0: Error: Forget | Correction: Forgotten\n[3] part=(iv) marks=1.0: that those were hard times\n[4] part=(v) marks=1.0: (C) ERROR- Feel | CORRECTION- feels\n[5] part=(vi) marks=1.0: (A) Sahil asked Shekhar which his books were.\n[6] part=(vii) marks=1.0: (A) was registered\n[7] part=(viii) marks=1.0: would\n[8] part=(ix) marks=1.0: Error: Disinfect | Correction: Disinfected\n[9] part=(x) marks=1.0: which books they were going to purchase that day from the book fest / which books they were going to purchase from the book fest that day.\n[10] part=(xi) marks=1.0: (C) has been studying\n[11] part=(xii) marks=1.0: Error: Carries | Correction: Carry\nMarking rules (caps/any_n/select_n):\n  {\"choice\": \"\", \"of\": 12, \"part\": \"\", \"select_n\": 10}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(i)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(ii)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(iii)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(iv)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(v)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(vi)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(vii)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(viii)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(ix)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(x)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(xi)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(xii)\"}\nMaximum marks: 10"}, {"review_id": "R004", "question_id": "2026-science-s2-q15", "subject": "science", "year": 2026, "question_type": "case_based", "max_marks": 4.0, "question": "Read the following passage and answer the questions that follow :\nA middle-aged person is facing some cognitive changes in himself. His early symptoms included mild forgetfulness. For example, forgetting where he left his mobile or failing to find words to complete his sentences. He was facing problems in driving a car, climbing up and down the stairs, inserting a plug into an outlet. He slowly developed a sad mood and anxiety.\n(a) What are voluntary actions ?\n(b) Which part of the brain is responsible for precision of voluntary actions ?\n(c) (i) Explain the role of the medulla.\nOR\n(c) (ii) How do the animal muscles move ?", "candidate_answer": "**Answer:**\n\n**(a) What are voluntary actions ?**\n**Answer:** \nVoluntary actions are those actions that are under the conscious control of an individual. They involve thinking and decision-making, and are controlled by the forebrain (cerebrum). \n*Example:* Writing, speaking, or moving a hand.\n\n**(b) Which part of the brain is responsible for precision of voluntary actions ?**\n**Answer:** \nThe **cerebellum** (a part of the hindbrain) is responsible for the precision of voluntary actions and maintaining the posture and balance of the body.\n\n**(c) (i) Explain the role of the medulla.**\n*(OR)*\n**(c) (ii) How do the animal muscles move ?**\n\n*(Answering both options for completeness)*\n\n* **Role of the medulla (c. i):**\n  The medulla (part of the hindbrain) controls all involuntary actions of the body, such as blood pressure, salivation, vomiting, heartbeat, and breathing. It acts as a vital pathway for nerve impulses traveling between the spinal cord and the brain.\n\n* **How animal muscles move (c. ii):**\n  Animal muscles move at a cellular level through the action of specialized proteins. When a nerve impulse reaches a muscle, the muscle cells change their shape by rearranging their cellular proteins in response to electrical impulses. Muscle cells have special proteins that change both their shape and arrangement in the cell in response to nervous electrical signals. Consequently, the muscle shortens (contracts) to cause movement.", "marking_scheme": "Internal choices/branches present: a, b (only the best branch is counted).\n[0] part=a marks=1.0: Actions which are controlled by forebrain / Actions which are under our control and are performed according to our will.\n[1] part=b marks=1.0: Cerebellum.\n[2] part=c choice=a marks=2.0: Regulates involuntary functions like heart rate/ blood pressure/ breathing / sneezing/ vomiting.\n[3] part=c choice=b marks=2.0: Animal muscles are made up of special proteins, that change both shape and arrangement in response to nervous electrical impulses, new arrangements of these proteins give the muscle cells a shorter form so, muscle cells move which help animals to move.\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"part\": \"a\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"part\": \"b\"}\n  {\"any_n\": null, \"cap\": 2, \"choice\": \"a\", \"part\": \"c\"}\n  {\"any_n\": null, \"cap\": 2, \"choice\": \"b\", \"part\": \"c\"}\nMaximum marks: 4"}, {"review_id": "R005", "question_id": "2024-sst-s3-q3", "subject": "sst", "year": 2024, "question_type": "assertion_reason", "max_marks": 1.0, "question": "Two statements are given below. They are Assertion (A) and Reason (R).\nRead both statements and choose the correct option :\nAssertion (A) : On Prussian initiative \u2018Zolleverin\u2019 Custom Union was formed.\nReason (R) : It was to create unified economic territory allowing the unhindered movement of goods, people and capital.\nOptions :\n(A) Both (A) and (R) are correct and (R) is the correct explanation of (A).\n(B) Both (A) and (R) are correct, but (R) is not the correct explanation of (A).\n(C) (A) is true, but (R) is wrong.\n(D) (A) is wrong, but (R) is true.", "candidate_answer": "**Correct Option:** (A) Both (A) and (R) are correct and (R) is the correct explanation of (A).", "marking_scheme": "[0] marks=1.0: A - Both (A) and (R) are correct and (R) is the correct explanation of (A).\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"\"}\nMaximum marks: 1"}, {"review_id": "R006", "question_id": "2024-science-s4-q27", "subject": "science", "year": 2024, "question_type": "short", "max_marks": 3.0, "question": "Write the common name and the chemical name of the compound $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$. Write the method of its preparation. Give chemical equation for the reaction, when water reacts with $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$.", "candidate_answer": "**Answer:**\n\n* **Common Name:** Plaster of Paris  [$\\frac{1}{2}$ Mark]\n* **Chemical Name:** Calcium sulphate hemihydrate  [$\\frac{1}{2}$ Mark]\n\n**Method of Preparation:**\nPlaster of Paris is prepared by heating gypsum ($\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$) at a temperature of $373\\text{ K}$ ($100^\\circ\\text{C}$). Upon heating at this temperature, it loses water molecules and forms plaster of Paris.  [1 Mark]\n\n**Chemical Equation for the reaction of Plaster of Paris with water:**\nWhen Plaster of Paris is mixed with water, it re-hydrates to form gypsum, setting into a hard solid mass.  [1 Mark]\n\n$$\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + 1\\frac{1}{2}\\text{H}_2\\text{O} \\rightarrow \\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$$", "marking_scheme": "[0] marks=1.0: Plaster of Paris; Calcium sulphate hemihydrate\n[1] marks=1.0: Prepared from gypsum ($\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$) by heating it at 373K\n[2] marks=1.0: $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + 1\\frac{1}{2}\\text{H}_2\\text{O} \\rightarrow \\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 3.0, \"choice\": \"\", \"kind\": \"\", \"part\": \"\"}\nMaximum marks: 3"}, {"review_id": "R007", "question_id": "2026-maths-s1-q27", "subject": "maths", "year": 2026, "question_type": "short", "max_marks": 3.0, "question": "Find the ratio in which the $x$-axis divides the line segment joining the points $(-6, 5)$ and $(-4, -1)$. Also, find the point of intersection.", "candidate_answer": "To find the ratio in which the $x$-axis divides the line segment joining the points $A(-6, 5)$ and $B(-4, -1)$, we can use the section formula.\n\n**Step 1: Assume the ratio**\nLet the $x$-axis divide the line segment $AB$ in the ratio $k : 1$.\n\n**Step 2: Use the Section Formula**\nThe coordinates of any point dividing a line segment joining $(x_1, y_1)$ and $(x_2, y_2)$ in the ratio $k : 1$ are given by:\n$$(x, y) = \\left( \\frac{kx_2 + x_1}{k + 1}, \\frac{ky_2 + y_1}{k + 1} \\right)$$\n\nHere, $(x_1, y_1) = (-6, 5)$ and $(x_2, y_2) = (-4, -1)$.\nSubstituting these values into the formula:\n$$(x, y) = \\left( \\frac{k(-4) + (-6)}{k + 1}, \\frac{k(-1) + 5}{k + 1} \\right)$$\n$$(x, y) = \\left( \\frac{-4k - 6}{k + 1}, \\frac{-k + 5}{k + 1} \\right)$$\n\n**Step 3: Find the ratio $k : 1$**\nSince the point lies on the $x$-axis, its $y$-coordinate is $0$. \n$$\\frac{-k + 5}{k + 1} = 0$$\n$$-k + 5 = 0$$\n$$k = 5$$\n\nTherefore, the ratio is $5 : 1$.\n\n**Step 4: Find the point of intersection**\nSubstitute $k = 5$ into the $x$-coordinate expression:\n$$x = \\frac{-4(5) - 6}{5 + 1}$$\n$$x = \\frac{-20 - 6}{6}$$\n$$x = \\frac{-26}{6} = -\\frac{13}{3}$$\n\nSince the point is on the $x$-axis, its $y$-coordinate is $0$.\n\n**Answer:**\n* The $x$-axis divides the line segment in the ratio **$5 : 1$**.\n* The point of intersection is **$\\left(-\\frac{13}{3}, 0\\right)$**.", "marking_scheme": "[0] marks=0.5: Let coordinates of P be (x, 0) and P divides the line segment AB in the ratio k : 1\n[1] marks=1.0: \\left(\\frac{-4k-6}{k+1}, \\frac{-k+5}{k+1}\\right) = (x, 0)\n[2] marks=0.5: \\implies \\frac{-k+5}{k+1} = 0 \\implies k = 5\n[3] marks=0.5: Hence the required ratio is 5 : 1\n[4] marks=0.5: \\therefore \\text{Coordinates of P are } \\left(\\frac{-4 \\times 5 - 6}{5+1}, 0\\right) = \\left(-\\frac{13}{3}, 0\\right)\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 3, \"choice\": \"\", \"part\": \"\"}\nMaximum marks: 3"}, {"review_id": "R008", "question_id": "2026-sst-s1-q1", "subject": "sst", "year": 2026, "question_type": "mcq", "max_marks": 1.0, "question": "Arrange the following in chronological order and choose the correct option :\nI. Gandhi-Irwin Pact\nII. Rowlatt Act\nIII. Poona Pact\nIV. Khilafat Movement\nOptions :\n(A) I, III, IV and II\n(B) II, IV, III and I\n(C) II, IV, I and III\n(D) I, III, II and IV", "candidate_answer": "To determine the correct chronological order of the given events, let us look at the dates of each:\n\n1. **Rowlatt Act:** Passed in **March 1919**.\n2. **Khilafat Movement:** Began in **1919** (led by the Ali brothers, Mahatma Gandhi joined in late 1919/1920).\n3. **Gandhi-Irwin Pact:** Signed on **March 5, 1931**.\n4. **Poona Pact:** Signed in **September 1932** (between Mahatma Gandhi and B.R. Ambedkar).\n\nArranging them in chronological order from earliest to latest:\n* II. Rowlatt Act (1919)\n* IV. Khilafat Movement (1919-1920)\n* I. Gandhi-Irwin Pact (1931)\n* III. Poona Pact (1932)\n\nThis sequence corresponds to **II, IV, I, and III**.\n\n**Correct Option:** (C)", "marking_scheme": "[0] marks=1.0: (C) II, IV, I and III\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"part\": \"\"}\nMaximum marks: 1"}, {"review_id": "R009", "question_id": "2024-english-s4-q1", "subject": "english", "year": 2024, "question_type": "case_based", "max_marks": 10.0, "question": "Read the following passage carefully :\n(1) Plastic pollution has become one of the most pressing environmental issues, as rapidly increasing production of disposable plastic products overwhelms the world's ability to deal with them. Plastic pollution is most visible in developing Asian and African nations, where garbage collection systems are often inefficient or nonexistent. But the developed world, especially in countries with low recycling rates, also has trouble properly collecting discarded plastics. Plastic trash has become so ubiquitous that it has prompted efforts to write a global treaty negotiated by the United Nations.\n(2) Plastics made from fossil fuels are just over a century old. Production and development of thousands of new plastic products accelerated after World War II. It transformed the modern age so much that life without plastics is unrecognizable today. Plastics revolutionized medicine with life-saving devices, made space travel possible, lightened cars and jets \u2013 saving fuel and pollution \u2013 and saved lives with helmets, incubators, and equipment for clean drinking water.\n(3) The conveniences plastics offer, however, led to a throw-away culture that reveals the material's dark side: today, single-use plastics account for 40 percent of the plastic produced every year. Many of these products, such as plastic bags and food wrappers, have a lifespan of mere minutes to hours, yet they may persist in the environment for hundreds of years.\n(4) Most of the plastic trash in the oceans flows from land. Trash is also carried to sea by major rivers, which act as conveyor belts, picking up more and more trash as they move downstream. Once at sea, much of the plastic trash remains in coastal waters. But once caught up in ocean currents, it can be transported around the world.\n(5) Millions of animals are killed by plastics every year, from birds to fish to other marine organisms. Nearly 700 species, including endangered ones, are known to have been affected by plastics. Nearly every species of seabirds eats plastics. Most of the deaths of animals are caused by entanglement or starvation. Seals, whales, turtles, and other animals are strangled by abandoned fishing gear or discarded six-pack rings.\n(6) The solution is to prevent plastic waste from entering rivers and seas in the first place, many scientists and conservationists \u2013 including the National Geographic Society \u2013 say. This could be accomplished with improved waste management systems and recycling, better product design that takes into account the short life of disposable packaging, and reduction in manufacturing of unnecessary single-use plastics.\n\nAnswer the following questions, based on the above passage :\n(i) Which of the following statements best describes the reason why plastic pollution has become one of the most pressing environmental issues ?\n(A) Plastic trash collection systems have become inefficient or nonexistent.\n(B) Rapidly increasing production of disposable plastic products overwhelms the world's ability to deal with them.\n(C) Some plastics have a lifespan of mere minutes to hours, yet they may persist in the environment for hundreds of years.\n(D) The developed world, especially in countries with low recycling rates, has trouble properly collecting plastics.\n\n(ii) What is the tone of the writer in the given lines from paragraph 2 ? Rationalise your response in about 40 words.\n\"It transformed the modern age so much that life without plastics is unrecognizable today.\"\n\n(iii) The passage includes some words that are opposites of each other. From the sets (A) \u2013 (E) below, identify two sets of synonyms.\n(A) garbage and trash\n(B) starvation and strangled\n(C) disposable and reduction\n(D) persist and downstream\n(E) transformed and revolutionized\n\n(iv) Complete the sentence appropriately :\nThe writer says that most of the plastic trash is found in the Earth's last sink and the reason it is transported around the world is ______________.\n\n(v) Based on the reading of the passage, examine, in about 40 words, the downside of the convenience that plastic offers.\n\n(vi) Complete the sentence appropriately :\nAccording to conservationists, the two ways in which most of the deaths of animals are caused are ____________.\n\n(vii) Based on the passage, how can we contribute to the reduction of plastic waste ?\n(A) by internationalising the waste management system\n(B) by minimizing the use of single-use plastics\n(C) by not abandoning fishing gear\n(D) by not using helmets made of plastic\n\n(viii) State one reason why plastic pollution is most visible in developing Asian and African nations.", "candidate_answer": "Based on the passage provided, here are the answers to the questions:\n\n**(i)** **(B)** Rapidly increasing production of disposable plastic products overwhelms the world's ability to deal with them.\n\n**(ii)** **Tone:** Appreciative / Acknowledging (or objective/balanced). \n**Rationalisation:** The writer acknowledges the immense positive impact and utility of plastics in transforming modern life, medicine, and technology, showing a balanced view before discussing their negative environmental consequences. *(Approx. 35 words)*\n\n**(iii)** **(A)** garbage and trash, and **(E)** transformed and revolutionized.\n\n**(iv)** once it gets caught up in ocean currents after being carried to sea by rivers and land runoff.\n\n**(v)** **Downside:** The convenience of plastics has fostered a \"throw-away culture.\" Single-use plastics like bags and wrappers are used for only minutes or hours, yet they persist in the environment for hundreds of years, causing severe pollution and marine harm. *(Approx. 40 words)*\n\n**(vi)** entanglement and starvation.\n\n**(vii)** **(B)** by minimizing the use of single-use plastics\n\n**(viii)** Plastic pollution is most visible in developing Asian and African nations because their garbage collection systems are often inefficient or nonexistent.", "marking_scheme": "[0] part=(i) marks=1.0: (B) Rapidly increasing production of disposable plastic products overwhelms the world\u2019s ability to deal with them.\n[1] part=(ii) marks=1.0: Tone \u2013 Informative/Justifying/Assertive\n[2] part=(ii) marks=0.5: Rationale - informing even though plastics harmful for us, life without them unimaginable.\n[3] part=(ii) marks=0.5: Plastic being used in every sphere making it easier \u2013 revolutionized medicine with life-saving devices, made space travel possible, etc.\n[4] part=(iii) marks=0.5: (A) garbage and trash\n[5] part=(iii) marks=0.5: (E) transformed and revolutionized\n[6] part=(iv) marks=1.0: because it is caught up in ocean currents\n[7] part=(v) marks=1.0: throw-away culture reveals plastics\u2019 dark side\n[8] part=(v) marks=1.0: single-use plastics 40% of the plastic produced every year, lifespan of mere minutes to hours, but persist in environment for hundreds of years.\n[9] part=(v) marks=1.0: millions of animals killed by plastics every year\n[10] part=(vi) marks=0.5: a) entanglement/strangulation by abandoned fishing gear or discarded six-pack rings.\n[11] part=(vi) marks=0.5: (b) starvation\n[12] part=(vii) marks=1.0: (B) by minimizing the use of single-use plastics\n[13] part=(viii) marks=1.0: garbage collection systems in these nations are often inefficient or non-existent.\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(i)\"}\n  {\"any_n\": null, \"cap\": 2, \"choice\": \"\", \"kind\": \"\", \"part\": \"(ii)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(iii)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(iv)\"}\n  {\"any_n\": 2, \"cap\": 2, \"choice\": \"\", \"kind\": \"\", \"part\": \"(v)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(vi)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(vii)\"}\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"kind\": \"\", \"part\": \"(viii)\"}\nOther relevant points may be credited (accepts_other_relevant=true).\nMaximum marks: 10"}, {"review_id": "R010", "question_id": "2024-maths-s2-q1", "subject": "maths", "year": 2024, "question_type": "mcq", "max_marks": 1.0, "question": "The value of k for which the system of equations $3x - y + 8 = 0$ and $6x - ky + 16 = 0$ has infinitely many solutions, is\n(A) -2\n(B) 2\n(C) $\\frac{1}{2}$\n(D) $-\\frac{1}{2}$", "candidate_answer": "To find the value of $k$ for which the given system of linear equations has infinitely many solutions, we use the condition for infinite solutions.\n\nGiven equations:\n1) $3x - y + 8 = 0$\n2) $6x - ky + 16 = 0$\n\nComparing with the standard form $a_1x + b_1y + c_1 = 0$ and $a_2x + b_2y + c_2 = 0$:\n*   $a_1 = 3$, $b_1 = -1$, $c_1 = 8$\n*   $a_2 = 6$, $b_2 = -k$, $c_2 = 16$\n\nFor a system of linear equations to have infinitely many solutions, the condition is:\n$$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$$\n\nSubstituting the values:\n$$\\frac{3}{6} = \\frac{-1}{-k} = \\frac{8}{16}$$\n\nSimplifying the fractions:\n$$\\frac{1}{2} = \\frac{1}{k} = \\frac{1}{2}$$\n\nEquating the middle term to either of the equal fractions:\n$$\\frac{1}{k} = \\frac{1}{2}$$\n$$k = 2$$\n\nTherefore, the correct option is **(B)**.\n\n**Correct Answer:** (B) 2", "marking_scheme": "[0] marks=1.0: (B) 2\nMarking rules (caps/any_n/select_n):\n  {\"any_n\": null, \"cap\": 1, \"choice\": \"\", \"part\": \"\"}\nMaximum marks: 1"}];
+const STORAGE_KEY = "cbse_teacher_review_progress_v1";
+let idx = 0;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {}; }
+catch (e) { state = {}; }
+
+
+function formatMarkingScheme(text){
+  return String(text===null||text===undefined?"":text).split(/\n/).map(function(line){
+    const t = line.trim();
+    if (t.charAt(0) === "{" && t.charAt(t.length-1) === "}") {
+      try {
+        const o = JSON.parse(t);
+        const bits = [];
+        if (o.select_n !== null && o.select_n !== undefined && o.of !== null && o.of !== undefined) {
+          bits.push("Complete " + o.select_n + " of " + o.of + " tasks.");
+        }
+        if (o.part !== null && o.part !== undefined && o.part !== "") {
+          let partText = "Part " + o.part;
+          if (o.cap !== null && o.cap !== undefined) {
+            partText += ": maximum " + o.cap + " mark" + (o.cap === 1 ? "" : "s");
+          }
+          if (o.any_n !== null && o.any_n !== undefined) {
+            partText += " (any " + o.any_n + ")";
+          }
+          if (o.choice !== null && o.choice !== undefined && o.choice !== "") {
+            partText += " (branch " + o.choice + ")";
+          }
+          if (o.kind !== null && o.kind !== undefined && o.kind !== "") {
+            partText += " (" + o.kind + ")";
+          }
+          bits.push(partText + ".");
+        } else {
+          if (o.cap !== null && o.cap !== undefined) bits.push("Maximum " + o.cap + " mark" + (o.cap === 1 ? "" : "s") + ".");
+          if (o.any_n !== null && o.any_n !== undefined) bits.push("Any " + o.any_n + ".");
+          if (o.choice !== null && o.choice !== undefined && o.choice !== "") bits.push("Branch " + o.choice + ".");
+          if (o.kind !== null && o.kind !== undefined && o.kind !== "") bits.push("Kind " + o.kind + ".");
+        }
+        return bits.length ? bits.join(" ") : line;
+      } catch (e) {
+        return line;
+      }
+    }
+    if (/Marking rules \(caps\/any_n\/select_n\):/i.test(t)) return "Marking rules:";
+    return line;
+  }).join("\n");
+}
+
+function esc(s){ return String(s===null||s===undefined?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+function protectMath(text){
+  const blocks = [];
+  let out = String(text||"");
+  out = out.replace(/\$\$([\s\S]+?)\$\$/g, function(_, expr){
+    const id = blocks.length;
+    blocks.push({type:"block", expr:expr});
+    return "[[MATHBLOCK"+id+"]]";
+  });
+  const inlineRegex = new RegExp("\\$([^$\\n]+?)\\$", "g");
+  out = out.replace(inlineRegex, function(_, expr){
+    const id = blocks.length;
+    blocks.push({type:"inline", expr:expr});
+    return "[[MATHINLINE"+id+"]]";
+  });
+  return {text: out, blocks: blocks};
+}
+
+function renderContent(text){
+  try {
+    const mathProtected = protectMath(text);
+    let html = (typeof marked !== "undefined" && marked.parse) ? marked.parse(mathProtected.text, {gfm:true, breaks:true}) : esc(mathProtected.text);
+    mathProtected.blocks.forEach(function(b, i){
+      const token = b.type === "block" ? "[[MATHBLOCK"+i+"]]" : "[[MATHINLINE"+i+"]]";
+      let rendered = "";
+      try {
+        rendered = katex.renderToString(String(b.expr||"").trim(), {throwOnError:false, trust:false, strict:"warn", displayMode: b.type==="block", output:"html"});
+      } catch (e) {
+        rendered = "<code>" + esc(b.expr) + "</code>";
+      }
+      html = html.split(token).join(rendered);
+    });
+    if (typeof DOMPurify !== "undefined") {
+      html = DOMPurify.sanitize(html, {USE_PROFILES: {html: true}});
+    }
+    return html;
+  } catch (e) {
+    return "<pre>" + esc(text) + "</pre>";
+  }
+}
+
+function showPopup(msg){
+  const overlay = document.getElementById("popupOverlay");
+  const message = document.getElementById("popupMessage");
+  if (message) message.textContent = msg;
+  if (overlay) overlay.style.display = "flex";
+}
+
+function hidePopup(){
+  const overlay = document.getElementById("popupOverlay");
+  if (overlay) overlay.style.display = "none";
+}
+
+function isValidMarksString(v, max){
+  if (v === "") return true;
+  if (!/^-?\d*\.?\d+$/.test(v)) return false;
+  const n = Number(v);
+  if (!isFinite(n)) return false;
+  if (n < 0 || n > max) return false;
+  return true;
+}
+
+function saveState(){
+  try {
+    const item = DATA[idx];
+    if (!item) return;
+    const input = document.getElementById("marks");
+    const v = input ? input.value.trim() : "";
+    const valid = isValidMarksString(v, Number(item.max_marks));
+    const marksToSave = valid ? v : "";
+    state[item.review_id] = {
+      marks: marksToSave,
+      comments: document.getElementById("comments").value,
+      issues: document.getElementById("issues").value,
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (e) { }
+}
+
+function validateMarks(showPopupFlag){
+  const item = DATA[idx];
+  const input = document.getElementById("marks");
+  const err = document.getElementById("markError");
+  if (!item || !input) return true;
+  const max = Number(item.max_marks);
+  const v = input.value.trim();
+  input.classList.remove("invalid");
+  if (err) err.textContent = "";
+  if (v === "") return true;
+  if (!isValidMarksString(v, max)) {
+    input.classList.add("invalid");
+    const msg = "Invalid marks! Please enter a value between 0 and " + item.max_marks + ".";
+    if (err) err.textContent = msg;
+    if (showPopupFlag) showPopup(msg);
+    return false;
+  }
+  return true;
+}
+
+function render(){
+  try {
+    const item = DATA[idx];
+    if (!item) throw new Error("No question data");
+    const saved = (state && state[item.review_id]) ? state[item.review_id] : {};
+    const total = DATA.length;
+    const completed = DATA.filter(d => { const ss = state[d.review_id]; if (!ss || ss.marks === "" || ss.marks === undefined || ss.marks === null) return false; return isValidMarksString(String(ss.marks), Number(d.max_marks)); }).length;
+    document.getElementById("progress").textContent = "Question " + (idx+1) + " of " + total + " | Completed: " + completed + "/" + total;
+    const c = document.getElementById("content");
+    c.innerHTML = `
+      <div class="meta">Review ID: ${esc(item.review_id)} | Question ID: ${esc(item.question_id)} | Subject: ${esc(item.subject)} | Year: ${esc(item.year)} | Type: ${esc(item.question_type)}</div>
+      <div class="section"><h2>Maximum marks: ${esc(item.max_marks)}</h2></div>
+      <div class="section"><h3>Question</h3><div class="rendered">${renderContent(item.question)}</div></div>
+      <div class="section"><h3>Candidate answer</h3><div class="rendered">${renderContent(item.candidate_answer)}</div></div>
+      <div class="section"><h3>Official marking scheme</h3><div class="rendered">${renderContent(formatMarkingScheme(item.marking_scheme))}</div></div>
+      <div class="section"><h3>Teacher-awarded marks (max ${esc(item.max_marks)})</h3>
+        <input type="number" step="0.5" min="0" max="${esc(item.max_marks)}" id="marks" value="${esc(saved.marks||"")}">
+        <div class="error" id="markError"></div>
+      </div>
+      <div class="section"><h3>Comments</h3><textarea id="comments">${esc(saved.comments||"")}</textarea></div>
+      <div class="section"><h3>Marking-scheme issues</h3><textarea id="issues">${esc(saved.issues||"")}</textarea></div>
+    `;
+    document.getElementById("prevBtn").disabled = idx === 0;
+    document.getElementById("nextBtn").disabled = idx === DATA.length-1;
+    const marksInput = document.getElementById("marks");
+    marksInput.addEventListener("input", function(){ validateMarks(false); });
+    marksInput.addEventListener("blur", function(){ validateMarks(false); });
+    marksInput.addEventListener("change", function(){ validateMarks(true); });
+    document.getElementById("comments").addEventListener("input", saveState);
+    document.getElementById("issues").addEventListener("input", saveState);
+    validateMarks(false);
+  } catch (e) {
+    const fatal = document.getElementById("fatal");
+    if (fatal) fatal.textContent = "Rendering error: " + e.message;
+    const c = document.getElementById("content");
+    if (c) c.textContent = "Unable to render this question. Please check the HTML file.";
+  }
+}
+
+document.getElementById("prevBtn").addEventListener("click", function(){ if (!validateMarks(true)) return; saveState(); if(idx>0){ idx--; render(); } });
+document.getElementById("nextBtn").addEventListener("click", function(){ if (!validateMarks(true)) return; saveState(); if(idx<DATA.length-1){ idx++; render(); } });
+
+document.getElementById("exportBtn").addEventListener("click", function(){
+  if (!validateMarks(true)) return;
+  saveState();
+  const hasInvalid = DATA.some(function(d){
+    const ss = state[d.review_id];
+    if (!ss || ss.marks === "" || ss.marks === undefined || ss.marks === null) return false;
+    return !isValidMarksString(String(ss.marks), Number(d.max_marks));
+  });
+  if (hasInvalid) { showPopup("Invalid marks remain. Please correct them before exporting."); return; }
+  const lines = ["review_id,question_id,subject,year,question_type,max_marks,teacher_marks,teacher_comments,marking_scheme_issues"];
+  for (const d of DATA) {
+    const s = state[d.review_id] || {};
+    const marks = (s.marks === undefined || s.marks === null) ? "" : s.marks;
+    const comments = (s.comments||"").replace(/"/g, '""');
+    const issues = (s.issues||"").replace(/"/g, '""');
+    const q = String.fromCharCode(34);
+    lines.push(d.review_id + "," + d.question_id + "," + d.subject + "," + d.year + "," + d.question_type + "," + d.max_marks + "," + q + marks + q + "," + q + comments + q + "," + q + issues + q);
+  }
+  const blob = new Blob([lines.join("\n")], {type:"text/csv"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = "teacher_marks_export.csv"; a.click();
+  URL.revokeObjectURL(url);
+});
+
+setInterval(function(){
+  const marksEl = document.getElementById("marks");
+  if (marksEl) {
+    validateMarks(false);
+    saveState();
+  }
+}, 1000);
+
+document.getElementById("popupClose").addEventListener("click", hidePopup);
+
+render();
+</script>
+</body></html>

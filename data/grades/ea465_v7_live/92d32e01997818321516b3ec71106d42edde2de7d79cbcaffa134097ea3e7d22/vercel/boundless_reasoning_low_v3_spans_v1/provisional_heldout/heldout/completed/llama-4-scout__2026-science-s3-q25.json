@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-science-s3-q25",
+    "job": "308c552fb481b11543c47b7d80ef5acddaee213aa92a929b15fc88920c504570",
+    "candidate": "1f2145242d5e4f0e42fd618cfc421094fc486dac90df9bfa26218996070988b4",
+    "prompt_sha256": "37137c8bde4cdc6de03576d8333c291d0782c7a0c696b7a2240d415943680fd3",
+    "request": "1912fccd9bd923032352afd3115e3b30dadfcb8ef28e0dfa024a7f1e482b2abd",
+    "reserved": 5766,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s3-q25",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "Transfer of electrons representation for Na2O",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Electron transfer for Na2O shown: 2Na lose 2e-, O gains 2e-"
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Transfer of electrons representation for MgCl2",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Electron transfer for MgCl2 shown: Mg loses 2e-, 2Cl gain 2e-"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1731,
+      "completion_tokens": 129,
+      "total_tokens": 1860,
+      "cost": 0.000140508,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140508,
+      "gateway_cost": 0.000140508
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:39:37Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Electron transfer for Na2O shown: 2Na lose 2e-, O gains 2e-\",\"evidence\":\"The reaction is: $2\\\\text{Na} \\\\rightarrow 2\\\\text{Na}^+ + 2e^-$ and $\\\\text{O} + 2e^- \\\\rightarrow \\\\text{O}^{2-}$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Electron transfer for MgCl2 shown: Mg loses 2e-, 2Cl gain 2e-\",\"evidence\":\"The reaction is: $\\\\text{Mg} \\\\rightarrow \\\\text{Mg}^{2+} + 2e^-$ and $2\\\\text{Cl} + 2e^- \\\\rightarrow 2\\\\text{Cl}^-$.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "390b9fb5ff6172e1196bd7297d00aa1d14e2b54f125507c62f2e8f5d0883f72b",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "327fc5b97141e72b4896ea443106a208e97b39c2ae324fe9a7e1fd169b2b8f25",
+      "answer_sha256": "9b57bb627dc183bf0178d29207da3a8a02e95d2f57f47eb9826698d49dfd16de",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1912fccd9bd923032352afd3115e3b30dadfcb8ef28e0dfa024a7f1e482b2abd",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7b240de3ff808b09d6ea025925181d42ba519990bbbc223c881b2806b8e20787"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMER7V0RM2TBER977E9G0DG",
+    "object": "chat.completion",
+    "created": 1798130378,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Electron transfer for Na2O shown: 2Na lose 2e-, O gains 2e-\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"Electron transfer for MgCl2 shown: Mg loses 2e-, 2Cl gain 2e-\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130376563,
+                        "endTime": 1798130378015,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "cd44937ec83aacb9e441a396ee72c015",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000140508",
+              "marketCost": "0.000140508",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000140508",
+              "inferenceCost": "0.000140508",
+              "inputInferenceCost": "0.000112515",
+              "outputInferenceCost": "0.000027993",
+              "generationId": "gen_01MAMER7V0RM2TBER977E9G0DG"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1731,
+      "completion_tokens": 129,
+      "total_tokens": 1860,
+      "cost": 0.000140508,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140508,
+      "gateway_cost": 0.000140508
+    },
+    "system_fingerprint": "fp_wvu2tmdox9",
+    "generationId": "gen_01MAMER7V0RM2TBER977E9G0DG"
+  }
+}

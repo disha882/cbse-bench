@@ -1,0 +1,406 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-science-s1-q11",
+    "job": "c93ad07e7537328322cea6abcdb89e7cdcd7494d7c04073aad67745a11bdce28",
+    "candidate": "5a1f6849a0d7572e1bc76b1620756a3915d87b8da39a700b31b1f85f0cb8a323",
+    "prompt_sha256": "a050c32782b64d02101ffc6a4567f6ba6ee4b396d8cfa6d0b253983e269a3b2d",
+    "request": "a88f0e7c193dafc2653d4c7d75894b4c03910081bb55c7ebd6f96b9046ea0484",
+    "reserved": 5772,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q11",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "a",
+        "step": "Chewing food: It is a voluntary action.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate calls chewing a reflex; scheme requires voluntary action. Not credited."
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "a",
+        "step": "Chewing food: It is controlled by forebrain.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of forebrain control; stimulus/purpose differences given instead."
+      },
+      {
+        "step_index": 2,
+        "part": "a",
+        "choice": "a",
+        "step": "Salivation: It is a reflex/involuntary action.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Salivation described as reflex but framed as stimulus difference; no explicit involuntary/reflex contrast credited as a difference point; REVIEW: borderline."
+      },
+      {
+        "step_index": 3,
+        "part": "a",
+        "choice": "a",
+        "step": "Salivation: It is controlled by medulla in the hind brain.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of medulla/hindbrain control."
+      },
+      {
+        "step_index": 4,
+        "part": "b",
+        "choice": "b",
+        "step": "Pollination: It is the transfer of pollen grains from anther to the suitable stigma.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Pollination defined as transfer of pollen from anther to stigma.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "b",
+        "choice": "b",
+        "step": "Pollination: It occurs in plants.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Zero-mark scheme point; not applicable."
+      },
+      {
+        "step_index": 6,
+        "part": "b",
+        "choice": "b",
+        "step": "Fertilization: It is the fusion of male gamete with the female gamete.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Fertilization defined as fusion of male and female gametes.; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "b",
+        "choice": "b",
+        "step": "Fertilization: It occurs in both plants and animals.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Zero-mark scheme point; not applicable."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1528,
+      "completion_tokens": 657,
+      "total_tokens": 2185,
+      "cost": 0.000241889,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 226,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000241889,
+      "gateway_cost": 0.000241889
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:44:10Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate calls chewing a reflex; scheme requires voluntary action. Not credited.\",\"evidence\":\"| **Stimulus** | Mechanical \u2013 food particles in the mouth trigger the chewing reflex. | Psychological \u2013 visual (or olfactory) perception of food triggers the reflex. |\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of forebrain control; stimulus/purpose differences given instead.\",\"evidence\":\"| **Stimulus** | Mechanical \u2013 food particles in the mouth trigger the chewing reflex. | Psychological \u2013 visual (or olfactory) perception of food triggers the reflex. |\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Salivation described as reflex but framed as stimulus difference; no explicit involuntary/reflex contrast credited as a difference point; REVIEW: borderline.\",\"evidence\":\"| **Stimulus** | Mechanical \u2013 food particles in the mouth trigger the chewing reflex. | Psychological \u2013 visual (or olfactory) perception of food triggers the reflex. |\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of medulla/hindbrain control.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Pollination defined as transfer of pollen from anther to stigma.\",\"evidence\":\"| **Definition** | Transfer of pollen grains from the male anther to the female stigma. | Fusion of male gamete (sperm) with female gamete (egg) to form a zygote. |\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Zero-mark scheme point; not applicable.\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Fertilization defined as fusion of male and female gametes.\",\"evidence\":\"| **Definition** | Transfer of pollen grains from the male anther to the female stigma. | Fusion of male gamete (sperm) with female gamete (egg) to form a zygote. |\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Zero-mark scheme point; not applicable.\",\"evidence\":null},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Purpose difference (breaking food vs secreting saliva) is a suitable other difference; REVIEW: stimulus row contains error (chewing called reflex).\",\"evidence\":\"| **Purpose** | Breaks down food into smaller pieces to increase surface area for digestion. | Prepares the digestive system by secreting saliva containing enzymes (e.g., amylase) before food enters the mouth. |\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 183,
+          "end": 350,
+          "quote": "| **Stimulus** | Mechanical \u2013 food particles in the mouth trigger the chewing reflex. | Psychological \u2013 visual (or olfactory) perception of food triggers the reflex. |"
+        }
+      ],
+      "b": [
+        {
+          "start": 690,
+          "end": 854,
+          "quote": "| **Definition** | Transfer of pollen grains from the male anther to the female stigma. | Fusion of male gamete (sperm) with female gamete (egg) to form a zygote. |"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_incorrectly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Candidate calls chewing a reflex; scheme requires voluntary action. Not credited.",
+        "evidence": "| **Stimulus** | Mechanical \u2013 food particles in the mouth trigger the chewing reflex. | Psychological \u2013 visual (or olfactory) perception of food triggers the reflex. |"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "No mention of forebrain control; stimulus/purpose differences given instead.",
+        "evidence": "| **Stimulus** | Mechanical \u2013 food particles in the mouth trigger the chewing reflex. | Psychological \u2013 visual (or olfactory) perception of food triggers the reflex. |"
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Salivation described as reflex but framed as stimulus difference; no explicit involuntary/reflex contrast credited as a difference point; REVIEW: borderline.",
+        "evidence": "| **Stimulus** | Mechanical \u2013 food particles in the mouth trigger the chewing reflex. | Psychological \u2013 visual (or olfactory) perception of food triggers the reflex. |"
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No mention of medulla/hindbrain control.",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Pollination defined as transfer of pollen from anther to stigma.",
+        "evidence": "| **Definition** | Transfer of pollen grains from the male anther to the female stigma. | Fusion of male gamete (sperm) with female gamete (egg) to form a zygote. |"
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Zero-mark scheme point; not applicable.",
+        "evidence": null
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Fertilization defined as fusion of male and female gametes.",
+        "evidence": "| **Definition** | Transfer of pollen grains from the male anther to the female stigma. | Fusion of male gamete (sperm) with female gamete (egg) to form a zygote. |"
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Zero-mark scheme point; not applicable.",
+        "evidence": null
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Purpose difference (breaking food vs secreting saliva) is a suitable other difference; REVIEW: stimulus row contains error (chewing called reflex).",
+        "evidence": "| **Purpose** | Breaks down food into smaller pieces to increase surface area for digestion. | Prepares the digestive system by secreting saliva containing enzymes (e.g., amylase) before food enters the mouth. |"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "aedb6d4ced919359fbec723371d8285762173bf2540b0d9ff848523ea0c9b528",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "8823108542757b9d07bfdd1fdea183aa35bae81d176fcd613d909beda8c86e72",
+      "answer_sha256": "e2254686fc9c0de95183a153bf49c3d37fa3cc5430ec4f9877a9e3704b9b0ed1",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "a88f0e7c193dafc2653d4c7d75894b4c03910081bb55c7ebd6f96b9046ea0484",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "198d7f6364b6a448a2428dcf142d78c68b5369b11afbdd8043d023afbc4e2aa3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXV1PSMT12KCV59RV69FX1",
+    "object": "chat.completion",
+    "created": 1798112650,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Candidate calls chewing a reflex; scheme requires voluntary action. Not credited.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"No mention of forebrain control; stimulus/purpose differences given instead.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Salivation described as reflex but framed as stimulus difference; no explicit involuntary/reflex contrast credited as a difference point; REVIEW: borderline.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of medulla/hindbrain control.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Pollination defined as transfer of pollen from anther to stigma.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Zero-mark scheme point; not applicable.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Fertilization defined as fusion of male and female gametes.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Zero-mark scheme point; not applicable.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Purpose difference (breaking food vs secreting saliva) is a suitable other difference; REVIEW: stimulus row contains error (chewing called reflex).\"}]}]}",
+          "reasoning": "Part (a): candidate says chewing is a reflex \u2014 incorrect (chewing is voluntary). Differences given: stimulus and purpose \u2014 not the credited voluntary/involuntary distinction. So items 0 and 2 not awarded. Item 8 other relevant? Differences given are valid differences but scheme says \"any other suitable difference\" \u2014 stimulus/purpose are suitable differences? Chewing reflex claim is wrong. The purpose difference is a valid difference. Hmm, other relevant point marks=1.0. Could award one for purpose difference. But chewing described as reflex is incorrect. The purpose row is a genuine difference. I'll award item 8? Conservative: award item 8 true with E0005. Actually part (a) requires two differences; candidate gave two (stimulus, purpose), one contains error (chewing reflex). Stimulus difference is arguably valid. I'll award item 8 for one suitable difference (purpose), REVIEW maybe. I'll award with reason.\n\nPart (b): item 4 pollination definition \u2014 E0010 matches, award. Item 6 fertilization fusion \u2014 E0010, award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a): candidate says chewing is a reflex \u2014 incorrect (chewing is voluntary). Differences given: stimulus and purpose \u2014 not the credited voluntary/involuntary distinction. So items 0 and 2 not awarded. Item 8 other relevant? Differences given are valid differences but scheme says \"any other suitable difference\" \u2014 stimulus/purpose are suitable differences? Chewing reflex claim is wrong. The purpose difference is a valid difference. Hmm, other relevant point marks=1.0. Could award one for purpose difference. But chewing described as reflex is incorrect. The purpose row is a genuine difference. I'll award item 8? Conservative: award item 8 true with E0005. Actually part (a) requires two differences; candidate gave two (stimulus, purpose), one contains error (chewing reflex). Stimulus difference is arguably valid. I'll award item 8 for one suitable difference (purpose), REVIEW maybe. I'll award with reason.\n\nPart (b): item 4 pollination definition \u2014 E0010 matches, award. Item 6 fertilization fusion \u2014 E0010, award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112642805,
+                        "endTime": 1798112650423,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bb477ba8f63920d8a84f54185aebdb77",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000241889",
+              "marketCost": "0.000241889",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000241889",
+              "inferenceCost": "0.000241889",
+              "inputInferenceCost": "0.00009932",
+              "outputInferenceCost": "0.000142569",
+              "generationId": "gen_01MAKXV1PSMT12KCV59RV69FX1"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1528,
+      "completion_tokens": 657,
+      "total_tokens": 2185,
+      "cost": 0.000241889,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 226,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000241889,
+      "gateway_cost": 0.000241889
+    },
+    "system_fingerprint": "fp_i8k0lbcfb6",
+    "generationId": "gen_01MAKXV1PSMT12KCV59RV69FX1"
+  }
+}

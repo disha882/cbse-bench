@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s5-q13",
+    "job": "9025e39ade5b804c4d1e2fb446934e3ea3de05014db93d91a4e86655ff94b121",
+    "candidate": "6c44bea9cabc40419afd3246df6a26c1bc71dabbafaae975bb6b39268af79886",
+    "prompt_sha256": "f75f3d1d9ef8045968fadf4d3472ada858ca4bff950d2e310fce0aba8a7684aa",
+    "request": "651350c9df6b5a0df9adbb456b647babb767754efcfffdbd36f3a04484fc1cb1",
+    "reserved": 5530,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q13",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Punnett square / cross diagram showing F2 generation",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only self-cross stated (RrYy \u00d7 RrYy); no Punnett square or cross diagram for F2 shown."
+      },
+      {
+        "step_index": 1,
+        "part": "(i)",
+        "choice": "",
+        "step": "RRYY \u2013 1",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "States RRYY = 81, incorrect (should be 1); genotype frequency 81/256 is wrong."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "",
+        "step": "rryy \u2013 1",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States rryy = 1, correct; though shown frequency 1/256 is wrong, final count matches. REVIEW: inconsistent working."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1341,
+      "completion_tokens": 382,
+      "total_tokens": 1723,
+      "cost": 0.000170059,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 191,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000170059,
+      "gateway_cost": 0.000170059
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:13:03Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only self-cross stated (RrYy \u00d7 RrYy); no Punnett square or cross diagram for F2 shown.\",\"evidence\":\"- Second generation (F\u2082):\u2003Self\u2011cross of F\u2081 (RrYy \u00d7 RrYy)\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"States RRYY = 81, incorrect (should be 1); genotype frequency 81/256 is wrong.\",\"evidence\":\"- (i) **RRYY**\u2003= 81 plants\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States rryy = 1, correct; though shown frequency 1/256 is wrong, final count matches. REVIEW: inconsistent working.\",\"evidence\":\"- (ii) **rryy**\u2003= 1 plant\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q13"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cddbad1c6981192e344185b0648fccd84b01818ab633e3d066070e72583bfb4f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "0d5ac927f84ed553ff200793fbf59fd0e3e1aeff9ae3c5b6c3b5bcafc01169d4",
+      "answer_sha256": "40eb075d274144b203b71bddcbcca900f9f2529769c5d22bc2597f813ee26a35",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "651350c9df6b5a0df9adbb456b647babb767754efcfffdbd36f3a04484fc1cb1",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "762e2ce74e62dafbaa95a77faa5ccd5c45401ec85a756e46ce49dea86a5bcad0"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD7J5X1XH60EY5MCDWPJVH",
+    "object": "chat.completion",
+    "created": 1798128784,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Only self-cross stated (RrYy \u00d7 RrYy); no Punnett square or cross diagram for F2 shown.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"States RRYY = 81, incorrect (should be 1); genotype frequency 81/256 is wrong.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"States rryy = 1, correct; though shown frequency 1/256 is wrong, final count matches. REVIEW: inconsistent working.\"}]}]}",
+          "reasoning": "Candidate's F2 genotype frequencies are wrong (RRYY should be 1/16, rryy 1/16). No Punnett square shown. Item 0: no diagram \u2014 false. (i) RRYY=1: incorrect (81). (ii) rryy=1: correct answer but no valid working; frequencies wrong. Bare correct answer without working \u2014 but for (ii) the marking point is just \"rryy \u2013 1\"; candidate states 1 plant. However their reasoning is wrong. Policy: correct bare final answer must not automatically receive marks for missing working \u2014 but here the item IS the answer. The answer \"rryy = 1\" is correct. Award? The working is incorrect (1/256), yet final answer 1. Hmm, inconsistent. I'd award (ii) since the stated answer matches, but flag REVIEW. Actually the answer is correct as stated; award with note.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate's F2 genotype frequencies are wrong (RRYY should be 1/16, rryy 1/16). No Punnett square shown. Item 0: no diagram \u2014 false. (i) RRYY=1: incorrect (81). (ii) rryy=1: correct answer but no valid working; frequencies wrong. Bare correct answer without working \u2014 but for (ii) the marking point is just \"rryy \u2013 1\"; candidate states 1 plant. However their reasoning is wrong. Policy: correct bare final answer must not automatically receive marks for missing working \u2014 but here the item IS the answer. The answer \"rryy = 1\" is correct. Award? The working is incorrect (1/256), yet final answer 1. Hmm, inconsistent. I'd award (ii) since the stated answer matches, but flag REVIEW. Actually the answer is correct as stated; award with note.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128781560,
+                        "endTime": 1798128784286,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8df3f6ef44881462b31ea8f80f20ae4c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000170059",
+              "marketCost": "0.000170059",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000170059",
+              "inferenceCost": "0.000170059",
+              "inputInferenceCost": "0.000087165",
+              "outputInferenceCost": "0.000082894",
+              "generationId": "gen_01MAMD7J5X1XH60EY5MCDWPJVH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1341,
+      "completion_tokens": 382,
+      "total_tokens": 1723,
+      "cost": 0.000170059,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 191,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000170059,
+      "gateway_cost": 0.000170059
+    },
+    "system_fingerprint": "fp_yss0kivh47",
+    "generationId": "gen_01MAMD7J5X1XH60EY5MCDWPJVH"
+  }
+}

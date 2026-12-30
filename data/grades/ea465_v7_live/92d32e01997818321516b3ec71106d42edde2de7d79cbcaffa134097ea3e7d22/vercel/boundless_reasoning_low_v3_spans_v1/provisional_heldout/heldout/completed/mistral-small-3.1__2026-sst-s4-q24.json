@@ -1,0 +1,244 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s4-q24",
+    "job": "790274883d74308d1f20a39860d145de8308cd75384a19487746206c65ab5d6f",
+    "candidate": "0396c7769825cfb93838176b7193931494267286e1c86b54cd630943c4bba939",
+    "prompt_sha256": "1df71fa8b87c3aed5d689804365aec7771fd7ac9020ff3d6ec675901fcf02d52",
+    "request": "233d2f91b2faadf42c96172da2aaba0354d2af077f612e35b03882a74e3b5fd4",
+    "reserved": 5550,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q24",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(i) Providing easy loans at low interest rate empower women to become an entrepreneur.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Easy loans/finance access for women matches point (i)"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "(ii) Providing vocational training may encourage women run and grow their own business.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Training programs match point (ii)"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(iii) Government should introduce women focused start-up schemes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "(iv) Government should introduce subsidies and tax benefits to encourage women entrepreneur.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1176,
+      "completion_tokens": 203,
+      "total_tokens": 1379,
+      "cost": 0.000120491,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000120491,
+      "gateway_cost": 0.000120491
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:17:46Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Easy loans/finance access for women matches point (i)\",\"evidence\":\"1. **Access to Finance**: Provide easier access to loans, grants, and investment opportunities specifically designed for women entrepreneurs. This can be achieved through government schemes, microfinance institutions, and venture capital funds focused on women-led businesses.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Training programs match point (ii)\",\"evidence\":\"2. **Mentorship and Training Programs**: Establish mentorship programs and training workshops to equip women with the necessary skills and knowledge in business management, marketing, and financial planning. This can be facilitated through collaborations with educational institutions, industry experts, and successful women entrepreneurs.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Only two points given; cap of 2 reached\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8f428017b45c91aa06d60eec9ad7c56ae2bbb031e3a0a695fd6cec0992f04c2b",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "396638b8433098cad99db8b837cd9852c6b30450696f17e635637f166578d256",
+      "answer_sha256": "ad646ae1e3e8c6d7da5c0b61c505467598e5450ae64ee45b08679d0792103e75",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "233d2f91b2faadf42c96172da2aaba0354d2af077f612e35b03882a74e3b5fd4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a450370b3ba61dc9e3355ce75b85fd8928c0f12c325a9af1fa1aa773350879fa"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMMBY7G8D0VMYV657R4KJKN",
+    "object": "chat.completion",
+    "created": 1798136267,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Easy loans/finance access for women matches point (i)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Training programs match point (ii)\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Only two points given; cap of 2 reached\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798136264964,
+                        "endTime": 1798136267331,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "1fd1019f073a4ca095f0761b897cb562",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000120491",
+              "marketCost": "0.000120491",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000120491",
+              "inferenceCost": "0.000120491",
+              "inputInferenceCost": "0.00007644",
+              "outputInferenceCost": "0.000044051",
+              "generationId": "gen_01MAMMBY7G8D0VMYV657R4KJKN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1176,
+      "completion_tokens": 203,
+      "total_tokens": 1379,
+      "cost": 0.000120491,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000120491,
+      "gateway_cost": 0.000120491
+    },
+    "system_fingerprint": "fp_1il1xujz3d",
+    "generationId": "gen_01MAMMBY7G8D0VMYV657R4KJKN"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "gpt-oss-120b__2026-science-s3-q9",
+    "job": "5f4f51b189f32ddb9ba9bd3465f4beae8f0cb4deeda0fe7ffb3264b9d6e72905",
+    "candidate": "328ee5f1e135bd174eb92c27b4b2c531b5bdd82e29836873e18072e45b6d8021",
+    "rubric_sha256": "a085d915ef42cb85cc2236a6375a1ea071c6e74b05f6a3c9603e36db9e26c422",
+    "request": "d1fbe9ae16ba605cac73547f01fd10550a264f478eb26299d892e06f73980ff8",
+    "reserved": 1291790,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "manual_review",
+  "v7_prior_method": null,
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s3-q9",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 0.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(B)/ Both A and R are true but R is not the correct explanation of A",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate chose (A); official answer is (B). REVIEW: none needed, mismatch clear."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1010,
+      "completion_tokens": 89,
+      "total_tokens": 1099,
+      "cost": 8.4963e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 8.4963e-05,
+      "gateway_cost": 8.4963e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:28:15Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"reason\":\"Candidate chose (A); official answer is (B). REVIEW: none needed, mismatch clear.\",\"evidence\":\"**Both statements are true, and the Reason correctly explains the Assertion.**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q9"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cedf3a46071a5e656a161190bab2a2e2b312aedcac0e4820a742575569945cf8",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a085d915ef42cb85cc2236a6375a1ea071c6e74b05f6a3c9603e36db9e26c422",
+      "answer_sha256": "cd2073b1e18a4749bad7458650038e68383a8faa3d7c8dc388e722f773c6a650",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d1fbe9ae16ba605cac73547f01fd10550a264f478eb26299d892e06f73980ff8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "cd58a157fa09f92947505e8b0d6a57cf9a37d7f5b4bec87e0deeb6da0e541c58"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPJRNTNM2JAB98AR6KYA462",
+    "object": "chat.completion",
+    "created": 1798201695,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Candidate chose (A); official answer is (B). REVIEW: none needed, mismatch clear.\"}]}]}",
+          "reasoning": "Official answer is (B): both true, R not correct explanation. Candidate says (A). Not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Official answer is (B): both true, R not correct explanation. Candidate says (A). Not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798201694060,
+                        "endTime": 1798201695294,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "48873e7d4c554a57db2bafd011f16e66",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000084963",
+              "marketCost": "0.000084963",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000084963",
+              "inferenceCost": "0.000084963",
+              "inputInferenceCost": "0.00006565",
+              "outputInferenceCost": "0.000019313",
+              "generationId": "gen_01MAPJRNTNM2JAB98AR6KYA462"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1010,
+      "completion_tokens": 89,
+      "total_tokens": 1099,
+      "cost": 8.4963e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 8.4963e-05,
+      "gateway_cost": 8.4963e-05
+    },
+    "system_fingerprint": "fp_6b4yg5kd6g",
+    "generationId": "gen_01MAPJRNTNM2JAB98AR6KYA462"
+  }
+}

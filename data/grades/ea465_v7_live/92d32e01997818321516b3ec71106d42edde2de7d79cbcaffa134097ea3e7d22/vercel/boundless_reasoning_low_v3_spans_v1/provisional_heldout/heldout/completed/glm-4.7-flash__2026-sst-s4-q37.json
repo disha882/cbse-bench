@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s4-q37",
+    "job": "7ca609b9f350efb361fbb9c1d34491c0858613151bdbc017cd4515cc5144394d",
+    "candidate": "b3716ed28c66230ef26f7480026173d00c2a1bd0000d79261da7c71bc82a81d8",
+    "prompt_sha256": "70e66d94b6ed15f117cec23b10fede29a37177036cf4160cfaae09adc84215e8",
+    "request": "fb945e85332391334acfce5fb2de57fe1e47895ace66b4d2b34845780d9d51b2",
+    "reserved": 5647,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q37",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(i) Present model of development has damaged ecosystem and has polluted natural resources like air, water, land, soil etc.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Pollution of air, water, soil from industrialization matches point (i)."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "(ii) Depletion of natural resources can threaten the availability for future generations.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Depletion of non-renewable resources threatening future availability matches point (ii)."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(iii) Even renewable resources need to be used judiciously.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Overexploitation of renewable resources faster than regeneration matches point (iii)."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "(iv) Rapid industrialisation and greenhouse gas emission has caused global warming.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Global warming/greenhouse gases not mentioned."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "(v) Deforestation is causing extinction of many species of plants and animals.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Biodiversity loss matches point (v); subject to cap of 3.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1277,
+      "completion_tokens": 511,
+      "total_tokens": 1788,
+      "cost": 0.000193892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 209,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000193892,
+      "gateway_cost": 0.000193892
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:18:05Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Pollution of air, water, soil from industrialization matches point (i).\",\"evidence\":\"2.  **Environmental Degradation:** Unchecked industrialization and urbanization have led to severe pollution (air, water, and soil) and biodiversity loss, threatening the stability of ecosystems.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Depletion of non-renewable resources threatening future availability matches point (ii).\",\"evidence\":\"1.  **Resource Depletion:** The rapid consumption of non-renewable resources (like fossil fuels and minerals) and the overexploitation of renewable resources (like forests and water) are depleting the Earth's natural capital faster than it can regenerate.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Overexploitation of renewable resources faster than regeneration matches point (iii).\",\"evidence\":\"1.  **Resource Depletion:** The rapid consumption of non-renewable resources (like fossil fuels and minerals) and the overexploitation of renewable resources (like forests and water) are depleting the Earth's natural capital faster than it can regenerate.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Global warming/greenhouse gases not mentioned.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Biodiversity loss matches point (v); subject to cap of 3.\",\"evidence\":\"2.  **Environmental Degradation:** Unchecked industrialization and urbanization have led to severe pollution (air, water, and soil) and biodiversity loss, threatening the stability of ecosystems.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Social inequality/equitable access is a valid other relevant point; subject to cap of 3.\",\"evidence\":\"3.  **Social Inequality:** Development has often widened the gap between the rich and the poor. Sustainable development aims to provide basic needs and a decent quality of life to all, particularly marginalized communities, ensuring equitable access to resources.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a300af8f1ca8665a9d58819e960607217d6208bf0f34529e631ff76ee6ebe7be",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f4bc4d99ea644138de70550755a1c0ebed151f62442b9688750d01e931104c22",
+      "answer_sha256": "590e4a856b1448a036a687c64f23e23c042d4e9f132af22a3b0a380c7f9ad831",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "fb945e85332391334acfce5fb2de57fe1e47895ace66b4d2b34845780d9d51b2",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a4fb35c2e90238781537d8edfb1db6e8cd29c183d6fdae34690eb4f29f0db238"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMA2W08SWGBS4740E8A7PSQ",
+    "object": "chat.completion",
+    "created": 1798125486,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Pollution of air, water, soil from industrialization matches point (i).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Depletion of non-renewable resources threatening future availability matches point (ii).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Overexploitation of renewable resources faster than regeneration matches point (iii).\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Global warming/greenhouse gases not mentioned.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Biodiversity loss matches point (v); subject to cap of 3.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Social inequality/equitable access is a valid other relevant point; subject to cap of 3.\"}]}]}",
+          "reasoning": "E0002 covers resource depletion (item 1) and renewable overexploitation (item 2). E0003 covers pollution (item 0) and biodiversity loss (item 4). E0004 other relevant. Cap 3: award items 0,1,2 (or 0,1,4). Choose: item0 (pollution) yes, item1 yes, item2 yes (renewable overexploitation), item4 also yes but cap 3 \u2014 Python enforces cap; still mark awarded true? Rules say any_n 3 cap 3. I'll award 0,1,2 and mark 4 awarded true too? Cap enforced by Python; but safer to award only 3. I'll award 0,1,2, mark 4 true as well? Better: award 0,1,2 true, 4 true (evidence exists) \u2014 Python caps. I'll mark 4 true with evidence E0003, other relevant true E0004.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0002 covers resource depletion (item 1) and renewable overexploitation (item 2). E0003 covers pollution (item 0) and biodiversity loss (item 4). E0004 other relevant. Cap 3: award items 0,1,2 (or 0,1,4). Choose: item0 (pollution) yes, item1 yes, item2 yes (renewable overexploitation), item4 also yes but cap 3 \u2014 Python enforces cap; still mark awarded true? Rules say any_n 3 cap 3. I'll award 0,1,2 and mark 4 awarded true too? Cap enforced by Python; but safer to award only 3. I'll award 0,1,2, mark 4 true as well? Better: award 0,1,2 true, 4 true (evidence exists) \u2014 Python caps. I'll mark 4 true with evidence E0003, other relevant true E0004.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798125482012,
+                        "endTime": 1798125486795,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9d1485a368c71c5c1e6b3233c5b0c770",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000193892",
+              "marketCost": "0.000193892",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000193892",
+              "inferenceCost": "0.000193892",
+              "inputInferenceCost": "0.000083005",
+              "outputInferenceCost": "0.000110887",
+              "generationId": "gen_01MAMA2W08SWGBS4740E8A7PSQ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1277,
+      "completion_tokens": 511,
+      "total_tokens": 1788,
+      "cost": 0.000193892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 209,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000193892,
+      "gateway_cost": 0.000193892
+    },
+    "system_fingerprint": "fp_uqmeyfhi55",
+    "generationId": "gen_01MAMA2W08SWGBS4740E8A7PSQ"
+  }
+}

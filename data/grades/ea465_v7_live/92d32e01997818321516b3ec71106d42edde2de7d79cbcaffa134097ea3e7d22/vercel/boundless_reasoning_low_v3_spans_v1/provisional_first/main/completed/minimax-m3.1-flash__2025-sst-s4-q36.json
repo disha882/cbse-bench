@@ -1,0 +1,287 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s4-q36",
+    "job": "7e106b965b9716c1c2ac15d67ed666bf5116e260e27e9b2a15168e36e5b0a0b8",
+    "candidate": "0177ecfec5d1b0099d520ecc4f598b4c47f9217c1b4ff463cb32556a5b46b6cf",
+    "prompt_sha256": "b6a0f818a66902f2cc85349d990587f48eff388c555818cf73b50ad127f2f943",
+    "request": "46feae55a0b6eb65ee83b222b6c353a4086b3b204b956849704fdb6d2c874a21",
+    "reserved": 1965,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "5db6ec697e7a3aca41fb7f500d296da798ce20d8b1445cf0c208cf501adfff18",
+    "candidate_row_sha256": "0177ecfec5d1b0099d520ecc4f598b4c47f9217c1b4ff463cb32556a5b46b6cf",
+    "rubric_sha256": "3974c512ee809812ad5ff86300ee2be6eb3cdb81aa8a3faf573d7e5077708e00",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-sst-s4-q36",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "36.1",
+        "choice": "",
+        "step": "Gram Panchayats are grouped together to form Panchayat Samitis.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States Gram Panchayats grouped to form Panchayat Samiti."
+      },
+      {
+        "step_index": 1,
+        "part": "36.1",
+        "choice": "",
+        "step": "Panchayat Samiti act as a link between Zila Parishad and Gram Panchayat.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Link between Zila Parishad and Gram Panchayat not mentioned."
+      },
+      {
+        "step_index": 2,
+        "part": "36.2",
+        "choice": "",
+        "step": "A Municipal Corporation is an urban local self-government body that administers a city. A Municipality is also an urban self-government body that administers a town.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Corporation for big city, municipality for town."
+      },
+      {
+        "step_index": 3,
+        "part": "36.3",
+        "choice": "",
+        "step": "It promotes grass root level democracy.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Grassroots democracy mentioned."
+      },
+      {
+        "step_index": 4,
+        "part": "36.3",
+        "choice": "",
+        "step": "It deepens democracy.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Deepening democracy not stated."
+      },
+      {
+        "step_index": 5,
+        "part": "36.3",
+        "choice": "",
+        "step": "Increases women's participation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Women's participation not mentioned."
+      },
+      {
+        "step_index": 6,
+        "part": "36.3",
+        "choice": "",
+        "step": "Participation of people in decision making.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Citizens involved in decision-making."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1723,
+      "completion_tokens": 341,
+      "total_tokens": 2064,
+      "cost": 0.000185992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185992,
+      "gateway_cost": 0.000185992
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:59:56Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States Gram Panchayats grouped to form Panchayat Samiti.\",\"evidence\":\"**36.1** A few Gram Panchayats are grouped together to form a Panchayat Samiti (block or mandal). Its members are elected by the members of the Gram Panchayats in that area.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Link between Zila Parishad and Gram Panchayat not mentioned.\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Corporation for big city, municipality for town.\",\"evidence\":\"**36.2** A municipality is set up in a town, while a municipal corporation is formed for a big city. Both are controlled by elected representatives. The political head of a municipality is the chairperson, whereas that of a municipal corporation is the mayor.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Grassroots democracy mentioned.\",\"evidence\":\"Thus, it is a large-scale experiment in grassroots democracy.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Deepening democracy not stated.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Women's participation not mentioned.\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Citizens involved in decision-making.\",\"evidence\":\"- involving citizens in decision-making through Gram Panchayats, municipalities and municipal corporations;\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional distinct relevant point beyond capped points.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s4-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "5d5d08b022909ffa622dc2d92f458b6c7c684b87dd7411feaaab1d862b806773",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "3974c512ee809812ad5ff86300ee2be6eb3cdb81aa8a3faf573d7e5077708e00",
+      "answer_sha256": "5db6ec697e7a3aca41fb7f500d296da798ce20d8b1445cf0c208cf501adfff18",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "46feae55a0b6eb65ee83b222b6c353a4086b3b204b956849704fdb6d2c874a21",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c0459e39d379f34ce79f060d1ca0d8f13a44cbf25b59ec5de6db604793188e51"
+    }
+  },
+  "response": {
+    "id": "gen_01MARS7XAMFP32JPJ9ANFWS87W",
+    "object": "chat.completion",
+    "created": 1798275597,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States Gram Panchayats grouped to form Panchayat Samiti.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Link between Zila Parishad and Gram Panchayat not mentioned.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Corporation for big city, municipality for town.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Grassroots democracy mentioned.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Deepening democracy not stated.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Women's participation not mentioned.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Citizens involved in decision-making.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional distinct relevant point beyond capped points.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275593578,
+                        "endTime": 1798275597344,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bca1a75f5b69c9546c86dc5213f2292b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000185992",
+              "marketCost": "0.000185992",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000185992",
+              "inferenceCost": "0.000185992",
+              "inputInferenceCost": "0.000111995",
+              "outputInferenceCost": "0.000073997",
+              "generationId": "gen_01MARS7XAMFP32JPJ9ANFWS87W"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1723,
+      "completion_tokens": 341,
+      "total_tokens": 2064,
+      "cost": 0.000185992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185992,
+      "gateway_cost": 0.000185992
+    },
+    "system_fingerprint": "fp_n33mmpkjic",
+    "generationId": "gen_01MARS7XAMFP32JPJ9ANFWS87W"
+  }
+}

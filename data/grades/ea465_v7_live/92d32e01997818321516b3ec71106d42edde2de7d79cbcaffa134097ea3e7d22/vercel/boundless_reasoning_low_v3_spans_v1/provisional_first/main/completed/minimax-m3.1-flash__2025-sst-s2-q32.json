@@ -1,0 +1,433 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s2-q32",
+    "job": "78b90f4efa23856d5d3b733bc2c675ddf714993c9e039c3f252eb0a7d0d69c65",
+    "candidate": "25a8e19ae31604ceaa1c3466dee86a9d2723bac3842c448e77f6710c471d1de5",
+    "prompt_sha256": "b6537d1cd00b01f1ee17aa797f588d9740f4b75ec5905dd75ad32fefc2d9e0f6",
+    "request": "5f68744d7b4720f994fd431752abfea1eba43dc4731f30cfb5522b8f8c549cd9",
+    "reserved": 2049,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "72e84afb0b1fa65097e7d509d73eda1006a5a0cac686c2fb89e7bcc29a8e7bcd",
+    "candidate_row_sha256": "25a8e19ae31604ceaa1c3466dee86a9d2723bac3842c448e77f6710c471d1de5",
+    "rubric_sha256": "75ba4e8f2927b4fd0af4b15beac9e0840a169a1f17423b54e180068d1cdb029c",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2025-sst-s2-q32",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Democratic government promotes equality among citizens;",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equal treatment before law shows democracy promotes equality among citizens"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "It enhances the dignity of the individual;",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Rights protection is close but dignity of individual not clearly stated REVIEW:"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "It improves the quality of decision-making;",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Decisions through discussion and deliberation improve quality of decision-making"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "It provides a method to resolve conflicts;",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Method to resolve conflicts not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "It allows room to correct mistakes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Governments can correct their own mistakes"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "It is accountable, responsive and legitimate form of government",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Accountable government clearly explained"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "It accommodates social diversity.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "All sections of society given voice; accommodates diversity"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "Democracy strengthens the claims of the disadvantaged and discriminated groups for equal status and equal opportunity.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "Democracies are based on political equality. All individuals have equal weight in electing representatives.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Democracy discourages discrimination on the basis of economic status, language, religion etc.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "Democratic governments make special provisions like reservation in educational institutions and government jobs for socially and economically weaker sections.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "b",
+        "step": "Democratic government put forward schemes to eradicate poverty.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "b",
+        "step": "Democratic governments initiate employment generation programmes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "b",
+        "step": "Economic inequalities are found in democratic countries.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1735,
+      "completion_tokens": 723,
+      "total_tokens": 2458,
+      "cost": 0.000269666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 135,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000269666,
+      "gateway_cost": 0.000269666
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:50:57Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equal treatment before law shows democracy promotes equality among citizens\",\"evidence\":\"2. **Rule of law:** Democratic governments ensure that laws are framed and enforced in a manner that is just and impartial, giving every citizen equal treatment before the law.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Rights protection is close but dignity of individual not clearly stated REVIEW:\",\"evidence\":\"3. **Protection of rights:** Fundamental rights such as the right to equality, freedom of speech and expression, and the right to constitutional remedies are protected by an independent judiciary.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Decisions through discussion and deliberation improve quality of decision-making\",\"evidence\":\"5. **Better decision-making:** Decisions are taken through discussion, debate and deliberation among different viewpoints, which makes them more informed and balanced.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Method to resolve conflicts not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Governments can correct their own mistakes\",\"evidence\":\"7. **Peaceful and orderly change:** Power can be transferred peacefully through free and fair elections, and governments can correct their own mistakes without violence.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Accountable government clearly explained\",\"evidence\":\"1. **Accountability:** In democracy, the government is accountable to the citizens. Elected representatives can be questioned and removed through the next election if they fail to deliver.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"All sections of society given voice; accommodates diversity\",\"evidence\":\"4. **Representation of all sections:** Democracy gives all sections of society \u2014 including the poor, minorities, women and people of different regions and religions \u2014 a voice in policymaking, so that no single group dominates the country.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Five scheme points already credited; no extra needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 271,
+          "end": 459,
+          "quote": "1. **Accountability:** In democracy, the government is accountable to the citizens. Elected representatives can be questioned and removed through the next election if they fail to deliver."
+        },
+        {
+          "start": 461,
+          "end": 637,
+          "quote": "2. **Rule of law:** Democratic governments ensure that laws are framed and enforced in a manner that is just and impartial, giving every citizen equal treatment before the law."
+        },
+        {
+          "start": 639,
+          "end": 835,
+          "quote": "3. **Protection of rights:** Fundamental rights such as the right to equality, freedom of speech and expression, and the right to constitutional remedies are protected by an independent judiciary."
+        },
+        {
+          "start": 837,
+          "end": 1075,
+          "quote": "4. **Representation of all sections:** Democracy gives all sections of society \u2014 including the poor, minorities, women and people of different regions and religions \u2014 a voice in policymaking, so that no single group dominates the country."
+        },
+        {
+          "start": 1077,
+          "end": 1244,
+          "quote": "5. **Better decision-making:** Decisions are taken through discussion, debate and deliberation among different viewpoints, which makes them more informed and balanced."
+        },
+        {
+          "start": 1433,
+          "end": 1602,
+          "quote": "7. **Peaceful and orderly change:** Power can be transferred peacefully through free and fair elections, and governments can correct their own mistakes without violence."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s2-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "948acd52f1d68eb272b7f59611c6bbc906e2175bf40214da7e801c5946e42dd1",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "75ba4e8f2927b4fd0af4b15beac9e0840a169a1f17423b54e180068d1cdb029c",
+      "answer_sha256": "72e84afb0b1fa65097e7d509d73eda1006a5a0cac686c2fb89e7bcc29a8e7bcd",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "5f68744d7b4720f994fd431752abfea1eba43dc4731f30cfb5522b8f8c549cd9",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "254b87c1fad4137423861f27b368632b843999f44ad5a0839cc18c70fad7785c"
+    }
+  },
+  "response": {
+    "id": "gen_01MARRQ99N65SCGMFBP0J8Q830",
+    "object": "chat.completion",
+    "created": 1798275057,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Equal treatment before law shows democracy promotes equality among citizens\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Rights protection is close but dignity of individual not clearly stated REVIEW:\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Decisions through discussion and deliberation improve quality of decision-making\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Method to resolve conflicts not mentioned\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Governments can correct their own mistakes\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Accountable government clearly explained\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"All sections of society given voice; accommodates diversity\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Five scheme points already credited; no extra needed\"}]}]}",
+          "reasoning": "Map: E0003 accountability (item 5), E0007 decision-making (item 2), E0009 correct mistakes (item 4), E0006 accommodates diversity (item 6), E0004 equality before law ~ promotes equality (item 0). E0008 responsive (part of item 5, but already used \u2014 don't double count; item 5 covered by E0003). E0005 rights protection \u2014 could be dignity of individual (item 1)? Rights protection relates to dignity \u2014 plausible, flag REVIEW. Award 5: items 0,2,4,5,6. Item 1 uncertain \u2014 REVIEW.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Map: E0003 accountability (item 5), E0007 decision-making (item 2), E0009 correct mistakes (item 4), E0006 accommodates diversity (item 6), E0004 equality before law ~ promotes equality (item 0). E0008 responsive (part of item 5, but already used \u2014 don't double count; item 5 covered by E0003). E0005 rights protection \u2014 could be dignity of individual (item 1)? Rights protection relates to dignity \u2014 plausible, flag REVIEW. Award 5: items 0,2,4,5,6. Item 1 uncertain \u2014 REVIEW.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275048840,
+                        "endTime": 1798275057934,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "67efaf9f41f2cce18cb50214988f0c2c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000269666",
+              "marketCost": "0.000269666",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000269666",
+              "inferenceCost": "0.000269666",
+              "inputInferenceCost": "0.000112775",
+              "outputInferenceCost": "0.000156891",
+              "generationId": "gen_01MARRQ99N65SCGMFBP0J8Q830"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1735,
+      "completion_tokens": 723,
+      "total_tokens": 2458,
+      "cost": 0.000269666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 135,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000269666,
+      "gateway_cost": 0.000269666
+    },
+    "system_fingerprint": "fp_16mkt7e96t",
+    "generationId": "gen_01MARRQ99N65SCGMFBP0J8Q830"
+  }
+}

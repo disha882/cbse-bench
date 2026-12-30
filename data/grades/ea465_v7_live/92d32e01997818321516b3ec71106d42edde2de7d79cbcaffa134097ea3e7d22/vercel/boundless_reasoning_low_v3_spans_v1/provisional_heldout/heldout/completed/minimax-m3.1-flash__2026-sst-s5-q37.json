@@ -1,0 +1,291 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-sst-s5-q37",
+    "job": "16661a92398c3c42c0d9b4ea2601b0ff4265e7987cefe6e03eb19b12e0c12edb",
+    "candidate": "57abf3b12980883537fef4710e8fee7a67cff7498b687d576f50d16aa3e192e4",
+    "prompt_sha256": "187381416844e797faecdf5ff8441221c40cc19bae63f8ea2a83ff67a7959e06",
+    "request": "d57aabcc1a9557be99d212fb1f4419de13d389f2783b131905300fbfc7ce79a7",
+    "reserved": 5899,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q37",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Aspirations and aims are different for all as development or progress means different to different persons.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States developmental goals differ person to person due to differing circumstances."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "For example- A landless rural labourer aspires to have more days of work and better wages; local school for quality education for their children; no social discrimination and opportunity to become leaders in the village.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid alternative example of differing goals (doctor vs athlete); equivalent to scheme example."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Prosperous farmers from Punjab aspire for a high family income through higher support prices for their crops and through hardworking and cheap labourers so that they are able to able to settle their children abroad.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid alternative example (secure income vs social work) showing different goals."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "A girl from a rich urban family gets as much freedom as her brother and is able to decide what she wants to do in life. She is able to pursue her studies abroad.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No example of girl from rich urban family seeking freedom."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Two persons or groups of persons may seek things which are conflicting. A girl expects as much freedom and opportunity as her brother, and that he also shares in the household work. Her brother may not like this.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Conflicting goals of two persons not discussed."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Similarly, to get more electricity, industrialists may want more dams. But this may submerge the land and disrupt the lives of people who are displaced \u2013 such as tribals. They might resent this and may prefer small check dams or tanks to irrigate their land.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Dams/industrialists vs displaced tribals example absent."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Sometimes, what maybe development for one may not be development for the other. It may even be destructive for the other.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Development for one may be destructive for other not stated."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1486,
+      "completion_tokens": 511,
+      "total_tokens": 1997,
+      "cost": 0.000207477,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 151,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000207477,
+      "gateway_cost": 0.000207477
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:45:01Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States developmental goals differ person to person due to differing circumstances.\",\"evidence\":\"**Explanation:** Developmental goals are the aims and ambitions a person sets for life. They differ from person to person because each individual has different interests, abilities, family background, socio-economic conditions and personal experiences, which shape what one values and what one feels is achievable.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid alternative example of differing goals (doctor vs athlete); equivalent to scheme example.\",\"evidence\":\"- A student interested in science, with family support, may set the goal of becoming a doctor, while a classmate passionate about sports may aim to become a professional athlete.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid alternative example (secure income vs social work) showing different goals.\",\"evidence\":\"- A person raised in poverty may aim to earn a secure income and support their family, whereas someone inclined towards social work may aim to serve the community and help the underprivileged.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No example of girl from rich urban family seeking freedom.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Conflicting goals of two persons not discussed.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Dams/industrialists vs displaced tribals example absent.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Development for one may be destructive for other not stated.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap of 3 already reached; no additional distinct point needed.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1cf80e90c4728bfec8815f74802ea847930d7e1d782347db2ed03767ddf5e203",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9ddd0a9b8b6c4e8192e65b71b61564e0dd54f84cddf6c4b6d578cbe0d43c6a8d",
+      "answer_sha256": "55aa880a93a2024dac883026f8377c8270227853598229670c72bbf7ac5a0eb0",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d57aabcc1a9557be99d212fb1f4419de13d389f2783b131905300fbfc7ce79a7",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4cd83108ca1bd055df5651cd2ce462e6d4e98f0d02aa792a886f94b5e2907a82"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMJFWKCTFSQPQHFP80WKTRN",
+    "object": "chat.completion",
+    "created": 1798134302,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States developmental goals differ person to person due to differing circumstances.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Valid alternative example of differing goals (doctor vs athlete); equivalent to scheme example.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Valid alternative example (secure income vs social work) showing different goals.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No example of girl from rich urban family seeking freedom.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Conflicting goals of two persons not discussed.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Dams/industrialists vs displaced tribals example absent.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Development for one may be destructive for other not stated.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap of 3 already reached; no additional distinct point needed.\"}]}]}",
+          "reasoning": "Item 0: explanation that goals differ \u2014 E0001 covers it. Items 1-2: specific examples (landless labourer, Punjab farmers) \u2014 candidate gives own examples; scheme says \"any three points to be explained\". Candidate's examples are valid alternative examples? The scheme points are specific examples, but equivalent examples demonstrating different goals should count. E0003/E0004 are examples. Award items 1 and 2 as equivalent examples? The marking objective: examples of different developmental goals. Candidate gives three examples. Award 0,1,2 (or 0,1,3). Cap 3. I'll award items 0,1,2 with evidence E0001, E0003, E0004.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: explanation that goals differ \u2014 E0001 covers it. Items 1-2: specific examples (landless labourer, Punjab farmers) \u2014 candidate gives own examples; scheme says \"any three points to be explained\". Candidate's examples are valid alternative examples? The scheme points are specific examples, but equivalent examples demonstrating different goals should count. E0003/E0004 are examples. Award items 1 and 2 as equivalent examples? The marking objective: examples of different developmental goals. Candidate gives three examples. Award 0,1,2 (or 0,1,3). Cap 3. I'll award items 0,1,2 with evidence E0001, E0003, E0004.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798134297232,
+                        "endTime": 1798134302115,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "df8b7704978c9bd63150d15988c5eb59",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000207477",
+              "marketCost": "0.000207477",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000207477",
+              "inferenceCost": "0.000207477",
+              "inputInferenceCost": "0.00009659",
+              "outputInferenceCost": "0.000110887",
+              "generationId": "gen_01MAMJFWKCTFSQPQHFP80WKTRN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1486,
+      "completion_tokens": 511,
+      "total_tokens": 1997,
+      "cost": 0.000207477,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 151,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000207477,
+      "gateway_cost": 0.000207477
+    },
+    "system_fingerprint": "fp_heljo76mg2",
+    "generationId": "gen_01MAMJFWKCTFSQPQHFP80WKTRN"
+  }
+}

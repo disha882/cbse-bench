@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s2-q13",
+    "job": "d7b6bed8e742d9e40a882fff267562b909ffe935a45f3d5d3afeb63cb1189a11",
+    "candidate": "0c727cb8fd22d4dd7f6ec0efec9c34c589621fab3a30112e6eb0c7d2326547d3",
+    "prompt_sha256": "262d5f932f1d6b56744b76c514a2f14dee0600962b0a76253fba660023c28651",
+    "request": "12bbf3127ef21e0b443c5023202f723c89dab8daf74cf6e559eb6e58525ca619",
+    "reserved": 5587,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q13",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "A",
+        "choice": "",
+        "step": "Cytoplasm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cytoplasm stated as site of glycolysis (A)"
+      },
+      {
+        "step_index": 1,
+        "part": "B",
+        "choice": "",
+        "step": "Ethanol",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "B = ethanol correct"
+      },
+      {
+        "step_index": 2,
+        "part": "C",
+        "choice": "",
+        "step": "Carbon dioxide",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "C = CO2 correct"
+      },
+      {
+        "step_index": 3,
+        "part": "D",
+        "choice": "",
+        "step": "Lactic acid",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "D = lactate (lactic acid) correct"
+      },
+      {
+        "step_index": 4,
+        "part": "E",
+        "choice": "",
+        "step": "Carbon dioxide",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "E given as acetyl-CoA; expected CO2"
+      },
+      {
+        "step_index": 5,
+        "part": "F",
+        "choice": "",
+        "step": "Water",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "F given as CO2; expected water"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1447,
+      "completion_tokens": 395,
+      "total_tokens": 1842,
+      "cost": 0.00017977,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 133,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00017977,
+      "gateway_cost": 0.00017977
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:09:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cytoplasm stated as site of glycolysis (A)\",\"evidence\":\"| **A** | Glycolysis (cytoplasm) | 2\u202fpyruvate + 2\u202fATP (net) | 2\u202fATP |\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"B = ethanol correct\",\"evidence\":\"| **B** | Alcoholic fermentation (yeast, anaerobic) | 2\u202fethanol | \u2013 |\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"C = CO2 correct\",\"evidence\":\"| **C** | Alcoholic fermentation (yeast, anaerobic) | 2\u202fCO\u2082 | \u2013 |\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"D = lactate (lactic acid) correct\",\"evidence\":\"| **D** | Lactic\u2011acid fermentation (muscle, anaerobic) | 2\u202flactate | \u2013 |\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"E given as acetyl-CoA; expected CO2\",\"evidence\":\"| **E** | Pyruvate \u2192 Acetyl\u2011CoA (mitochondrial matrix) | 2\u202facetyl\u2011CoA | \u2013 |\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"F given as CO2; expected water\",\"evidence\":\"| **F** | Pyruvate \u2192 CO\u2082 (mitochondrial matrix) | 2\u202fCO\u2082 | \u2013 |\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q13"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c22661ebd8e07b4904755a4368ad734cf70a825eb7e4e19e85f806b5e38efdf3",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9665f3887e5fb8f159965c9ee3d11d0f098ae9b2e88c2c81b5437550b6f3f108",
+      "answer_sha256": "7a45cfa14df36f5c798795ed9e1e25f14bbd27f8bd03dab60e50ec73384f5bb3",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "12bbf3127ef21e0b443c5023202f723c89dab8daf74cf6e559eb6e58525ca619",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c42f9c09deb267525f30742082fc99ee5b88f3e79b66cf2ee394636c608b98fe"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD0N8YJVWVFRZDBKM8Q7RC",
+    "object": "chat.completion",
+    "created": 1798128557,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Cytoplasm stated as site of glycolysis (A)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"B = ethanol correct\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"C = CO2 correct\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"D = lactate (lactic acid) correct\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"E given as acetyl-CoA; expected CO2\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"F given as CO2; expected water\"}]}]}",
+          "reasoning": "A: cytoplasm mentioned in E0004 (glycolysis cytoplasm) \u2014 but A = Glycolysis stated; scheme wants Cytoplasm. E0004 says \"Glycolysis (cytoplasm)\" \u2014 the location is given, so A's location credited? A is the site \"In A\" \u2014 cytoplasm. Candidate says A = Glycolysis, but includes cytoplasm. Award A (cytoplasm present). B ethanol yes, C CO2 yes, D lactate = lactic acid yes, E acetyl-CoA wrong (should be CO2), F CO2 wrong (should be water).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "A: cytoplasm mentioned in E0004 (glycolysis cytoplasm) \u2014 but A = Glycolysis stated; scheme wants Cytoplasm. E0004 says \"Glycolysis (cytoplasm)\" \u2014 the location is given, so A's location credited? A is the site \"In A\" \u2014 cytoplasm. Candidate says A = Glycolysis, but includes cytoplasm. Award A (cytoplasm present). B ethanol yes, C CO2 yes, D lactate = lactic acid yes, E acetyl-CoA wrong (should be CO2), F CO2 wrong (should be water).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128555336,
+                        "endTime": 1798128557164,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "def2d6d81f6cf84b49c819e10325d3dc",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00017977",
+              "marketCost": "0.00017977",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00017977",
+              "inferenceCost": "0.00017977",
+              "inputInferenceCost": "0.000094055",
+              "outputInferenceCost": "0.000085715",
+              "generationId": "gen_01MAMD0N8YJVWVFRZDBKM8Q7RC"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1447,
+      "completion_tokens": 395,
+      "total_tokens": 1842,
+      "cost": 0.00017977,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 133,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00017977,
+      "gateway_cost": 0.00017977
+    },
+    "system_fingerprint": "fp_n3n82t4ea7",
+    "generationId": "gen_01MAMD0N8YJVWVFRZDBKM8Q7RC"
+  }
+}

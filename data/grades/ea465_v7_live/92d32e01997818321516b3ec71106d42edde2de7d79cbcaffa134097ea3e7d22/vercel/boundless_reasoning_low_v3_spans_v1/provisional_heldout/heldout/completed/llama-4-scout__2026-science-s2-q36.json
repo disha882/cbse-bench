@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-science-s2-q36",
+    "job": "deec835fb93c6c3f5d317c9b6847bbd3ee8635a71f2c549ec1cd9ddf4eafec8e",
+    "candidate": "6eaa6acf998dec8a8f44c08c3393770e3a52c52b2508ba329e84ad786a5f044a",
+    "prompt_sha256": "176ad4056fdd10d9c1767d65e1673d2dd68e655f34d5ab5d4874ec93bb643f2e",
+    "request": "1bc9e63b3628cebdbaf7b512d527980dd3e3de25ee23b1106b645efb1b09ebfb",
+    "reserved": 5698,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q36",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "The phenomenon of spreading light in different directions on interaction with particles of the medium.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct definition of scattering given."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Light bounces back in a fixed direction after reflection while in scattering of light, it spreads in different directions. / Reflection of light is independent of the size of reflecting particles whereas the colour of the scattered light depends upon the size of scattering particles.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Difference explained: reflection in fixed direction vs scattering in different directions."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1278,
+      "completion_tokens": 102,
+      "total_tokens": 1380,
+      "cost": 0.000105204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000105204,
+      "gateway_cost": 0.000105204
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:39:02Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct definition of scattering given.\",\"evidence\":\"Scattering of light is the phenomenon by which light is dispersed in different directions when it encounters small particles or molecules in a medium, such as the atmosphere. This occurs when the particles or molecules interact with the light, causing it to change direction.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Difference explained: reflection in fixed direction vs scattering in different directions.\",\"evidence\":\"- **Direction of Light**: In reflection, light bounces back in a definite direction, following the laws of reflection. In scattering, light is dispersed in different directions.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "7c79bd4469175113515ae2cf6ca8069de8cd0337e6f10e2993ea2dd035e0197b",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c43c694e6763b5b3f32e24f82cbb653a2f93a5842007e0f874549b5aedd0daff",
+      "answer_sha256": "784039d66a7d2dd727ce42ee5ce514500e808de94e04f5446f4acc1cdbf54e03",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1bc9e63b3628cebdbaf7b512d527980dd3e3de25ee23b1106b645efb1b09ebfb",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c2e4ea0fd89092740ed1d1f1b7d4dc8d962d3ec77e1f6cdd679301bb5b1e6f13"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEQ6E8VDYEPN4KF0T5SD9Q",
+    "object": "chat.completion",
+    "created": 1798130343,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Correct definition of scattering given.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Difference explained: reflection in fixed direction vs scattering in different directions.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130342384,
+                        "endTime": 1798130343422,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "324faa25e76635c26953be645c93324e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000105204",
+              "marketCost": "0.000105204",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000105204",
+              "inferenceCost": "0.000105204",
+              "inputInferenceCost": "0.00008307",
+              "outputInferenceCost": "0.000022134",
+              "generationId": "gen_01MAMEQ6E8VDYEPN4KF0T5SD9Q"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1278,
+      "completion_tokens": 102,
+      "total_tokens": 1380,
+      "cost": 0.000105204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000105204,
+      "gateway_cost": 0.000105204
+    },
+    "system_fingerprint": "fp_g4w8gm8zcm",
+    "generationId": "gen_01MAMEQ6E8VDYEPN4KF0T5SD9Q"
+  }
+}

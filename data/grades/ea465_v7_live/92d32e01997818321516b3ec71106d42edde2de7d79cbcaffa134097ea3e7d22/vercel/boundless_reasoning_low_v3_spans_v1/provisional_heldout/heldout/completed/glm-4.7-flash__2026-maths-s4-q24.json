@@ -1,0 +1,381 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s4-q24",
+    "job": "3e6ab35024dec1391e8dc5c54598af70a47f9faab5553ec31bd8de8d39dba434",
+    "candidate": "5ab01624061d72c9c065334b685e979ac6f537bff1f00cbd0fbaf89c177baced",
+    "prompt_sha256": "8a8fe471d1897c9356f127edafc7cf78356631e90ac923c3e44a5b8072f21fdc",
+    "request": "ae3f03171d2770f8b62227c75bbed46c1a178fb82292747c62deacc8d78a8720",
+    "reserved": 5875,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s4-q24",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let 2 + 3\\sqrt{5} be a rational number. \\therefore 2 + 3\\sqrt{5} = \\frac{p}{q}, \\text{where } q \\neq 0 \\text{ and } p \\text{ and } q \\text{ are integers.}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Assumes 2+3\u221a5 rational, sets equal to p/q with q\u22600; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies \\sqrt{5} = \\frac{p-2q}{3q}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Derives \u221a5=(p-2q)/3q correctly; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "As \\frac{p-2q}{3q} is a rational number, so \\sqrt{5} is rational. But we know that \\sqrt{5} is irrational. \\therefore Our assumption is wrong. Hence, 2 + 3\\sqrt{5} is an irrational number.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Shows (p-2q)/3q rational, contradiction with \u221a5 irrational, concludes 2+3\u221a5 irrational; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "210 = 2 \\times 3 \\times 5 \\times 7, 55 = 5 \\times 11",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No prime factorization of 210 and 55; used incorrect alternative approach"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "H.C.F. (210, 55) = 5",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "HCF=5 never established; candidate's method does not find HCF"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "\\therefore 5 = 210 \\times 5 + 55m \\implies m = -19",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Equation 5=210\u00d75+55m not set up; got m=-18, incorrect"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2003,
+      "completion_tokens": 382,
+      "total_tokens": 2385,
+      "cost": 0.000213089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213089,
+      "gateway_cost": 0.000213089
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:00:22Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Assumes 2+3\u221a5 rational, sets equal to p/q with q\u22600\",\"evidence\":\"Then, it can be written in the form $\\\\frac{p}{q}$, where $p$ and $q$ are integers and $q \\\\neq 0$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Derives \u221a5=(p-2q)/3q correctly\",\"evidence\":\"$$\\\\sqrt{5} = \\\\frac{p - 2q}{3q}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Shows (p-2q)/3q rational, contradiction with \u221a5 irrational, concludes 2+3\u221a5 irrational\",\"evidence\":\"Since $p$ and $q$ are integers, $p - 2q$ and $3q$ are also integers. Thus, $\\\\frac{p - 2q}{3q}$ is a rational number.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No prime factorization of 210 and 55; used incorrect alternative approach\",\"evidence\":\"Given: $210 \\\\times 5 + 55m$ is the HCF of 210 and 55.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"HCF=5 never established; candidate's method does not find HCF\",\"evidence\":\"The only positive factor of 210 that is a multiple of 55 is 55.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Equation 5=210\u00d75+55m not set up; got m=-18, incorrect\",\"evidence\":\"So, $1050 + 55m = 55$.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 79,
+          "end": 176,
+          "quote": "Then, it can be written in the form $\\frac{p}{q}$, where $p$ and $q$ are integers and $q \\neq 0$."
+        },
+        {
+          "start": 274,
+          "end": 306,
+          "quote": "$$\\sqrt{5} = \\frac{p - 2q}{3q}$$"
+        },
+        {
+          "start": 308,
+          "end": 424,
+          "quote": "Since $p$ and $q$ are integers, $p - 2q$ and $3q$ are also integers. Thus, $\\frac{p - 2q}{3q}$ is a rational number."
+        }
+      ],
+      "b": [
+        {
+          "start": 639,
+          "end": 692,
+          "quote": "Given: $210 \\times 5 + 55m$ is the HCF of 210 and 55."
+        },
+        {
+          "start": 1201,
+          "end": 1264,
+          "quote": "The only positive factor of 210 that is a multiple of 55 is 55."
+        },
+        {
+          "start": 1266,
+          "end": 1288,
+          "quote": "So, $1050 + 55m = 55$."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_incorrectly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Assumes 2+3\u221a5 rational, sets equal to p/q with q\u22600",
+        "evidence": "Then, it can be written in the form $\\frac{p}{q}$, where $p$ and $q$ are integers and $q \\neq 0$."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Derives \u221a5=(p-2q)/3q correctly",
+        "evidence": "$$\\sqrt{5} = \\frac{p - 2q}{3q}$$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Shows (p-2q)/3q rational, contradiction with \u221a5 irrational, concludes 2+3\u221a5 irrational",
+        "evidence": "Since $p$ and $q$ are integers, $p - 2q$ and $3q$ are also integers. Thus, $\\frac{p - 2q}{3q}$ is a rational number."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "No prime factorization of 210 and 55; used incorrect alternative approach",
+        "evidence": "Given: $210 \\times 5 + 55m$ is the HCF of 210 and 55."
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "attempted": true,
+        "reason": "HCF=5 never established; candidate's method does not find HCF",
+        "evidence": "The only positive factor of 210 that is a multiple of 55 is 55."
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Equation 5=210\u00d75+55m not set up; got m=-18, incorrect",
+        "evidence": "So, $1050 + 55m = 55$."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3e4daf649c93272ca6207046d8a45cb1cbf9af1ea611ab5279c4a7c892f3291e",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f15afdda61f5c4b54f825293779a4a1bcdfa13bac3ff32ac76865dafdf4551fe",
+      "answer_sha256": "27a8ade552829472fec69cd743a3e9e57d168ec4432abb85417724b7e40235b0",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ae3f03171d2770f8b62227c75bbed46c1a178fb82292747c62deacc8d78a8720",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "dd1dbd8b5f683dea525a0c603c7cfb43513b13152d2d98d12168122b2b8b4596"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM92F5BSTY04YKVRWMHX6DN",
+    "object": "chat.completion",
+    "created": 1798124423,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Assumes 2+3\u221a5 rational, sets equal to p/q with q\u22600\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Derives \u221a5=(p-2q)/3q correctly\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Shows (p-2q)/3q rational, contradiction with \u221a5 irrational, concludes 2+3\u221a5 irrational\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"No prime factorization of 210 and 55; used incorrect alternative approach\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"HCF=5 never established; candidate's method does not find HCF\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"Equation 5=210\u00d75+55m not set up; got m=-18, incorrect\"}]}]}",
+          "reasoning": "Part (a): all steps correct. Part (b): wrong method, m=-18 incorrect. Step 3 (prime factorization) not shown; step 4 HCF=5 not stated; step 5 equation 5=210\u00d75+55m not set up. Attempted but incorrect.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a): all steps correct. Part (b): wrong method, m=-18 incorrect. Step 3 (prime factorization) not shown; step 4 HCF=5 not stated; step 5 equation 5=210\u00d75+55m not set up. Attempted but incorrect.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124420316,
+                        "endTime": 1798124423640,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8bfa18aa1bbece5f1cb34ce10c90e20d",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000213089",
+              "marketCost": "0.000213089",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000213089",
+              "inferenceCost": "0.000213089",
+              "inputInferenceCost": "0.000130195",
+              "outputInferenceCost": "0.000082894",
+              "generationId": "gen_01MAM92F5BSTY04YKVRWMHX6DN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2003,
+      "completion_tokens": 382,
+      "total_tokens": 2385,
+      "cost": 0.000213089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000213089,
+      "gateway_cost": 0.000213089
+    },
+    "system_fingerprint": "fp_uhx3wh0kiw",
+    "generationId": "gen_01MAM92F5BSTY04YKVRWMHX6DN"
+  }
+}

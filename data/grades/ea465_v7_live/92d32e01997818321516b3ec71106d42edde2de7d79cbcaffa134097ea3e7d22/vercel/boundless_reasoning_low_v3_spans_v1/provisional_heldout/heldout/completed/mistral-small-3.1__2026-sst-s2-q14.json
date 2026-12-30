@@ -1,0 +1,498 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s2-q14",
+    "job": "317e2b308fff70daa73cce2155066a9f686bad013c211624636d318284d5d31f",
+    "candidate": "e9b66b7ff34ab466bf283b36fb9ebbc47bc22f59430f5948f8d25e59721aabfe",
+    "prompt_sha256": "5c8e27a6f70d6612683aa276c3cf3eb691a93c0912469346ea0e921ce56bb08f",
+    "request": "b451328a149696a1be79f31ce7ebb831dbb8c165fe7e543459d9564cfe18d35b",
+    "reserved": 5904,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s2-q14",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "In India, forests are home to some of the traditional communities.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Sustainable use point; not the scheme's traditional communities point"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "The inhabitants of five villages in the Alwar district of Rajasthan have declared 1200 hectares of forest as \\u201cBhairodev Dakav Sonchuri\\u201d declaring their own set of rules and regulations.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Alwar/Bhairodev Dakav example not mentioned"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Communities are protecting wildlife against any outside encroachment.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Communities protecting forests from poaching/logging matches protecting against encroachment; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Movements like Chipko, Beej Bachao Andolan and Navdanya played an important role in conserving the forests.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Chipko/Beej Bachao/Navdanya not mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Any other relevant points.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "JFM participation is a valid other relevant point; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "The Indian Wildlife (Protection) Act was implemented in 1972.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Wildlife Protection Act 1972 stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "An all-India list of protected species was published.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "All-India protected species list not mentioned"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "Hunting was banned.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Hunting ban mentioned but already credited via item 5; no double-count"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "In 1973, Project Tiger was launched.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Project Tiger launched 1973 stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "Various Tiger reserves were established.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Tiger reserves mentioned but cap of 2 reached for choice b"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "In 1988, Odisha passed the First resolution for \\u2018Joint Forest Management\\u2019.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Odisha JFM resolution not mentioned"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "b",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No further relevant b points beyond cap"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1607,
+      "completion_tokens": 771,
+      "total_tokens": 2378,
+      "cost": 0.000271762,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 231,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000271762,
+      "gateway_cost": 0.000271762
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:12:50Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Sustainable use point; not the scheme's traditional communities point\",\"evidence\":\"1. **Sustainable Use**: They use forest resources sustainably, ensuring that the forests are not overexploited.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Alwar/Bhairodev Dakav example not mentioned\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Communities protecting forests from poaching/logging matches protecting against encroachment\",\"evidence\":\"2. **Protection**: Local communities often act as guardians of the forests, protecting them from illegal activities like poaching and logging.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Chipko/Beej Bachao/Navdanya not mentioned\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"JFM participation is a valid other relevant point\",\"evidence\":\"4. **Participation in Programs**: Communities participate in government programs like Joint Forest Management (JFM), where they work with the forest department to manage and protect forests.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Wildlife Protection Act 1972 stated\",\"evidence\":\"2. **Wildlife Protection Act, 1972**: This act provides legal protection to wildlife and their habitats. It prohibits the hunting, poaching, and trade of endangered species and establishes protected areas like national parks and wildlife sanctuaries.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"All-India protected species list not mentioned\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Hunting ban mentioned but already credited via item 5; no double-count\",\"evidence\":\"2. **Wildlife Protection Act, 1972**: This act provides legal protection to wildlife and their habitats. It prohibits the hunting, poaching, and trade of endangered species and establishes protected areas like national parks and wildlife sanctuaries.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Project Tiger launched 1973 stated\",\"evidence\":\"1. **Project Tiger**: Launched in 1973, this project aims to protect and conserve the tiger population and its habitats by establishing tiger reserves.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Tiger reserves mentioned but cap of 2 reached for choice b\",\"evidence\":\"1. **Project Tiger**: Launched in 1973, this project aims to protect and conserve the tiger population and its habitats by establishing tiger reserves.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Odisha JFM resolution not mentioned\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No further relevant b points beyond cap\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional other relevant point needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 80,
+          "end": 191,
+          "quote": "1. **Sustainable Use**: They use forest resources sustainably, ensuring that the forests are not overexploited."
+        },
+        {
+          "start": 192,
+          "end": 334,
+          "quote": "2. **Protection**: Local communities often act as guardians of the forests, protecting them from illegal activities like poaching and logging."
+        },
+        {
+          "start": 476,
+          "end": 666,
+          "quote": "4. **Participation in Programs**: Communities participate in government programs like Joint Forest Management (JFM), where they work with the forest department to manage and protect forests."
+        }
+      ],
+      "b": [
+        {
+          "start": 752,
+          "end": 903,
+          "quote": "1. **Project Tiger**: Launched in 1973, this project aims to protect and conserve the tiger population and its habitats by establishing tiger reserves."
+        },
+        {
+          "start": 904,
+          "end": 1154,
+          "quote": "2. **Wildlife Protection Act, 1972**: This act provides legal protection to wildlife and their habitats. It prohibits the hunting, poaching, and trade of endangered species and establishes protected areas like national parks and wildlife sanctuaries."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Sustainable use point; not the scheme's traditional communities point",
+        "evidence": "1. **Sustainable Use**: They use forest resources sustainably, ensuring that the forests are not overexploited."
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Alwar/Bhairodev Dakav example not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Communities protecting forests from poaching/logging matches protecting against encroachment",
+        "evidence": "2. **Protection**: Local communities often act as guardians of the forests, protecting them from illegal activities like poaching and logging."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Chipko/Beej Bachao/Navdanya not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "JFM participation is a valid other relevant point",
+        "evidence": "4. **Participation in Programs**: Communities participate in government programs like Joint Forest Management (JFM), where they work with the forest department to manage and protect forests."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Wildlife Protection Act 1972 stated",
+        "evidence": "2. **Wildlife Protection Act, 1972**: This act provides legal protection to wildlife and their habitats. It prohibits the hunting, poaching, and trade of endangered species and establishes protected areas like national parks and wildlife sanctuaries."
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "attempted": false,
+        "reason": "All-India protected species list not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Hunting ban mentioned but already credited via item 5; no double-count",
+        "evidence": "2. **Wildlife Protection Act, 1972**: This act provides legal protection to wildlife and their habitats. It prohibits the hunting, poaching, and trade of endangered species and establishes protected areas like national parks and wildlife sanctuaries."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Project Tiger launched 1973 stated",
+        "evidence": "1. **Project Tiger**: Launched in 1973, this project aims to protect and conserve the tiger population and its habitats by establishing tiger reserves."
+      },
+      {
+        "item": 9,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Tiger reserves mentioned but cap of 2 reached for choice b",
+        "evidence": "1. **Project Tiger**: Launched in 1973, this project aims to protect and conserve the tiger population and its habitats by establishing tiger reserves."
+      },
+      {
+        "item": 10,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Odisha JFM resolution not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 11,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No further relevant b points beyond cap",
+        "evidence": null
+      },
+      {
+        "item": 12,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No additional other relevant point needed",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0258d9df129de535cd1063c75a51dae27967cdbe2ed6adcda38135a3b831a3c4",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "84e87a1c7d476cb970a88ffead83ac50ee456879a2dd0d6571db78a0d5fdc1c0",
+      "answer_sha256": "6f6ddcc0e6188b332177dba434b9b7e620c6ad06d57a002d5a2f3f0858a8d9fb",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b451328a149696a1be79f31ce7ebb831dbb8c165fe7e543459d9564cfe18d35b",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "28892c95911a9f053a7c0f7de1780fd41696eb01cb4d7ed85cdc96fe7d3eac47"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMM2RWZKQ3JV5DDNZRXGHH8",
+    "object": "chat.completion",
+    "created": 1798135971,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Sustainable use point; not the scheme's traditional communities point\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Alwar/Bhairodev Dakav example not mentioned\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Communities protecting forests from poaching/logging matches protecting against encroachment\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Chipko/Beej Bachao/Navdanya not mentioned\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"JFM participation is a valid other relevant point\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Wildlife Protection Act 1972 stated\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"All-India protected species list not mentioned\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Hunting ban mentioned but already credited via item 5; no double-count\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Project Tiger launched 1973 stated\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Tiger reserves mentioned but cap of 2 reached for choice b\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Odisha JFM resolution not mentioned\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No further relevant b points beyond cap\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional other relevant point needed\"}]}]}",
+          "reasoning": "Candidate answered both (a) and (b). Rules: any 2 for chosen branch. Which branch? Both answered; evaluate each branch's items. For (a): E0003 protection from poaching/logging ~ step 2 (protecting wildlife against encroachment) \u2014 arguably. E0005 JFM participation \u2014 other relevant. For (b): E0007 Project Tiger 1973 + reserves = steps 8,9; E0008 Wildlife Protection Act 1972 = step 5, hunting banned = step 7. Cap 2 per branch. Award 2 for b (steps 8 and 5). For a: E0003 maps to step 2? \"protecting them from illegal activities like poaching and logging\" \u2014 equivalent to protecting wildlife against encroachment. Award step 2. E0005 JFM \u2014 other relevant point (step 4/12). Award one more. So a gets 2, b gets 2. But candidate answered both; typically only one branch credited. Rules enforce cap per branch; I'll evaluate all items, awarding per evidence.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate answered both (a) and (b). Rules: any 2 for chosen branch. Which branch? Both answered; evaluate each branch's items. For (a): E0003 protection from poaching/logging ~ step 2 (protecting wildlife against encroachment) \u2014 arguably. E0005 JFM participation \u2014 other relevant. For (b): E0007 Project Tiger 1973 + reserves = steps 8,9; E0008 Wildlife Protection Act 1972 = step 5, hunting banned = step 7. Cap 2 per branch. Award 2 for b (steps 8 and 5). For a: E0003 maps to step 2? \"protecting them from illegal activities like poaching and logging\" \u2014 equivalent to protecting wildlife against encroachment. Award step 2. E0005 JFM \u2014 other relevant point (step 4/12). Award one more. So a gets 2, b gets 2. But candidate answered both; typically only one branch credited. Rules enforce cap per branch; I'll evaluate all items, awarding per evidence.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135964602,
+                        "endTime": 1798135971828,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0fd95e137afe8ca0d986578bcdd5b465",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000271762",
+              "marketCost": "0.000271762",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000271762",
+              "inferenceCost": "0.000271762",
+              "inputInferenceCost": "0.000104455",
+              "outputInferenceCost": "0.000167307",
+              "generationId": "gen_01MAMM2RWZKQ3JV5DDNZRXGHH8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1607,
+      "completion_tokens": 771,
+      "total_tokens": 2378,
+      "cost": 0.000271762,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 231,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000271762,
+      "gateway_cost": 0.000271762
+    },
+    "system_fingerprint": "fp_t4kx54vtk0",
+    "generationId": "gen_01MAMM2RWZKQ3JV5DDNZRXGHH8"
+  }
+}

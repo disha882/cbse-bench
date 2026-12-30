@@ -1,0 +1,263 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s5-q14",
+    "job": "7110c7326205edd4fbcd32cdfdf9f6329e2101ff0d711f989f611ce39e99e0e9",
+    "candidate": "0670ce16b9a7244b9e6ab6c8c248b520db8ad5025435b6590ab8b24c2231663d",
+    "prompt_sha256": "895425a4ed4c577db02247de551f04232ccd51b49b3d413095634a0325838166",
+    "request": "79edb11c15ff7c96ee21d8cdeb6575d6ed454213af09fcc89368975b63e1d756",
+    "reserved": 5597,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q14",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Plastics being non-biodegradable persist in environment for a long time.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Valid harmful effect: chokes drains, harms aquatic life; non-biodegradability point covered by equivalent harm"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Alternative - Jute or cloth bag",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cloth/jute bags suggested as alternatives"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Pesticides and chemical fertilizers are not biodegradable. They accumulate progressively at each trophic level. As human beings occupy the top level in any food chain the maximum concentration of these chemicals get accumulated in our bodies.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only states absorption by roots and eating crops; missing non-biodegradability, trophic-level accumulation, humans at top level"
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "This Phenomenon is biological magnification.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly names phenomenon as biomagnification"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1288,
+      "completion_tokens": 505,
+      "total_tokens": 1793,
+      "cost": 0.000193305,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 237,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000193305,
+      "gateway_cost": 0.000193305
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:08:38Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Valid harmful effect: chokes drains, harms aquatic life; non-biodegradability point covered by equivalent harm\",\"evidence\":\"**(a)** Harmful effect: Plastic bags choke drains and water bodies, leading to waterlogging and flooding. They also harm aquatic life as animals mistake them for food.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cloth/jute bags suggested as alternatives\",\"evidence\":\"Better alternatives: Cloth bags, jute bags, paper bags, or biodegradable bags.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only states absorption by roots and eating crops; missing non-biodegradability, trophic-level accumulation, humans at top level\",\"evidence\":\"*   **How they reach our bodies:** The chemicals are absorbed by the roots of crops (like paddy) from the soil. These crops are then consumed by humans.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correctly names phenomenon as biomagnification\",\"evidence\":\"*   **Phenomenon:** This phenomenon is known as **Biomagnification**.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"REVIEW: simplified but valid route (chemicals absorbed by crops, consumed by humans) credited as other relevant partial explanation\",\"evidence\":\"*   **How they reach our bodies:** The chemicals are absorbed by the roots of crops (like paddy) from the soil. These crops are then consumed by humans.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a5a321429322792e04e9b21826470b9e2b6ea226d64838ead05af0255c882124",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f698e9d100149098cd60dbb446bf2a5c3efb6be564420b4bca6a03901fd25caf",
+      "answer_sha256": "b56826058609b87d920e7554d35367504e4782b088b41927137bb002435c572e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "79edb11c15ff7c96ee21d8cdeb6575d6ed454213af09fcc89368975b63e1d756",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "dce0485ea518cf7c5bd8eb9e03f764c6255136cd40cdc90c657ceb1d2dea0218"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9HH89SG1X8VH04MFCC7YS",
+    "object": "chat.completion",
+    "created": 1798124919,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Valid harmful effect: chokes drains, harms aquatic life; non-biodegradability point covered by equivalent harm\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cloth/jute bags suggested as alternatives\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Only states absorption by roots and eating crops; missing non-biodegradability, trophic-level accumulation, humans at top level\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Correctly names phenomenon as biomagnification\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"REVIEW: simplified but valid route (chemicals absorbed by crops, consumed by humans) credited as other relevant partial explanation\"}]}]}",
+          "reasoning": "(a) harmful effect: choking drains/harming aquatic life \u2014 valid alternative harmful effect, award [0]. Alternatives: cloth/jute \u2014 award [1]. (b) how chemicals reach: via crops consumed \u2014 but scheme wants accumulation at trophic levels/top level. Candidate says absorbed by roots, crops consumed by humans \u2014 partial; missing accumulation/trophic levels. Award? Step 2 requires non-biodegradable, accumulate at each trophic level, humans top. Candidate's route is simplified but plausible; strict: not full. I'd award partial? Items are binary awarded true/false with marks. Give [2] false (missing trophic accumulation), [3] true (biomagnification). [4] other relevant \u2014 candidate's route could be other relevant? Cap (b)=2.0; [3]=1, [4]=1 possible. Candidate's explanation is a valid simplified route \u2014 could award [4]? It's essentially partial credit for explanation. I'll award [4] true as other relevant (valid route via crop consumption). Actually cap 2.0 for (b): [3]+[4]=2. OK.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "(a) harmful effect: choking drains/harming aquatic life \u2014 valid alternative harmful effect, award [0]. Alternatives: cloth/jute \u2014 award [1]. (b) how chemicals reach: via crops consumed \u2014 but scheme wants accumulation at trophic levels/top level. Candidate says absorbed by roots, crops consumed by humans \u2014 partial; missing accumulation/trophic levels. Award? Step 2 requires non-biodegradable, accumulate at each trophic level, humans top. Candidate's route is simplified but plausible; strict: not full. I'd award partial? Items are binary awarded true/false with marks. Give [2] false (missing trophic accumulation), [3] true (biomagnification). [4] other relevant \u2014 candidate's route could be other relevant? Cap (b)=2.0; [3]=1, [4]=1 possible. Candidate's explanation is a valid simplified route \u2014 could award [4]? It's essentially partial credit for explanation. I'll award [4] true as other relevant (valid route via crop consumption). Actually cap 2.0 for (b): [3]+[4]=2. OK.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124913950,
+                        "endTime": 1798124919112,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bf303890955fd2f249dcd4f0afe0f529",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000193305",
+              "marketCost": "0.000193305",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000193305",
+              "inferenceCost": "0.000193305",
+              "inputInferenceCost": "0.00008372",
+              "outputInferenceCost": "0.000109585",
+              "generationId": "gen_01MAM9HH89SG1X8VH04MFCC7YS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1288,
+      "completion_tokens": 505,
+      "total_tokens": 1793,
+      "cost": 0.000193305,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 237,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000193305,
+      "gateway_cost": 0.000193305
+    },
+    "system_fingerprint": "fp_9ypa66d3jg",
+    "generationId": "gen_01MAM9HH89SG1X8VH04MFCC7YS"
+  }
+}

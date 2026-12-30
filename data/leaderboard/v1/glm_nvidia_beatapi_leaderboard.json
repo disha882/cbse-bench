@@ -1,0 +1,2377 @@
+{
+  "version": "glm_nvidia_beatapi_v1",
+  "generated_at": "2026-12-24T09:06:36.152987+00:00",
+  "scope": "GLM-only evaluations via NVIDIA and BeatAPI; non-2026 main questions (1,670 per model); 2026 held-out excluded",
+  "heldout_2026_excluded_count": 0,
+  "excluded_non_matching_records": {
+    "deterministic_not_glm_evaluated": 782,
+    "controlled_jsonl_rows_skipped": 3
+  },
+  "providers": {
+    "nvidia": {
+      "provider": "nvidia",
+      "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+      "endpoint_verified_from": [
+        "ea465_live.py:URL",
+        "auto_marker.py",
+        "data/grades/ea465_v7_batch5/*/pilot_manifest.json"
+      ],
+      "judge_model": "z-ai/glm-5.3-flash",
+      "rulesets": {
+        "v6_1": {
+          "label": "NVIDIA GLM V6.1 (scoring_engine_v6_1_verified_or)",
+          "description": "Strict V6.1 OR-rule verification + judge_schema_v3_attempt_evidence + v6_verified_1 marking schemes.",
+          "models": [
+            {
+              "model": "gemini-3.5-flash-lite",
+              "name": "Gemini 3.5 Flash Lite",
+              "scored_n": 1,
+              "total_eligible": 1670,
+              "coverage": "1/1670",
+              "marks": 5.0,
+              "possible": 5.0,
+              "pct": 100.0,
+              "valid_n": 1,
+              "authoritative_n": 0,
+              "provisional_n": 1,
+              "manual_review_n": 2,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 1,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence"
+              ],
+              "rank": 1
+            },
+            {
+              "model": "gpt-oss-120b",
+              "name": "GPT-OSS 120B",
+              "scored_n": 1,
+              "total_eligible": 1670,
+              "coverage": "1/1670",
+              "marks": 5.0,
+              "possible": 5.0,
+              "pct": 100.0,
+              "valid_n": 1,
+              "authoritative_n": 0,
+              "provisional_n": 1,
+              "manual_review_n": 1,
+              "failed_n": 0,
+              "conflict_n": 1,
+              "candidate_matched_n": 1,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence"
+              ],
+              "rank": 2
+            },
+            {
+              "model": "gpt-oss-20b",
+              "name": "GPT-OSS 20B",
+              "scored_n": 1,
+              "total_eligible": 1670,
+              "coverage": "1/1670",
+              "marks": 5.0,
+              "possible": 5.0,
+              "pct": 100.0,
+              "valid_n": 1,
+              "authoritative_n": 0,
+              "provisional_n": 1,
+              "manual_review_n": 2,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 1,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence"
+              ],
+              "rank": 3
+            },
+            {
+              "model": "llama-4-scout",
+              "name": "Llama 4 Scout",
+              "scored_n": 1,
+              "total_eligible": 1670,
+              "coverage": "1/1670",
+              "marks": 5.0,
+              "possible": 5.0,
+              "pct": 100.0,
+              "valid_n": 1,
+              "authoritative_n": 0,
+              "provisional_n": 1,
+              "manual_review_n": 2,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 1,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence"
+              ],
+              "rank": 4
+            },
+            {
+              "model": "meta-muse-ember",
+              "name": "Meta Muse Ember",
+              "scored_n": 74,
+              "total_eligible": 1670,
+              "coverage": "74/1670",
+              "marks": 245.0,
+              "possible": 247.0,
+              "pct": 99.19,
+              "valid_n": 74,
+              "authoritative_n": 0,
+              "provisional_n": 74,
+              "manual_review_n": 46,
+              "failed_n": 7,
+              "conflict_n": 19,
+              "candidate_matched_n": 74,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts"
+              ],
+              "rank": 5
+            },
+            {
+              "model": "gemma-4-26b",
+              "name": "Gemma 4 26B",
+              "scored_n": 21,
+              "total_eligible": 1670,
+              "coverage": "21/1670",
+              "marks": 74.0,
+              "possible": 75.0,
+              "pct": 98.67,
+              "valid_n": 21,
+              "authoritative_n": 0,
+              "provisional_n": 21,
+              "manual_review_n": 8,
+              "failed_n": 10,
+              "conflict_n": 0,
+              "candidate_matched_n": 21,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts"
+              ],
+              "rank": 6
+            },
+            {
+              "model": "glm-4.7-flash",
+              "name": "GLM 4.7 Flash",
+              "scored_n": 34,
+              "total_eligible": 1670,
+              "coverage": "34/1670",
+              "marks": 91.0,
+              "possible": 104.0,
+              "pct": 87.5,
+              "valid_n": 34,
+              "authoritative_n": 0,
+              "provisional_n": 34,
+              "manual_review_n": 9,
+              "failed_n": 8,
+              "conflict_n": 3,
+              "candidate_matched_n": 34,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts"
+              ],
+              "rank": 7
+            },
+            {
+              "model": "minimax-m3.1-flash",
+              "name": "MiniMax M3.1 Flash",
+              "scored_n": 0,
+              "total_eligible": 1670,
+              "coverage": "0/1670",
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0,
+              "valid_n": 0,
+              "authoritative_n": 0,
+              "provisional_n": 0,
+              "manual_review_n": 0,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 0,
+              "scheme_matched_n": 0,
+              "judge_models": [],
+              "providers": [],
+              "endpoints": [],
+              "configs": [],
+              "rank": 8
+            },
+            {
+              "model": "mistral-small-3.1",
+              "name": "Mistral Small 3.1",
+              "scored_n": 0,
+              "total_eligible": 1670,
+              "coverage": "0/1670",
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0,
+              "valid_n": 0,
+              "authoritative_n": 0,
+              "provisional_n": 0,
+              "manual_review_n": 0,
+              "failed_n": 0,
+              "conflict_n": 3,
+              "candidate_matched_n": 0,
+              "scheme_matched_n": 0,
+              "judge_models": [],
+              "providers": [],
+              "endpoints": [],
+              "configs": [],
+              "rank": 9
+            },
+            {
+              "model": "nemotron-lightning",
+              "name": "Nemotron Lightning",
+              "scored_n": 0,
+              "total_eligible": 1670,
+              "coverage": "0/1670",
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0,
+              "valid_n": 0,
+              "authoritative_n": 0,
+              "provisional_n": 0,
+              "manual_review_n": 0,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 0,
+              "scheme_matched_n": 0,
+              "judge_models": [],
+              "providers": [],
+              "endpoints": [],
+              "configs": [],
+              "rank": 10
+            }
+          ],
+          "common_questions": {
+            "count": 0,
+            "all_10_models_required": true,
+            "models_with_zero_valid": [
+              "minimax-m3.1-flash",
+              "mistral-small-3.1",
+              "nemotron-lightning"
+            ],
+            "rows": [
+              {
+                "model": "gemini-3.5-flash-lite",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "gemma-4-26b",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "glm-4.7-flash",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "gpt-oss-120b",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "gpt-oss-20b",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "llama-4-scout",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "meta-muse-ember",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "minimax-m3.1-flash",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "mistral-small-3.1",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "nemotron-lightning",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              }
+            ],
+            "covered_models_count": 7,
+            "covered_models_common_count": 0
+          },
+          "conflicts": [
+            {
+              "model": "glm-4.7-flash",
+              "question_id": "2022-maths-s3-q1",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1/scored/glm-4.7-flash/scores.jsonl#L33"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/glm-4.7-flash/scores.jsonl#L25"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/glm-4.7-flash/scores.jsonl#L1"
+                }
+              ]
+            },
+            {
+              "model": "glm-4.7-flash",
+              "question_id": "2022-science-s1-q12",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 3.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1/scored/glm-4.7-flash/scores.jsonl#L43"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 3.0,
+                  "max_marks": 3.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/glm-4.7-flash/scores.jsonl#L26"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 3.0,
+                  "max_marks": 3.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/glm-4.7-flash/scores.jsonl#L2"
+                }
+              ]
+            },
+            {
+              "model": "glm-4.7-flash",
+              "question_id": "2022-science-s1-q5",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1/scored/glm-4.7-flash/scores.jsonl#L49"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/glm-4.7-flash/scores.jsonl#L27"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/glm-4.7-flash/scores.jsonl#L3"
+                }
+              ]
+            },
+            {
+              "model": "gpt-oss-120b",
+              "question_id": "2025-english-s3-q4",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/gpt-oss-120b/scores.jsonl#L2"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/gpt-oss-120b/scores.jsonl#L2"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/gpt-oss-120b/scores.jsonl#L1"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-maths-s4-q32",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L5"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L57"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L1"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-maths-s4-q33",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L6"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L58"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L2"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-maths-s4-q36",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 4.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L9"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 4.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L59"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 4.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L3"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-maths-s5-q21",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L15"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L60"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L4"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-maths-s5-q34",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L22"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L61"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L5"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-science-s2-q21",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L35"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L62"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L6"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-science-s4-q22",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L64"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L63"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L7"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-science-s4-q38",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 4.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L70"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 4.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L64"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 4.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L8"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-sst-s2-q25",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 3.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L103"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 3.0,
+                  "max_marks": 3.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L65"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 3.0,
+                  "max_marks": 3.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L9"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-sst-s2-q33",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L112"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L66"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L10"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-sst-s4-q21",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L129"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L67"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L11"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-sst-s4-q31",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L139"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L68"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L12"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-sst-s4-q33",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L141"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L69"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L13"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-sst-s5-q32",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L157"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L70"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L14"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2023-sst-s5-q34",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "failed",
+                  "raw_status": "judge_error",
+                  "awarded_marks": null,
+                  "max_marks": 4.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl#L169"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 3.5,
+                  "max_marks": 4.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_fresh_glm/scored/meta-muse-ember/scores.jsonl#L1"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 3.5,
+                  "max_marks": 4.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L75"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2024-maths-s5-q36",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 4.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_fresh_glm/scored/meta-muse-ember/scores.jsonl#L15"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 4.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L71"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 4.0,
+                  "max_marks": 4.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L15"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2024-science-s4-q21",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_fresh_glm/scored/meta-muse-ember/scores.jsonl#L17"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L72"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L16"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2024-science-s4-q23",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 2.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_fresh_glm/scored/meta-muse-ember/scores.jsonl#L19"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L73"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 2.0,
+                  "max_marks": 2.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L17"
+                }
+              ]
+            },
+            {
+              "model": "meta-muse-ember",
+              "question_id": "2025-maths-s3-q32",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "failed",
+                  "raw_status": "judge_error",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_fresh_glm/scored/meta-muse-ember/scores.jsonl#L44"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl#L74"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl#L18"
+                }
+              ]
+            },
+            {
+              "model": "mistral-small-3.1",
+              "question_id": "2024-english-s4-q5",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/mistral-small-3.1/scores.jsonl#L1"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/mistral-small-3.1/scores.jsonl#L1"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/mistral-small-3.1/scores.jsonl#L1"
+                }
+              ]
+            },
+            {
+              "model": "mistral-small-3.1",
+              "question_id": "2025-english-s3-q4",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/mistral-small-3.1/scores.jsonl#L2"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/mistral-small-3.1/scores.jsonl#L2"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/mistral-small-3.1/scores.jsonl#L2"
+                }
+              ]
+            },
+            {
+              "model": "mistral-small-3.1",
+              "question_id": "2025-english-s3-q5",
+              "reason": "status_mismatch",
+              "records": [
+                {
+                  "status": "manual_review",
+                  "raw_status": "manual_review",
+                  "awarded_marks": null,
+                  "max_marks": 5.0,
+                  "scoring_method": "ai_judge",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1/scored/mistral-small-3.1/scores.jsonl#L3"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_cross_phase_recovery/expanded/mistral-small-3.1/scores.jsonl#L3"
+                },
+                {
+                  "status": "valid",
+                  "raw_status": "ok",
+                  "awarded_marks": 5.0,
+                  "max_marks": 5.0,
+                  "scoring_method": "or_rule_recovery",
+                  "judge_model": "z-ai/glm-5.3-flash",
+                  "judge_provider": "nvidia",
+                  "config": "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence",
+                  "source": "data/grades/production_v6_1_or_recovery/scored/mistral-small-3.1/scores.jsonl#L3"
+                }
+              ]
+            }
+          ],
+          "summary": {
+            "unique_pairs": 254,
+            "valid_total": 133,
+            "authoritative_total": 0,
+            "provisional_total": 133,
+            "manual_review_total": 70,
+            "failed_total": 25,
+            "conflict_total": 26,
+            "judge_models": {
+              "z-ai/glm-5.3-flash": 435
+            },
+            "providers": {
+              "nvidia": 435
+            },
+            "endpoints": {
+              "https://integrate.api.nvidia.com/v1/chat/completions": 435
+            },
+            "configs": {
+              "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence": 206,
+              "scoring_engine_v6_1_verified_or / auto_marker_v6_evidence_any_n_attempts": 229
+            },
+            "source_paths": [
+              "data/grades/production_v6_1/scored/gemini-3.5-flash-lite/scores.jsonl",
+              "data/grades/production_v6_1/scored/gemma-4-26b/scores.jsonl",
+              "data/grades/production_v6_1/scored/glm-4.7-flash/scores.jsonl",
+              "data/grades/production_v6_1/scored/gpt-oss-120b/scores.jsonl",
+              "data/grades/production_v6_1/scored/gpt-oss-20b/scores.jsonl",
+              "data/grades/production_v6_1/scored/llama-4-scout/scores.jsonl",
+              "data/grades/production_v6_1/scored/meta-muse-ember/scores.jsonl",
+              "data/grades/production_v6_1/scored/mistral-small-3.1/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/gemini-3.5-flash-lite/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/gemma-4-26b/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/glm-4.7-flash/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/gpt-oss-120b/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/gpt-oss-20b/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/llama-4-scout/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/meta-muse-ember/scores.jsonl",
+              "data/grades/production_v6_1_cross_phase_recovery/expanded/mistral-small-3.1/scores.jsonl",
+              "data/grades/production_v6_1_fresh_glm/scored/gemma-4-26b/scores.jsonl",
+              "data/grades/production_v6_1_fresh_glm/scored/meta-muse-ember/scores.jsonl",
+              "data/grades/production_v6_1_or_recovery/scored/glm-4.7-flash/scores.jsonl",
+              "data/grades/production_v6_1_or_recovery/scored/gpt-oss-120b/scores.jsonl",
+              "data/grades/production_v6_1_or_recovery/scored/meta-muse-ember/scores.jsonl",
+              "data/grades/production_v6_1_or_recovery/scored/mistral-small-3.1/scores.jsonl"
+            ]
+          }
+        },
+        "v4_v5": {
+          "label": "NVIDIA GLM V4/V5 (scoring_engine_v4_half_mark_rubric)",
+          "description": "Earlier V4/V5 rubric runs (auto_marker_v4/v5 + v2_scored marking schemes); incompatible with V6.1.",
+          "models": [
+            {
+              "model": "gemini-3.5-flash-lite",
+              "name": "Gemini 3.5 Flash Lite",
+              "scored_n": 323,
+              "total_eligible": 1670,
+              "coverage": "323/1670",
+              "marks": 1370.0,
+              "possible": 1409.0,
+              "pct": 97.23,
+              "valid_n": 323,
+              "authoritative_n": 0,
+              "provisional_n": 323,
+              "manual_review_n": 27,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 323,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v4_half_mark_rubric / auto_marker_v4"
+              ],
+              "rank": 1
+            },
+            {
+              "model": "meta-muse-ember",
+              "name": "Meta Muse Ember",
+              "scored_n": 140,
+              "total_eligible": 1670,
+              "coverage": "140/1670",
+              "marks": 576.5,
+              "possible": 596.0,
+              "pct": 96.73,
+              "valid_n": 140,
+              "authoritative_n": 0,
+              "provisional_n": 140,
+              "manual_review_n": 3,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 140,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v4_half_mark_rubric / auto_marker_v5"
+              ],
+              "rank": 2
+            },
+            {
+              "model": "llama-4-scout",
+              "name": "Llama 4 Scout",
+              "scored_n": 316,
+              "total_eligible": 1670,
+              "coverage": "316/1670",
+              "marks": 1269.0,
+              "possible": 1384.0,
+              "pct": 91.69,
+              "valid_n": 316,
+              "authoritative_n": 0,
+              "provisional_n": 316,
+              "manual_review_n": 34,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 316,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v4_half_mark_rubric / auto_marker_v5"
+              ],
+              "rank": 3
+            },
+            {
+              "model": "mistral-small-3.1",
+              "name": "Mistral Small 3.1",
+              "scored_n": 308,
+              "total_eligible": 1670,
+              "coverage": "308/1670",
+              "marks": 1245.0,
+              "possible": 1362.0,
+              "pct": 91.41,
+              "valid_n": 308,
+              "authoritative_n": 0,
+              "provisional_n": 308,
+              "manual_review_n": 42,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 308,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v4_half_mark_rubric / auto_marker_v4"
+              ],
+              "rank": 4
+            },
+            {
+              "model": "gpt-oss-120b",
+              "name": "GPT-OSS 120B",
+              "scored_n": 310,
+              "total_eligible": 1670,
+              "coverage": "310/1670",
+              "marks": 1177.5,
+              "possible": 1349.0,
+              "pct": 87.29,
+              "valid_n": 310,
+              "authoritative_n": 0,
+              "provisional_n": 310,
+              "manual_review_n": 39,
+              "failed_n": 1,
+              "conflict_n": 0,
+              "candidate_matched_n": 310,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v4_half_mark_rubric / auto_marker_v4"
+              ],
+              "rank": 5
+            },
+            {
+              "model": "gpt-oss-20b",
+              "name": "GPT-OSS 20B",
+              "scored_n": 303,
+              "total_eligible": 1670,
+              "coverage": "303/1670",
+              "marks": 1084.5,
+              "possible": 1297.0,
+              "pct": 83.62,
+              "valid_n": 303,
+              "authoritative_n": 0,
+              "provisional_n": 303,
+              "manual_review_n": 45,
+              "failed_n": 2,
+              "conflict_n": 0,
+              "candidate_matched_n": 303,
+              "scheme_matched_n": 0,
+              "judge_models": [
+                "z-ai/glm-5.3-flash"
+              ],
+              "providers": [
+                "nvidia"
+              ],
+              "endpoints": [
+                "https://integrate.api.nvidia.com/v1/chat/completions"
+              ],
+              "configs": [
+                "scoring_engine_v4_half_mark_rubric / auto_marker_v4"
+              ],
+              "rank": 6
+            },
+            {
+              "model": "gemma-4-26b",
+              "name": "Gemma 4 26B",
+              "scored_n": 0,
+              "total_eligible": 1670,
+              "coverage": "0/1670",
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0,
+              "valid_n": 0,
+              "authoritative_n": 0,
+              "provisional_n": 0,
+              "manual_review_n": 0,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 0,
+              "scheme_matched_n": 0,
+              "judge_models": [],
+              "providers": [],
+              "endpoints": [],
+              "configs": [],
+              "rank": 7
+            },
+            {
+              "model": "glm-4.7-flash",
+              "name": "GLM 4.7 Flash",
+              "scored_n": 0,
+              "total_eligible": 1670,
+              "coverage": "0/1670",
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0,
+              "valid_n": 0,
+              "authoritative_n": 0,
+              "provisional_n": 0,
+              "manual_review_n": 0,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 0,
+              "scheme_matched_n": 0,
+              "judge_models": [],
+              "providers": [],
+              "endpoints": [],
+              "configs": [],
+              "rank": 8
+            },
+            {
+              "model": "minimax-m3.1-flash",
+              "name": "MiniMax M3.1 Flash",
+              "scored_n": 0,
+              "total_eligible": 1670,
+              "coverage": "0/1670",
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0,
+              "valid_n": 0,
+              "authoritative_n": 0,
+              "provisional_n": 0,
+              "manual_review_n": 0,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 0,
+              "scheme_matched_n": 0,
+              "judge_models": [],
+              "providers": [],
+              "endpoints": [],
+              "configs": [],
+              "rank": 9
+            },
+            {
+              "model": "nemotron-lightning",
+              "name": "Nemotron Lightning",
+              "scored_n": 0,
+              "total_eligible": 1670,
+              "coverage": "0/1670",
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0,
+              "valid_n": 0,
+              "authoritative_n": 0,
+              "provisional_n": 0,
+              "manual_review_n": 0,
+              "failed_n": 0,
+              "conflict_n": 0,
+              "candidate_matched_n": 0,
+              "scheme_matched_n": 0,
+              "judge_models": [],
+              "providers": [],
+              "endpoints": [],
+              "configs": [],
+              "rank": 10
+            }
+          ],
+          "common_questions": {
+            "count": 0,
+            "all_10_models_required": true,
+            "models_with_zero_valid": [
+              "gemma-4-26b",
+              "glm-4.7-flash",
+              "minimax-m3.1-flash",
+              "nemotron-lightning"
+            ],
+            "rows": [
+              {
+                "model": "gemini-3.5-flash-lite",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "gemma-4-26b",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "glm-4.7-flash",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "gpt-oss-120b",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "gpt-oss-20b",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "llama-4-scout",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "meta-muse-ember",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "minimax-m3.1-flash",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "mistral-small-3.1",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              },
+              {
+                "model": "nemotron-lightning",
+                "n": 0,
+                "marks": 0,
+                "possible": 0,
+                "pct": 0.0
+              }
+            ],
+            "covered_models_count": 6,
+            "covered_models_common_count": 103
+          },
+          "conflicts": [],
+          "summary": {
+            "unique_pairs": 1893,
+            "valid_total": 1700,
+            "authoritative_total": 0,
+            "provisional_total": 1700,
+            "manual_review_total": 190,
+            "failed_total": 3,
+            "conflict_total": 0,
+            "judge_models": {
+              "z-ai/glm-5.3-flash": 1893
+            },
+            "providers": {
+              "nvidia": 1893
+            },
+            "endpoints": {
+              "https://integrate.api.nvidia.com/v1/chat/completions": 1893
+            },
+            "configs": {
+              "scoring_engine_v4_half_mark_rubric / auto_marker_v4": 1400,
+              "scoring_engine_v4_half_mark_rubric / auto_marker_v5": 493
+            },
+            "source_paths": [
+              "data/grades/glm-5.3-flash/gemini-3.5-flash-lite_initial/scores.jsonl",
+              "data/grades/glm-5.3-flash/gpt-oss-120b_initial/scores.jsonl",
+              "data/grades/glm-5.3-flash/gpt-oss-20b_initial/scores.jsonl",
+              "data/grades/glm-5.3-flash/llama-4-scout_initial/scores.jsonl",
+              "data/grades/glm-5.3-flash/meta-muse-ember_initial/scores.jsonl",
+              "data/grades/glm-5.3-flash/mistral-small-3.1_initial/scores.jsonl"
+            ]
+          }
+        }
+      },
+      "controlled_runs": [
+        {
+          "run": "NVIDIA V7 Diagnostic (controlled)",
+          "config": "z-ai/glm-5.3-flash",
+          "provider": "nvidia",
+          "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+          "judge_models": [
+            "z-ai/glm-5.3-flash"
+          ],
+          "prompt_versions": [],
+          "engine_versions": [],
+          "valid_n": 0,
+          "manual_review_n": 0,
+          "failed_n": 1,
+          "marks": 0.0,
+          "possible": 0.0,
+          "pct": 0.0,
+          "source_dir": "data/grades/ea465_v7_live/92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/diagnostic"
+        },
+        {
+          "run": "NVIDIA V7 Pilot (controlled)",
+          "config": "z-ai/glm-5.3-flash",
+          "provider": "nvidia",
+          "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+          "judge_models": [
+            "z-ai/glm-5.3-flash"
+          ],
+          "prompt_versions": [
+            "auto_marker_v6_evidence_any_n_attempts"
+          ],
+          "engine_versions": [
+            "scoring_engine_v6_1_verified_or"
+          ],
+          "valid_n": 18,
+          "manual_review_n": 2,
+          "failed_n": 2,
+          "marks": 44.5,
+          "possible": 64.0,
+          "pct": 69.53,
+          "source_dir": "data/grades/ea465_v7_live/92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/pilot"
+        }
+      ]
+    },
+    "beatapi": {
+      "provider": "beatapi",
+      "endpoint": "https://direct.beatapi.io/v1/chat/completions",
+      "endpoint_verified_from": [
+        "ea465_beatapi.py:ENDPOINT",
+        "ea465_live.py"
+      ],
+      "judge_model": "z-ai/glm-5.3-flash (transport: glm-5.3-flash-free)",
+      "main_10_models": {
+        "models": [
+          {
+            "model": "gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash Lite",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 1
+          },
+          {
+            "model": "gemma-4-26b",
+            "name": "Gemma 4 26B",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 2
+          },
+          {
+            "model": "glm-4.7-flash",
+            "name": "GLM 4.7 Flash",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 3
+          },
+          {
+            "model": "gpt-oss-120b",
+            "name": "GPT-OSS 120B",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 4
+          },
+          {
+            "model": "gpt-oss-20b",
+            "name": "GPT-OSS 20B",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 5
+          },
+          {
+            "model": "llama-4-scout",
+            "name": "Llama 4 Scout",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 6
+          },
+          {
+            "model": "meta-muse-ember",
+            "name": "Meta Muse Ember",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 7
+          },
+          {
+            "model": "minimax-m3.1-flash",
+            "name": "MiniMax M3.1 Flash",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 8
+          },
+          {
+            "model": "mistral-small-3.1",
+            "name": "Mistral Small 3.1",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 9
+          },
+          {
+            "model": "nemotron-lightning",
+            "name": "Nemotron Lightning",
+            "scored_n": 0,
+            "total_eligible": 1670,
+            "coverage": "0/1670",
+            "marks": 0,
+            "possible": 0,
+            "pct": 0.0,
+            "valid_n": 0,
+            "authoritative_n": 0,
+            "provisional_n": 0,
+            "manual_review_n": 0,
+            "failed_n": 0,
+            "conflict_n": 0,
+            "candidate_matched_n": 0,
+            "scheme_matched_n": 0,
+            "judge_models": [],
+            "providers": [],
+            "endpoints": [],
+            "configs": [],
+            "rank": 10
+          }
+        ],
+        "common_questions": {
+          "count": 0,
+          "all_10_models_required": true,
+          "models_with_zero_valid": [
+            "gemini-3.5-flash-lite",
+            "gemma-4-26b",
+            "glm-4.7-flash",
+            "gpt-oss-120b",
+            "gpt-oss-20b",
+            "llama-4-scout",
+            "meta-muse-ember",
+            "minimax-m3.1-flash",
+            "mistral-small-3.1",
+            "nemotron-lightning"
+          ],
+          "rows": [
+            {
+              "model": "gemini-3.5-flash-lite",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "gemma-4-26b",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "glm-4.7-flash",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "gpt-oss-120b",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "gpt-oss-20b",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "llama-4-scout",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "meta-muse-ember",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "minimax-m3.1-flash",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "mistral-small-3.1",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            },
+            {
+              "model": "nemotron-lightning",
+              "n": 0,
+              "marks": 0,
+              "possible": 0,
+              "pct": 0.0
+            }
+          ],
+          "covered_models_count": 0,
+          "covered_models_common_count": 0
+        },
+        "conflicts": [],
+        "summary": {
+          "unique_pairs": 0,
+          "valid_total": 0,
+          "authoritative_total": 0,
+          "provisional_total": 0,
+          "manual_review_total": 0,
+          "failed_total": 0,
+          "conflict_total": 0,
+          "judge_models": {},
+          "providers": {},
+          "endpoints": {},
+          "configs": {},
+          "source_paths": []
+        }
+      },
+      "controlled_runs": [
+        {
+          "run": "BeatAPI Legacy Diagnostic (controlled)",
+          "config": "unversioned_legacy",
+          "provider": "beatapi",
+          "endpoint": "https://direct.beatapi.io/v1/chat/completions",
+          "judge_models": [
+            "z-ai/glm-5.3-flash"
+          ],
+          "prompt_versions": [
+            "auto_marker_v6_evidence_any_n_attempts"
+          ],
+          "engine_versions": [
+            "scoring_engine_v6_1_verified_or"
+          ],
+          "valid_n": 1,
+          "manual_review_n": 0,
+          "failed_n": 0,
+          "marks": 2.0,
+          "possible": 2.0,
+          "pct": 100.0,
+          "source_dir": "data/grades/ea465_v7_live/92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/beatapi/diagnostic"
+        },
+        {
+          "run": "BeatAPI Legacy Pilot (controlled)",
+          "config": "unversioned_legacy",
+          "provider": "beatapi",
+          "endpoint": "https://direct.beatapi.io/v1/chat/completions",
+          "judge_models": [
+            "z-ai/glm-5.3-flash"
+          ],
+          "prompt_versions": [
+            "auto_marker_v6_evidence_any_n_attempts"
+          ],
+          "engine_versions": [
+            "scoring_engine_v6_1_verified_or"
+          ],
+          "valid_n": 11,
+          "manual_review_n": 0,
+          "failed_n": 6,
+          "marks": 29.0,
+          "possible": 40.0,
+          "pct": 72.5,
+          "source_dir": "data/grades/ea465_v7_live/92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/beatapi/pilot"
+        },
+        {
+          "run": "BeatAPI v2 Diagnostic (controlled)",
+          "config": "beatapi_free_v2_no_unsupported_reasoning_controls",
+          "provider": "beatapi",
+          "endpoint": "https://direct.beatapi.io/v1/chat/completions",
+          "judge_models": [
+            "z-ai/glm-5.3-flash"
+          ],
+          "prompt_versions": [
+            "auto_marker_v6_evidence_any_n_attempts"
+          ],
+          "engine_versions": [
+            "scoring_engine_v6_1_verified_or"
+          ],
+          "valid_n": 1,
+          "manual_review_n": 0,
+          "failed_n": 0,
+          "marks": 2.0,
+          "possible": 2.0,
+          "pct": 100.0,
+          "source_dir": "data/grades/ea465_v7_live/92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/beatapi/beatapi_free_v2_no_unsupported_reasoning_controls/diagnostic"
+        },
+        {
+          "run": "BeatAPI v2 Pilot (controlled)",
+          "config": "beatapi_free_v2_no_unsupported_reasoning_controls",
+          "provider": "beatapi",
+          "endpoint": "https://direct.beatapi.io/v1/chat/completions",
+          "judge_models": [
+            "z-ai/glm-5.3-flash"
+          ],
+          "prompt_versions": [
+            "auto_marker_v6_evidence_any_n_attempts"
+          ],
+          "engine_versions": [
+            "scoring_engine_v6_1_verified_or"
+          ],
+          "valid_n": 16,
+          "manual_review_n": 3,
+          "failed_n": 9,
+          "marks": 37.5,
+          "possible": 55.0,
+          "pct": 68.18,
+          "source_dir": "data/grades/ea465_v7_live/92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22/beatapi/beatapi_free_v2_no_unsupported_reasoning_controls/pilot"
+        }
+      ],
+      "note": "BeatAPI has 0 evaluations on the 10 candidate models (all BeatAPI records are on controlled pilot/diagnostic fixtures)."
+    }
+  },
+  "compatibility": {
+    "can_combine_nvidia_and_beatapi": false,
+    "can_combine_nvidia_v6_1_and_v4_v5": false,
+    "reasons": [
+      "BeatAPI has 0 evaluations on the 10 candidate models (only controlled pilot/diagnostic fixtures); NVIDIA has candidate-model evaluations.",
+      "Even on the controlled pilot, BeatAPI (beatapi_free_v2_no_unsupported_reasoning_controls) omits reasoning_effort and response_format, whereas NVIDIA sends reasoning_effort='low'.",
+      "Within NVIDIA, scoring_engine_v6_1_verified_or (v6_verified_1 schemes, attempt-evidence schema, verified OR-rule) is incompatible with scoring_engine_v4_half_mark_rubric (v2_scored schemes, auto_marker_v4/v5)."
+    ]
+  }
+}

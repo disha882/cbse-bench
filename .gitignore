@@ -1,0 +1,33 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Transient locks and temporary files
+*.lock
+*.tmp
+*.bak
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Non-deployment archives, agent state, and temp folders
+archive/
+.agents/
+.claude/
+scratchpad/
+screenshots/
+tmp/
+test_temp*/

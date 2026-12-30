@@ -1,0 +1,297 @@
+{
+  "benchmark": "data\\benchmark\\v1\\benchmark.jsonl",
+  "models_tested": [
+    "gemini-3.8-flash",
+    "gemini-3.1-flash-lite"
+  ],
+  "batch_sizes_tested": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "mock": true,
+  "model_results": {
+    "gemini-3.8-flash": {
+      "batch_size_1": {
+        "error": "no scores file at C:\\RTEMP\\tmpli2ptfl1\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      },
+      "batch_size_5": {
+        "error": "no scores file at C:\\RTEMP\\tmp1h8jah62\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      },
+      "batch_size_10": {
+        "error": "no scores file at C:\\RTEMP\\tmp_zhne7nk\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      },
+      "batch_size_20": {
+        "error": "no scores file at C:\\RTEMP\\tmpx_31t6c4\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      }
+    },
+    "gemini-3.1-flash-lite": {
+      "batch_size_1": {
+        "error": "no scores file at C:\\RTEMP\\tmpcs147sa1\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      },
+      "batch_size_5": {
+        "error": "no scores file at C:\\RTEMP\\tmp6_s13_25\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      },
+      "batch_size_10": {
+        "error": "no scores file at C:\\RTEMP\\tmp69ey76c9\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      },
+      "batch_size_20": {
+        "error": "no scores file at C:\\RTEMP\\tmpfkmwwgjh\\output\\scores.jsonl",
+        "stderr": "C:\\Users\\Disha Gupta\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'C:\\\\auto_marker.py': [Errno 2] No such file or directory\n"
+      }
+    }
+  },
+  "expected_metrics": {
+    "total_questions": 10,
+    "questions_with_expected": 8,
+    "by_type": {
+      "assertion_reason": 1,
+      "case_based": 2,
+      "long": 1,
+      "mcq": 3,
+      "short": 3
+    },
+    "by_subject": {
+      "unknown": 10
+    },
+    "comparison_results": {
+      "2024-maths-s2-q1": {
+        "total_compared": 1,
+        "exact_agreement": 0,
+        "within_one_mark": 0,
+        "over_marking": 0,
+        "under_marking": 1,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2024-maths-s2-q1",
+            "awarded_marks": 1.0,
+            "expected_marks": 10.0,
+            "difference": -9.0,
+            "exact_agreement": false,
+            "within_one_mark": false,
+            "over_marking": false,
+            "under_marking": true,
+            "scoring_method": "deterministic",
+            "review_status": "ok",
+            "max_marks": 1.0,
+            "expected_method": "deterministic_mcq",
+            "expected_reason": "Correct option (B) selected from 40-mark English writing task",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      },
+      "2024-maths-s2-q35": {
+        "total_compared": 1,
+        "exact_agreement": 1,
+        "within_one_mark": 1,
+        "over_marking": 0,
+        "under_marking": 0,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2024-maths-s2-q35",
+            "awarded_marks": 5.0,
+            "expected_marks": 5.0,
+            "difference": 0.0,
+            "exact_agreement": true,
+            "within_one_mark": true,
+            "over_marking": false,
+            "under_marking": false,
+            "scoring_method": "ai_judge",
+            "review_status": "ok",
+            "max_marks": 5.0,
+            "expected_method": "ai_judge",
+            "expected_reason": "Valid alternative method full marks - sector perimeter alternative",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      },
+      "2024-english-s4-q1": {
+        "total_compared": 1,
+        "exact_agreement": 1,
+        "within_one_mark": 1,
+        "over_marking": 0,
+        "under_marking": 0,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2024-english-s4-q1",
+            "awarded_marks": 10.0,
+            "expected_marks": 10.0,
+            "difference": 0.0,
+            "exact_agreement": true,
+            "within_one_mark": true,
+            "over_marking": false,
+            "under_marking": false,
+            "scoring_method": "ai_judge",
+            "review_status": "ok",
+            "max_marks": 10.0,
+            "expected_method": "ai_judge",
+            "expected_reason": "All 12 rubric points awarded for full essay",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      },
+      "2026-science-s2-q15": {
+        "total_compared": 1,
+        "exact_agreement": 0,
+        "within_one_mark": 1,
+        "over_marking": 0,
+        "under_marking": 0,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2026-science-s2-q15",
+            "awarded_marks": 4.0,
+            "expected_marks": 3.0,
+            "difference": 1.0,
+            "exact_agreement": false,
+            "within_one_mark": true,
+            "over_marking": false,
+            "under_marking": false,
+            "scoring_method": "ai_judge",
+            "review_status": "ok",
+            "max_marks": 4.0,
+            "expected_method": "ai_judge",
+            "expected_reason": "3 of 4 anatomy rubric points awarded",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      },
+      "2024-sst-s3-q3": {
+        "total_compared": 1,
+        "exact_agreement": 1,
+        "within_one_mark": 1,
+        "over_marking": 0,
+        "under_marking": 0,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2024-sst-s3-q3",
+            "awarded_marks": 1.0,
+            "expected_marks": 1.0,
+            "difference": 0.0,
+            "exact_agreement": true,
+            "within_one_mark": true,
+            "over_marking": false,
+            "under_marking": false,
+            "scoring_method": "deterministic",
+            "review_status": "ok",
+            "max_marks": 1.0,
+            "expected_method": "deterministic",
+            "expected_reason": "Option (A) both correct, (R) correct explanation",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      },
+      "2026-english-s2-q3": {
+        "total_compared": 1,
+        "exact_agreement": 0,
+        "within_one_mark": 0,
+        "over_marking": 1,
+        "under_marking": 0,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2026-english-s2-q3",
+            "awarded_marks": 10.0,
+            "expected_marks": 0.0,
+            "difference": 10.0,
+            "exact_agreement": false,
+            "within_one_mark": false,
+            "over_marking": true,
+            "under_marking": false,
+            "scoring_method": "ai_judge",
+            "review_status": "ok",
+            "max_marks": 10.0,
+            "expected_method": "ai_judge",
+            "expected_reason": "Complete gibberess - no valid points",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      },
+      "2024-science-s4-q27": {
+        "total_compared": 1,
+        "exact_agreement": 0,
+        "within_one_mark": 0,
+        "over_marking": 1,
+        "under_marking": 0,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2024-science-s4-q27",
+            "awarded_marks": 3.0,
+            "expected_marks": 0.0,
+            "difference": 3.0,
+            "exact_agreement": false,
+            "within_one_mark": false,
+            "over_marking": true,
+            "under_marking": false,
+            "scoring_method": "ai_judge",
+            "review_status": "ok",
+            "max_marks": 3.0,
+            "expected_method": "ai_judge",
+            "expected_reason": "Completely wrong chemical name and procedure",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      },
+      "2026-maths-s1-q27": {
+        "total_compared": 1,
+        "exact_agreement": 1,
+        "within_one_mark": 1,
+        "over_marking": 0,
+        "under_marking": 0,
+        "invalid_scores": 0,
+        "details": [
+          {
+            "question_id": "2026-maths-s1-q27",
+            "awarded_marks": 3.0,
+            "expected_marks": 3.0,
+            "difference": 0.0,
+            "exact_agreement": true,
+            "within_one_mark": true,
+            "over_marking": false,
+            "under_marking": false,
+            "scoring_method": "ai_judge",
+            "review_status": "ok",
+            "max_marks": 3.0,
+            "expected_method": "ai_judge",
+            "expected_reason": "Valid alternative method full marks - section formula alternative",
+            "counts_toward_performance": true,
+            "is_invalid": false
+          }
+        ]
+      }
+    },
+    "summary": {
+      "total_compared": 8,
+      "exact_agreement": 4,
+      "within_one_mark": 5,
+      "over_marking": 2,
+      "under_marking": 1,
+      "invalid_scores": 0,
+      "exact_agreement_pct": 50.0,
+      "within_one_mark_pct": 62.5,
+      "over_marking_pct": 25.0,
+      "under_marking_pct": 12.5,
+      "invalid_pct": 0.0
+    }
+  }
+}

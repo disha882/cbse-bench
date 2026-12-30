@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s1-q10",
+    "job": "98de1dc5a8e635398f18a135a777ff1caf6ee0875f3d653578d2df6c46d87e01",
+    "candidate": "1494f6386f65664916ae354878a7391edb6b70650bc4b00ffa2726389da0f651",
+    "prompt_sha256": "8ca5a4d832adbbd9f9cda9583d880913b072ff045f1058c6e51db7b85f37e0d9",
+    "request": "2b30e995ed7662e84adc5f21c5a3dbc79931ab68713b2eb133455aac4b2aabc8",
+    "reserved": 5419,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s1-q10",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "The main function of the diaphragm is to flatten during inhalation, which expands the chest cavity and draws the air into the lungs / helps in breathing.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Flattens during inhalation, expands cavity, draws air into lungs"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "It is located at the base of chest cavity.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Located at base of thoracic (chest) cavity"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1086,
+      "completion_tokens": 107,
+      "total_tokens": 1193,
+      "cost": 9.3809e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.3809e-05,
+      "gateway_cost": 9.3809e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:03:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Flattens during inhalation, expands cavity, draws air into lungs\",\"evidence\":\"**Function:** The diaphragm is a dome-shaped muscle that contracts and flattens during inhalation, increasing the volume of the thoracic cavity and lowering the air pressure to draw air into the lungs. During exhalation, it relaxes and returns to its dome shape, pushing air out.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Located at base of thoracic (chest) cavity\",\"evidence\":\"**Location:** It is present at the base of the thoracic cavity, separating the thoracic cavity from the abdominal cavity.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0bebc01868b86e8333e9c5019e03476d24d9a4f8e082456fe23aba5abb7d131f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9c638b6f28553f1a678fd9007f68975a6bde870193b585ecd511a2c67c5e2842",
+      "answer_sha256": "4127f705aabb582f5c5674ef46258e41188d71b40a9cb90e0cde786f727d1aae",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2b30e995ed7662e84adc5f21c5a3dbc79931ab68713b2eb133455aac4b2aabc8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "b60b8c484a99230670dc6beca023ffe49b0a932d8e18d9b2f81cb37b52200d24"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM97XBQN8PT56B4NQBZKA04",
+    "object": "chat.completion",
+    "created": 1798124600,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Flattens during inhalation, expands cavity, draws air into lungs\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Located at base of thoracic (chest) cavity\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124598703,
+                        "endTime": 1798124600040,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ece5d02da72132ace6760673810d34b1",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000093809",
+              "marketCost": "0.000093809",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000093809",
+              "inferenceCost": "0.000093809",
+              "inputInferenceCost": "0.00007059",
+              "outputInferenceCost": "0.000023219",
+              "generationId": "gen_01MAM97XBQN8PT56B4NQBZKA04"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1086,
+      "completion_tokens": 107,
+      "total_tokens": 1193,
+      "cost": 9.3809e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.3809e-05,
+      "gateway_cost": 9.3809e-05
+    },
+    "system_fingerprint": "fp_fk6vizdopw",
+    "generationId": "gen_01MAM97XBQN8PT56B4NQBZKA04"
+  }
+}

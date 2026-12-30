@@ -1,0 +1,96 @@
+{
+  "provider": "cloudflare",
+  "model": "@cf/google/gemma-4-26b-a4b-it",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "data\\recovery\\ea465_v7_missing_candidates_20261221_v1\\benchmarks\\gemma-4-26b__cf_heldout.jsonl",
+  "benchmark_hash": "dbe11a8155e7bc23aaa926fe7827e21e4efa33ab19ca284ec7ee17e2e4fee974",
+  "started_at": "2026-12-26T10:32:12.076065+00:00",
+  "max_output_tokens": 4096,
+  "max_retries": 2,
+  "temperature": 0.0,
+  "reasoning_effort": null,
+  "thinking_level": null,
+  "generation_config": {
+    "provider": "cloudflare",
+    "model": "@cf/google/gemma-4-26b-a4b-it",
+    "temperature": 0.0,
+    "max_output_tokens": 4096,
+    "reasoning_effort": null,
+    "base_url": null,
+    "openrouter_upstream_provider": null,
+    "quota_account": null,
+    "revalidate_cached_provider_quota_once": false
+  },
+  "zero_budget": true,
+  "track_usage_only": false,
+  "cross_run_resume": false,
+  "quota_limits": {
+    "rpm": null,
+    "tpm": null,
+    "rpd": null,
+    "tpd": null
+  },
+  "rejection_source": null,
+  "quota_scope": null,
+  "quota_date": null,
+  "provider_error_code": null,
+  "provider_error_message": null,
+  "http_request_attempted": null,
+  "next_retry_at": null,
+  "neuron_rates": {
+    "@cf/zai-org/glm-4.7-flash": {
+      "input": 5500,
+      "output": 36400
+    },
+    "@cf/nvidia/nemotron-3-120b-a12b": {
+      "input": 45455,
+      "output": 136364
+    },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": {
+      "input": 24545,
+      "output": 77273
+    },
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+      "input": 31876,
+      "output": 50488
+    },
+    "@cf/google/gemma-4-26b-a4b-it": {
+      "input": 25000,
+      "output": 80000
+    }
+  },
+  "finished_at": "2026-12-26T10:36:08.983836+00:00",
+  "processed_this_run": 3,
+  "completed_total": 3,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 12827,
+  "usage_totals": {
+    "questions": 3,
+    "requests": 3,
+    "successes": 0,
+    "errors": 0,
+    "empties": 3,
+    "prompt_tokens": 539,
+    "completion_tokens": 12288,
+    "total_tokens": 12827,
+    "latency_ms": 231819,
+    "finish_reasons": {
+      "length": 3
+    },
+    "estimated_neurons": {
+      "input": 13.475,
+      "output": 983.04,
+      "total": 996.5150000000001
+    }
+  },
+  "cumulative_neurons": 996.5150000000001,
+  "stopped_reason": null,
+  "successful_total": 0,
+  "failed_total": 3,
+  "missing_total": 0,
+  "truncated_total": 3
+}

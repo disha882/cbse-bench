@@ -1,0 +1,350 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "gpt-oss-20b__2025-maths-s4-q32",
+    "job": "3d8c6b38cefc507c070f3433c30cddf2af3c947a4408c57aeb35ffd9d54ca04e",
+    "candidate": "0994eba0949f7377721a022afaf7c885a1de11d3f893e813321a07b327bb6d33",
+    "prompt_sha256": "608f5039ffb90f10e240c76109a8307d9a0e394ae808e33eecd760806bbf515d",
+    "request": "b5962d552c57b76b8bafc365d18146291adb76b0d16cd51d8f2788f98f1b1f90",
+    "reserved": 1657,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261221_v1/gpt-oss-20b/main/answers.jsonl",
+    "answer_sha256": "79c7883f65da453a04f8130536c075dbd928890dd5cd275ef341516b08a0a4d0",
+    "candidate_row_sha256": "0994eba0949f7377721a022afaf7c885a1de11d3f893e813321a07b327bb6d33",
+    "rubric_sha256": "f842fd27248d43b272ccde137fd11e9e80a4d7faee2108fde3e32b0510f1daf2",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "valid",
+  "grade": {
+    "question_id": "2025-maths-s4-q32",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let the length of shortest side be x m, longest side = (x+4) m, third side = (x+2) m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Shortest side a, longest a+4, third a+2 correctly set up"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Setting up equation \\((x+4)^2 = x^2 + (x+2)^2\\) and solving to get x = 6",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Pythagoras equation set up and solved to get a=6"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Sides are 6 m, 8 m and 10 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sides 6, 8, 10 m stated"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Area = 24 m^2",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Area = 24 m^2 shown"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Perimeter = 24 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Perimeter = 24 m shown"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "Difference = 0",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Difference = 0 computed"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "Simplifying the given equation to standard quadratic form \\(2x^2 - 19x + 42 = 0\\)",
+        "marks": 3.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part B not attempted"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "Solving to get roots \\(x = 6\\) or \\(x = \\frac{7}{2}\\)",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part B not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1794,
+      "completion_tokens": 345,
+      "total_tokens": 2139,
+      "cost": 0.000191475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000191475,
+      "gateway_cost": 0.000191475
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T08:45:48Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Shortest side a, longest a+4, third a+2 correctly set up\",\"evidence\":\"\\\\text{longest side}=a+4,\\\\qquad \\\\text{third side}=a+4-2=a+2\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Pythagoras equation set up and solved to get a=6\",\"evidence\":\"a^{2}+(a+2)^{2}=(a+4)^{2}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sides 6, 8, 10 m stated\",\"evidence\":\"\\\\boxed{6\\\\ \\\\text{m},\\\\; 8\\\\ \\\\text{m},\\\\; 10\\\\ \\\\text{m}}\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Area = 24 m^2 shown\",\"evidence\":\"A=\\\\frac12 \\\\times 6 \\\\times 8 = 24\\\\ \\\\text{m}^2\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Perimeter = 24 m shown\",\"evidence\":\"P=6+8+10=24\\\\ \\\\text{m}\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Difference = 0 computed\",\"evidence\":\"|A-P|=|24-24|=0\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part B not attempted\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part B not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 64,
+          "end": 122,
+          "quote": "\\text{longest side}=a+4,\\qquad \\text{third side}=a+4-2=a+2"
+        },
+        {
+          "start": 198,
+          "end": 223,
+          "quote": "a^{2}+(a+2)^{2}=(a+4)^{2}"
+        },
+        {
+          "start": 405,
+          "end": 455,
+          "quote": "\\boxed{6\\ \\text{m},\\; 8\\ \\text{m},\\; 10\\ \\text{m}}"
+        },
+        {
+          "start": 470,
+          "end": 514,
+          "quote": "A=\\frac12 \\times 6 \\times 8 = 24\\ \\text{m}^2"
+        },
+        {
+          "start": 534,
+          "end": 555,
+          "quote": "P=6+8+10=24\\ \\text{m}"
+        },
+        {
+          "start": 604,
+          "end": 619,
+          "quote": "|A-P|=|24-24|=0"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-maths-s4-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e1dfe82f80885b22b335ef211bd4eb67ec7426019a6b9d6a38da591748db0737",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "f842fd27248d43b272ccde137fd11e9e80a4d7faee2108fde3e32b0510f1daf2",
+      "answer_sha256": "79c7883f65da453a04f8130536c075dbd928890dd5cd275ef341516b08a0a4d0",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b5962d552c57b76b8bafc365d18146291adb76b0d16cd51d8f2788f98f1b1f90",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a92b6237f0751cd3badc373a5de22be7d0a10330803acce368765f1cb1ec7d28"
+    }
+  },
+  "response": {
+    "id": "gen_01MARRE092RKR8ADKD2MZKFG2N",
+    "object": "chat.completion",
+    "created": 1798274749,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Shortest side a, longest a+4, third a+2 correctly set up\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Pythagoras equation set up and solved to get a=6\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"Sides 6, 8, 10 m stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0026\",\"reason\":\"Area = 24 m^2 shown\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0030\",\"reason\":\"Perimeter = 24 m shown\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0034\",\"reason\":\"Difference = 0 computed\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part B not attempted\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part B not attempted\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798274744634,
+                        "endTime": 1798274749165,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "8edf0b8de9e58b81ade233382fe59efc",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000191475",
+              "marketCost": "0.000191475",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000191475",
+              "inferenceCost": "0.000191475",
+              "inputInferenceCost": "0.00011661",
+              "outputInferenceCost": "0.000074865",
+              "generationId": "gen_01MARRE092RKR8ADKD2MZKFG2N"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1794,
+      "completion_tokens": 345,
+      "total_tokens": 2139,
+      "cost": 0.000191475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000191475,
+      "gateway_cost": 0.000191475
+    },
+    "system_fingerprint": "fp_a2ez7rgrqd",
+    "generationId": "gen_01MARRE092RKR8ADKD2MZKFG2N"
+  }
+}

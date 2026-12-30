@@ -1,0 +1,582 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-english-s2-q11",
+    "job": "9cc8a5e891103d6a656960571dd4162bdf9ec0af6233e5bb19b719d7851dcc67",
+    "candidate": "3439e75ad42e6683adeadaa225cd071a3935688f2a433d4354daeb2ea660283f",
+    "prompt_sha256": "75d38902f1e65834789c4c3ce81bfef4e898c9f4d9956095d1bd00f345bd8592",
+    "request": "9b9fcc446f25c0fffefc324681c2e01bea4289b5066d62dc67676179df770d36",
+    "reserved": 5232,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-english-s2-q11",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Hugely fat like bloated sausage",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Describes Tricki as half-starved mongrel; scheme requires fat like bloated sausage. Wrong content. REVIEW:"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Eyes blood shot and rheumy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of bloodshot rheumy eyes."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Moves lethargically",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No lethargic movement described."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Overfed, suffers from vomiting",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No overfeeding/vomiting; says ate scraps instead."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Before surgery: Problem in breathing",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No breathing problem mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: A lithe and hard muscled animal",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Says healthy/strong but not lithe and hard-muscled as per scheme. REVIEW:"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: Active",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States Tricki became active after care."
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: Glossy and shiny",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No glossy/shiny coat mentioned."
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "a",
+        "step": "After surgery: Alert and excited",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Confident/affectionate stated but not alert and excited. REVIEW:"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Controlled diet",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Fed properly mentioned but no controlled diet point."
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: No overfeeding",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of stopping overfeeding."
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Regular exercise",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Regular exercise explicitly mentioned."
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Environment - as played with other dogs",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No playing with other dogs."
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Used to fight to have his meal",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No fighting for meal mentioned."
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Involved in friendly scrimmages",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No friendly scrimmages mentioned."
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "a",
+        "step": "Role of proper care, discipline and environment: Lost weight, became healthy, regained his health",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Became healthy, regained health stated."
+      },
+      {
+        "step_index": 16,
+        "part": "",
+        "choice": "b",
+        "step": "Think tank considered himself genius, most brilliant in universe",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      },
+      {
+        "step_index": 17,
+        "part": "",
+        "choice": "b",
+        "step": "Expected others to flatter him",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      },
+      {
+        "step_index": 18,
+        "part": "",
+        "choice": "b",
+        "step": "Looks down the people on the earth",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      },
+      {
+        "step_index": 19,
+        "part": "",
+        "choice": "b",
+        "step": "Constantly boasts his technological superiority",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      },
+      {
+        "step_index": 20,
+        "part": "",
+        "choice": "b",
+        "step": "When misunderstood books as weapons panicked but refused to accept his fault.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      },
+      {
+        "step_index": 21,
+        "part": "",
+        "choice": "b",
+        "step": "His arrogance collapses when misunderstands the rhymes, shows wisdom and wit are stronger than power",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      },
+      {
+        "step_index": 22,
+        "part": "",
+        "choice": "b",
+        "step": "Took credit away from Noodle for his intelligent outputs",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      },
+      {
+        "step_index": 23,
+        "part": "",
+        "choice": "b",
+        "step": "Shows arrogance and superiority but cannot win the power of mind or wit",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2079,
+      "completion_tokens": 1310,
+      "total_tokens": 3389,
+      "cost": 0.000419405,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000419405,
+      "gateway_cost": 0.000419405
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:17:37Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Describes Tricki as half-starved mongrel; scheme requires fat like bloated sausage. Wrong content. REVIEW:\",\"evidence\":\"Before his stay at the surgery, Tricki was a neglected, half-starved mongrel with a mangled face and a festering wound. He roamed the streets, ate scraps, wore no collar, and was feared and disliked. He was timid, unhappy and undisciplined.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of bloodshot rheumy eyes.\",\"evidence\":\"Before his stay at the surgery, Tricki was a neglected, half-starved mongrel with a mangled face and a festering wound. He roamed the streets, ate scraps, wore no collar, and was feared and disliked. He was timid, unhappy and undisciplined.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No lethargic movement described.\",\"evidence\":\"Before his stay at the surgery, Tricki was a neglected, half-starved mongrel with a mangled face and a festering wound. He roamed the streets, ate scraps, wore no collar, and was feared and disliked. He was timid, unhappy and undisciplined.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No overfeeding/vomiting; says ate scraps instead.\",\"evidence\":\"Before his stay at the surgery, Tricki was a neglected, half-starved mongrel with a mangled face and a festering wound. He roamed the streets, ate scraps, wore no collar, and was feared and disliked. He was timid, unhappy and undisciplined.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No breathing problem mentioned.\",\"evidence\":\"Before his stay at the surgery, Tricki was a neglected, half-starved mongrel with a mangled face and a festering wound. He roamed the streets, ate scraps, wore no collar, and was feared and disliked. He was timid, unhappy and undisciplined.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Says healthy/strong but not lithe and hard-muscled as per scheme. REVIEW:\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States Tricki became active after care.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No glossy/shiny coat mentioned.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Confident/affectionate stated but not alert and excited. REVIEW:\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Fed properly mentioned but no controlled diet point.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of stopping overfeeding.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Regular exercise explicitly mentioned.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No playing with other dogs.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No fighting for meal mentioned.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No friendly scrimmages mentioned.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":15,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Became healthy, regained health stated.\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":23,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":24,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Coherent, well-organised expression within word limit, though content is inaccurate. REVIEW:\",\"evidence\":\"The contrast shows that care restores his health, but discipline and a loving, secure environment complete his recovery, giving him confidence and belonging.\"},{\"item\":25,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Content does not match the actual story; factual accuracy fails.\",\"evidence\":\"Before his stay at the surgery, Tricki was a neglected, half-starved mongrel with a mangled face and a festering wound. He roamed the streets, ate scraps, wore no collar, and was feared and disliked. He was timid, unhappy and undisciplined.\"},{\"item\":26,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":27,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (b) not attempted.\",\"evidence\":null},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Content is from a different/wrong narrative; no other relevant point credit. REVIEW:\",\"evidence\":\"After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 9,
+          "end": 249,
+          "quote": "Before his stay at the surgery, Tricki was a neglected, half-starved mongrel with a mangled face and a festering wound. He roamed the streets, ate scraps, wore no collar, and was feared and disliked. He was timid, unhappy and undisciplined."
+        },
+        {
+          "start": 251,
+          "end": 582,
+          "quote": "After Dr and Mrs Saigal took him in, he was bathed, fed properly, and his wound was stitched and treated with medicine. He was given a collar, a name, regular exercise and gentle training in discipline. Gradually, Tricki became healthy, strong, active, confident and affectionate, and even saved the doctor's son from a fatal fall."
+        },
+        {
+          "start": 584,
+          "end": 741,
+          "quote": "The contrast shows that care restores his health, but discipline and a loving, secure environment complete his recovery, giving him confidence and belonging."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s2-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "55803836756e8e873404f28f9cadd83e3bd449a922ef66fbc3960a239883748b",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9001cbce05173c2bb4966d787c6c2c2147194a2e957c8b670594df810b852ed7",
+      "answer_sha256": "cd67a54ca00f8f35752bfd8123d1ce6b9b5d5f0690850add18688e68c17cccab",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "9b9fcc446f25c0fffefc324681c2e01bea4289b5066d62dc67676179df770d36",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "108efc08fb8124fbf9f41684abc2867e2da32563dba0518c08b34bab437df4d9"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGXK3A0XJ0GPSSMF83VP9C",
+    "object": "chat.completion",
+    "created": 1798132657,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Describes Tricki as half-starved mongrel; scheme requires fat like bloated sausage. Wrong content. REVIEW:\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"No mention of bloodshot rheumy eyes.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"No lethargic movement described.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"No overfeeding/vomiting; says ate scraps instead.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"No breathing problem mentioned.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Says healthy/strong but not lithe and hard-muscled as per scheme. REVIEW:\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States Tricki became active after care.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No glossy/shiny coat mentioned.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Confident/affectionate stated but not alert and excited. REVIEW:\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Fed properly mentioned but no controlled diet point.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No mention of stopping overfeeding.\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Regular exercise explicitly mentioned.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No playing with other dogs.\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No fighting for meal mentioned.\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No friendly scrimmages mentioned.\"},{\"item\":15,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Became healthy, regained health stated.\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":23,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":24,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Coherent, well-organised expression within word limit, though content is inaccurate. REVIEW:\"},{\"item\":25,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Content does not match the actual story; factual accuracy fails.\"},{\"item\":26,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":27,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (b) not attempted.\"},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Content is from a different/wrong narrative; no other relevant point credit. REVIEW:\"}]}]}",
+          "reasoning": "Wrong story \u2014 Tricki described as from different story (actually \"The Triumph of Surgery\" Tricki is a fat dog; candidate describes a stray mongrel \u2014 wrong content). Choice (a) attempted but points don't match scheme. Rubric: expression/accuracy \u2014 content wrong, so accuracy no; expression maybe? Content is fabricated/wrong story, so expression credit questionable. I'll award expression? The writing is coherent but content incorrect; accuracy fails. Expression could still get marks for language, but risky \u2014 flag REVIEW. I'll award expression 2? Safer: award expression true (language coherent), accuracy false. Content points all false.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Wrong story \u2014 Tricki described as from different story (actually \"The Triumph of Surgery\" Tricki is a fat dog; candidate describes a stray mongrel \u2014 wrong content). Choice (a) attempted but points don't match scheme. Rubric: expression/accuracy \u2014 content wrong, so accuracy no; expression maybe? Content is fabricated/wrong story, so expression credit questionable. I'll award expression? The writing is coherent but content incorrect; accuracy fails. Expression could still get marks for language, but risky \u2014 flag REVIEW. I'll award expression 2? Safer: award expression true (language coherent), accuracy false. Content points all false.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132649104,
+                        "endTime": 1798132657975,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f4ef4d5724ae0348cadc1420d8947598",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000419405",
+              "marketCost": "0.000419405",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000419405",
+              "inferenceCost": "0.000419405",
+              "inputInferenceCost": "0.000135135",
+              "outputInferenceCost": "0.00028427",
+              "generationId": "gen_01MAMGXK3A0XJ0GPSSMF83VP9C"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2079,
+      "completion_tokens": 1310,
+      "total_tokens": 3389,
+      "cost": 0.000419405,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000419405,
+      "gateway_cost": 0.000419405
+    },
+    "system_fingerprint": "fp_8cx5sf05dp",
+    "generationId": "gen_01MAMGXK3A0XJ0GPSSMF83VP9C"
+  }
+}

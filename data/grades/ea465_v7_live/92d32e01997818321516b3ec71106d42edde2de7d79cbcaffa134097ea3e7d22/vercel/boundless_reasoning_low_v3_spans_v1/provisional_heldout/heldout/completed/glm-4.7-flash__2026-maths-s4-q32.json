@@ -1,0 +1,373 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s4-q32",
+    "job": "e4f7c0965e835720cc9acdf9621d0d3855bb930c676e75b8f4755aeb0035bc61",
+    "candidate": "d5d91be7ce0d801402bb0d23fe1377d8798f0cea49fd6df680ec392d8e623193",
+    "prompt_sha256": "7d90d184674a172cdf443af2b651f04dcfc8cd46e3c703bef60848c6054c7652",
+    "request": "d37f4a51385045f4c8e5af27bffb285eeb249b0caa6b8de7616ae3277d256985",
+    "reserved": 5966,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q32",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let original duration of the tour be x days. \\therefore Daily expense is \u20b9 \\frac{5400}{x}",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Variables defined; daily expense via xy=5400, equivalent to 5400/x"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "According to the question, \\frac{5400}{x} - \\frac{5400}{x+5} = 180 \\implies x^2 + 5x - 150 = 0",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Derives x^2+5x-150=0 via valid alternative method"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies (x+15)(x-10) = 0 \\implies x = -15, 10",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "(x+15)(x-10)=0, x=10 or -15"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\because x \\neq -15 \\therefore x = 10",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Rejects negative root, x=10"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "\\therefore Original duration of tour is 10 days and daily expense is \u20b9 540.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Duration 10 days, expense \u20b9540"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Let the original length of cloth be x metre. \\therefore Original cost is \u20b9 \\frac{2100}{x} per metre.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "According to the question, \\frac{2100}{x} - \\frac{2100}{x+2} = 120 \\implies x^2 + 2x - 35 = 0",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "\\implies (x+7)(x-5) = 0 \\implies x = -7, 5",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "\\because x \\neq -7 \\therefore x = 5",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "\\therefore The original price of cloth per metre is \u20b9 420 and original length is 5 m.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2054,
+      "completion_tokens": 485,
+      "total_tokens": 2539,
+      "cost": 0.000238755,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000238755,
+      "gateway_cost": 0.000238755
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:01:08Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Variables defined; daily expense via xy=5400, equivalent to 5400/x\",\"evidence\":\"Let the original duration of the tour be $x$ days and the original daily expense be \u20b9 $y$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Derives x^2+5x-150=0 via valid alternative method\",\"evidence\":\"$$x^2 + 5x - 150 = 0$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"(x+15)(x-10)=0, x=10 or -15\",\"evidence\":\"$$(x + 15)(x - 10) = 0$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Rejects negative root, x=10\",\"evidence\":\"Since the duration cannot be negative, $x = 10$.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Duration 10 days, expense \u20b9540\",\"evidence\":\"The original duration of the tour was **10 days** and the original daily expense was **\u20b9 540**.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 9,
+          "end": 99,
+          "quote": "Let the original duration of the tour be $x$ days and the original daily expense be \u20b9 $y$."
+        },
+        {
+          "start": 857,
+          "end": 879,
+          "quote": "$$x^2 + 5x - 150 = 0$$"
+        },
+        {
+          "start": 915,
+          "end": 939,
+          "quote": "$$(x + 15)(x - 10) = 0$$"
+        },
+        {
+          "start": 968,
+          "end": 1016,
+          "quote": "Since the duration cannot be negative, $x = 10$."
+        },
+        {
+          "start": 1109,
+          "end": 1204,
+          "quote": "The original duration of the tour was **10 days** and the original daily expense was **\u20b9 540**."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4bb5db118cf0d6bd69e7380ead427597a0e6b90dbc31c283f957d8b7d03bca54",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "035c6eadeaf0662da560a4047f83f4a92998ff67187e58c5edc6bd46317fe277",
+      "answer_sha256": "235a66b4e45fdbc9c133d2ca5f55065cce082d4a26d63d8b3c4980d5f742ddf9",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d37f4a51385045f4c8e5af27bffb285eeb249b0caa6b8de7616ae3277d256985",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "57fb61ee9880d4094c7e33b367a6687b09c098c0819a69b8cdb9687412177940"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM93V2Q5A7NQFYCDWW5TRGY",
+    "object": "chat.completion",
+    "created": 1798124469,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Variables defined; daily expense via xy=5400, equivalent to 5400/x\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"Derives x^2+5x-150=0 via valid alternative method\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"(x+15)(x-10)=0, x=10 or -15\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"Rejects negative root, x=10\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0030\",\"reason\":\"Duration 10 days, expense \u20b9540\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"}]}]}",
+          "reasoning": "Part (a) done fully via alternative method. Award items 0-4. Item 0: variable defined, daily expense as 5400/x \u2014 candidate used xy=5400, equivalent. Award. Items 1-4 all demonstrated.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a) done fully via alternative method. Award items 0-4. Item 0: variable defined, daily expense as 5400/x \u2014 candidate used xy=5400, equivalent. Award. Items 1-4 all demonstrated.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124465304,
+                        "endTime": 1798124469161,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "4ef1668698cbfbca1f05ae736cd5c5dc",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000238755",
+              "marketCost": "0.000238755",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000238755",
+              "inferenceCost": "0.000238755",
+              "inputInferenceCost": "0.00013351",
+              "outputInferenceCost": "0.000105245",
+              "generationId": "gen_01MAM93V2Q5A7NQFYCDWW5TRGY"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2054,
+      "completion_tokens": 485,
+      "total_tokens": 2539,
+      "cost": 0.000238755,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000238755,
+      "gateway_cost": 0.000238755
+    },
+    "system_fingerprint": "fp_s8406bmsg8",
+    "generationId": "gen_01MAM93V2Q5A7NQFYCDWW5TRGY"
+  }
+}

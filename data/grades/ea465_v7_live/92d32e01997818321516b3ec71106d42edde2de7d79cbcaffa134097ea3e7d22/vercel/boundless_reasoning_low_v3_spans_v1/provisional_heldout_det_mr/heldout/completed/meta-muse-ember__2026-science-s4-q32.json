@@ -1,0 +1,219 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_det_mr",
+    "name": "meta-muse-ember__2026-science-s4-q32",
+    "job": "e803eab7ac677fde01065e5e22baec3b8e19edfe82edf02cd1851d73915a4ccc",
+    "candidate": "646418b56faf7fe4c77afa7e559fca2767105ea5e195c71e226301398840ee00",
+    "rubric_sha256": "f0f248500dd78ba7d969e418c8052e897c1c76d28c030a27b4270a2aa3a80ebb",
+    "request": "2bf51e45322e25f79fba03033d89150ca6d012c8f1f499507536b62ef158e289",
+    "reserved": 1288710,
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "teacher_validation_required_for_display": false,
+  "v7_prior_status": "valid",
+  "v7_prior_method": "deterministic",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q32",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 1.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(A) / Both Assertion (A) and Reason (R) both are true, and Reason (R) is the correct explanation of Assertion",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct option (c): A true, R false; matches scheme answer."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 135,
+      "total_tokens": 1141,
+      "cost": 9.4685e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 70,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.4685e-05,
+      "gateway_cost": 9.4685e-05
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T12:50:00Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct option (c): A true, R false; matches scheme answer.\",\"evidence\":\"(c) A is true but R is false\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "70711700e3516cb5aafb6925a7d86db332560e1377b7cae2a8531f8b7067c162",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f0f248500dd78ba7d969e418c8052e897c1c76d28c030a27b4270a2aa3a80ebb",
+      "answer_sha256": "2a4c6df1a2b2efc43c85bc22137daad3731e987bc85b4ee4eced4d50be2d8b7c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2bf51e45322e25f79fba03033d89150ca6d012c8f1f499507536b62ef158e289",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e93bc34e0f9332b741c288d0c43221cc7f871f11cb4ca817c91fe99f2dc4b6bd"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPM0FQ82ZTWTQKQZ37AP49R",
+    "object": "chat.completion",
+    "created": 1798203000,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correct option (c): A true, R false; matches scheme answer.\"}]}]}",
+          "reasoning": "A is true, R is false (compass north points toward magnet's north pole... actually near the magnet, compass north is attracted to south pole; but \"always points towards south pole when brought close\" \u2014 near north pole of magnet, compass south points toward it. R is false). Correct answer (c). Candidate chose (c). Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "A is true, R is false (compass north points toward magnet's north pole... actually near the magnet, compass north is attracted to south pole; but \"always points towards south pole when brought close\" \u2014 near north pole of magnet, compass south points toward it. R is false). Correct answer (c). Candidate chose (c). Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798202998522,
+                        "endTime": 1798203000097,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "19a91da4e46b2eca90acdf5a88169989",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000094685",
+              "marketCost": "0.000094685",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000094685",
+              "inferenceCost": "0.000094685",
+              "inputInferenceCost": "0.00006539",
+              "outputInferenceCost": "0.000029295",
+              "generationId": "gen_01MAPM0FQ82ZTWTQKQZ37AP49R"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 135,
+      "total_tokens": 1141,
+      "cost": 9.4685e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 70,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 9.4685e-05,
+      "gateway_cost": 9.4685e-05
+    },
+    "system_fingerprint": "fp_ce3g0qbms1",
+    "generationId": "gen_01MAPM0FQ82ZTWTQKQZ37AP49R"
+  }
+}

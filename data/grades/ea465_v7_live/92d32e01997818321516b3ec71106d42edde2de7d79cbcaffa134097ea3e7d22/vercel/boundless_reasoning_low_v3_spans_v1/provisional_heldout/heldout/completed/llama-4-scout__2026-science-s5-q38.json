@@ -1,0 +1,397 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-science-s5-q38",
+    "job": "63027a42300a2730b81fd63c1df5e1c18665f5576096d697247f3eb4e0436d84",
+    "candidate": "588188e49a26eaa0c2f2d06d42b313b64d27dfeefa6544ea848fc5e6489e315c",
+    "prompt_sha256": "6038fac9a86982fe0910b46d71e4d22339fe5ba7f4d5e3a030adb060d56384f0",
+    "request": "39f316204c2498b9ca1054a6df0cd8d5aee8f72766f70a4205c4020c4c882ff8",
+    "reserved": 5308,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q38",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Ammeter reading becomes $X/2$ / halved",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Shows I2 = X/2 with valid working"
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Ammeter reading becomes $2X$ / doubled",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Shows I3 = 2X with valid working"
+      },
+      {
+        "step_index": 2,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Resistivity is equal to electrical resistance of a conductor of unit length and unit area of cross section.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Resistance per unit length per unit area definition; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "SI unit = $\\Omega\\text{ m}$ / ohm metre",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "SI unit \u03a9m given; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Resistivity of an alloy is higher than its constituent metals.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Alloy resistivity higher than constituent metals; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)(i)",
+        "choice": "b",
+        "step": "It has high melting point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "High melting point stated (OR branch); not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)(ii)",
+        "choice": "b",
+        "step": "The resistivity of an alloy is generally higher than that of its constituent metals. / Alloys do not oxidise (burn) readily at high temperatures.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Alloy higher resistivity stated (OR branch); not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2305,
+      "completion_tokens": 335,
+      "total_tokens": 2640,
+      "cost": 0.00022252,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00022252,
+      "gateway_cost": 0.00022252
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:43:04Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Shows I2 = X/2 with valid working\",\"evidence\":\"\\\\[I_2 = \\\\frac{I_1R_1}{R_2} = \\\\frac{I_1R_1}{2R_1} = \\\\frac{I_1}{2} = \\\\frac{X}{2}\\\\]\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Shows I3 = 2X with valid working\",\"evidence\":\"\\\\[I_3 = \\\\frac{I_1R_1}{R_3} = \\\\frac{I_1R_1}{\\\\frac{1}{2}R_1} = 2I_1 = 2X\\\\]\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Resistance per unit length per unit area definition\",\"evidence\":\"Resistivity \\\\(\\\\rho\\\\) is a measure of the resistance of a material of a given size. It is defined as the resistance per unit length per unit cross-sectional area. The SI unit of resistivity is \\\\(\\\\Omega m\\\\).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"SI unit \u03a9m given\",\"evidence\":\"Resistivity \\\\(\\\\rho\\\\) is a measure of the resistance of a material of a given size. It is defined as the resistance per unit length per unit cross-sectional area. The SI unit of resistivity is \\\\(\\\\Omega m\\\\).\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Alloy resistivity higher than constituent metals\",\"evidence\":\"The resistivity of an alloy is generally higher than that of its constituent metals.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"High melting point stated (OR branch)\",\"evidence\":\"(i) Tungsten is used for making the filament of electric lamps because it has a high melting point and high resistivity.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Alloy higher resistivity stated (OR branch)\",\"evidence\":\"(ii) Conductors of bread-toasters are made of an alloy rather than a pure metal because alloys have higher resistivity than pure metals and are less likely to melt when heated.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 1280,
+          "end": 1485,
+          "quote": "Resistivity \\(\\rho\\) is a measure of the resistance of a material of a given size. It is defined as the resistance per unit length per unit cross-sectional area. The SI unit of resistivity is \\(\\Omega m\\)."
+        },
+        {
+          "start": 1486,
+          "end": 1570,
+          "quote": "The resistivity of an alloy is generally higher than that of its constituent metals."
+        }
+      ],
+      "b": [
+        {
+          "start": 1630,
+          "end": 1750,
+          "quote": "(i) Tungsten is used for making the filament of electric lamps because it has a high melting point and high resistivity."
+        },
+        {
+          "start": 1751,
+          "end": 1927,
+          "quote": "(ii) Conductors of bread-toasters are made of an alloy rather than a pure metal because alloys have higher resistivity than pure metals and are less likely to melt when heated."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Shows I2 = X/2 with valid working",
+        "evidence": "\\[I_2 = \\frac{I_1R_1}{R_2} = \\frac{I_1R_1}{2R_1} = \\frac{I_1}{2} = \\frac{X}{2}\\]"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Shows I3 = 2X with valid working",
+        "evidence": "\\[I_3 = \\frac{I_1R_1}{R_3} = \\frac{I_1R_1}{\\frac{1}{2}R_1} = 2I_1 = 2X\\]"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Resistance per unit length per unit area definition",
+        "evidence": "Resistivity \\(\\rho\\) is a measure of the resistance of a material of a given size. It is defined as the resistance per unit length per unit cross-sectional area. The SI unit of resistivity is \\(\\Omega m\\)."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "SI unit \u03a9m given",
+        "evidence": "Resistivity \\(\\rho\\) is a measure of the resistance of a material of a given size. It is defined as the resistance per unit length per unit cross-sectional area. The SI unit of resistivity is \\(\\Omega m\\)."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Alloy resistivity higher than constituent metals",
+        "evidence": "The resistivity of an alloy is generally higher than that of its constituent metals."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "High melting point stated (OR branch)",
+        "evidence": "(i) Tungsten is used for making the filament of electric lamps because it has a high melting point and high resistivity."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Alloy higher resistivity stated (OR branch)",
+        "evidence": "(ii) Conductors of bread-toasters are made of an alloy rather than a pure metal because alloys have higher resistivity than pure metals and are less likely to melt when heated."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q38"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "815c647b6454e6af984d220fd1659e5436b9a5b7232d544565f30a41b97deb6a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "246ff8e6ab70ec1e4ae6b181f371567d9c74685aaa5c2288523f6855efaf2495",
+      "answer_sha256": "62b5ea5d977b0b26ddd0cdfbea3229f188650b0d91f3d322efa3a3f60862248c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "39f316204c2498b9ca1054a6df0cd8d5aee8f72766f70a4205c4020c4c882ff8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "8dacd8b85ee5d06fa2cdc07f71bceb9509aa612adf8fd34450b2c017ee47c04c"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEYHJHGG54QCM3AJ7P9DQ5",
+    "object": "chat.completion",
+    "created": 1798130585,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Shows I2 = X/2 with valid working\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Shows I3 = 2X with valid working\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Resistance per unit length per unit area definition\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"SI unit \u03a9m given\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Alloy resistivity higher than constituent metals\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"High melting point stated (OR branch)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0020\",\"reason\":\"Alloy higher resistivity stated (OR branch)\"}]}]}",
+          "reasoning": "All items covered. (c)(ii): \"alloys have higher resistivity than pure metals\" \u2014 matches scheme point. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All items covered. (c)(ii): \"alloys have higher resistivity than pure metals\" \u2014 matches scheme point. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130583158,
+                        "endTime": 1798130585712,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "70226d765c9c88ec43189ef9321151fa",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00022252",
+              "marketCost": "0.00022252",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00022252",
+              "inferenceCost": "0.00022252",
+              "inputInferenceCost": "0.000149825",
+              "outputInferenceCost": "0.000072695",
+              "generationId": "gen_01MAMEYHJHGG54QCM3AJ7P9DQ5"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2305,
+      "completion_tokens": 335,
+      "total_tokens": 2640,
+      "cost": 0.00022252,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00022252,
+      "gateway_cost": 0.00022252
+    },
+    "system_fingerprint": "fp_db31ef3gka",
+    "generationId": "gen_01MAMEYHJHGG54QCM3AJ7P9DQ5"
+  }
+}

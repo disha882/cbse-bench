@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s5-q21",
+    "job": "f6d1b00545178db0e4a4d28d2662a08ddb8ebad59de030e0a609e9cf8561e29c",
+    "candidate": "649f5a5d641a90db44227505ccf8a364f17f63897108d91c61b56bfed8a81319",
+    "prompt_sha256": "54bea8dbda621f9343f830af3fe0678b9d11e2345683b6aabeb84045a3572f3c",
+    "request": "50ce33bfee51aaa7874a0ad286801fa1b93fa0f1da1a79789775cba378160071",
+    "reserved": 5544,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q21",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Let 2 - 5\\sqrt{3} be a rational number.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Assumes contrary that 2-5\u221a3 is rational."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore 2 - 5\\sqrt{3} = \\frac{a}{b} \\text{ where a and b are integers and } b \\neq 0. \\implies \\sqrt{3} = \\frac{2b - a}{5b}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Writes 5\u221a3=(2q-p)/q with p,q integers, q\u22600; equivalent to scheme's \u221a3 form."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "RHS is rational but LHS is an irrational which is a contradiction to our supposition. Hence 2 - 5\\sqrt{3} is an irrational number.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Shows RHS rational, contradicts irrationality of \u221a3, concludes 2-5\u221a3 irrational; wording slightly loose but valid."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1366,
+      "completion_tokens": 423,
+      "total_tokens": 1789,
+      "cost": 0.000180581,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 237,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000180581,
+      "gateway_cost": 0.000180581
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:01:43Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Assumes contrary that 2-5\u221a3 is rational.\",\"evidence\":\"Assume, to the contrary, that $2 - 5\\\\sqrt{3}$ is rational.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Writes 5\u221a3=(2q-p)/q with p,q integers, q\u22600; equivalent to scheme's \u221a3 form.\",\"evidence\":\"$$5\\\\sqrt{3} = \\\\frac{2q - p}{q}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Shows RHS rational, contradicts irrationality of \u221a3, concludes 2-5\u221a3 irrational; wording slightly loose but valid.\",\"evidence\":\"Since 5 is a rational number, the product of a rational number and an irrational number ($5\\\\sqrt{3}$) must be irrational. This contradicts the fact that $5\\\\sqrt{3}$ is rational.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f00f3963969f46fea212a9d7b697fd63907cc8b0931626f2212e8caedbf740b1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "4c0d29d81904e59596e4baf9fbcdc7a15b56f1b71910541bfcd104ce6359f404",
+      "answer_sha256": "4a1c781d060b4a9e0eaa52caf9a377a00b314012c6f3c82c8ca16c7e11677252",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "50ce33bfee51aaa7874a0ad286801fa1b93fa0f1da1a79789775cba378160071",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "41045caa691350425dcd95d3bb3437f2afd14def45779e1201b58dcbcb29c087"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM94VQZADV2RNDQPTN0PZT1",
+    "object": "chat.completion",
+    "created": 1798124504,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Assumes contrary that 2-5\u221a3 is rational.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Writes 5\u221a3=(2q-p)/q with p,q integers, q\u22600; equivalent to scheme's \u221a3 form.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Shows RHS rational, contradicts irrationality of \u221a3, concludes 2-5\u221a3 irrational; wording slightly loose but valid.\"}]}]}",
+          "reasoning": "Step 0: E0002 yes. Step 1: E0003 + rearrangement gives \u221a3 = (2q-p)/(5q)? They got 5\u221a3 = (2q-p)/q, not \u221a3 = (2q-p)/(5q). Still equivalent working toward contradiction; step 1 objective: express as a/b and derive \u221a3 rational form. They derived 5\u221a3 = (2q-p)/q, which is equivalent. Award. Step 2: E0007-E0010 contradiction and conclusion. E0009's reasoning is slightly garbled (\"product of rational and irrational must be irrational\" \u2014 actually they mean since 5\u221a3 rational implies \u221a3 rational, contradiction). E0008 implies 5\u221a3 rational; contradiction with \u221a3 irrational... E0009 says product of rational and irrational must be irrational, contradicting 5\u221a3 rational \u2014 that's valid: if 5\u221a3 rational and 5 rational, then \u221a3 = (5\u221a3)/5 rational, contradiction. Their wording is a bit off but essentially contradiction reached. Award step 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Step 0: E0002 yes. Step 1: E0003 + rearrangement gives \u221a3 = (2q-p)/(5q)? They got 5\u221a3 = (2q-p)/q, not \u221a3 = (2q-p)/(5q). Still equivalent working toward contradiction; step 1 objective: express as a/b and derive \u221a3 rational form. They derived 5\u221a3 = (2q-p)/q, which is equivalent. Award. Step 2: E0007-E0010 contradiction and conclusion. E0009's reasoning is slightly garbled (\"product of rational and irrational must be irrational\" \u2014 actually they mean since 5\u221a3 rational implies \u221a3 rational, contradiction). E0008 implies 5\u221a3 rational; contradiction with \u221a3 irrational... E0009 says product of rational and irrational must be irrational, contradicting 5\u221a3 rational \u2014 that's valid: if 5\u221a3 rational and 5 rational, then \u221a3 = (5\u221a3)/5 rational, contradiction. Their wording is a bit off but essentially contradiction reached. Award step 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124498733,
+                        "endTime": 1798124504245,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f5f8bcf20938ced641fe4dd60cc8e500",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000180581",
+              "marketCost": "0.000180581",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000180581",
+              "inferenceCost": "0.000180581",
+              "inputInferenceCost": "0.00008879",
+              "outputInferenceCost": "0.000091791",
+              "generationId": "gen_01MAM94VQZADV2RNDQPTN0PZT1"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1366,
+      "completion_tokens": 423,
+      "total_tokens": 1789,
+      "cost": 0.000180581,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 237,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000180581,
+      "gateway_cost": 0.000180581
+    },
+    "system_fingerprint": "fp_9j0y5p6l61",
+    "generationId": "gen_01MAM94VQZADV2RNDQPTN0PZT1"
+  }
+}

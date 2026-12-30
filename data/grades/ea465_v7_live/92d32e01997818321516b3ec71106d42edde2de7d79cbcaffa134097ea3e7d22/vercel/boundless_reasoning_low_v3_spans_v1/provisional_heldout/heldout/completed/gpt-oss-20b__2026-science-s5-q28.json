@@ -1,0 +1,342 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s5-q28",
+    "job": "48211c23f89733ebafc9b405034e8ed2e559bb87781350277b2e4a19f4f4beb0",
+    "candidate": "3546f2e0e717331225180e40e8234a1e0ccdc7003ef7c13a0bef4cc1b42d11eb",
+    "prompt_sha256": "109ae372afb6d99a51caec0c84f7ebe114d96281e109f7085ea47f0eebc5991b",
+    "request": "d2ebbb0dc37ea11912d7773996af6c6aab10894a5cf40fcee30591cda47297fe",
+    "reserved": 5003,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q28",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{CH}_2 - \\text{CH}_2 - \\text{OH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct structural formula of butan-1-ol."
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Butanol",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Named 1-Butanol."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Ethanol gets oxidised to form ethanoic acid.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States ethanol oxidised to acetic acid."
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{OH} \\xrightarrow{\\text{alkaline KMnO}_4 + \\text{heat}} \\text{CH}_3\\text{COOH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation showing ethanol to CH3COOH with alkaline KMnO4."
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "$\\text{CH}_3\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4} \\text{CH}_3\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct esterification equation with conc. H2SO4."
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Esterification reaction.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Named Fischer esterification (esterification)."
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Ethanol will get dehydrated to form ethene.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted; E0024-26 is other branch, not credited."
+      },
+      {
+        "step_index": 7,
+        "part": "(c)",
+        "choice": "b",
+        "step": "$\\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4\\text{ at 443K}} \\text{CH}_2=\\text{CH}_2 + \\text{H}_2\\text{O}$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted."
+      },
+      {
+        "step_index": 8,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Dehydrating agent/ Catalyst",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2151,
+      "completion_tokens": 397,
+      "total_tokens": 2548,
+      "cost": 0.000225964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000225964,
+      "gateway_cost": 0.000225964
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:13:49Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct structural formula of butan-1-ol.\",\"evidence\":\"\\\\boxed{\\\\text{CH}_3\\\\text{CH}_2\\\\text{CH}_2\\\\text{CH}_2\\\\text{OH}}\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Named 1-Butanol.\",\"evidence\":\"Name: **1\u2011Butanol** (or *butan\u20111\u2011ol*).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States ethanol oxidised to acetic acid.\",\"evidence\":\"Ethanol is oxidised by alkaline potassium permanganate to acetic acid.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation showing ethanol to CH3COOH with alkaline KMnO4.\",\"evidence\":\"\\\\boxed{2\\\\,\\\\text{C}_2\\\\text{H}_5\\\\text{OH} + 3\\\\,\\\\text{KMnO}_4 + 4\\\\,\\\\text{H}_2\\\\text{O}\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct esterification equation with conc. H2SO4.\",\"evidence\":\"\\\\boxed{\\\\text{CH}_3\\\\text{COOH} + \\\\text{C}_2\\\\text{H}_5\\\\text{OH}\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Named Fischer esterification (esterification).\",\"evidence\":\"**Name of the reaction:** **Fischer esterification**.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted; E0024-26 is other branch, not credited.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 529,
+          "end": 590,
+          "quote": "\\boxed{\\text{CH}_3\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH}"
+        },
+        {
+          "start": 719,
+          "end": 772,
+          "quote": "**Name of the reaction:** **Fischer esterification**."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b5ffca7bfc9a2963b0f0d33758bbbce7f9da7a57eaa776851371595a3523f749",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "583b4ed6b0358de275c8aed046ed76b5b58bf9f0ad7cf603797c41c260d2f607",
+      "answer_sha256": "09612702b975dca97c7fcf121394820ff647d969380539cd45298f126404e82b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "d2ebbb0dc37ea11912d7773996af6c6aab10894a5cf40fcee30591cda47297fe",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "accdc988547522cffa114d2f63e58994d161353f1842a7974a4580169d38e08b"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD8YAHXPBJS3HMWMA263PC",
+    "object": "chat.completion",
+    "created": 1798128830,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Correct structural formula of butan-1-ol.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Named 1-Butanol.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"States ethanol oxidised to acetic acid.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Balanced equation showing ethanol to CH3COOH with alkaline KMnO4.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"Correct esterification equation with conc. H2SO4.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"Named Fischer esterification (esterification).\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted; E0024-26 is other branch, not credited.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128826748,
+                        "endTime": 1798128830001,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a88f545b7c603cf9fc6afcf2d507a279",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000225964",
+              "marketCost": "0.000225964",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000225964",
+              "inferenceCost": "0.000225964",
+              "inputInferenceCost": "0.000139815",
+              "outputInferenceCost": "0.000086149",
+              "generationId": "gen_01MAMD8YAHXPBJS3HMWMA263PC"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2151,
+      "completion_tokens": 397,
+      "total_tokens": 2548,
+      "cost": 0.000225964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000225964,
+      "gateway_cost": 0.000225964
+    },
+    "system_fingerprint": "fp_jvt965sy2k",
+    "generationId": "gen_01MAMD8YAHXPBJS3HMWMA263PC"
+  }
+}

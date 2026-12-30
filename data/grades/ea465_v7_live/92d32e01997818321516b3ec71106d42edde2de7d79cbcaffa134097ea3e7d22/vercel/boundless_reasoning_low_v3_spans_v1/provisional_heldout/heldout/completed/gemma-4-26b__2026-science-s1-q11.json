@@ -1,0 +1,407 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-science-s1-q11",
+    "job": "8f2065fa3ea8f0264727258a31e406ea025f83740a8d6e89a0fbd5929cc5aed9",
+    "candidate": "daf47086a19725e5e42af4dc6b9d82e23b65bafad27851ba4a6dbc1105379814",
+    "prompt_sha256": "e1d87d4b9da29f7363d0895d55fe5bee8e1b076e9bdaaea0695f8adffa370b11",
+    "request": "5c977b52d8b318b0710f1fdbee64f86cefa865f818c12ae5c22960628bf79cbc",
+    "reserved": 5656,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q11",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "a",
+        "step": "Chewing food: It is a voluntary action.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Chewing described as mechanical process, not voluntary action"
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "a",
+        "step": "Chewing food: It is controlled by forebrain.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of forebrain control"
+      },
+      {
+        "step_index": 2,
+        "part": "a",
+        "choice": "a",
+        "step": "Salivation: It is a reflex/involuntary action.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Salivation stated as reflex action; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "a",
+        "choice": "a",
+        "step": "Salivation: It is controlled by medulla in the hind brain.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of medulla/hindbrain control"
+      },
+      {
+        "step_index": 4,
+        "part": "b",
+        "choice": "b",
+        "step": "Pollination: It is the transfer of pollen grains from anther to the suitable stigma.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Pollination defined as transfer of pollen from anther to stigma; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "b",
+        "choice": "b",
+        "step": "Pollination: It occurs in plants.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Correct definition given, not the 'occurs in plants' point"
+      },
+      {
+        "step_index": 6,
+        "part": "b",
+        "choice": "b",
+        "step": "Fertilization: It is the fusion of male gamete with the female gamete.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Fertilization defined as fusion of male and female gametes; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "b",
+        "choice": "b",
+        "step": "Fertilization: It occurs in both plants and animals.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Correct definition given, not the 'plants and animals' point"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1440,
+      "completion_tokens": 660,
+      "total_tokens": 2100,
+      "cost": 0.00023682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 261,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00023682,
+      "gateway_cost": 0.00023682
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:43:53Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Chewing described as mechanical process, not voluntary action\",\"evidence\":\"| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of forebrain control\",\"evidence\":\"| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Salivation stated as reflex action\",\"evidence\":\"| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No mention of medulla/hindbrain control\",\"evidence\":\"| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Pollination defined as transfer of pollen from anther to stigma\",\"evidence\":\"| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Correct definition given, not the 'occurs in plants' point\",\"evidence\":\"| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Fertilization defined as fusion of male and female gametes\",\"evidence\":\"| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Correct definition given, not the 'plants and animals' point\",\"evidence\":\"| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Timing difference (before vs after food enters mouth) is a suitable other difference\",\"evidence\":\"| **Timing** | It occurs when food is present in the mouth. | It occurs before the food enters the mouth. |\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 88,
+          "end": 231,
+          "quote": "| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |"
+        }
+      ],
+      "b": [
+        {
+          "start": 422,
+          "end": 559,
+          "quote": "| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Chewing described as mechanical process, not voluntary action",
+        "evidence": "| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "No mention of forebrain control",
+        "evidence": "| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Salivation stated as reflex action",
+        "evidence": "| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |"
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "No mention of medulla/hindbrain control",
+        "evidence": "| **Nature** | It is a mechanical process of breaking food into smaller particles. | It is a reflex action involving the secretion of saliva. |"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Pollination defined as transfer of pollen from anther to stigma",
+        "evidence": "| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |"
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Correct definition given, not the 'occurs in plants' point",
+        "evidence": "| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |"
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Fertilization defined as fusion of male and female gametes",
+        "evidence": "| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |"
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Correct definition given, not the 'plants and animals' point",
+        "evidence": "| **Definition** | The transfer of pollen grains from the anther to the stigma. | The fusion of the male gamete with the female gamete. |"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Timing difference (before vs after food enters mouth) is a suitable other difference",
+        "evidence": "| **Timing** | It occurs when food is present in the mouth. | It occurs before the food enters the mouth. |"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q11"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "fe9e14195af12eb54492dcf76c5b4c3df3689d5badb46b92daf54e69c179ece6",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "8823108542757b9d07bfdd1fdea183aa35bae81d176fcd613d909beda8c86e72",
+      "answer_sha256": "7979a7333afa455a4c075ec1f9dfb3c33650c64422cc1669325795eb4a753b85",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "5c977b52d8b318b0710f1fdbee64f86cefa865f818c12ae5c22960628bf79cbc",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "2e5c42295f4db86d62c85020893518345d2ea3e20f08fec074aac4f6f8149576"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXTGHRJARNTHHMXNNJJ2JJ",
+    "object": "chat.completion",
+    "created": 1798112633,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Chewing described as mechanical process, not voluntary action\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"No mention of forebrain control\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Salivation stated as reflex action\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"No mention of medulla/hindbrain control\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Pollination defined as transfer of pollen from anther to stigma\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Correct definition given, not the 'occurs in plants' point\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Fertilization defined as fusion of male and female gametes\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Correct definition given, not the 'plants and animals' point\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Timing difference (before vs after food enters mouth) is a suitable other difference\"}]}]}",
+          "reasoning": "Part (a): candidate gives differences but not voluntary/involuntary. \"Mechanical process of breaking food\" vs \"reflex action involving secretion of saliva\" \u2014 salivation as reflex action matches item 2? Item 2: Salivation is reflex/involuntary \u2014 yes, E0004 says reflex action. Chewing: mechanical process \u2014 not voluntary. So item 2 awarded, item 0 not. any_n=2, cap 2 \u2014 only 1 point earned for (a). Item 8 other relevant? Differences given are valid differences (nature, timing) \u2014 could count as other relevant. Rules: any_n 2, cap 2. Other relevant marks=1.0. The timing difference is a suitable difference. I'd award item 8 for one valid difference? Hmm, item 8 is \"other suitable difference\" \u2014 candidate's differences (mechanical vs reflex secretion; timing) are suitable differences. Award item 8 = 1. Then total 2 for (a). But item 2 already credited from same evidence E0004 \u2014 double counting? Item 2 credited via reflex; item 8 via timing E0005. OK.\n\nPart (b): E0010 matches items 4 and 6 exactly. Award both.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a): candidate gives differences but not voluntary/involuntary. \"Mechanical process of breaking food\" vs \"reflex action involving secretion of saliva\" \u2014 salivation as reflex action matches item 2? Item 2: Salivation is reflex/involuntary \u2014 yes, E0004 says reflex action. Chewing: mechanical process \u2014 not voluntary. So item 2 awarded, item 0 not. any_n=2, cap 2 \u2014 only 1 point earned for (a). Item 8 other relevant? Differences given are valid differences (nature, timing) \u2014 could count as other relevant. Rules: any_n 2, cap 2. Other relevant marks=1.0. The timing difference is a suitable difference. I'd award item 8 for one valid difference? Hmm, item 8 is \"other suitable difference\" \u2014 candidate's differences (mechanical vs reflex secretion; timing) are suitable differences. Award item 8 = 1. Then total 2 for (a). But item 2 already credited from same evidence E0004 \u2014 double counting? Item 2 credited via reflex; item 8 via timing E0005. OK.\n\nPart (b): E0010 matches items 4 and 6 exactly. Award both.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112625375,
+                        "endTime": 1798112633130,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bb477ba8f63920d8a84f54185aebdb77",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00023682",
+              "marketCost": "0.00023682",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00023682",
+              "inferenceCost": "0.00023682",
+              "inputInferenceCost": "0.0000936",
+              "outputInferenceCost": "0.00014322",
+              "generationId": "gen_01MAKXTGHRJARNTHHMXNNJJ2JJ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1440,
+      "completion_tokens": 660,
+      "total_tokens": 2100,
+      "cost": 0.00023682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 261,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00023682,
+      "gateway_cost": 0.00023682
+    },
+    "system_fingerprint": "fp_6x7fa3ni92",
+    "generationId": "gen_01MAKXTGHRJARNTHHMXNNJJ2JJ"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-sst-s1-q37",
+    "job": "bc1dfe00309e31e42b6163b1b45a5da0f92521fbb94d2e9c7dcf4b878e6e2492",
+    "candidate": "508aef7d2f80973ef2458400950dea0968d54a802ecf18dcc436cf263afcee07",
+    "prompt_sha256": "2f62003ff866dd880c363fd9945723a6b81d3c8dd26a15bbaa8b85c9a8f4a0d1",
+    "request": "99b987a05d811b7ed11480b40bcdb061bc45bd427b9fa4d2b35ab9cc0874b236",
+    "reserved": 5646,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q37",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Sustainable development is environment friendly economic development.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Development ensuring ecological balance and preventing environmental degradation ~ environment friendly development"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "It is essential to conserve resources for future generation.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Prudent use of resources so future generations can meet their needs"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Resources are to be utilized in consonance with their availability.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Water harvesting/irrigation conserves resources ensuring future availability"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Present requirements are to be managed in sustainable and judicious manner.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Meeting present needs prudently without compromising future; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Scientists, economists, philosophers and other social scientists are working together for sustainable development.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Groundwater is an example of renewable resources. These resources are replenished by nature as in the case of crops and plants.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Groundwater/renewable replenishment example not given"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Our future is linked with essential resources are getting depleted at a fast rate.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Depletion at fast rate not explicitly stated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1263,
+      "completion_tokens": 519,
+      "total_tokens": 1782,
+      "cost": 0.000194718,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 183,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000194718,
+      "gateway_cost": 0.000194718
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:44:24Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Development ensuring ecological balance and preventing environmental degradation ~ environment friendly development\",\"evidence\":\"Sustainable development is essential to meet present needs without compromising the ability of future generations to meet theirs. It ensures the prudent use of natural resources, prevents environmental degradation, and maintains ecological balance for long-term prosperity.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Prudent use of resources so future generations can meet their needs\",\"evidence\":\"Sustainable development is essential to meet present needs without compromising the ability of future generations to meet theirs. It ensures the prudent use of natural resources, prevents environmental degradation, and maintains ecological balance for long-term prosperity.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Water harvesting/irrigation conserves resources ensuring future availability\",\"evidence\":\"3. **Water harvesting and efficient irrigation** conserve freshwater resources, ensuring availability for drinking, agriculture, and industry in the future.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Meeting present needs prudently without compromising future\",\"evidence\":\"Sustainable development is essential to meet present needs without compromising the ability of future generations to meet theirs. It ensures the prudent use of natural resources, prevents environmental degradation, and maintains ecological balance for long-term prosperity.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Groundwater/renewable replenishment example not given\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Depletion at fast rate not explicitly stated\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap of 3 already reached\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8ae872e5c0eabaf2483c4c13d8671e1643b1e00d74503ec240afac5425cbbba2",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "172fda6ca5310c39033a5883ff1f86a6c21f12ab6039683e5105bafcb3c2f13f",
+      "answer_sha256": "a1d92d992d9525360a65539e50846bb07a554b761352dc5bcdc28f0dc1f82e7e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "99b987a05d811b7ed11480b40bcdb061bc45bd427b9fa4d2b35ab9cc0874b236",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "367223946fe4049f72b2e0c84660492e98d0e1d53e907bf96c424b83ae8f97ac"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNWKWVTENQEE0EJDSCCYH1",
+    "object": "chat.completion",
+    "created": 1798137865,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Development ensuring ecological balance and preventing environmental degradation ~ environment friendly development\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Prudent use of resources so future generations can meet their needs\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Water harvesting/irrigation conserves resources ensuring future availability\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Meeting present needs prudently without compromising future\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Groundwater/renewable replenishment example not given\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Depletion at fast rate not explicitly stated\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap of 3 already reached\"}]}]}",
+          "reasoning": "Award items 0 (definition-ish? candidate says sustainable development ensures prudent use... item 0 is \"environment friendly economic development\" \u2014 E0001 mentions preventing environmental degradation, ecological balance \u2014 arguably equivalent), 1 (conserve resources for future generations \u2014 yes), 2 (resources utilized in consonance with availability \u2014 E0005 ensures availability), 3 (present requirements managed judiciously \u2014 E0001 meet present needs), 6 (future linked, resources depleting \u2014 E0005 future availability). Cap 3. Pick best 3: 1, 3, 2 or 6. Award 1, 2, 3? Item 2: \"utilized in consonance with availability\" \u2014 E0005 conserving freshwater ensuring availability \u2014 plausible. Item 6: resources getting depleted \u2014 E0004 reduces fossil fuel dependence... weak. Cap 3 anyway.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award items 0 (definition-ish? candidate says sustainable development ensures prudent use... item 0 is \"environment friendly economic development\" \u2014 E0001 mentions preventing environmental degradation, ecological balance \u2014 arguably equivalent), 1 (conserve resources for future generations \u2014 yes), 2 (resources utilized in consonance with availability \u2014 E0005 ensures availability), 3 (present requirements managed judiciously \u2014 E0001 meet present needs), 6 (future linked, resources depleting \u2014 E0005 future availability). Cap 3. Pick best 3: 1, 3, 2 or 6. Award 1, 2, 3? Item 2: \"utilized in consonance with availability\" \u2014 E0005 conserving freshwater ensuring availability \u2014 plausible. Item 6: resources getting depleted \u2014 E0004 reduces fossil fuel dependence... weak. Cap 3 anyway.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137860047,
+                        "endTime": 1798137865127,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "520c2dde264abcda4822009ebb66f7b1",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000194718",
+              "marketCost": "0.000194718",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000194718",
+              "inferenceCost": "0.000194718",
+              "inputInferenceCost": "0.000082095",
+              "outputInferenceCost": "0.000112623",
+              "generationId": "gen_01MAMNWKWVTENQEE0EJDSCCYH1"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1263,
+      "completion_tokens": 519,
+      "total_tokens": 1782,
+      "cost": 0.000194718,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 183,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000194718,
+      "gateway_cost": 0.000194718
+    },
+    "system_fingerprint": "fp_b403y54s74",
+    "generationId": "gen_01MAMNWKWVTENQEE0EJDSCCYH1"
+  }
+}

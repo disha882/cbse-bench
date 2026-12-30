@@ -1,0 +1,320 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-maths-s4-q23",
+    "job": "eeba4a9e76fffbd484d65a743e4b005cc18dcbbe349e2a391814e2fb693fbe00",
+    "candidate": "7d7ac161da18844c2eff617d4c83100d1068158580d7912ce24529012fb04efe",
+    "prompt_sha256": "57a82f41994fc8c4aadc848891abd54057311a9a1dc633289af9a73e6679b430",
+    "request": "00c8bf66c5627f21a1056b8272a99091c03a616ce53d2fff830f9bccd38dd2b3",
+    "reserved": 5633,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q23",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "L.H.S. = \\sqrt{\\frac{1+\\sin A}{1-\\sin A} \\times \\frac{1+\\sin A}{1+\\sin A}}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Rationalises by multiplying by (1+sin A)/(1+sin A)"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "= \\frac{1+\\sin A}{\\sqrt{1-\\sin^2 A}}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Simplifies to (1+sin A)/sqrt(1-sin^2 A)"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "= \\frac{1+\\sin A}{\\cos A}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Obtains (1+sin A)/cos A using cos^2 A"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "= \\sec A + \\tan A = R.H.S.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Expresses as sec A + tan A = R.H.S."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "\\frac{3 \\times (\\frac{\\sqrt{3}}{2})^2 - 6 \\times (2)^2}{(\\sqrt{3})^2}",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "= -\\frac{87}{12} \\text{ or } -\\frac{29}{4}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1586,
+      "completion_tokens": 304,
+      "total_tokens": 1890,
+      "cost": 0.000169058,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000169058,
+      "gateway_cost": 0.000169058
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:34:26Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Rationalises by multiplying by (1+sin A)/(1+sin A)\",\"evidence\":\"$\\\\sqrt{\\\\frac{1 + \\\\sin A}{1 - \\\\sin A}} = \\\\sqrt{\\\\frac{(1 + \\\\sin A)(1 + \\\\sin A)}{(1 - \\\\sin A)(1 + \\\\sin A)}}$.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Simplifies to (1+sin A)/sqrt(1-sin^2 A)\",\"evidence\":\"$\\\\sqrt{\\\\frac{(1 + \\\\sin A)^2}{1 - \\\\sin^2 A}} = \\\\sqrt{\\\\frac{(1 + \\\\sin A)^2}{\\\\cos^2 A}}$.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Obtains (1+sin A)/cos A using cos^2 A\",\"evidence\":\"$\\\\frac{1 + \\\\sin A}{\\\\cos A}$.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Expresses as sec A + tan A = R.H.S.\",\"evidence\":\"$\\\\frac{1}{\\\\cos A} + \\\\frac{\\\\sin A}{\\\\cos A} = \\\\sec A + \\\\tan A$.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 278,
+          "end": 384,
+          "quote": "$\\sqrt{\\frac{1 + \\sin A}{1 - \\sin A}} = \\sqrt{\\frac{(1 + \\sin A)(1 + \\sin A)}{(1 - \\sin A)(1 + \\sin A)}}$."
+        },
+        {
+          "start": 416,
+          "end": 502,
+          "quote": "$\\sqrt{\\frac{(1 + \\sin A)^2}{1 - \\sin^2 A}} = \\sqrt{\\frac{(1 + \\sin A)^2}{\\cos^2 A}}$."
+        },
+        {
+          "start": 571,
+          "end": 599,
+          "quote": "$\\frac{1 + \\sin A}{\\cos A}$."
+        },
+        {
+          "start": 646,
+          "end": 707,
+          "quote": "$\\frac{1}{\\cos A} + \\frac{\\sin A}{\\cos A} = \\sec A + \\tan A$."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q23"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e3ac69fd97ae1ba07fe4c378612b05107e65727489a8709f6a466b35a63d017b",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "650c7895150e7af0739f6a810635ffcb0c213df4302aa370668ac13b50b78692",
+      "answer_sha256": "4bb05e500f3db302da243279516d05c4b54275781828e0c1a35ead33876dda8e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "00c8bf66c5627f21a1056b8272a99091c03a616ce53d2fff830f9bccd38dd2b3",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "87108479bec2e919df94b414d94265c531d0f37bc3bc024b78aa7179558b8ac1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMEEQWG2YHAJ60WMFVJW1BR",
+    "object": "chat.completion",
+    "created": 1798130067,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Rationalises by multiplying by (1+sin A)/(1+sin A)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Simplifies to (1+sin A)/sqrt(1-sin^2 A)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Obtains (1+sin A)/cos A using cos^2 A\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Expresses as sec A + tan A = R.H.S.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"}]}]}",
+          "reasoning": "All steps a present. Award 0.5 each for items 0-3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps a present. Award 0.5 each for items 0-3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130065319,
+                        "endTime": 1798130067957,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "92764dd9fc463df6b99d3e8d5e45fc1b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000169058",
+              "marketCost": "0.000169058",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000169058",
+              "inferenceCost": "0.000169058",
+              "inputInferenceCost": "0.00010309",
+              "outputInferenceCost": "0.000065968",
+              "generationId": "gen_01MAMEEQWG2YHAJ60WMFVJW1BR"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1586,
+      "completion_tokens": 304,
+      "total_tokens": 1890,
+      "cost": 0.000169058,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000169058,
+      "gateway_cost": 0.000169058
+    },
+    "system_fingerprint": "fp_6heki9gwkj",
+    "generationId": "gen_01MAMEEQWG2YHAJ60WMFVJW1BR"
+  }
+}

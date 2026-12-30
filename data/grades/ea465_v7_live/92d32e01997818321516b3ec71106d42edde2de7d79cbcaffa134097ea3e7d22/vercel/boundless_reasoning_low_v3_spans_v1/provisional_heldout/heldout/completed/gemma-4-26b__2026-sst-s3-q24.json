@@ -1,0 +1,251 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s3-q24",
+    "job": "f43e5dfb636de36f666c61c3192eea93c0c234be315d214c912f89b247771dc2",
+    "candidate": "b41c11ec60d0842b8e06cf22b53e7c6a4c747cb496260d41204e8da763f471ac",
+    "prompt_sha256": "4cc881276e9fb74055481fe5a5a3a6c0b7a494c8c47ac105db7c16488c847728",
+    "request": "28f28296511e134811e1c44916650228f150ba6518d348c82b4be39e0104ad99",
+    "reserved": 5478,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q24",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Make it legally binding to have a fair proportion of women in the elected bodies.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Mandatory reservation mentioned but credited under item 1; same evidence not double-counted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "More seats should be reserved for women in the elected bodies.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Reservation of seats for women in legislatures clearly stated"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Encouraging women to participate actively in public life.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No point on encouraging women's active participation in public life"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1125,
+      "completion_tokens": 417,
+      "total_tokens": 1542,
+      "cost": 0.000163614,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 225,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000163614,
+      "gateway_cost": 0.000163614
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:41:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Mandatory reservation mentioned but credited under item 1; same evidence not double-counted\",\"evidence\":\"1. **Reservation in Legislatures:** Implementing mandatory reservation of seats for women in the Lok Sabha and State Legislative Assemblies, similar to the one-third reservation provided in local government bodies (Panchayats and Municipalities).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Reservation of seats for women in legislatures clearly stated\",\"evidence\":\"1. **Reservation in Legislatures:** Implementing mandatory reservation of seats for women in the Lok Sabha and State Legislative Assemblies, similar to the one-third reservation provided in local government bodies (Panchayats and Municipalities).\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No point on encouraging women's active participation in public life\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Party quotas for women candidates is a valid other relevant point\",\"evidence\":\"2. **Party Quotas:** Political parties should voluntarily reserve a significant percentage of tickets for women candidates during elections to ensure their active participation in the electoral process.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "30a8ff5f298cdfac6bcd2dcc43e895cc4d49c0547f15c5bee867246113b5d370",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d2a50e670100379e81b7fb8e902500b5a6c0ccbd339379e99fc90a5c6f693336",
+      "answer_sha256": "49a2f7b26d9c1ea83547fca8ac25db0fd76babc1841a59a778c9105abe38c9da",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "28f28296511e134811e1c44916650228f150ba6518d348c82b4be39e0104ad99",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "5173df8d3dff690354c6b9899bfe75e859c2331685e17a482c09440501414e90"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7ZKHBG74HW913P5GDWWGS",
+    "object": "chat.completion",
+    "created": 1798123281,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Mandatory reservation mentioned but credited under item 1; same evidence not double-counted\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Reservation of seats for women in legislatures clearly stated\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No point on encouraging women's active participation in public life\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Party quotas for women candidates is a valid other relevant point\"}]}]}",
+          "reasoning": "E0002 covers reservation of seats (items 0 and 1 \u2014 but don't double count same evidence; items 0 and 1 are essentially same point). E0003 party quotas = other relevant point. Award item 1 (reservation of seats) via E0002, item 3 (other relevant) via E0003. Item 0 legally binding \u2014 E0002 says \"mandatory reservation\" \u2014 arguably legally binding fair proportion. But same evidence; can't double count. Award item 0 and 1 both? Rule says don't double-count same evidence across multiple steps. Items 0 and 1 are near-duplicates in scheme; E0002 mentions mandatory (legal) reservation of seats \u2014 covers both. Hmm, safer: award item 1 with E0002, item 0 also with E0002? Policy says don't double-count same evidence. I'll award item 0 (mandatory/legal) and item 1 (reservation) \u2014 they're distinct scheme points but same evidence. Risky. I'll award item 1 and item 3, cap 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0002 covers reservation of seats (items 0 and 1 \u2014 but don't double count same evidence; items 0 and 1 are essentially same point). E0003 party quotas = other relevant point. Award item 1 (reservation of seats) via E0002, item 3 (other relevant) via E0003. Item 0 legally binding \u2014 E0002 says \"mandatory reservation\" \u2014 arguably legally binding fair proportion. But same evidence; can't double count. Award item 0 and 1 both? Rule says don't double-count same evidence across multiple steps. Items 0 and 1 are near-duplicates in scheme; E0002 mentions mandatory (legal) reservation of seats \u2014 covers both. Hmm, safer: award item 1 with E0002, item 0 also with E0002? Policy says don't double-count same evidence. I'll award item 0 (mandatory/legal) and item 1 (reservation) \u2014 they're distinct scheme points but same evidence. Risky. I'll award item 1 and item 3, cap 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123277894,
+                        "endTime": 1798123281460,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fd3fbc3cad6a4bd84d90839fe7b992f4",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000163614",
+              "marketCost": "0.000163614",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000163614",
+              "inferenceCost": "0.000163614",
+              "inputInferenceCost": "0.000073125",
+              "outputInferenceCost": "0.000090489",
+              "generationId": "gen_01MAM7ZKHBG74HW913P5GDWWGS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1125,
+      "completion_tokens": 417,
+      "total_tokens": 1542,
+      "cost": 0.000163614,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 225,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000163614,
+      "gateway_cost": 0.000163614
+    },
+    "system_fingerprint": "fp_xaq1c4skxf",
+    "generationId": "gen_01MAM7ZKHBG74HW913P5GDWWGS"
+  }
+}

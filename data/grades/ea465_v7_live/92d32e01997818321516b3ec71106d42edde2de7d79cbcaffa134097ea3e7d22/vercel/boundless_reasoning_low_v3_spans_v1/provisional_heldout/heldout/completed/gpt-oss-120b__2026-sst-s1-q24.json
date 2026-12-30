@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-sst-s1-q24",
+    "job": "c9dbdc6f5af7db117f50fa93c59be58f5042345edcd9dc26b86d0a07b9995791",
+    "candidate": "326c623a90a41418709073e0f8d42785f12b9316390ac30a38dcca2865e19538",
+    "prompt_sha256": "fab82f1732f8401532f3a72abadb25b5b7e3fa7b6b641e5f0f9cf8c659ef3574",
+    "request": "29309bbd754774bb60887c30187fc1cf57ddc4941637f3afb957f13e53dfd908",
+    "reserved": 5653,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s1-q24",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "There are two or more levels (or tiers) of government.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Powers split between central and regional governments = two or more levels of government."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Different tiers of government govern the same citizens, but each tier has its own jurisdiction in specific matters of legislation, taxation and administration.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Jurisdiction over specified subjects mentioned but 'same citizens' aspect absent; same evidence already used for item 0."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The jurisdictions of the respective levels or tiers of government are specified in the constitution. So, the existence and authority of each tier of government is constitutionally guaranteed.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Each tier makes/enforces laws within its own jurisdiction, not subordinate \u2014 equivalent to constitutionally specified jurisdictions. REVIEW: borderline mapping."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The fundamental provisions of the Constitution cannot be unilaterally changed by one level of government. Such changes require the consent of both the levels of government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of unilateral constitutional change requiring consent of both levels."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Courts have the power to interpret the Constitution and the powers of different levels of government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of courts interpreting constitution."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Sources of revenue for each level of government are clearly specified to ensure its financial autonomy.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of specified revenue sources/financial autonomy."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "The federal system has dual objectives: to safeguard and promote unity of the country, while at the same time accommodate regional diversity.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of dual objectives of federalism."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1277,
+      "completion_tokens": 499,
+      "total_tokens": 1776,
+      "cost": 0.000191288,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 122,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000191288,
+      "gateway_cost": 0.000191288
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:44:37Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Powers split between central and regional governments = two or more levels of government.\",\"evidence\":\"1. **Division of Powers** \u2013 Legislative, executive and judicial powers are split between a central (national) government and regional (state/provincial) governments, each having authority over specified subjects.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Jurisdiction over specified subjects mentioned but 'same citizens' aspect absent; same evidence already used for item 0.\",\"evidence\":\"1. **Division of Powers** \u2013 Legislative, executive and judicial powers are split between a central (national) government and regional (state/provincial) governments, each having authority over specified subjects.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Each tier makes/enforces laws within its own jurisdiction, not subordinate \u2014 equivalent to constitutionally specified jurisdictions. REVIEW: borderline mapping.\",\"evidence\":\"2. **Dual Sovereignty** \u2013 Both the Union and the constituent units possess their own sovereignty; each can make laws and enforce them within its jurisdiction without being subordinate to the other.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of unilateral constitutional change requiring consent of both levels.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of courts interpreting constitution.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of specified revenue sources/financial autonomy.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of dual objectives of federalism.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond credited items; cap of 2 already reached.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "de29738fcd4b68367a655b0abc790ff1e91fb23c0cee4de4f3f30bd3a9317d42",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "243a691ffe2b408a945b6c2018d9040e2ffbd2d34743ee51e9d5d6995a02c126",
+      "answer_sha256": "50480208086f165e289ec02f98047d2050c447d5078e6e9d0c68cbf252a68027",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "29309bbd754774bb60887c30187fc1cf57ddc4941637f3afb957f13e53dfd908",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "8edea27d420f9334b7c3be46c450ea776b6e4d44fa4c81a242fe2f487553dfc9"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBKEK81FFBFRK74KT3AWXZ",
+    "object": "chat.completion",
+    "created": 1798127078,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Powers split between central and regional governments = two or more levels of government.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Jurisdiction over specified subjects mentioned but 'same citizens' aspect absent; same evidence already used for item 0.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Each tier makes/enforces laws within its own jurisdiction, not subordinate \u2014 equivalent to constitutionally specified jurisdictions. REVIEW: borderline mapping.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of unilateral constitutional change requiring consent of both levels.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of courts interpreting constitution.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of specified revenue sources/financial autonomy.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of dual objectives of federalism.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond credited items; cap of 2 already reached.\"}]}]}",
+          "reasoning": "E0002 matches item 0 (two or more levels) and partially item 1 (jurisdiction over specified subjects). E0003 matches item 2/3? Dual sovereignty \u2014 each not subordinate \u2014 akin to constitutionally guaranteed jurisdiction / independent spheres. Award item 0 via E0002, item 1 via E0002 (same evidence \u2014 can't double count). Use E0002 for item 0, E0003 for item 2 (jurisdiction specified, constitutionally guaranteed? \"each can make laws within its jurisdiction\" \u2014 arguably item 2). Award 2 marks.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0002 matches item 0 (two or more levels) and partially item 1 (jurisdiction over specified subjects). E0003 matches item 2/3? Dual sovereignty \u2014 each not subordinate \u2014 akin to constitutionally guaranteed jurisdiction / independent spheres. Award item 0 via E0002, item 1 via E0002 (same evidence \u2014 can't double count). Use E0002 for item 0, E0003 for item 2 (jurisdiction specified, constitutionally guaranteed? \"each can make laws within its jurisdiction\" \u2014 arguably item 2). Award 2 marks.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798127073919,
+                        "endTime": 1798127078656,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fb439bbc2372435d32c1d8329b91c3d2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000191288",
+              "marketCost": "0.000191288",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000191288",
+              "inferenceCost": "0.000191288",
+              "inputInferenceCost": "0.000083005",
+              "outputInferenceCost": "0.000108283",
+              "generationId": "gen_01MAMBKEK81FFBFRK74KT3AWXZ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1277,
+      "completion_tokens": 499,
+      "total_tokens": 1776,
+      "cost": 0.000191288,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 122,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000191288,
+      "gateway_cost": 0.000191288
+    },
+    "system_fingerprint": "fp_tfd0awrdrz",
+    "generationId": "gen_01MAMBKEK81FFBFRK74KT3AWXZ"
+  }
+}

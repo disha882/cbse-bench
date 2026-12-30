@@ -1,0 +1,318 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s1-q15",
+    "job": "e0a8d4ec92a4bfe810fedcb0f32c1fa9f78e2c60dc44b8551f82de38220b172e",
+    "candidate": "04858dc1d308ec31bf1eecc3bb591b109a92a7c9130df21457ce66ee20e25df9",
+    "prompt_sha256": "2e6a0ff11becf874cb88b9849bdf46767e584fd64354a4a49ce9be8b58f5fbfa",
+    "request": "4ab70e3078541c4ff1bf73872a6cdee145becd612a24c0b82415cab703a998f0",
+    "reserved": 5789,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s1-q15",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "In F1 progeny, pea plants have 'Tt' where 'T' is dominant over 't' so all the plants of F1 progeny were tall. / Tall height is dominant trait over short height.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explains Tt heterozygotes express dominant tallness; equivalent to scheme."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Self-pollination",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Self-pollination of F1 plants stated."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "Dominant trait: Expresses itself over recessive trait. / Expresses in both conditions-TT and Tt.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Dominant trait expressed in heterozygous condition; valid difference given."
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "a",
+        "step": "Recessive trait: Unable to express itself in presence of a dominant trait. / Expresses itself only when it is 'tt' or in pure condition.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Recessive trait difference is part of same (c)(i) answer; any_n=1 cap 2 already met by item 2."
+      },
+      {
+        "step_index": 4,
+        "part": "c",
+        "choice": "b",
+        "step": "All plants of F1 progeny were tall.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (c)(ii) not attempted."
+      },
+      {
+        "step_index": 5,
+        "part": "c",
+        "choice": "b",
+        "step": "No medium/ no short height plants observed in F1 progeny.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (c)(ii) not attempted."
+      },
+      {
+        "step_index": 6,
+        "part": "c",
+        "choice": "b",
+        "step": "F1 progeny resembled one parent only.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR (c)(ii) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1582,
+      "completion_tokens": 370,
+      "total_tokens": 1952,
+      "cost": 0.00018312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018312,
+      "gateway_cost": 0.00018312
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:47:00Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explains Tt heterozygotes express dominant tallness; equivalent to scheme.\",\"evidence\":\"**(a)** The tall parent was homozygous dominant (TT) and the short parent homozygous recessive (tt). All F\u2081 offspring were heterozygous (Tt), so the dominant trait (tallness) was expressed and the recessive trait was masked. Hence, only tall plants were observed.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Self-pollination of F1 plants stated.\",\"evidence\":\"**(b)** By self-pollination (selfing) of the F\u2081 plants: Tt \u00d7 Tt.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Dominant trait expressed in heterozygous condition; valid difference given.\",\"evidence\":\"- **Dominant trait:** Expressed even in the heterozygous condition (e.g., tall plant); appears in the F\u2081 generation.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Recessive trait difference is part of same (c)(i) answer; any_n=1 cap 2 already met by item 2.\",\"evidence\":\"- **Recessive trait:** Expressed only in the homozygous condition (e.g., short plant); masked in the heterozygous condition.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (c)(ii) not attempted.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (c)(ii) not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR (c)(ii) not attempted.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant point beyond scheme.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 392,
+          "end": 508,
+          "quote": "- **Dominant trait:** Expressed even in the heterozygous condition (e.g., tall plant); appears in the F\u2081 generation."
+        },
+        {
+          "start": 509,
+          "end": 633,
+          "quote": "- **Recessive trait:** Expressed only in the homozygous condition (e.g., short plant); masked in the heterozygous condition."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "17bd7c56fb3273933f536a6760af60d09518609b6a0a06e1f69ed8dad1b6b23c",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "5732c27ddf2186de41ec038d7beaba45bc7218bd4478ada951f1c9668be81b19",
+      "answer_sha256": "9d73cdd49672b30ccfbc85a1684f277e5cbcc49a60ca58b152b144022891b333",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "4ab70e3078541c4ff1bf73872a6cdee145becd612a24c0b82415cab703a998f0",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "2ea9902232b285772002c516af7124aef65ec482cfc47b517f9d32a4780e247f"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKY0CC05Y2R2B2ATJJ4HC9Q",
+    "object": "chat.completion",
+    "created": 1798112820,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Explains Tt heterozygotes express dominant tallness; equivalent to scheme.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Self-pollination of F1 plants stated.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Dominant trait expressed in heterozygous condition; valid difference given.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Recessive trait difference is part of same (c)(i) answer; any_n=1 cap 2 already met by item 2.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (c)(ii) not attempted.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (c)(ii) not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR (c)(ii) not attempted.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant point beyond scheme.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112817559,
+                        "endTime": 1798112820904,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "1c38826e778fe9cef896a8af26fa9af1",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00018312",
+              "marketCost": "0.00018312",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00018312",
+              "inferenceCost": "0.00018312",
+              "inputInferenceCost": "0.00010283",
+              "outputInferenceCost": "0.00008029",
+              "generationId": "gen_01MAKY0CC05Y2R2B2ATJJ4HC9Q"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1582,
+      "completion_tokens": 370,
+      "total_tokens": 1952,
+      "cost": 0.00018312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018312,
+      "gateway_cost": 0.00018312
+    },
+    "system_fingerprint": "fp_esm5olo1pc",
+    "generationId": "gen_01MAKY0CC05Y2R2B2ATJJ4HC9Q"
+  }
+}

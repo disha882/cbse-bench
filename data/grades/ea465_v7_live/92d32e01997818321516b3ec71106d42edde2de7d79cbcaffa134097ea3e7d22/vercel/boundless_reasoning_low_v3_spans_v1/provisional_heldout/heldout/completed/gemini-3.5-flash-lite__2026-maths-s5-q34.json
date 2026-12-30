@@ -1,0 +1,385 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-maths-s5-q34",
+    "job": "ccfc4630263d1f5c451f3465c9db65a60d98b464b4fca34398d01250c86f5a19",
+    "candidate": "cc497276f7d49471324c2335a1046806e03ea38c8e5d84a2e2475abf6ae55b72",
+    "prompt_sha256": "c196492de6eeda9787a5b25470d2e25d28f14210a5e094b387e935f57895e84e",
+    "request": "b9f12cc84d269c4c66b8ee07b5b52f327244930f7803d519dd9743f86abf9e61",
+    "reserved": 5896,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q34",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 3.5,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Correct table",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Correct table with mid-values and fixi shown"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\sum f_i = 100 = 65 + p + q \\implies p + q = 35",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "65+p+q=100 giving p+q=35 correct"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "\\text{Mean} = 28 = \\frac{15p + 45q + 1765}{100}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "28=(1765+15p+45q)/100 correct"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies p + 3q = 69",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Incorrect division: got p+3q=207 instead of 69"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "On solving, we get p = 18, q = 17",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Final values p=-51, q=86 incorrect"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Correct table",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "\\frac{70}{2} = 35, \\text{Median class is } 30 - 45",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "\\text{Median} = 30 + \\frac{35 - 25}{12} \\times 15 = \\frac{85}{2} = 42.5",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "\\text{Modal class is } 0 - 15",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "\\text{Mode} = 0 + \\frac{15 - 0}{30 - 0 - 10} \\times 15",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "= \\frac{45}{4} = 11.25",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2066,
+      "completion_tokens": 535,
+      "total_tokens": 2601,
+      "cost": 0.000250385,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 78,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250385,
+      "gateway_cost": 0.000250385
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:00:34Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Correct table with mid-values and fixi shown\",\"evidence\":\"**Class Interval | Frequency ($f_i$) | Mid-value ($x_i$) | $f_i x_i$**\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"65+p+q=100 giving p+q=35 correct\",\"evidence\":\"$$65 + p + q = 100$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"28=(1765+15p+45q)/100 correct\",\"evidence\":\"$$28 = \\\\frac{1765 + 15p + 45q}{100}$$\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Incorrect division: got p+3q=207 instead of 69\",\"evidence\":\"$$p + 3q = 207 \\\\quad \\\\text{--- (2)}$$\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Final values p=-51, q=86 incorrect\",\"evidence\":\"**Answer:** $p = -51$, $q = 86$\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 21,
+          "end": 91,
+          "quote": "**Class Interval | Frequency ($f_i$) | Mid-value ($x_i$) | $f_i x_i$**"
+        },
+        {
+          "start": 358,
+          "end": 378,
+          "quote": "$$65 + p + q = 100$$"
+        },
+        {
+          "start": 489,
+          "end": 526,
+          "quote": "$$28 = \\frac{1765 + 15p + 45q}{100}$$"
+        },
+        {
+          "start": 589,
+          "end": 626,
+          "quote": "$$p + 3q = 207 \\quad \\text{--- (2)}$$"
+        },
+        {
+          "start": 1181,
+          "end": 1212,
+          "quote": "**Answer:** $p = -51$, $q = 86$"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 3.5,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "d8e4a09b9df38c6a9b0be555109415210b242871d0b13f64147ea576830de415",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bdca41aad292e26ca5f7424abf5a6c59d96a90e76bb91d69e1e4f668b04a4242",
+      "answer_sha256": "bb8d3af38c565553b728d340cd839ee5c8274742da3cf87acdaeeec4738c829b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b9f12cc84d269c4c66b8ee07b5b52f327244930f7803d519dd9743f86abf9e61",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "21faae8d7606430e229518b95576e7fc8526245dc5f785ed2b7b228263771739"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5MXA6BYB955HP21011JSH",
+    "object": "chat.completion",
+    "created": 1798120835,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct table with mid-values and fixi shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"65+p+q=100 giving p+q=35 correct\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"28=(1765+15p+45q)/100 correct\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"Incorrect division: got p+3q=207 instead of 69\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0028\",\"reason\":\"Final values p=-51, q=86 incorrect\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"}]}]}",
+          "reasoning": "Candidate: table correct (E0002-E0009), p+q=35 correct, mean equation correct, but p+3q=207 wrong (should be 69; 1035/15=69, they divided by 5 incorrectly). Final p=-51, q=86 wrong. So items 0,1,2 awarded; 3,4 not.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate: table correct (E0002-E0009), p+q=35 correct, mean equation correct, but p+3q=207 wrong (should be 69; 1035/15=69, they divided by 5 incorrectly). Final p=-51, q=86 wrong. So items 0,1,2 awarded; 3,4 not.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120830309,
+                        "endTime": 1798120835004,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0ea188a430f17100be128d9bb113ded2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000250385",
+              "marketCost": "0.000250385",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000250385",
+              "inferenceCost": "0.000250385",
+              "inputInferenceCost": "0.00013429",
+              "outputInferenceCost": "0.000116095",
+              "generationId": "gen_01MAM5MXA6BYB955HP21011JSH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2066,
+      "completion_tokens": 535,
+      "total_tokens": 2601,
+      "cost": 0.000250385,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 78,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250385,
+      "gateway_cost": 0.000250385
+    },
+    "system_fingerprint": "fp_ml196pk5ts",
+    "generationId": "gen_01MAM5MXA6BYB955HP21011JSH"
+  }
+}

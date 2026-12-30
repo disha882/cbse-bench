@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-sst-s3-q35",
+    "job": "7a3ae6b6024814638327b60f7b4a1472c73340d909676cdc190fc9007bbc330a",
+    "candidate": "af2649a4e9985c0c476cf5e7bf97b8f1f303be41ba3ac6897dfcce6a2d1baf44",
+    "prompt_sha256": "900b687ac9bf3309a41b858e3f1cb8e5778f1bf12677cc37a70c5c4210d176e0",
+    "request": "111a97e2d6617b55080a3e4477090252ec482b4f45e360d3249944382c2c0b28",
+    "reserved": 5397,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q35",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "The value of final goods already includes the value of all the intermediate goods.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States intermediate value is already included in final goods' price."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "To avoid double counting.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explicitly states 'to avoid double counting'."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "It reflects the real growth of Gross Domestic Product (GDP).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Real growth point not mentioned; cap of 2 reached anyway."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 238,
+      "total_tokens": 1305,
+      "cost": 0.000121001,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000121001,
+      "gateway_cost": 0.000121001
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:12:55Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States intermediate value is already included in final goods' price.\",\"evidence\":\"Only final goods and services are counted in GDP to avoid double counting. Intermediate goods are used as inputs in the production of final goods, so their value is already included in the price of the final goods. Counting them separately would overestimate GDP.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explicitly states 'to avoid double counting'.\",\"evidence\":\"Only final goods and services are counted in GDP to avoid double counting. Intermediate goods are used as inputs in the production of final goods, so their value is already included in the price of the final goods. Counting them separately would overestimate GDP.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Real growth point not mentioned; cap of 2 reached anyway.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond cap.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8324264f505b9d3e5d33fff77deeaea89a11deda3af48ca3658ff7ee3608215d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "c5482e6336ae8c74794405f6a7a5654796a574bfdf735b2cc9940882e83ba193",
+      "answer_sha256": "0d4b979ef0d62d3b849d2ff6986c373d9a5bd99d5a39bf92beff4e4eb32cc8dd",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "111a97e2d6617b55080a3e4477090252ec482b4f45e360d3249944382c2c0b28",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "fbb4f3b1633224ad5cbe728a758a88f37854073d1a616e22b5351556c4dcfee2"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMGN7BZJ977JGNKF2G5GNWB",
+    "object": "chat.completion",
+    "created": 1798132375,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States intermediate value is already included in final goods' price.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Explicitly states 'to avoid double counting'.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Real growth point not mentioned; cap of 2 reached anyway.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond cap.\"}]}]}",
+          "reasoning": "Item 0: value of final goods includes intermediates \u2014 yes (E0001). Item 1: avoid double counting \u2014 yes. Cap 2, so award first two. Items 2,3: attempted? Not needed beyond cap; mark attempted false/null.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: value of final goods includes intermediates \u2014 yes (E0001). Item 1: avoid double counting \u2014 yes. Cap 2, so award first two. Items 2,3: attempted? Not needed beyond cap; mark attempted false/null.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798132374936,
+                        "endTime": 1798132375995,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c067d20debc267edab7d62e12d515cee",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000121001",
+              "marketCost": "0.000121001",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000121001",
+              "inferenceCost": "0.000121001",
+              "inputInferenceCost": "0.000069355",
+              "outputInferenceCost": "0.000051646",
+              "generationId": "gen_01MAMGN7BZJ977JGNKF2G5GNWB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 238,
+      "total_tokens": 1305,
+      "cost": 0.000121001,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000121001,
+      "gateway_cost": 0.000121001
+    },
+    "system_fingerprint": "fp_o7t0o4xaki",
+    "generationId": "gen_01MAMGN7BZJ977JGNKF2G5GNWB"
+  }
+}

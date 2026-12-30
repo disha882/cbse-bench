@@ -1,0 +1,562 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-sst-s2-q7",
+    "job": "afecf4eeefb7a9fe9705cd5be24b18df69f65347d2f683faa82057f22c120bd3",
+    "candidate": "1d5e7bc62809b32c181d3259db55abf6c4123d6da4593fa0b530294af9c062a3",
+    "prompt_sha256": "6afd5f3cbd315c7259aa61bfffab39479d7f19a32d4b5dec6991194a5e560012",
+    "request": "c00b31a167ac9053230497395e788e9dde5ced1e6b8f02aea2fb2ea81dcd3328",
+    "reserved": 5937,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s2-q7",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "After Russian occupation, the Polish language was forced out of schools, and the Russian language was imposed everywhere.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Choice (b) attempted; no content on Polish language."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "The members of the clergy in Poland began to use language as a weapon of national resistance.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not addressed."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Polish was used for church gatherings and all religious instruction.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not addressed."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "The use of Polish language came to be seen as a symbol of the struggle against Russian dominance.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not addressed."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Any other relevant point",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No other relevant (a) points."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Monarchies were restored.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only Bourbon restoration stated, not general monarchies restored."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "Bourbon dynasty was reinstated in France.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Bourbon dynasty restored in France stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "France lost the territories it had annexed under Napoleon.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "France losing annexed territories not mentioned."
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "A series of states were set up on the boundaries of France to prevent French expansion in future.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Buffer states against France not mentioned."
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "The kingdom of the Netherlands, including Belgium, was set up in the north.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Kingdom of the Netherlands set up stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "Genoa was added to Piedmont in the south.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Genoa to Piedmont not mentioned."
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "b",
+        "step": "Prussia was given important new territories on its western frontiers.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only 'Prussia emerged as major power'; no new western territories."
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "b",
+        "step": "Prussia was given a portion of Saxony.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Saxony portion not mentioned."
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "b",
+        "step": "Austria was given control of northern Italy.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Austria controlling Lombardy-Venetia is equivalent to control of northern Italy.; not counted by enforced rule"
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "b",
+        "step": "Russia was given part of Poland.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Russia given control of Poland stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "b",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No further relevant points."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1699,
+      "completion_tokens": 808,
+      "total_tokens": 2507,
+      "cost": 0.000285771,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 141,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000285771,
+      "gateway_cost": 0.000285771
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:46:14Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Choice (b) attempted; no content on Polish language.\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not addressed.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not addressed.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not addressed.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant (a) points.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only Bourbon restoration stated, not general monarchies restored.\",\"evidence\":\"- The Bourbon dynasty was restored to power in France.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Bourbon dynasty restored in France stated.\",\"evidence\":\"- The Bourbon dynasty was restored to power in France.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"France losing annexed territories not mentioned.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Buffer states against France not mentioned.\",\"evidence\":null},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Kingdom of the Netherlands set up stated.\",\"evidence\":\"- The kingdom of the Netherlands was set up.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Genoa to Piedmont not mentioned.\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only 'Prussia emerged as major power'; no new western territories.\",\"evidence\":\"- Prussia emerged as a major power.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Saxony portion not mentioned.\",\"evidence\":null},{\"item\":13,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Austria controlling Lombardy-Venetia is equivalent to control of northern Italy.\",\"evidence\":\"- Austria gained control of the Italian state of Lombardy-Venetia.\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Russia given control of Poland stated.\",\"evidence\":\"- Russia gained control of Poland.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No further relevant points.\",\"evidence\":null},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap of 3 already reached.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 260,
+          "end": 314,
+          "quote": "- The Bourbon dynasty was restored to power in France."
+        },
+        {
+          "start": 315,
+          "end": 359,
+          "quote": "- The kingdom of the Netherlands was set up."
+        },
+        {
+          "start": 360,
+          "end": 394,
+          "quote": "- Russia gained control of Poland."
+        },
+        {
+          "start": 395,
+          "end": 461,
+          "quote": "- Austria gained control of the Italian state of Lombardy-Venetia."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "ambiguous",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "ambiguous"
+    },
+    "alternative_review_reason": "insufficient_attempt_evidence",
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 3.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Choice (b) attempted; no content on Polish language.",
+        "evidence": null
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Not addressed.",
+        "evidence": null
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Not addressed.",
+        "evidence": null
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Not addressed.",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No other relevant (a) points.",
+        "evidence": null
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only Bourbon restoration stated, not general monarchies restored.",
+        "evidence": "- The Bourbon dynasty was restored to power in France."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Bourbon dynasty restored in France stated.",
+        "evidence": "- The Bourbon dynasty was restored to power in France."
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": false,
+        "reason": "France losing annexed territories not mentioned.",
+        "evidence": null
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Buffer states against France not mentioned.",
+        "evidence": null
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Kingdom of the Netherlands set up stated.",
+        "evidence": "- The kingdom of the Netherlands was set up."
+      },
+      {
+        "item": 10,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Genoa to Piedmont not mentioned.",
+        "evidence": null
+      },
+      {
+        "item": 11,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only 'Prussia emerged as major power'; no new western territories.",
+        "evidence": "- Prussia emerged as a major power."
+      },
+      {
+        "item": 12,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Saxony portion not mentioned.",
+        "evidence": null
+      },
+      {
+        "item": 13,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Austria controlling Lombardy-Venetia is equivalent to control of northern Italy.",
+        "evidence": "- Austria gained control of the Italian state of Lombardy-Venetia."
+      },
+      {
+        "item": 14,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Russia given control of Poland stated.",
+        "evidence": "- Russia gained control of Poland."
+      },
+      {
+        "item": 15,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No further relevant points.",
+        "evidence": null
+      },
+      {
+        "item": 16,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Cap of 3 already reached.",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q7"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ff6713193297c5c8f4849c5855099f080f654225e3a6fe1dfa14baa5eebe2d69",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "7e72742ed51a73c480a5abbd78c1076b34f8144d441c370fe8a546debd17b175",
+      "answer_sha256": "509b13385cbf34f12baaa321910e1c787c4807317365330df60deb616e3fb97f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c00b31a167ac9053230497395e788e9dde5ced1e6b8f02aea2fb2ea81dcd3328",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "303c45059b6f2077d5d4bb49881c7857bfdddc5711059df148b9a9595fde724a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMF48B5R0QQEPR4RDZP94JR",
+    "object": "chat.completion",
+    "created": 1798130774,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Choice (b) attempted; no content on Polish language.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not addressed.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not addressed.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not addressed.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant (a) points.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Only Bourbon restoration stated, not general monarchies restored.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Bourbon dynasty restored in France stated.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"France losing annexed territories not mentioned.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Buffer states against France not mentioned.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Kingdom of the Netherlands set up stated.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Genoa to Piedmont not mentioned.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Only 'Prussia emerged as major power'; no new western territories.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Saxony portion not mentioned.\"},{\"item\":13,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Austria controlling Lombardy-Venetia is equivalent to control of northern Italy.\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Russia given control of Poland stated.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No further relevant points.\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap of 3 already reached.\"}]}]}",
+          "reasoning": "Choice b. Points: Bourbon restored (E0006/E0015), Netherlands kingdom (E0007/E0016), Russia given part of Poland (E0008/E0017), Austria control northern Italy \u2014 Lombardy-Venetia is part of northern Italy, arguably equivalent (E0009). Prussia major power \u2014 not specific territory, not credit. Cap 3, any 3. Award items 6,7? item 7 France lost territories \u2014 not stated. Award 6,9,14. Others false. Item 5 monarchies restored \u2014 not stated generally. Item 13 Austria given control of northern Italy \u2014 Lombardy-Venetia is northern Italy; accept.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Choice b. Points: Bourbon restored (E0006/E0015), Netherlands kingdom (E0007/E0016), Russia given part of Poland (E0008/E0017), Austria control northern Italy \u2014 Lombardy-Venetia is part of northern Italy, arguably equivalent (E0009). Prussia major power \u2014 not specific territory, not credit. Cap 3, any 3. Award items 6,7? item 7 France lost territories \u2014 not stated. Award 6,9,14. Others false. Item 5 monarchies restored \u2014 not stated generally. Item 13 Austria given control of northern Italy \u2014 Lombardy-Venetia is northern Italy; accept.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130770312,
+                        "endTime": 1798130774976,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "60621d8fb90fec66e9e5ad19c42e39f4",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000285771",
+              "marketCost": "0.000285771",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000285771",
+              "inferenceCost": "0.000285771",
+              "inputInferenceCost": "0.000110435",
+              "outputInferenceCost": "0.000175336",
+              "generationId": "gen_01MAMF48B5R0QQEPR4RDZP94JR"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1699,
+      "completion_tokens": 808,
+      "total_tokens": 2507,
+      "cost": 0.000285771,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 141,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000285771,
+      "gateway_cost": 0.000285771
+    },
+    "system_fingerprint": "fp_r53dyeslcy",
+    "generationId": "gen_01MAMF48B5R0QQEPR4RDZP94JR"
+  }
+}

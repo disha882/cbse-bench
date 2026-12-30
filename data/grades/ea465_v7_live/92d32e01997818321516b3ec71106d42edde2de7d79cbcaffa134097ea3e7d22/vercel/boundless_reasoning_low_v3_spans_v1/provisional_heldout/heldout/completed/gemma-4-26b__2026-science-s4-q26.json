@@ -1,0 +1,232 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-science-s4-q26",
+    "job": "2aeb067de2bf837c2b6b3ec8c90946efe6e715e6117b7b6a27bd1258d6397631",
+    "candidate": "e891532183a6222d34f50f092bd82782ec24a33307721f8f07c8f105a72a442a",
+    "prompt_sha256": "63580b9ef3e233f23676edb78a5246f637c2b25f9a40027728d7f1a90adea280",
+    "request": "49ece001bd0de11a8c33c70d28b8cc91ba775991fbd8ab968914eb57be56a20c",
+    "reserved": 5535,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q26",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Decomposition of silver chloride (AgCl) to form silver (Ag)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Photolytic decomposition of AgCl to silver metal stated."
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Decomposition of lead nitrate releases NO2 / Nitrogen dioxide",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Brown fumes due to NO2 from thermal decomposition."
+      },
+      {
+        "step_index": 2,
+        "part": "(c)",
+        "choice": "",
+        "step": "To prevent the oxidation of fats in food items.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Nitrogen prevents oxidation of fats/oils."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1276,
+      "completion_tokens": 148,
+      "total_tokens": 1424,
+      "cost": 0.000115056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000115056,
+      "gateway_cost": 0.000115056
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:33:55Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Photolytic decomposition of AgCl to silver metal stated.\",\"evidence\":\"(a) Silver chloride undergoes photolytic decomposition in sunlight to form silver metal (which is grey) and chlorine gas.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Brown fumes due to NO2 from thermal decomposition.\",\"evidence\":\"(b) On heating, lead (II) nitrate undergoes thermal decomposition to produce lead oxide, oxygen, and nitrogen dioxide gas. The brown fumes are due to the evolution of nitrogen dioxide ($NO_2$).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Nitrogen prevents oxidation of fats/oils.\",\"evidence\":\"(c) Nitrogen is an inert gas. It is flushed in food bags to prevent the oxidation of oils and fats, thereby preventing rancidity and keeping the food fresh.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "55324341d1fb8766024776d6f125465b20fc113bb7cd96d884d044cc27931fe1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "3e38bb3aa67b785e073f5d87f60e50a823f55d05dcd861b5bb511f3fb26e9504",
+      "answer_sha256": "956eb63e166fea3f0ed2a261b70f3c4f883b7fbe78c16549fa2f28496c47b2bd",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "49ece001bd0de11a8c33c70d28b8cc91ba775991fbd8ab968914eb57be56a20c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "77daa104f903c7d93f85bba50352e162152ed523dbc1b0412bb4ae54bfe6eed4"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7J3QD1RSD95N26RHX24HA",
+    "object": "chat.completion",
+    "created": 1798122836,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Photolytic decomposition of AgCl to silver metal stated.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Brown fumes due to NO2 from thermal decomposition.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Nitrogen prevents oxidation of fats/oils.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122835712,
+                        "endTime": 1798122836805,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "98d7591a0da0161bf332fdd06e00bce1",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000115056",
+              "marketCost": "0.000115056",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000115056",
+              "inferenceCost": "0.000115056",
+              "inputInferenceCost": "0.00008294",
+              "outputInferenceCost": "0.000032116",
+              "generationId": "gen_01MAM7J3QD1RSD95N26RHX24HA"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1276,
+      "completion_tokens": 148,
+      "total_tokens": 1424,
+      "cost": 0.000115056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000115056,
+      "gateway_cost": 0.000115056
+    },
+    "system_fingerprint": "fp_2j2uzmmoge",
+    "generationId": "gen_01MAM7J3QD1RSD95N26RHX24HA"
+  }
+}

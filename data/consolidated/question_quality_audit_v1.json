@@ -1,0 +1,247 @@
+{
+  "version": "question_quality_audit_v1",
+  "generated_at": "2026-12-24T21:20:00+05:30",
+  "scope": {
+    "main_questions_scanned": 1670,
+    "heldout_2026_questions_scanned": 330,
+    "total_questions_scanned": 2000,
+    "frozen_datasets_modified": false,
+    "active_queue_modified": false
+  },
+  "summary": {
+    "confirmed_defective_questions": 13,
+    "main_2022_2025_confirmed": 8,
+    "heldout_2026_confirmed": 5,
+    "affected_saved_model_answers_total": 126,
+    "affected_saved_model_answers_main": 77,
+    "affected_saved_model_answers_2026": 49,
+    "affected_evaluations_total": 87,
+    "affected_v3_glm_valid_grades": 27,
+    "affected_v3_glm_manual_review": 40,
+    "affected_deterministic_authoritative": 10,
+    "affected_other_manual_review": 10
+  },
+  "findings": [
+    {
+      "question_id": "2023-sst-s1-q18",
+      "split": "main_2022_2025",
+      "subject": "sst",
+      "year": 2023,
+      "type": "mcq",
+      "marks": 1,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2023/SOCIAL_SCIENCE/32_1_1 SOCIAL SCIENCE.pdf (p. 17)",
+      "missing_or_suspicious_content": "Benchmark contains only '(D) Democratic Government'; entire question stem and options (A)-(C) are missing.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"authoritative_validated": 6, "manual_review": 4},
+        "v3_glm_checkpoints": {"valid": 0, "manual_review": 0}
+      },
+      "proposed_correction": "Flag 2023-sst-s1-q18 as invalid for comparison in comparison_exclusions_v1.json (additive); if ever re-extracted in a future dataset version, restore full Q18 from 32_1_1 SOCIAL SCIENCE.pdf p. 17."
+    },
+    {
+      "question_id": "2023-sst-s1-q20",
+      "split": "main_2022_2025",
+      "subject": "sst",
+      "year": 2023,
+      "type": "mcq",
+      "marks": 1,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2023/SOCIAL_SCIENCE/32_1_1 SOCIAL SCIENCE.pdf (p. 17)",
+      "missing_or_suspicious_content": "Benchmark contains only '(D) Finance'; entire question stem and options (A)-(C) are missing.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"authoritative_validated": 4, "manual_review": 6},
+        "v3_glm_checkpoints": {"valid": 0, "manual_review": 0}
+      },
+      "proposed_correction": "Flag 2023-sst-s1-q20 as invalid for comparison in comparison_exclusions_v1.json (additive); restore full Q20 from 32_1_1 SOCIAL SCIENCE.pdf p. 17 in any future dataset version."
+    },
+    {
+      "question_id": "2024-english-s1-q6",
+      "split": "main_2022_2025",
+      "subject": "english",
+      "year": 2024,
+      "type": "case_based",
+      "marks": 5,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2024/ENGLISH_L&L/2_1_1_English L & L.pdf (pp. 11-12)",
+      "missing_or_suspicious_content": "Truncated mid-sentence at 'patched up their'; missing remainder of extract (A), all 4 subquestions (i)-(iv), and extract (B) with its subquestions.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"provisional_valid": 7, "provisional_manual_review": 3},
+        "v3_glm_checkpoints": {"valid": 7, "manual_review": 3}
+      },
+      "proposed_correction": "Flag 2024-english-s1-q6 and its 10 evaluations as invalid for comparison; restore full extracts (A) and (B) + subquestions from 2_1_1_English L & L.pdf pp. 11-12 in a future dataset version."
+    },
+    {
+      "question_id": "2024-english-s2-q5",
+      "split": "main_2022_2025",
+      "subject": "english",
+      "year": 2024,
+      "type": "long",
+      "marks": 5,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2024/ENGLISH_L&L/2_2_1_English L & L.pdf (p. 10)",
+      "missing_or_suspicious_content": "Part (a) replaces 'Table on water availability' with placeholder '[Table showing Year, Population (Million), Per capita water availability (m3/year)]'; part (b) omits the bottle-comparison chart/table.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"provisional_valid": 2, "provisional_manual_review": 8},
+        "v3_glm_checkpoints": {"valid": 2, "manual_review": 8}
+      },
+      "proposed_correction": "Flag 2024-english-s2-q5 as invalid for comparison; transcribe both tables from 2_2_1_English L & L.pdf p. 10 in a future dataset version."
+    },
+    {
+      "question_id": "2024-maths-s1-q36",
+      "split": "main_2022_2025",
+      "subject": "maths",
+      "year": 2024,
+      "type": "case_based",
+      "marks": 4,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2024/MATHEMATICS_STANDARD/30-1-1(Mathematics Standard).pdf (p. 14)",
+      "missing_or_suspicious_content": "Placeholder passage '[Passage describing a mathematical problem involving quadratic equations]' and abbreviated subquestions ('Formulate equation...').",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"provisional_valid": 4, "provisional_manual_review": 6},
+        "v3_glm_checkpoints": {"valid": 4, "manual_review": 6}
+      },
+      "proposed_correction": "Flag 2024-maths-s1-q36 as invalid for comparison; restore full case-study passage and subquestions from 30-1-1(Mathematics Standard).pdf p. 14 in a future dataset version."
+    },
+    {
+      "question_id": "2024-maths-s1-q37",
+      "split": "main_2022_2025",
+      "subject": "maths",
+      "year": 2024,
+      "type": "case_based",
+      "marks": 4,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2024/MATHEMATICS_STANDARD/30-1-1(Mathematics Standard).pdf (p. 15)",
+      "missing_or_suspicious_content": "Placeholder '[Passage with frequency distribution table]'; official BINGO table (48 balls across 0-15..60-75) and full subquestion wording are missing.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"provisional_valid": 1, "provisional_manual_review": 9},
+        "v3_glm_checkpoints": {"valid": 1, "manual_review": 9}
+      },
+      "proposed_correction": "Flag 2024-maths-s1-q37 as invalid for comparison; restore BINGO passage, table, and subquestions from 30-1-1(Mathematics Standard).pdf p. 15 in a future dataset version."
+    },
+    {
+      "question_id": "2025-maths-s4-q35",
+      "split": "main_2022_2025",
+      "subject": "maths",
+      "year": 2025,
+      "type": "long",
+      "marks": 5,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2025/Mathematics_Standard/30-4-1_Mathematics Standard.pdf (p. 13)",
+      "missing_or_suspicious_content": "Contains placeholder '[Insert table with Age/Intervals and Frequency]' and mixes stem ('400 neon lamps') with wrong paper; official 30-4-1 Q35 is patients discharged by age group.",
+      "affected_saved_answers": 9,
+      "affected_evaluations": {
+        "master_ledger": {"provisional_valid": 3, "provisional_manual_review": 6, "missing_candidate": 1},
+        "v3_glm_checkpoints": {"valid": 3, "manual_review": 6}
+      },
+      "proposed_correction": "Flag 2025-maths-s4-q35 as invalid for comparison; restore official patients-discharged stem and table from 30-4-1_Mathematics Standard.pdf p. 13 in a future dataset version."
+    },
+    {
+      "question_id": "2025-maths-s5-q36",
+      "split": "main_2022_2025",
+      "subject": "maths",
+      "year": 2025,
+      "type": "case_based",
+      "marks": 4,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2025/Mathematics_Standard/30-5-1_Mathematics Standard.pdf (p. 18)",
+      "missing_or_suspicious_content": "Placeholder '[Passage regarding circular flower bed and square land with radius 35m]' and abbreviated subquestions without figure/problem context.",
+      "affected_saved_answers": 8,
+      "affected_evaluations": {
+        "master_ledger": {"provisional_manual_review": 8, "missing_candidate": 2},
+        "v3_glm_checkpoints": {"valid": 0, "manual_review": 8}
+      },
+      "proposed_correction": "Flag 2025-maths-s5-q36 as invalid for comparison; restore full farmer circular-land prompt and figure description from 30-5-1_Mathematics Standard.pdf p. 18 in a future dataset version."
+    },
+    {
+      "question_id": "2026-english-s1-q1",
+      "split": "heldout_2026",
+      "subject": "english",
+      "year": 2026,
+      "type": "short",
+      "marks": 10,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pp. 1-4)",
+      "missing_or_suspicious_content": "Contains placeholder '(Passage about pancakes)' instead of full reading passage and subquestions.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"unattempted": 10},
+        "v3_glm_checkpoints": {"valid": 10, "manual_review": 0}
+      },
+      "proposed_correction": "Already flagged invalid for comparison in comparison_exclusions_v1.json; restore full passage and subquestions in a future dataset version."
+    },
+    {
+      "question_id": "2026-english-s1-q2",
+      "split": "heldout_2026",
+      "subject": "english",
+      "year": 2026,
+      "type": "short",
+      "marks": 10,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pp. 4-6)",
+      "missing_or_suspicious_content": "Contains placeholder '(Passage about internet reactions)' instead of full reading passage and subquestions.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"unattempted": 10},
+        "v3_glm_checkpoints": {"valid": 0, "manual_review": 0}
+      },
+      "proposed_correction": "Already excluded from runnable queue in comparison_exclusions_v1.json; restore full passage and subquestions in a future dataset version."
+    },
+    {
+      "question_id": "2026-english-s1-q3",
+      "split": "heldout_2026",
+      "subject": "english",
+      "year": 2026,
+      "type": "very_short",
+      "marks": 10,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pp. 7-9)",
+      "missing_or_suspicious_content": "Contains only instruction 'Complete ANY TEN of twelve of the following tasks, as directed.'; all 12 grammar tasks (I-XII) are missing.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"unattempted": 10},
+        "v3_glm_checkpoints": {"valid": 0, "manual_review": 0}
+      },
+      "proposed_correction": "Already excluded from runnable queue in comparison_exclusions_v1.json; restore tasks I-XII in a future dataset version."
+    },
+    {
+      "question_id": "2026-english-s1-q6",
+      "split": "heldout_2026",
+      "subject": "english",
+      "year": 2026,
+      "type": "short",
+      "marks": 5,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pp. 12-13)",
+      "missing_or_suspicious_content": "Extracts (A) and (B) truncated and all subquestions missing.",
+      "affected_saved_answers": 10,
+      "affected_evaluations": {
+        "master_ledger": {"unattempted": 10},
+        "v3_glm_checkpoints": {"valid": 0, "manual_review": 0}
+      },
+      "proposed_correction": "Already excluded from runnable queue in comparison_exclusions_v1.json; restore full extracts and subquestions in a future dataset version."
+    },
+    {
+      "question_id": "2026-english-s1-q7",
+      "split": "heldout_2026",
+      "subject": "english",
+      "year": 2026,
+      "type": "short",
+      "marks": 5,
+      "status": "confirmed",
+      "official_pdf": "data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pp. 13-14)",
+      "missing_or_suspicious_content": "Extracts (A) and (B) truncated and all subquestions missing.",
+      "affected_saved_answers": 9,
+      "affected_evaluations": {
+        "master_ledger": {"unattempted": 9, "missing_candidate": 1},
+        "v3_glm_checkpoints": {"valid": 0, "manual_review": 0}
+      },
+      "proposed_correction": "Already excluded from runnable queue in comparison_exclusions_v1.json; restore full extracts and subquestions in a future dataset version."
+    }
+  ]
+}

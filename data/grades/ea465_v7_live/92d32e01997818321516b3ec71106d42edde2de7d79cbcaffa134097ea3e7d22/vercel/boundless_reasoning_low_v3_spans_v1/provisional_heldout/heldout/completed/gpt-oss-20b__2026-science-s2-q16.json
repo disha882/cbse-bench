@@ -1,0 +1,359 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-science-s2-q16",
+    "job": "86f0f62d1fd025341a254a63367be904808732dc7d28b5c8edfd1bb4f90e5f41",
+    "candidate": "01e5fd95c6986eeca91389c0d2c239dc23846791227069e044c33057e3184c3c",
+    "prompt_sha256": "b1e753e52697113bae37197264da4b2dd521408041140a9f5d5f74f48cb45c3f",
+    "request": "31c5a6409140c5fa4fbc8d2aa9cf2aa228d7baf6ab7ce3b0d20d1b6fe01171f8",
+    "reserved": 5959,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q16",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Organ - Testes",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Testis named"
+      },
+      {
+        "step_index": 1,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Conditions - Requires a lower temperature than the normal body temperature/Secretion of testosterone.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Testosterone secretion given as condition"
+      },
+      {
+        "step_index": 2,
+        "part": "a.ii",
+        "choice": "a",
+        "step": "The sperms formed in the testes are carried by Vas deferens and delivered to urethra (Common passage for both sperms and urine). / Testes \u2192 Vas deferens \u2192 Urethra",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Pathway includes vas deferens to urethra and site of fertilisation"
+      },
+      {
+        "step_index": 3,
+        "part": "a.iii",
+        "choice": "a",
+        "step": "Long tail of sperms.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Tail/flagellum mentioned"
+      },
+      {
+        "step_index": 4,
+        "part": "b.i",
+        "choice": "b",
+        "step": "Mechanical barrier / Female condom (Diaphragm)/ similar covering worn in vagina",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "b.i",
+        "choice": "b",
+        "step": "Oral contraceptives/ Oral pills / Copper - T / loops.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted"
+      },
+      {
+        "step_index": 6,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Vas deferens in the male is blocked / Vasectomy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted"
+      },
+      {
+        "step_index": 7,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Fallopian tube in the female is blocked / Tubectomy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted"
+      },
+      {
+        "step_index": 8,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "Bacteria - Gonorrhoea / Syphilis",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted"
+      },
+      {
+        "step_index": 9,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "Virus - Warts / AIDS",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch b not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1807,
+      "completion_tokens": 418,
+      "total_tokens": 2225,
+      "cost": 0.000208161,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000208161,
+      "gateway_cost": 0.000208161
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:09:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Testis named\",\"evidence\":\"(i) **Organ:** Testis (specifically the seminiferous tubules).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Testosterone secretion given as condition\",\"evidence\":\"**Condition favouring formation of male germ cells:** Presence of the hormone **testosterone** (and its precursor, dihydrotestosterone) produced by Leydig cells.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Pathway includes vas deferens to urethra and site of fertilisation\",\"evidence\":\"1. **Seminiferous tubules** \u2192 2. **Epididymis** (storage & maturation) \u2192 3. **Vas deferens** (transport) \u2192 4. **Urethra** (excretion through the penis) \u2192 5. **Vagina** (entry into female reproductive tract) \u2192 6. **Fallopian tube** (site of fertilisation).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Tail/flagellum mentioned\",\"evidence\":\"The **flagellum (tail)**, a whip\u2011like structure that propels the sperm toward the oocyte.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch b not attempted\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No extra relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 20,
+          "end": 82,
+          "quote": "(i) **Organ:** Testis (specifically the seminiferous tubules)."
+        },
+        {
+          "start": 86,
+          "end": 247,
+          "quote": "**Condition favouring formation of male germ cells:** Presence of the hormone **testosterone** (and its precursor, dihydrotestosterone) produced by Leydig cells."
+        },
+        {
+          "start": 331,
+          "end": 586,
+          "quote": "1. **Seminiferous tubules** \u2192 2. **Epididymis** (storage & maturation) \u2192 3. **Vas deferens** (transport) \u2192 4. **Urethra** (excretion through the penis) \u2192 5. **Vagina** (entry into female reproductive tract) \u2192 6. **Fallopian tube** (site of fertilisation)."
+        },
+        {
+          "start": 668,
+          "end": 757,
+          "quote": "The **flagellum (tail)**, a whip\u2011like structure that propels the sperm toward the oocyte."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "fb8ba314af7075f716287eb20abfb3d3b78a7e1a62d0f9fbc9daa18d3e72f4d9",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "6f0ea59150f2588023385a4fe4b11869ce956b1c43be2e98fb3706e090ec66bf",
+      "answer_sha256": "c14ce2e3662b097dc7c5ef7bf0e27776a95888073e63a9a49772194ac1850155",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "31c5a6409140c5fa4fbc8d2aa9cf2aa228d7baf6ab7ce3b0d20d1b6fe01171f8",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "0b1e7d464c57712ea18e3f1b41c99e432e0e93131de924baeb0ac27c4dfe51d1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMD13CR58V79Q4KHZCQTPGP",
+    "object": "chat.completion",
+    "created": 1798128572,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Testis named\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Testosterone secretion given as condition\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Pathway includes vas deferens to urethra and site of fertilisation\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Tail/flagellum mentioned\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch b not attempted\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128569770,
+                        "endTime": 1798128572465,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a5f652fbc038f3e0e6e59346b43f62bf",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000208161",
+              "marketCost": "0.000208161",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000208161",
+              "inferenceCost": "0.000208161",
+              "inputInferenceCost": "0.000117455",
+              "outputInferenceCost": "0.000090706",
+              "generationId": "gen_01MAMD13CR58V79Q4KHZCQTPGP"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1807,
+      "completion_tokens": 418,
+      "total_tokens": 2225,
+      "cost": 0.000208161,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000208161,
+      "gateway_cost": 0.000208161
+    },
+    "system_fingerprint": "fp_fq4ps0bna",
+    "generationId": "gen_01MAMD13CR58V79Q4KHZCQTPGP"
+  }
+}

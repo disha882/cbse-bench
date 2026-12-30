@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-maths-s4-q34",
+    "job": "e174857b2eb3b2db278d368f82e9b7f4139597fdf6c42b123240be40ff4ef754",
+    "candidate": "783412d83bba97bdfe1b7b7726f31acddfe1852539e47d62e71c777b59960ef7",
+    "prompt_sha256": "049f8bf46210404ae1a84fe9674479e738a119fa24219ac68849b0ca0fd41f33",
+    "request": "65f62040a94c8dcb16e835ccdc3e895d16109be11d87c4fb72dd3c2783bd7c64",
+    "reserved": 5843,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q34",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Correct figure",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No figure or diagram provided; only variable definitions."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 45^\\circ = 1 = \\frac{60}{GT} \\implies GT = 60 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "tan45 = 60/x = 1 gives x = 60 m, equivalent to GT = 60 m."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Also, \\tan 30^\\circ = \\frac{1}{\\sqrt{3}} = \\frac{KS}{SR} \\implies KS = 20\\sqrt{3} m \\text{ or } 34.6 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "tan30 = (60-h)/x = 1/\u221a3; then 60-h = 60/1.73 \u2248 34.68 m, matching KS = 34.6 m."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Hence, TR = (60 \u2013 20\\sqrt{3}) m = 60 \u2013 34.6 = 25.4 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "h = 60 - 34.68 \u2248 25.32 m, equivalent to TR = 25.4 m."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Also, \\sin 30^\\circ = \\frac{1}{2} = \\frac{KS}{KR} = \\frac{20\\sqrt{3}}{KR} \\implies KR = 40\\sqrt{3} = 69.2 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "String length via Pythagoras \u221a(34.68\u00b2+60\u00b2) \u2248 69.3 m, equivalent to KR = 69.2 m."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore Length of the string = 69.2 m and height of roof from the ground = 25.4 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Final answers: string \u2248 69.3 m and roof height \u2248 25.3 m stated."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1938,
+      "completion_tokens": 552,
+      "total_tokens": 2490,
+      "cost": 0.000245754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 177,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000245754,
+      "gateway_cost": 0.000245754
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:07:06Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No figure or diagram provided; only variable definitions.\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"tan45 = 60/x = 1 gives x = 60 m, equivalent to GT = 60 m.\",\"evidence\":\"\\\\tan 45^\\\\circ=\\\\frac{60}{x}\\\\;\\\\;\\\\Longrightarrow\\\\;\\\\; \\\\frac{60}{x}=1\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"tan30 = (60-h)/x = 1/\u221a3; then 60-h = 60/1.73 \u2248 34.68 m, matching KS = 34.6 m.\",\"evidence\":\"\\\\tan 30^\\\\circ=\\\\frac{60-h}{x}\\\\;\\\\;\\\\Longrightarrow\\\\;\\\\; \\\\frac{60-h}{x}=\\\\frac{1}{\\\\sqrt3}\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"h = 60 - 34.68 \u2248 25.32 m, equivalent to TR = 25.4 m.\",\"evidence\":\"\\\\boxed{h = 60-34.68 \\\\approx 25.32\\\\ \\\\text{m}}\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"String length via Pythagoras \u221a(34.68\u00b2+60\u00b2) \u2248 69.3 m, equivalent to KR = 69.2 m.\",\"evidence\":\"L_{\\\\text{roof}}=\\\\sqrt{1202.5+3600}\\\\approx \\\\sqrt{4802.5}\\\\approx 69.3\\\\ \\\\text{m}\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Final answers: string \u2248 69.3 m and roof height \u2248 25.3 m stated.\",\"evidence\":\"* Length of the string (from roof): **\u2248\u202f69.3\u202fm**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "15ae75879df28c6fb3e72634d1dd3a1875506756ac644d0fe3c4702d5f712168",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d9196b31f7c75eecd111964fa1cafe9e17502bc906e5df308cce8f96ef288077",
+      "answer_sha256": "af96d569ac3e659c6c8c1038f3daf4eae2ff9568c16b65228de56b82616b84e8",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "65f62040a94c8dcb16e835ccdc3e895d16109be11d87c4fb72dd3c2783bd7c64",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "432de66b1962b6fbdcd4913f3793db764ec2cdca41afe4f5026c4c2d90fab799"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMCWNKW59K6P1NNF04MA5M6",
+    "object": "chat.completion",
+    "created": 1798128427,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No figure or diagram provided; only variable definitions.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"tan45 = 60/x = 1 gives x = 60 m, equivalent to GT = 60 m.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"tan30 = (60-h)/x = 1/\u221a3; then 60-h = 60/1.73 \u2248 34.68 m, matching KS = 34.6 m.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"h = 60 - 34.68 \u2248 25.32 m, equivalent to TR = 25.4 m.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0035\",\"reason\":\"String length via Pythagoras \u221a(34.68\u00b2+60\u00b2) \u2248 69.3 m, equivalent to KR = 69.2 m.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0044\",\"reason\":\"Final answers: string \u2248 69.3 m and roof height \u2248 25.3 m stated.\"}]}]}",
+          "reasoning": "Item 0: figure \u2014 no figure drawn, only variables. Not awarded.\nItem 1: tan45 = 60/x \u2192 x=60. E0013-14. Awarded.\nItem 2: tan30 = (60-h)/x = 1/\u221a3, then 60-h = 34.68 \u2248 34.6. Awarded (E0008, E0019).\nItem 3: h = 60-34.68 = 25.32. Awarded (E0022).\nItem 4: string length via sin30 or Pythagoras: L=\u221a(34.68\u00b2+60\u00b2)=69.3. Equivalent. Awarded (E0035).\nItem 5: final answers 69.3 and 25.3. Awarded (E0043-44).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: figure \u2014 no figure drawn, only variables. Not awarded.\nItem 1: tan45 = 60/x \u2192 x=60. E0013-14. Awarded.\nItem 2: tan30 = (60-h)/x = 1/\u221a3, then 60-h = 34.68 \u2248 34.6. Awarded (E0008, E0019).\nItem 3: h = 60-34.68 = 25.32. Awarded (E0022).\nItem 4: string length via sin30 or Pythagoras: L=\u221a(34.68\u00b2+60\u00b2)=69.3. Equivalent. Awarded (E0035).\nItem 5: final answers 69.3 and 25.3. Awarded (E0043-44).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798128424593,
+                        "endTime": 1798128427741,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c545848478e8281e31c8fbbe5fcfb992",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000245754",
+              "marketCost": "0.000245754",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000245754",
+              "inferenceCost": "0.000245754",
+              "inputInferenceCost": "0.00012597",
+              "outputInferenceCost": "0.000119784",
+              "generationId": "gen_01MAMCWNKW59K6P1NNF04MA5M6"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1938,
+      "completion_tokens": 552,
+      "total_tokens": 2490,
+      "cost": 0.000245754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 177,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000245754,
+      "gateway_cost": 0.000245754
+    },
+    "system_fingerprint": "fp_i5prbdbwci",
+    "generationId": "gen_01MAMCWNKW59K6P1NNF04MA5M6"
+  }
+}

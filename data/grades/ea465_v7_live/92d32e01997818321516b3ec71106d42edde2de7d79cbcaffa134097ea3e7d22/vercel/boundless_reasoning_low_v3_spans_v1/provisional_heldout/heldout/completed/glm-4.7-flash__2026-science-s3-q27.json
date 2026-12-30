@@ -1,0 +1,384 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-science-s3-q27",
+    "job": "f858c1cdd68a59028a81d66c358384c8076659c83d1de487b4f68d2cc6a11a1c",
+    "candidate": "145e19a73cc12a317e5a7a7d1f80865865c22af543dca7bbb3171fb22d6f4e8e",
+    "prompt_sha256": "e717efa08c525e753323149872a05e34b6dff2e75c8c6ee5c9bc56921d20018b",
+    "request": "74c0fdffd7c47c2c26f5f5dcd80b718e6395654632a1810fbeb20236463b55f2",
+    "reserved": 5240,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s3-q27",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "a",
+        "step": "When acid is added to water, it does not cause excessive local heating/ does not splash out and cause burns.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explains localized heat causing boiling/splashing and burns; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "Because dry HCl does not ionize/produce H+ ions whereas in dilute HCl, H+ ions are present.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Dry HCl lacks H+ ions; aqueous HCl has H+ responsible for acidity; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "(iii)",
+        "choice": "a",
+        "step": "Because of loss of 5 molecules of water of crystallisation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Loss of water of crystallisation from pentahydrate; equivalent reasoning; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(i)",
+        "choice": "b",
+        "step": "2NaCl(aq) + 2H2O(l) --electricity--> 2NaOH(aq) + H2(g) + Cl2(g)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct balanced chlor-alkali equation with electrolysis; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "NaCl + H2O + NH3 + CO2 ----> NaHCO3 + NH4Cl",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Solvay steps show incorrect equations; required equation NaCl+H2O+NH3+CO2->NaHCO3+NH4Cl not given. REVIEW: partial process described"
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "CaSO4.2H2O --373K--> CaSO4.1/2H2O + 1 1/2 H2O",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct PoP equation heating gypsum at 373K; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2327,
+      "completion_tokens": 505,
+      "total_tokens": 2832,
+      "cost": 0.00026084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 186,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00026084,
+      "gateway_cost": 0.00026084
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:06:26Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explains localized heat causing boiling/splashing and burns\",\"evidence\":\"When water is added to concentrated acid, the heat generated is not dissipated quickly because water is less dense and forms a layer on top of the acid. This causes the heat to remain localized, leading to the boiling and splashing of the acid, which can cause severe burns.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Dry HCl lacks H+ ions; aqueous HCl has H+ responsible for acidity\",\"evidence\":\"Dry HCl gas does not contain hydrogen ions ($H^+$) in the aqueous state. It is a covalent molecule. It is the $H^+$ ions present in the aqueous solution of hydrochloric acid that are responsible for the acidic nature and the red coloration of blue litmus.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Loss of water of crystallisation from pentahydrate; equivalent reasoning\",\"evidence\":\"Copper(II) sulphate pentahydrate crystals contain water of crystallization. On heating, this water is lost, converting the blue crystals into anhydrous copper(II) sulphate, which is white in color.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct balanced chlor-alkali equation with electrolysis\",\"evidence\":\"*   **Overall Reaction:** $2NaCl(aq) + 2H_2O(l) \\\\xrightarrow{\\\\text{electrolysis}} Cl_2(g) + H_2(g) + 2NaOH(aq)$\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Solvay steps show incorrect equations; required equation NaCl+H2O+NH3+CO2->NaHCO3+NH4Cl not given. REVIEW: partial process described\",\"evidence\":\"$$NH_3(g) + H_2O(l) + NaCl(aq) \\\\rightarrow NH_4Cl(aq) + NaOH(aq)$$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct PoP equation heating gypsum at 373K\",\"evidence\":\"$$CaSO_4 \\\\cdot 2H_2O(s) \\\\xrightarrow{373K} CaSO_4 \\\\cdot \\\\frac{1}{2}H_2O(s) + \\\\frac{3}{2}H_2O(g)$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 100,
+          "end": 374,
+          "quote": "When water is added to concentrated acid, the heat generated is not dissipated quickly because water is less dense and forms a layer on top of the acid. This causes the heat to remain localized, leading to the boiling and splashing of the acid, which can cause severe burns."
+        },
+        {
+          "start": 466,
+          "end": 721,
+          "quote": "Dry HCl gas does not contain hydrogen ions ($H^+$) in the aqueous state. It is a covalent molecule. It is the $H^+$ ions present in the aqueous solution of hydrochloric acid that are responsible for the acidic nature and the red coloration of blue litmus."
+        },
+        {
+          "start": 801,
+          "end": 998,
+          "quote": "Copper(II) sulphate pentahydrate crystals contain water of crystallization. On heating, this water is lost, converting the blue crystals into anhydrous copper(II) sulphate, which is white in color."
+        }
+      ],
+      "b": [
+        {
+          "start": 1400,
+          "end": 1511,
+          "quote": "*   **Overall Reaction:** $2NaCl(aq) + 2H_2O(l) \\xrightarrow{\\text{electrolysis}} Cl_2(g) + H_2(g) + 2NaOH(aq)$"
+        },
+        {
+          "start": 1707,
+          "end": 1773,
+          "quote": "$$NH_3(g) + H_2O(l) + NaCl(aq) \\rightarrow NH_4Cl(aq) + NaOH(aq)$$"
+        },
+        {
+          "start": 2493,
+          "end": 2590,
+          "quote": "$$CaSO_4 \\cdot 2H_2O(s) \\xrightarrow{373K} CaSO_4 \\cdot \\frac{1}{2}H_2O(s) + \\frac{3}{2}H_2O(g)$$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Explains localized heat causing boiling/splashing and burns",
+        "evidence": "When water is added to concentrated acid, the heat generated is not dissipated quickly because water is less dense and forms a layer on top of the acid. This causes the heat to remain localized, leading to the boiling and splashing of the acid, which can cause severe burns."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Dry HCl lacks H+ ions; aqueous HCl has H+ responsible for acidity",
+        "evidence": "Dry HCl gas does not contain hydrogen ions ($H^+$) in the aqueous state. It is a covalent molecule. It is the $H^+$ ions present in the aqueous solution of hydrochloric acid that are responsible for the acidic nature and the red coloration of blue litmus."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Loss of water of crystallisation from pentahydrate; equivalent reasoning",
+        "evidence": "Copper(II) sulphate pentahydrate crystals contain water of crystallization. On heating, this water is lost, converting the blue crystals into anhydrous copper(II) sulphate, which is white in color."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct balanced chlor-alkali equation with electrolysis",
+        "evidence": "*   **Overall Reaction:** $2NaCl(aq) + 2H_2O(l) \\xrightarrow{\\text{electrolysis}} Cl_2(g) + H_2(g) + 2NaOH(aq)$"
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "attempted": true,
+        "reason": "Solvay steps show incorrect equations; required equation NaCl+H2O+NH3+CO2->NaHCO3+NH4Cl not given. REVIEW: partial process described",
+        "evidence": "$$NH_3(g) + H_2O(l) + NaCl(aq) \\rightarrow NH_4Cl(aq) + NaOH(aq)$$"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct PoP equation heating gypsum at 373K",
+        "evidence": "$$CaSO_4 \\cdot 2H_2O(s) \\xrightarrow{373K} CaSO_4 \\cdot \\frac{1}{2}H_2O(s) + \\frac{3}{2}H_2O(g)$$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cffb4502a97fa5d89836727c5080037200a8fe4e4d73edeab1bbdd49e1a7cfd5",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "85e5ec7b37e49db0c7b0c283f97f1568464f839f09814a5003d6eaa05a54e850",
+      "answer_sha256": "e404ba845ac5443c172c85b299a8831626bc296831f81a21e76bf2fe3d773cdf",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "74c0fdffd7c47c2c26f5f5dcd80b718e6395654632a1810fbeb20236463b55f2",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "5a99bf5710f96864a3058ad424c533210711ad4c1ca5676f013c3f537b5da1a3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9DJR0WGYGWBJXBNH7K142",
+    "object": "chat.completion",
+    "created": 1798124787,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Explains localized heat causing boiling/splashing and burns\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Dry HCl lacks H+ ions; aqueous HCl has H+ responsible for acidity\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Loss of water of crystallisation from pentahydrate; equivalent reasoning\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Correct balanced chlor-alkali equation with electrolysis\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0018\",\"reason\":\"Solvay steps show incorrect equations; required equation NaCl+H2O+NH3+CO2->NaHCO3+NH4Cl not given. REVIEW: partial process described\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0027\",\"reason\":\"Correct PoP equation heating gypsum at 373K\"}]}]}",
+          "reasoning": "Case 1: candidate answered both (a) and (b). Evaluate all items.\n\na(i): E0003 explains local heating/splashing \u2014 correct. Award.\na(ii): E0005 \u2014 correct. Award.\na(iii): E0007 \u2014 loss of water of crystallization (not explicitly 5 molecules, but says water of crystallization lost). Scheme says \"loss of 5 molecules of water of crystallisation\". Candidate says pentahydrate contains water of crystallization, lost. Equivalent \u2014 award.\nb(i): E0014 correct equation. Award.\nb(ii): E0016-E0024 \u2014 Solvay process but wrong equations; final correct equation NaCl+H2O+NH3+CO2\u2192NaHCO3+NH4Cl not given. Steps incorrect (NaOH formation wrong). Not awarded.\nb(iii): E0027 correct. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Case 1: candidate answered both (a) and (b). Evaluate all items.\n\na(i): E0003 explains local heating/splashing \u2014 correct. Award.\na(ii): E0005 \u2014 correct. Award.\na(iii): E0007 \u2014 loss of water of crystallization (not explicitly 5 molecules, but says water of crystallization lost). Scheme says \"loss of 5 molecules of water of crystallisation\". Candidate says pentahydrate contains water of crystallization, lost. Equivalent \u2014 award.\nb(i): E0014 correct equation. Award.\nb(ii): E0016-E0024 \u2014 Solvay process but wrong equations; final correct equation NaCl+H2O+NH3+CO2\u2192NaHCO3+NH4Cl not given. Steps incorrect (NaOH formation wrong). Not awarded.\nb(iii): E0027 correct. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124784407,
+                        "endTime": 1798124787767,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2257d329f9fb994c5fab96264f346aa7",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00026084",
+              "marketCost": "0.00026084",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00026084",
+              "inferenceCost": "0.00026084",
+              "inputInferenceCost": "0.000151255",
+              "outputInferenceCost": "0.000109585",
+              "generationId": "gen_01MAM9DJR0WGYGWBJXBNH7K142"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2327,
+      "completion_tokens": 505,
+      "total_tokens": 2832,
+      "cost": 0.00026084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 186,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00026084,
+      "gateway_cost": 0.00026084
+    },
+    "system_fingerprint": "fp_p6kp93ou0b",
+    "generationId": "gen_01MAM9DJR0WGYGWBJXBNH7K142"
+  }
+}

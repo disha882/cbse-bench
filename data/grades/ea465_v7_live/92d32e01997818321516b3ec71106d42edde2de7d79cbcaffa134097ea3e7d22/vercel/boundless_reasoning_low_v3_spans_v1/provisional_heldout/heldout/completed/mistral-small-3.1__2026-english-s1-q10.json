@@ -1,0 +1,457 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-english-s1-q10",
+    "job": "8ffcbfd2b498442ee78b155628664ac622e52f79a934c1201c5b2653cc93ca8a",
+    "candidate": "67fe772aadb758d9e93f967fec1cd6d98523a7238949c9f3116677bb1731e12a",
+    "prompt_sha256": "4d282e316bb78932c5e1687c9533fb4d3e27be7c916a9e04f84ffc1144b83e5f",
+    "request": "9e1419e66f09aa4948658bd4ff6c78ce74c44ba62e65d85aa9e2905abbb7d56c",
+    "reserved": 5089,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-english-s1-q10",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 6.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "I",
+        "choice": "a",
+        "step": "Both are powerful wild creatures / Both evoke fear through their appearance / Both are confined to spaces that aren't their habitats / Both are emotionally isolated- evoking the sympathy of the readers",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both shown in controlled/domestic settings, not their habitats; similarity credited REVIEW: borderline wording; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "I",
+        "choice": "a",
+        "step": "Tiger is forcibly confined but Custard chooses a safe cage for himself / Tiger never gets a chance to prove his strength, Custard does",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Forced confinement vs chosen cage not discussed"
+      },
+      {
+        "step_index": 2,
+        "part": "I",
+        "choice": "a",
+        "step": "Tiger's situation is tragic whereas Custard's situation is comic/ironic / Tiger brings out the theme \u2013 human control over wildlife and Custard brings out the theme \u2013 Appearances are deceptive",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Tragic vs comic contrast or themes not brought out"
+      },
+      {
+        "step_index": 3,
+        "part": "II",
+        "choice": "b",
+        "step": "Kisa Gotami's love for her son was selfish / Buddha enlightened her by showing that excessive attachment leads to suffering / One must accept life and death to achieve peace",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Attachment/love as source of suffering matches Buddha's teaching point; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "II",
+        "choice": "b",
+        "step": "Explores the dual nature of love / Physical love \u2013 short lived, spiritual love transcends material world / Youth and beauty are temporary aspects of life",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Superficial vs true love transcending appearance = dual nature of love; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "II",
+        "choice": "b",
+        "step": "Both texts show true peace and love come from spiritual realization. / Clinging to beauty/youth/life leads to suffering / Accepting reality brings peace",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Spiritual realization/acceptance bringing peace not stated"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "I",
+        "choice": "a",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 1,
+        "part": "I",
+        "choice": "a",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 2,
+        "part": "II",
+        "choice": "b",
+        "label": "Expression",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      },
+      {
+        "rubric_index": 3,
+        "part": "II",
+        "choice": "b",
+        "label": "Accuracy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1845,
+      "completion_tokens": 976,
+      "total_tokens": 2821,
+      "cost": 0.000331717,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 494,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000331717,
+      "gateway_cost": 0.000331717
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:38:59Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Both shown in controlled/domestic settings, not their habitats; similarity credited REVIEW: borderline wording\",\"evidence\":\"I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Forced confinement vs chosen cage not discussed\",\"evidence\":\"I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Tragic vs comic contrast or themes not brought out\",\"evidence\":\"juxtaposed with the dragon's timidity and fearfulness. Both animals, however, evoke a sense of the extraordinary within domestic or controlled settings, highlighting the contrast between their natures and their circumstances.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Attachment/love as source of suffering matches Buddha's teaching point\",\"evidence\":\"II. 'The Sermon at Benaras' and 'For Anne Gregory' both explore the themes of 'love' and 'life.' In 'The Sermon at Benaras,' the Buddha teaches about the inevitability of suffering and the transient nature of life, emphasizing the importance of detachment and compassion. Love, in this context, is portrayed as a source of suffering if it leads to attachment. Conversely, 'For Anne Gregory' delves\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Superficial vs true love transcending appearance = dual nature of love\",\"evidence\":\"into the idea of true love that transcends physical appearance. The poem suggests that genuine love is rare and often misunderstood, as people often love for superficial reasons. Both texts underscore the complexity of love and life, urging readers to seek deeper, more meaningful connections.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Spiritual realization/acceptance bringing peace not stated\",\"evidence\":\"into the idea of true love that transcends physical appearance. The poem suggests that genuine love is rare and often misunderstood, as people often love for superficial reasons. Both texts underscore the complexity of love and life, urging readers to seek deeper, more meaningful connections.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Part I expression coherent and well-organized\",\"evidence\":\"I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Part I content largely accurate\",\"evidence\":\"I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only one part allowed; Part II rubric not credited REVIEW:\",\"evidence\":\"II. 'The Sermon at Benaras' and 'For Anne Gregory' both explore the themes of 'love' and 'life.' In 'The Sermon at Benaras,' the Buddha teaches about the inevitability of suffering and the transient nature of life, emphasizing the importance of detachment and compassion. Love, in this context, is portrayed as a source of suffering if it leads to attachment. Conversely, 'For Anne Gregory' delves\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only one part allowed; Part II rubric not credited REVIEW:\",\"evidence\":\"II. 'The Sermon at Benaras' and 'For Anne Gregory' both explore the themes of 'love' and 'life.' In 'The Sermon at Benaras,' the Buddha teaches about the inevitability of suffering and the transient nature of life, emphasizing the importance of detachment and compassion. Love, in this context, is portrayed as a source of suffering if it leads to attachment. Conversely, 'For Anne Gregory' delves\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 0,
+          "end": 390,
+          "quote": "I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are"
+        },
+        {
+          "start": 391,
+          "end": 616,
+          "quote": "juxtaposed with the dragon's timidity and fearfulness. Both animals, however, evoke a sense of the extraordinary within domestic or controlled settings, highlighting the contrast between their natures and their circumstances."
+        }
+      ],
+      "b": [
+        {
+          "start": 618,
+          "end": 1015,
+          "quote": "II. 'The Sermon at Benaras' and 'For Anne Gregory' both explore the themes of 'love' and 'life.' In 'The Sermon at Benaras,' the Buddha teaches about the inevitability of suffering and the transient nature of life, emphasizing the importance of detachment and compassion. Love, in this context, is portrayed as a source of suffering if it leads to attachment. Conversely, 'For Anne Gregory' delves"
+        },
+        {
+          "start": 1016,
+          "end": 1309,
+          "quote": "into the idea of true love that transcends physical appearance. The poem suggests that genuine love is rare and often misunderstood, as people often love for superficial reasons. Both texts underscore the complexity of love and life, urging readers to seek deeper, more meaningful connections."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 4.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Both shown in controlled/domestic settings, not their habitats; similarity credited REVIEW: borderline wording",
+        "evidence": "I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Forced confinement vs chosen cage not discussed",
+        "evidence": "I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are"
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Tragic vs comic contrast or themes not brought out",
+        "evidence": "juxtaposed with the dragon's timidity and fearfulness. Both animals, however, evoke a sense of the extraordinary within domestic or controlled settings, highlighting the contrast between their natures and their circumstances."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Attachment/love as source of suffering matches Buddha's teaching point",
+        "evidence": "II. 'The Sermon at Benaras' and 'For Anne Gregory' both explore the themes of 'love' and 'life.' In 'The Sermon at Benaras,' the Buddha teaches about the inevitability of suffering and the transient nature of life, emphasizing the importance of detachment and compassion. Love, in this context, is portrayed as a source of suffering if it leads to attachment. Conversely, 'For Anne Gregory' delves"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Superficial vs true love transcending appearance = dual nature of love",
+        "evidence": "into the idea of true love that transcends physical appearance. The poem suggests that genuine love is rare and often misunderstood, as people often love for superficial reasons. Both texts underscore the complexity of love and life, urging readers to seek deeper, more meaningful connections."
+      },
+      {
+        "item": 5,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Spiritual realization/acceptance bringing peace not stated",
+        "evidence": "into the idea of true love that transcends physical appearance. The poem suggests that genuine love is rare and often misunderstood, as people often love for superficial reasons. Both texts underscore the complexity of love and life, urging readers to seek deeper, more meaningful connections."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Part I expression coherent and well-organized",
+        "evidence": "I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are"
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Part I content largely accurate",
+        "evidence": "I. In 'A Tiger in the Zoo,' the tiger is portrayed as a powerful yet caged animal, symbolizing the loss of freedom and the struggle against confinement. It is fierce and proud, pacing restlessly in its cage, longing for the wild. In contrast, the dragon in 'The Tale of Custard the Dragon' is depicted as a cowardly pet, despite its fearsome appearance. The tiger's strength and dignity are"
+      },
+      {
+        "item": 8,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only one part allowed; Part II rubric not credited REVIEW:",
+        "evidence": "II. 'The Sermon at Benaras' and 'For Anne Gregory' both explore the themes of 'love' and 'life.' In 'The Sermon at Benaras,' the Buddha teaches about the inevitability of suffering and the transient nature of life, emphasizing the importance of detachment and compassion. Love, in this context, is portrayed as a source of suffering if it leads to attachment. Conversely, 'For Anne Gregory' delves"
+      },
+      {
+        "item": 9,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only one part allowed; Part II rubric not credited REVIEW:",
+        "evidence": "II. 'The Sermon at Benaras' and 'For Anne Gregory' both explore the themes of 'love' and 'life.' In 'The Sermon at Benaras,' the Buddha teaches about the inevitability of suffering and the transient nature of life, emphasizing the importance of detachment and compassion. Love, in this context, is portrayed as a source of suffering if it leads to attachment. Conversely, 'For Anne Gregory' delves"
+      },
+      {
+        "item": 10,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No additional relevant point beyond scheme",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-english-s1-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "fb2fcd77c15722a933ee5efb5dc0c91377ca0e00211a9eb80d90836abcd6789a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a13e6a07634cfd207ffa6242b33bc13630a91ecc868cd9ca5c4c248964161b52",
+      "answer_sha256": "411f70df6058c36fb41151f4926c921b085e11128e5c15d8b813d698007002bb",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "9e1419e66f09aa4948658bd4ff6c78ce74c44ba62e65d85aa9e2905abbb7d56c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1bb55347dae3bc9dffb67858ab17b022a1f7ef7f9df2090ee904f71cb2d4092a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXHEEZSBFK2ARRA929PB1Z",
+    "object": "chat.completion",
+    "created": 1798112339,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Both shown in controlled/domestic settings, not their habitats; similarity credited REVIEW: borderline wording\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Forced confinement vs chosen cage not discussed\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Tragic vs comic contrast or themes not brought out\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Attachment/love as source of suffering matches Buddha's teaching point\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Superficial vs true love transcending appearance = dual nature of love\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Spiritual realization/acceptance bringing peace not stated\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Part I expression coherent and well-organized\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Part I content largely accurate\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Only one part allowed; Part II rubric not credited REVIEW:\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Only one part allowed; Part II rubric not credited REVIEW:\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme\"}]}]}",
+          "reasoning": "Candidate answered both parts (I and II). Rules: answer ANY ONE. But we must evaluate all items. Part I: similarities/differences. E0001-E0002: tiger caged, powerful; dragon cowardly pet despite fearsome appearance \u2014 difference. Similarity: \"both evoke a sense of the extraordinary within domestic/controlled settings\" \u2014 weak; not matching scheme points exactly. Scheme [0] similarities: powerful wild creatures / evoke fear / confined to spaces not habitats / emotionally isolated. Tiger confined yes; dragon is a pet (confined to house?) \u2014 \"domestic or controlled settings\" could count as both confined to spaces that aren't their habitats? Dragon's habitat isn't a house... arguably. I'll award [0] partially? Items are binary. \"Both evoke a sense of the extraordinary\" \u2014 not fear. Hmm. Tiger confined, dragon kept as pet in house \u2014 both confined to spaces not their habitats \u2014 plausible. Award [0] with REVIEW. [1]: tiger forcibly confined vs Custard chooses \u2014 not stated. Not awarded. [2]: tragic vs comic / themes \u2014 not stated. Not awarded.\n\nPart II: [3]: Kisa Gotami selfish love, attachment leads to suffering \u2014 \"Love... source of suffering if it leads to attachment\" \u2014 matches \"excessive attachment leads to suffering\". Award [3]. [4]: dual nature of love, physical vs spiritual \u2014 \"true love that transcends physical appearance... people love for superficial reasons\" \u2014 dual nature of love (physical vs genuine). Award [4]. [5]: peace from spiritual realization / accepting reality \u2014 \"urging readers to seek deeper, more meaningful connections\" \u2014 not quite peace/spiritual realization. Not awarded, or REVIEW. I'll not award.\n\nRubrics: only one part should be answered; candidate answered both. Expression/accuracy \u2014 evaluate for the chosen part? Ambiguous. Since both answered, examiners typically credit first... I'll award rubrics for part I (answered first) with expression 2, accuracy 1? Accuracy: content correct. Expression fine. Award [6]=2, [7]=1. Part II rubrics [8],[9] \u2014 since only one part allowed, not awarded? But candidate did attempt. Rules cap... I'll mark [8],[9] attempted true but not awarded (only one part credited) \u2014 REVIEW. [10] other relevant: no.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate answered both parts (I and II). Rules: answer ANY ONE. But we must evaluate all items. Part I: similarities/differences. E0001-E0002: tiger caged, powerful; dragon cowardly pet despite fearsome appearance \u2014 difference. Similarity: \"both evoke a sense of the extraordinary within domestic/controlled settings\" \u2014 weak; not matching scheme points exactly. Scheme [0] similarities: powerful wild creatures / evoke fear / confined to spaces not habitats / emotionally isolated. Tiger confined yes; dragon is a pet (confined to house?) \u2014 \"domestic or controlled settings\" could count as both confined to spaces that aren't their habitats? Dragon's habitat isn't a house... arguably. I'll award [0] partially? Items are binary. \"Both evoke a sense of the extraordinary\" \u2014 not fear. Hmm. Tiger confined, dragon kept as pet in house \u2014 both confined to spaces not their habitats \u2014 plausible. Award [0] with REVIEW. [1]: tiger forcibly confined vs Custard chooses \u2014 not stated. Not awarded. [2]: tragic vs comic / themes \u2014 not stated. Not awarded.\n\nPart II: [3]: Kisa Gotami selfish love, attachment leads to suffering \u2014 \"Love... source of suffering if it leads to attachment\" \u2014 matches \"excessive attachment leads to suffering\". Award [3]. [4]: dual nature of love, physical vs spiritual \u2014 \"true love that transcends physical appearance... people love for superficial reasons\" \u2014 dual nature of love (physical vs genuine). Award [4]. [5]: peace from spiritual realization / accepting reality \u2014 \"urging readers to seek deeper, more meaningful connections\" \u2014 not quite peace/spiritual realization. Not awarded, or REVIEW. I'll not award.\n\nRubrics: only one part should be answered; candidate answered both. Expression/accuracy \u2014 evaluate for the chosen part? Ambiguous. Since both answered, examiners typically credit first... I'll award rubrics for part I (answered first) with expression 2, accuracy 1? Accuracy: content correct. Expression fine. Award [6]=2, [7]=1. Part II rubrics [8],[9] \u2014 since only one part allowed, not awarded? But candidate did attempt. Rules cap... I'll mark [8],[9] attempted true but not awarded (only one part credited) \u2014 REVIEW. [10] other relevant: no.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112328181,
+                        "endTime": 1798112339600,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "834e6b9fc2c1057292e7a8cea2022503",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000331717",
+              "marketCost": "0.000331717",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000331717",
+              "inferenceCost": "0.000331717",
+              "inputInferenceCost": "0.000119925",
+              "outputInferenceCost": "0.000211792",
+              "generationId": "gen_01MAKXHEEZSBFK2ARRA929PB1Z"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1845,
+      "completion_tokens": 976,
+      "total_tokens": 2821,
+      "cost": 0.000331717,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 494,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000331717,
+      "gateway_cost": 0.000331717
+    },
+    "system_fingerprint": "fp_p0kekycrbd",
+    "generationId": "gen_01MAKXHEEZSBFK2ARRA929PB1Z"
+  }
+}

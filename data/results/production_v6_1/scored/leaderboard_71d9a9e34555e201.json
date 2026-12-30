@@ -1,0 +1,137 @@
+{
+  "phase": "scored",
+  "dataset": "v6_verified_1",
+  "hashes": {
+    "benchmark.jsonl": "a29aeb051ae07f8af1e170cd45ec01eadd4bf68a90732299bbb0268436ef1730",
+    "marking_schemes.jsonl": "de8f525d439a0870818e7fd5cb6bc6ae712ed63c1d69cea8396dca930db7d189"
+  },
+  "artifacts": {
+    "batch_decisions": "batch_decisions.json",
+    "queue": "queue.json",
+    "excluded": "excluded_ef335c931caa4678.json"
+  },
+  "recovery_manifest_sha256": "cc42942030cc5d86e30105b468a832f72f9a227e4722f546183bcc72a759bebd",
+  "historical_heldout_quarantined": 35,
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 286,
+      "excluded": 201,
+      "unprocessed": 0,
+      "processed_pct": 100.0,
+      "valid_pct": 58.73,
+      "marks": 894.0,
+      "maximum": 919.0,
+      "score_on_valid_pct": 97.28
+    },
+    "gpt-oss-120b": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 291,
+      "excluded": 196,
+      "unprocessed": 0,
+      "processed_pct": 100.0,
+      "valid_pct": 59.75,
+      "marks": 764.5,
+      "maximum": 895.0,
+      "score_on_valid_pct": 85.42
+    },
+    "gpt-oss-20b": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 287,
+      "excluded": 200,
+      "unprocessed": 0,
+      "processed_pct": 100.0,
+      "valid_pct": 58.93,
+      "marks": 699.5,
+      "maximum": 874.0,
+      "score_on_valid_pct": 80.03
+    },
+    "mistral-small-3.1": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 288,
+      "excluded": 199,
+      "unprocessed": 0,
+      "processed_pct": 100.0,
+      "valid_pct": 59.14,
+      "marks": 827.5,
+      "maximum": 936.0,
+      "score_on_valid_pct": 88.41
+    },
+    "llama-4-scout": {
+      "eligible": 487,
+      "processed": 487,
+      "valid": 231,
+      "excluded": 256,
+      "unprocessed": 0,
+      "processed_pct": 100.0,
+      "valid_pct": 47.43,
+      "marks": 777.0,
+      "maximum": 851.0,
+      "score_on_valid_pct": 91.3
+    },
+    "meta-muse-ember": {
+      "eligible": 487,
+      "processed": 334,
+      "valid": 113,
+      "excluded": 221,
+      "unprocessed": 153,
+      "processed_pct": 68.58,
+      "valid_pct": 23.2,
+      "marks": 397.5,
+      "maximum": 412.0,
+      "score_on_valid_pct": 96.48
+    },
+    "gemma-4-26b": {
+      "eligible": 487,
+      "processed": 1,
+      "valid": 0,
+      "excluded": 1,
+      "unprocessed": 486,
+      "processed_pct": 0.21,
+      "valid_pct": 0.0,
+      "marks": 0,
+      "maximum": 0,
+      "score_on_valid_pct": null
+    },
+    "glm-4.7-flash": {
+      "eligible": 487,
+      "processed": 0,
+      "valid": 0,
+      "excluded": 0,
+      "unprocessed": 487,
+      "processed_pct": 0.0,
+      "valid_pct": 0.0,
+      "marks": 0,
+      "maximum": 0,
+      "score_on_valid_pct": null
+    },
+    "nemotron-lightning": {
+      "eligible": 487,
+      "processed": 0,
+      "valid": 0,
+      "excluded": 0,
+      "unprocessed": 487,
+      "processed_pct": 0.0,
+      "valid_pct": 0.0,
+      "marks": 0,
+      "maximum": 0,
+      "score_on_valid_pct": null
+    },
+    "minimax-m3.1-flash": {
+      "eligible": 487,
+      "processed": 0,
+      "valid": 0,
+      "excluded": 0,
+      "unprocessed": 487,
+      "processed_pct": 0.0,
+      "valid_pct": 0.0,
+      "marks": 0,
+      "maximum": 0,
+      "score_on_valid_pct": null
+    }
+  }
+}

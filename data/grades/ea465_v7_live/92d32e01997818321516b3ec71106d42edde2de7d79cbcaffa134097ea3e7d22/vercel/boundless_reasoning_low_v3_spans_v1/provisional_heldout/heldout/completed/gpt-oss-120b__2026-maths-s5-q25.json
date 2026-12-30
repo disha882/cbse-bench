@@ -1,0 +1,220 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-maths-s5-q25",
+    "job": "ae57beb1937366994249616270319e77ca1d018540d26ccd80e0c29e380fd7b0",
+    "candidate": "cfbcaa81db8419f07b0007145c933db334d959a86c83f9a4a0fc4219502a5fbf",
+    "prompt_sha256": "08dc4396dcef083a1392e6499981bcd3ca3375b8f5d1705dc4e6ba06c06cf0fc",
+    "request": "e30377c6910e77342a4f66ce41e914921735cf15de9f6568fe68e3cfba08051e",
+    "reserved": 5414,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q25",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "P(\\text{getting a yellow ball}) = 1 - P(\\text{getting a green ball}) \\implies \\frac{\\text{Number of yellow balls}}{25} = 1 - \\frac{3}{5} = \\frac{2}{5}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid alternative: yellow = 25 - green, equivalent to 1 - 3/5 of 25"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Number of yellow balls} = 25 \\times \\frac{2}{5} = 10",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Number of yellow balls = 25 - 15 = 10 shown"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1169,
+      "completion_tokens": 119,
+      "total_tokens": 1288,
+      "cost": 0.000101808,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000101808,
+      "gateway_cost": 0.000101808
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:35:42Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid alternative: yellow = 25 - green, equivalent to 1 - 3/5 of 25\",\"evidence\":\"Number of yellow balls = total \u2013 green = \\\\(25 - 15 = 10\\\\)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Number of yellow balls = 25 - 15 = 10 shown\",\"evidence\":\"Number of yellow balls = total \u2013 green = \\\\(25 - 15 = 10\\\\)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "094b624f4fc0a1967a997d2cb41bd134f59f83452890d70281c93c16f876397f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "51d146e3c0bf7e3d1abc9dc33bce5a76d544b09f5b6cc2f4754ae61a09bcb11c",
+      "answer_sha256": "781d25e6ada27badbf901968a164cf5efdd2c7b923ddb5de3e67bb5607886003",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "e30377c6910e77342a4f66ce41e914921735cf15de9f6568fe68e3cfba08051e",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e55b4b1967a8c9faaff3932071df5ca9ddd2a022561d9f9841e4bee65b860aa1"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMB36ZK5FH778BPCHAKWTBS",
+    "object": "chat.completion",
+    "created": 1798126543,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Valid alternative: yellow = 25 - green, equivalent to 1 - 3/5 of 25\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Number of yellow balls = 25 - 15 = 10 shown\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126541884,
+                        "endTime": 1798126543343,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6639600f4e85fff2144e4be255bf068b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000101808",
+              "marketCost": "0.000101808",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000101808",
+              "inferenceCost": "0.000101808",
+              "inputInferenceCost": "0.000075985",
+              "outputInferenceCost": "0.000025823",
+              "generationId": "gen_01MAMB36ZK5FH778BPCHAKWTBS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1169,
+      "completion_tokens": 119,
+      "total_tokens": 1288,
+      "cost": 0.000101808,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000101808,
+      "gateway_cost": 0.000101808
+    },
+    "system_fingerprint": "fp_26w3wh0j9v",
+    "generationId": "gen_01MAMB36ZK5FH778BPCHAKWTBS"
+  }
+}

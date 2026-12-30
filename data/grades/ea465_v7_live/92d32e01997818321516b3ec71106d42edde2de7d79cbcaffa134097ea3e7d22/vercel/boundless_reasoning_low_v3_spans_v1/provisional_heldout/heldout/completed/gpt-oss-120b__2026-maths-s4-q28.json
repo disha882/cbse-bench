@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-maths-s4-q28",
+    "job": "1eca0683205394d737702d3ee0f734dafc2b7ebc08f8e27376cd4bd1faba4b3c",
+    "candidate": "9e13e726a4d496574c815e862fd449db80e36047e5b2e9b33e5d4e69fc78c371",
+    "prompt_sha256": "bc5b0f89304b80d182896e2de654e82892ae90bb2f9d514f5ef0795583cd9f43",
+    "request": "232e716e56b66e92e5f1c0e98a5f37270a262d7ab4320391eb9dc53283defab4",
+    "reserved": 5143,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s4-q28",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 1.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Dividing Numerator and denominator by cos \\theta, we get = \\frac{\\tan \\theta - 1 + \\sec \\theta}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Dividing numerator and denominator by cos\u03b8 to get tan/sec form is demonstrated, though denominator written as tan+1+sec (sign slip). REVIEW: sign error in result."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta) - (\\sec^2 \\theta - \\tan^2 \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate multiplies by conjugate but algebra is incorrect; (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2) rewriting not shown."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{(\\sec \\theta + \\tan \\theta)(1 - \\sec \\theta + \\tan \\theta)}{\\tan \\theta + 1 - \\sec \\theta}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Factored form (sec+tan)(1\u2212sec+tan) not demonstrated; candidate's conjugate product is wrong."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\sec \\theta + \\tan \\theta = (\\sec \\theta + \\tan \\theta) \\times \\frac{\\sec \\theta - \\tan \\theta}{\\sec \\theta - \\tan \\theta}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Reduction to sec\u03b8+tan\u03b8 and rationalisation by (sec\u2212tan)/(sec\u2212tan) not shown."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{\\sec^2 \\theta - \\tan^2 \\theta}{\\sec \\theta - \\tan \\theta} = \\frac{1}{\\sec \\theta - \\tan \\theta} = R.H.S.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "RHS simplified to cos/(1\u2212sin) correctly, but LHS route uses invalid squaring/square-root step, so final objective not validly established. REVIEW:"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2511,
+      "completion_tokens": 1285,
+      "total_tokens": 3796,
+      "cost": 0.00044206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 965,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00044206,
+      "gateway_cost": 0.00044206
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:34:24Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Dividing numerator and denominator by cos\u03b8 to get tan/sec form is demonstrated, though denominator written as tan+1+sec (sign slip). REVIEW: sign error in result.\",\"evidence\":\"= \\\\frac{\\\\cos\\\\theta\\\\bigl(\\\\tan\\\\theta-1+\\\\sec\\\\theta\\\\bigr)}\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate multiplies by conjugate but algebra is incorrect; (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2) rewriting not shown.\",\"evidence\":\"\\\\frac{(\\\\tan\\\\theta-1+\\\\sec\\\\theta)^2}{(\\\\sec\\\\theta)^2-(\\\\tan\\\\theta)^2}\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Factored form (sec+tan)(1\u2212sec+tan) not demonstrated; candidate's conjugate product is wrong.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Reduction to sec\u03b8+tan\u03b8 and rationalisation by (sec\u2212tan)/(sec\u2212tan) not shown.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"RHS simplified to cos/(1\u2212sin) correctly, but LHS route uses invalid squaring/square-root step, so final objective not validly established. REVIEW:\",\"evidence\":\"\\\\frac{1}{\\\\sec\\\\theta-\\\\tan\\\\theta}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e25fa8449a893523b8ebfb4654bfe06e822e1381acab087193027bea4ca555aa",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "3116279738066bb1a7ae5b18b39eabcb1f011a8458781c57be4e1a48fab5a0f5",
+      "answer_sha256": "c04c7178f9f7831e8a5c9f4d68d97c57f97a05b62f69944cacdd1620194c759f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "232e716e56b66e92e5f1c0e98a5f37270a262d7ab4320391eb9dc53283defab4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7081b19fedff982c528a1fa2e22fc97f652ccbe58d3d61b186ecadd3669a7593"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMB0DZA0787N0017N4650XZ",
+    "object": "chat.completion",
+    "created": 1798126465,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0050\",\"reason\":\"Dividing numerator and denominator by cos\u03b8 to get tan/sec form is demonstrated, though denominator written as tan+1+sec (sign slip). REVIEW: sign error in result.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0056\",\"reason\":\"Candidate multiplies by conjugate but algebra is incorrect; (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2) rewriting not shown.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Factored form (sec+tan)(1\u2212sec+tan) not demonstrated; candidate's conjugate product is wrong.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Reduction to sec\u03b8+tan\u03b8 and rationalisation by (sec\u2212tan)/(sec\u2212tan) not shown.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"RHS simplified to cos/(1\u2212sin) correctly, but LHS route uses invalid squaring/square-root step, so final objective not validly established. REVIEW:\"}]}]}",
+          "reasoning": "Candidate uses alternative method. Official steps: [0] divide by cos\u03b8 getting (tan\u22121+sec)/(tan+1\u2212sec). Candidate has (tan\u22121+sec)/(tan+1+sec) \u2014 denominator sign error (should be 1\u2212sec). Actually candidate wrote tan+1+sec, which is wrong. But the objective of step 0 is dividing by cos\u03b8 \u2014 candidate demonstrates that (E0049-E0052), though with sign error in denominator. Hmm, the division itself: sin/cos=tan, -cos/cos=-1, 1/cos=sec; denominator: sin/cos=tan, cos/cos=1, -1/cos=-sec. Candidate wrote +sec \u2014 error. Award step 0? The dividing by cos is demonstrated but result incorrect. Partial credit... step is 1 mark; the division method shown but denominator wrong. I'd award step 0 since the method (dividing by cos) is demonstrated; but the resulting expression is wrong. Marking schemes typically award the step for correct expression. I'll award step 0 (method shown) \u2014 actually the error is a sign slip; the marking objective \"dividing by cos\u03b8\" is demonstrated. Award with REVIEW? I'll award true.\n\nStep [1]: rewriting as (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2) over denominator. Candidate instead multiplied by conjugate and used sec\u00b2\u2212tan\u00b2=1. Candidate's step: (tan\u22121+sec)\u00b2/(sec\u00b2\u2212tan\u00b2) = ... uses sec\u00b2\u2212tan\u00b2=1 identity \u2014 that's analogous to step [1]'s use of sec\u00b2\u2212tan\u00b2. But candidate's route: numerator squared, not (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2). Hmm. Candidate's approach: multiply num and denom by (tan\u22121+sec), giving (tan\u22121+sec)\u00b2/((sec)\u00b2\u2212(tan)\u00b2)... wait denominator (tan+1+sec)(tan\u22121+sec)? Actually (tan+1+sec)(tan\u22121+sec) = (tan+sec)\u00b2\u22121 = tan\u00b2+2tan sec+sec\u00b2\u22121, not sec\u00b2\u2212tan\u00b2. Candidate's algebra is wrong. So steps 1-2 not demonstrated correctly. Step [3]: = sec+tan, then multiply by (sec\u2212tan)/(sec\u2212tan). Candidate doesn't do this. Step [4]: sec\u00b2\u2212tan\u00b2 over sec\u2212tan = 1/(sec\u2212tan). Candidate instead shows RHS = cos/(1\u2212sin) and LHS = cos/(1\u2212sin), concluding equality. That's a valid alternative proof overall? But candidate's LHS derivation contains errors (denominator sign, wrong conjugate product). The final boxed result correct but working flawed.\n\nStep [4] objective: show result equals 1/(sec\u2212tan) via sec\u00b2\u2212tan\u00b2=1. Candidate shows RHS simplification 1/(sec\u2212tan)=cos/(1\u2212sin) (E0009-E0012) \u2014 that's a valid alternative demonstrating the final objective partially? The official step 4 is converting sec+tan into 1/(sec\u2212tan). Candidate's separate RHS simplification is a different route. Hmm.\n\nGiven errors, I'd award: [0] true (division by cos shown, though denominator sign error \u2014 flag REVIEW). [1] false, [2] false, [3] false, [4] false (candidate's working contains algebra errors; the RHS simplification is valid but doesn't match step 4's objective of sec+tan \u2192 1/(sec\u2212tan); actually it does show 1/(sec\u2212tan) simplified... the step's objective is reaching 1/(sec\u2212tan)=RHS. Candidate reaches cos/(1\u2212sin) for both sides \u2014 equivalent final. But the LHS route is invalid (wrong algebra), so the proof fails. Award [4]? The step 4 mark is for the final conversion; candidate's conclusion is by comparing both sides to cos/(1\u2212sin). The LHS computation (3) came from invalid squaring/square root step. I'll mark [4] false, since supporting working incorrect. Actually the RHS simplification itself (E0009-E0012) is correct and shows 1/(sec\u2212tan)=cos/(1\u2212sin). But step 4's specific content is sec\u00b2\u2212tan\u00b2 identity usage. Candidate does use sec\u00b2\u2212tan\u00b2=1 (E0059) but in a wrong context. I'll say false.\n\nTotal: 1 mark.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate uses alternative method. Official steps: [0] divide by cos\u03b8 getting (tan\u22121+sec)/(tan+1\u2212sec). Candidate has (tan\u22121+sec)/(tan+1+sec) \u2014 denominator sign error (should be 1\u2212sec). Actually candidate wrote tan+1+sec, which is wrong. But the objective of step 0 is dividing by cos\u03b8 \u2014 candidate demonstrates that (E0049-E0052), though with sign error in denominator. Hmm, the division itself: sin/cos=tan, -cos/cos=-1, 1/cos=sec; denominator: sin/cos=tan, cos/cos=1, -1/cos=-sec. Candidate wrote +sec \u2014 error. Award step 0? The dividing by cos is demonstrated but result incorrect. Partial credit... step is 1 mark; the division method shown but denominator wrong. I'd award step 0 since the method (dividing by cos) is demonstrated; but the resulting expression is wrong. Marking schemes typically award the step for correct expression. I'll award step 0 (method shown) \u2014 actually the error is a sign slip; the marking objective \"dividing by cos\u03b8\" is demonstrated. Award with REVIEW? I'll award true.\n\nStep [1]: rewriting as (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2) over denominator. Candidate instead multiplied by conjugate and used sec\u00b2\u2212tan\u00b2=1. Candidate's step: (tan\u22121+sec)\u00b2/(sec\u00b2\u2212tan\u00b2) = ... uses sec\u00b2\u2212tan\u00b2=1 identity \u2014 that's analogous to step [1]'s use of sec\u00b2\u2212tan\u00b2. But candidate's route: numerator squared, not (sec+tan)\u2212(sec\u00b2\u2212tan\u00b2). Hmm. Candidate's approach: multiply num and denom by (tan\u22121+sec), giving (tan\u22121+sec)\u00b2/((sec)\u00b2\u2212(tan)\u00b2)... wait denominator (tan+1+sec)(tan\u22121+sec)? Actually (tan+1+sec)(tan\u22121+sec) = (tan+sec)\u00b2\u22121 = tan\u00b2+2tan sec+sec\u00b2\u22121, not sec\u00b2\u2212tan\u00b2. Candidate's algebra is wrong. So steps 1-2 not demonstrated correctly. Step [3]: = sec+tan, then multiply by (sec\u2212tan)/(sec\u2212tan). Candidate doesn't do this. Step [4]: sec\u00b2\u2212tan\u00b2 over sec\u2212tan = 1/(sec\u2212tan). Candidate instead shows RHS = cos/(1\u2212sin) and LHS = cos/(1\u2212sin), concluding equality. That's a valid alternative proof overall? But candidate's LHS derivation contains errors (denominator sign, wrong conjugate product). The final boxed result correct but working flawed.\n\nStep [4] objective: show result equals 1/(sec\u2212tan) via sec\u00b2\u2212tan\u00b2=1. Candidate shows RHS simplification 1/(sec\u2212tan)=cos/(1\u2212sin) (E0009-E0012) \u2014 that's a valid alternative demonstrating the final objective partially? The official step 4 is converting sec+tan into 1/(sec\u2212tan). Candidate's separate RHS simplification is a different route. Hmm.\n\nGiven errors, I'd award: [0] true (division by cos shown, though denominator sign error \u2014 flag REVIEW). [1] false, [2] false, [3] false, [4] false (candidate's working contains algebra errors; the RHS simplification is valid but doesn't match step 4's objective of sec+tan \u2192 1/(sec\u2212tan); actually it does show 1/(sec\u2212tan) simplified... the step's objective is reaching 1/(sec\u2212tan)=RHS. Candidate reaches cos/(1\u2212sin) for both sides \u2014 equivalent final. But the LHS route is invalid (wrong algebra), so the proof fails. Award [4]? The step 4 mark is for the final conversion; candidate's conclusion is by comparing both sides to cos/(1\u2212sin). The LHS computation (3) came from invalid squaring/square root step. I'll mark [4] false, since supporting working incorrect. Actually the RHS simplification itself (E0009-E0012) is correct and shows 1/(sec\u2212tan)=cos/(1\u2212sin). But step 4's specific content is sec\u00b2\u2212tan\u00b2 identity usage. Candidate does use sec\u00b2\u2212tan\u00b2=1 (E0059) but in a wrong context. I'll say false.\n\nTotal: 1 mark.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126450696,
+                        "endTime": 1798126465457,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0a5b43debc03cc7e65736429af9a139b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00044206",
+              "marketCost": "0.00044206",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00044206",
+              "inferenceCost": "0.00044206",
+              "inputInferenceCost": "0.000163215",
+              "outputInferenceCost": "0.000278845",
+              "generationId": "gen_01MAMB0DZA0787N0017N4650XZ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2511,
+      "completion_tokens": 1285,
+      "total_tokens": 3796,
+      "cost": 0.00044206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 965,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00044206,
+      "gateway_cost": 0.00044206
+    },
+    "system_fingerprint": "fp_hg605qg0jw",
+    "generationId": "gen_01MAMB0DZA0787N0017N4650XZ"
+  }
+}

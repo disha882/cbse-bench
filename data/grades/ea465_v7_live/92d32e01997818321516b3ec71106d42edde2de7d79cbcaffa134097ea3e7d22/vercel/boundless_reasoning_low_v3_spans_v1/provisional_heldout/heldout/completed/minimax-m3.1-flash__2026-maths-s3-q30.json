@@ -1,0 +1,255 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-maths-s3-q30",
+    "job": "8c99d04d49c03105af052750c3e25856be70334863b2f2529b1da43c7cde3fc4",
+    "candidate": "7a0b740cf1486b01226140cd63ef92ab25b3192593da8b5cd18304025057c717",
+    "prompt_sha256": "2c7203d02b10d0e7ffbb06399d921acff598ac2fb1854c344b4d1d986b335569",
+    "request": "7d2e6555b1482f70510a8630b7b14a0b0ab96dc1ca9d8145d3e7145576ad72fb",
+    "reserved": 5432,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q30",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Let AP : PB = k : 1",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Ratio AP:PB set up via valid alternative (difference) method; k:1 form not used but objective met. REVIEW: alternative setup"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "7 = \\frac{9k + 4}{k + 1} \\Rightarrow k = \\frac{3}{2}. So, required ratio is 3 : 2",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct ratio 3:2 obtained by valid alternative method"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "x = \\frac{7 \\times 3 + (-5) \\times 2}{3 + 2}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equivalent x-coordinate equation using ratio 3:2"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= \\frac{11}{5}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "x = 11/5 correctly derived with working"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1268,
+      "completion_tokens": 352,
+      "total_tokens": 1620,
+      "cost": 0.000158804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 144,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000158804,
+      "gateway_cost": 0.000158804
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:24:40Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Ratio AP:PB set up via valid alternative (difference) method; k:1 form not used but objective met. REVIEW: alternative setup\",\"evidence\":\"AP : PB = (7 \u2212 4) : (9 \u2212 7) = 3 : 2.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct ratio 3:2 obtained by valid alternative method\",\"evidence\":\"AP : PB = (7 \u2212 4) : (9 \u2212 7) = 3 : 2.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equivalent x-coordinate equation using ratio 3:2\",\"evidence\":\"(x + 5)/(7 \u2212 x) = 3/2\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"x = 11/5 correctly derived with working\",\"evidence\":\"5x = 11 \u2192 **x = 11/5**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q30"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "5e7f06a7da214b7f71890f96bcdbed147ccf9522863340cec6bd6a6a15536d1c",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f6265f231b8fe2a9989c408c495526f6e822bd9da3c83cfd2d210d6c249f434c",
+      "answer_sha256": "6ef2f28a820436d3fe513e7042534e9f8bde25d447ce1ee1c10a994ae086133e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7d2e6555b1482f70510a8630b7b14a0b0ab96dc1ca9d8145d3e7145576ad72fb",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c733c04eab8a5496bcb84a87c6cc0f7f11d4de5ce50ec928e32f6988f3276e72"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHAPPJ517WT16B4X8S47DN",
+    "object": "chat.completion",
+    "created": 1798133081,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Ratio AP:PB set up via valid alternative (difference) method; k:1 form not used but objective met. REVIEW: alternative setup\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct ratio 3:2 obtained by valid alternative method\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Equivalent x-coordinate equation using ratio 3:2\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"x = 11/5 correctly derived with working\"}]}]}",
+          "reasoning": "Candidate used alternative method (differences ratio). Step 0: k:1 not stated \u2014 but alternative method valid? Step 0 objective: setting up ratio AP:PB. E0002 gives ratio 3:2 via differences \u2014 valid alternative. Award step 0? Step 0 is \"Let AP:PB = k:1\" \u2014 candidate didn't use k:1 but did set up ratio. I'd award step 0 as attempted with alternative (REVIEW maybe). Step 1: finding ratio 3:2 \u2014 E0002 valid. Step 2: x formula \u2014 E0004-E0005 equivalent. Step 3: x=11/5 \u2014 E0007.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate used alternative method (differences ratio). Step 0: k:1 not stated \u2014 but alternative method valid? Step 0 objective: setting up ratio AP:PB. E0002 gives ratio 3:2 via differences \u2014 valid alternative. Award step 0? Step 0 is \"Let AP:PB = k:1\" \u2014 candidate didn't use k:1 but did set up ratio. I'd award step 0 as attempted with alternative (REVIEW maybe). Step 1: finding ratio 3:2 \u2014 E0002 valid. Step 2: x formula \u2014 E0004-E0005 equivalent. Step 3: x=11/5 \u2014 E0007.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133078773,
+                        "endTime": 1798133081310,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e6268cb0d382e88f756e3d373445ecb8",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000158804",
+              "marketCost": "0.000158804",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000158804",
+              "inferenceCost": "0.000158804",
+              "inputInferenceCost": "0.00008242",
+              "outputInferenceCost": "0.000076384",
+              "generationId": "gen_01MAMHAPPJ517WT16B4X8S47DN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1268,
+      "completion_tokens": 352,
+      "total_tokens": 1620,
+      "cost": 0.000158804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 144,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000158804,
+      "gateway_cost": 0.000158804
+    },
+    "system_fingerprint": "fp_depsuixaqv",
+    "generationId": "gen_01MAMHAPPJ517WT16B4X8S47DN"
+  }
+}

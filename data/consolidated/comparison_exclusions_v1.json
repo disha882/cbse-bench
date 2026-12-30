@@ -1,0 +1,96 @@
+{
+  "version": "comparison_exclusions_v1",
+  "created_at": "2026-12-24T11:16:00Z",
+  "policy": "Additive comparison-exclusion list. Original benchmark records, candidate answers, and grade checkpoints are preserved untouched.",
+  "excluded_questions": {
+    "2026-english-s1-q1": {
+      "split": "heldout",
+      "reason": "missing_reading_passage_in_benchmark_prompt",
+      "details": "Benchmark record contains only placeholder 'Read the following text and answer the questions based on it: (Passage about pancakes)' without the 6-paragraph passage or sub-questions from data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf.",
+      "excluded_grade_count": 10,
+      "excluded_pairs": [
+        "gemini-3.5-flash-lite__2026-english-s1-q1",
+        "gemma-4-26b__2026-english-s1-q1",
+        "glm-4.7-flash__2026-english-s1-q1",
+        "gpt-oss-120b__2026-english-s1-q1",
+        "gpt-oss-20b__2026-english-s1-q1",
+        "llama-4-scout__2026-english-s1-q1",
+        "meta-muse-ember__2026-english-s1-q1",
+        "minimax-m3.1-flash__2026-english-s1-q1",
+        "mistral-small-3.1__2026-english-s1-q1",
+        "nemotron-lightning__2026-english-s1-q1"
+      ]
+    },
+    "2023-sst-s1-q18": {
+      "split": "main",
+      "reason": "missing_question_stem_and_options_a_to_c",
+      "details": "Benchmark record contains only '(D) Democratic Government'; stem and options (A)-(C) missing per data/raw/question_paper/2023/SOCIAL_SCIENCE/32_1_1 SOCIAL SCIENCE.pdf (p. 17).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    },
+    "2023-sst-s1-q20": {
+      "split": "main",
+      "reason": "missing_question_stem_and_options_a_to_c",
+      "details": "Benchmark record contains only '(D) Finance'; stem and options (A)-(C) missing per data/raw/question_paper/2023/SOCIAL_SCIENCE/32_1_1 SOCIAL SCIENCE.pdf (p. 17).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    },
+    "2024-english-s1-q6": {
+      "split": "main",
+      "reason": "truncated_extract_and_missing_subquestions",
+      "details": "Truncated mid-sentence at 'patched up their'; missing remainder of extract (A), subquestions (i)-(iv), and extract (B) per data/raw/question_paper/2024/ENGLISH_L&L/2_1_1_English L & L.pdf (pp. 11-12).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    },
+    "2024-english-s2-q5": {
+      "split": "main",
+      "reason": "placeholder_and_missing_tables",
+      "details": "Part (a) has placeholder '[Table showing Year, Population (Million), Per capita water availability (m3/year)]' and part (b) omits bottle-comparison table per data/raw/question_paper/2024/ENGLISH_L&L/2_2_1_English L & L.pdf (p. 10).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    },
+    "2024-maths-s1-q36": {
+      "split": "main",
+      "reason": "placeholder_passage_and_abbreviated_subquestions",
+      "details": "Contains placeholder '[Passage describing a mathematical problem involving quadratic equations]' and abbreviated subquestions per data/raw/question_paper/2024/MATHEMATICS_STANDARD/30-1-1(Mathematics Standard).pdf (p. 14).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    },
+    "2024-maths-s1-q37": {
+      "split": "main",
+      "reason": "placeholder_passage_and_missing_table",
+      "details": "Contains placeholder '[Passage with frequency distribution table]'; official BINGO table and prompt missing per data/raw/question_paper/2024/MATHEMATICS_STANDARD/30-1-1(Mathematics Standard).pdf (p. 15).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    },
+    "2025-maths-s4-q35": {
+      "split": "main",
+      "reason": "placeholder_table_and_wrong_stem",
+      "details": "Contains placeholder '[Insert table with Age/Intervals and Frequency]' and mixes '400 neon lamps' stem with wrong paper per data/raw/question_paper/2025/Mathematics_Standard/30-4-1_Mathematics Standard.pdf (p. 13).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    },
+    "2025-maths-s5-q36": {
+      "split": "main",
+      "reason": "placeholder_passage_and_missing_figure_context",
+      "details": "Contains placeholder '[Passage regarding circular flower bed and square land with radius 35m]' and abbreviated subquestions per data/raw/question_paper/2025/Mathematics_Standard/30-5-1_Mathematics Standard.pdf (p. 18).",
+      "audit_source": "data/consolidated/question_quality_audit_v1.json"
+    }
+  },
+  "excluded_from_runnable_queue": {
+    "2026-english-s1-q2": {
+      "split": "heldout",
+      "reason": "placeholder_reading_passage_in_benchmark_prompt",
+      "details": "Benchmark record contains only placeholder 'Read the following text and answer the questions based on it: (Passage about internet reach in India)' without the passage text. Temporarily excluded from runnable 2026 queue."
+    },
+    "2026-english-s1-q3": {
+      "split": "heldout",
+      "reason": "missing_all_12_grammar_subquestions_in_benchmark_prompt",
+      "details": "Confirmed against data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pages 7-9): benchmark contains only 'Complete ANY TEN of twelve of the following tasks, as directed.' without any of the 12 grammar tasks (I-XII)."
+    },
+    "2026-english-s1-q6": {
+      "split": "heldout",
+      "reason": "missing_extracts_and_subquestions_in_benchmark_prompt",
+      "details": "Confirmed against data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pages 11-12): benchmark contains only opening-line stubs without the full extracts or any of the 8 sub-questions (A.I-IV, B.I-IV) and MCQ options."
+    },
+    "2026-english-s1-q7": {
+      "split": "heldout",
+      "reason": "missing_extracts_and_subquestions_in_benchmark_prompt",
+      "details": "Confirmed against data/raw/question_paper/2026/English_Language_Literature/2-1-1_English (Lang. & Lit.).pdf (pages 12-14): benchmark contains only opening-line stubs without the full poem extracts or any of the 8 sub-questions (A.I-IV, B.I-IV) and MCQ options."
+    }
+  },
+  "flagged_for_inspection": {}
+}

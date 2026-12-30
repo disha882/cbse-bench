@@ -1,0 +1,335 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-science-s2-q10",
+    "job": "5f5b45bca2e59f89e27b6684d3e5192b78dc8af67524c912a61bd79ea543c402",
+    "candidate": "26b7c706e0ac1732816687b16b4c62f37091b19e1ba78824b37b7beefc523a20",
+    "prompt_sha256": "4210c998122fb521d9ab4d4da39c0ef0ffa1b7692a1862437c8699d6347097db",
+    "request": "f86414d7773eda8c96c344c663d5a2390c82f8b7afdd6b4647dc1f535b6ee0e7",
+    "reserved": 5708,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q10",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "The timing and amount of hormone released are regulated by feedback mechanism.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Example given but feedback mechanism regulating timing/amount not explicitly stated."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "For example, if the sugar levels in the blood rise, they are detected by the cells of the pancreas which respond by producing more insulin. As the blood sugar level falls, insulin secretion is reduced.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Valid example: pancreatic insulin secretion when blood sugar rises, reduced when it falls.; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "Electrical impulse reaches only those cells that are connected by nervous tissue, not each and every cell in the animal body.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States impulses require nerve pathway and cannot reach non-innervated tissues.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "Once an electrical impulse is generated in the cell and transmitted, the cell will take some time to reset its mechanism before it can generate and transmit a new impulse. / Transmission of electrical impulses is not a continuous process.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Attenuation over distance is not the reset-time/continuity limitation."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1364,
+      "completion_tokens": 580,
+      "total_tokens": 1944,
+      "cost": 0.00021452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 326,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00021452,
+      "gateway_cost": 0.00021452
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:37:41Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Example given but feedback mechanism regulating timing/amount not explicitly stated.\",\"evidence\":\"**(a)** Example: Blood glucose regulation by the pancreas. After a meal, when blood sugar rises, the beta cells of the islets of Langerhans secrete **insulin**, which lowers glucose levels. Between meals, when glucose drops, the alpha cells secrete **glucagon**, which raises them. This shows hormones are secreted at the right time and in the exact amount needed.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Valid example: pancreatic insulin secretion when blood sugar rises, reduced when it falls.\",\"evidence\":\"**(a)** Example: Blood glucose regulation by the pancreas. After a meal, when blood sugar rises, the beta cells of the islets of Langerhans secrete **insulin**, which lowers glucose levels. Between meals, when glucose drops, the alpha cells secrete **glucagon**, which raises them. This shows hormones are secreted at the right time and in the exact amount needed.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States impulses require nerve pathway and cannot reach non-innervated tissues.\",\"evidence\":\"2. They require a specific conductive pathway (nerve) and cannot reach non-innervated tissues or travel through non-conductive media like air or blood plasma.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Attenuation over distance is not the reset-time/continuity limitation.\",\"evidence\":\"1. They can only travel short distances along nerve fibers and get attenuated (weakened) over distance.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Attenuation/short-distance travel is a valid other relevant limitation of electrical impulses.\",\"evidence\":\"1. They can only travel short distances along nerve fibers and get attenuated (weakened) over distance.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 0,
+          "end": 364,
+          "quote": "**(a)** Example: Blood glucose regulation by the pancreas. After a meal, when blood sugar rises, the beta cells of the islets of Langerhans secrete **insulin**, which lowers glucose levels. Between meals, when glucose drops, the alpha cells secrete **glucagon**, which raises them. This shows hormones are secreted at the right time and in the exact amount needed."
+        }
+      ],
+      "b": [
+        {
+          "start": 414,
+          "end": 517,
+          "quote": "1. They can only travel short distances along nerve fibers and get attenuated (weakened) over distance."
+        },
+        {
+          "start": 518,
+          "end": 676,
+          "quote": "2. They require a specific conductive pathway (nerve) and cannot reach non-innervated tissues or travel through non-conductive media like air or blood plasma."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Example given but feedback mechanism regulating timing/amount not explicitly stated.",
+        "evidence": "**(a)** Example: Blood glucose regulation by the pancreas. After a meal, when blood sugar rises, the beta cells of the islets of Langerhans secrete **insulin**, which lowers glucose levels. Between meals, when glucose drops, the alpha cells secrete **glucagon**, which raises them. This shows hormones are secreted at the right time and in the exact amount needed."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Valid example: pancreatic insulin secretion when blood sugar rises, reduced when it falls.",
+        "evidence": "**(a)** Example: Blood glucose regulation by the pancreas. After a meal, when blood sugar rises, the beta cells of the islets of Langerhans secrete **insulin**, which lowers glucose levels. Between meals, when glucose drops, the alpha cells secrete **glucagon**, which raises them. This shows hormones are secreted at the right time and in the exact amount needed."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "States impulses require nerve pathway and cannot reach non-innervated tissues.",
+        "evidence": "2. They require a specific conductive pathway (nerve) and cannot reach non-innervated tissues or travel through non-conductive media like air or blood plasma."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Attenuation over distance is not the reset-time/continuity limitation.",
+        "evidence": "1. They can only travel short distances along nerve fibers and get attenuated (weakened) over distance."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Attenuation/short-distance travel is a valid other relevant limitation of electrical impulses.",
+        "evidence": "1. They can only travel short distances along nerve fibers and get attenuated (weakened) over distance."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "482375200a31d87c24705b330672f11130ebf1ada751d5f2d51b698bc51d0766",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "378b96d917a7ac6384398b1c2e7e352149a7f73e3ed7df5a83a33b221de1261b",
+      "answer_sha256": "bfa8d9fe51b0c8bfedcd16b5fd2f963e1ce403e8f430c9f21e3271d2e75cf063",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "f86414d7773eda8c96c344c663d5a2390c82f8b7afdd6b4647dc1f535b6ee0e7",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "cfa074c74a94e8662fbc981bd6cd28f030b591da08627f43b365e868dd8df8ac"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNGACKSJWMHRS6MW6P978T",
+    "object": "chat.completion",
+    "created": 1798137462,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Example given but feedback mechanism regulating timing/amount not explicitly stated.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Valid example: pancreatic insulin secretion when blood sugar rises, reduced when it falls.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"States impulses require nerve pathway and cannot reach non-innervated tissues.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Attenuation over distance is not the reset-time/continuity limitation.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Attenuation/short-distance travel is a valid other relevant limitation of electrical impulses.\"}]}]}",
+          "reasoning": "(a): E0001 gives example but doesn't explicitly state feedback mechanism \u2014 step 0 requires feedback mechanism mention. E0001 says \"secreted at the right time and exact amount needed\" \u2014 not feedback. Step 0 not awarded? The example is valid (insulin/glucagon). Step 1 awarded. Step 0: no feedback mention \u2014 not awarded. Item 4 other relevant: could the glucagon example count? It's part of the example, not extra. Cap 2 for (a): award step 1 only = 1 mark.\n\n(b): E0004 matches step 2 (only connected cells). E0003 \"short distances, attenuated\" \u2014 not the reset limitation. Step 3 not awarded. Item 4 other relevant: attenuation over distance \u2014 is that a valid limitation? Possibly, but scheme's other relevant... accepts_other_relevant true. E0003 could be a valid limitation. Hmm, but cap 2 for b with any_n=2. Award step 2 and item 4? Attenuation is a genuine limitation. I'll award step 2 (E0004) and item 4 (E0003) \u2014 but item 4 is generic \"OTHER RELEVANT POINT\" for either part. For (a), E0001's glucagon detail could be other relevant. Safer: award item 4 for (a)'s example? No \u2014 step 1 already covers. I'll award item 4 for E0003 as valid limitation in (b). Actually cautious: attenuation is a real limitation; award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "(a): E0001 gives example but doesn't explicitly state feedback mechanism \u2014 step 0 requires feedback mechanism mention. E0001 says \"secreted at the right time and exact amount needed\" \u2014 not feedback. Step 0 not awarded? The example is valid (insulin/glucagon). Step 1 awarded. Step 0: no feedback mention \u2014 not awarded. Item 4 other relevant: could the glucagon example count? It's part of the example, not extra. Cap 2 for (a): award step 1 only = 1 mark.\n\n(b): E0004 matches step 2 (only connected cells). E0003 \"short distances, attenuated\" \u2014 not the reset limitation. Step 3 not awarded. Item 4 other relevant: attenuation over distance \u2014 is that a valid limitation? Possibly, but scheme's other relevant... accepts_other_relevant true. E0003 could be a valid limitation. Hmm, but cap 2 for b with any_n=2. Award step 2 and item 4? Attenuation is a genuine limitation. I'll award step 2 (E0004) and item 4 (E0003) \u2014 but item 4 is generic \"OTHER RELEVANT POINT\" for either part. For (a), E0001's glucagon detail could be other relevant. Safer: award item 4 for (a)'s example? No \u2014 step 1 already covers. I'll award item 4 for E0003 as valid limitation in (b). Actually cautious: attenuation is a real limitation; award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137457074,
+                        "endTime": 1798137462383,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "15fb65159f44c45085c4d7e7c8508cf7",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00021452",
+              "marketCost": "0.00021452",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00021452",
+              "inferenceCost": "0.00021452",
+              "inputInferenceCost": "0.00008866",
+              "outputInferenceCost": "0.00012586",
+              "generationId": "gen_01MAMNGACKSJWMHRS6MW6P978T"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1364,
+      "completion_tokens": 580,
+      "total_tokens": 1944,
+      "cost": 0.00021452,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 326,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00021452,
+      "gateway_cost": 0.00021452
+    },
+    "system_fingerprint": "fp_4bqfgtqm0o",
+    "generationId": "gen_01MAMNGACKSJWMHRS6MW6P978T"
+  }
+}

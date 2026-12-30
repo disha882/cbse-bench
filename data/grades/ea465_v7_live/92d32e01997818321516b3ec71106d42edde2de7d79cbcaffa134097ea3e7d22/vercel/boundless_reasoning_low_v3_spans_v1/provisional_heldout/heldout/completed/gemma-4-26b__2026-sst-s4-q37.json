@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s4-q37",
+    "job": "9f0c9649389255b29803ce7d305796cc38de68f040061c15d8859d60b2b0a35b",
+    "candidate": "7f38b4025592ed11cbaef432736a5be54b0e43fdefff735172d945ca140ab7b2",
+    "prompt_sha256": "91758b8beece5ba4b8524ca95adca37956216da03e03c7a1e8641b26325bb13c",
+    "request": "c36220f78fbb10b53aee2c68a627830bede9ebfd1cfa45adb26f1a399e433b8a",
+    "reserved": 5592,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q37",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(i) Present model of development has damaged ecosystem and has polluted natural resources like air, water, land, soil etc.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Pollution of air, water, land stated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "(ii) Depletion of natural resources can threaten the availability for future generations.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Depletion of resources threatens future generations"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "(iii) Even renewable resources need to be used judiciously.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Judicious use of renewables not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "(iv) Rapid industrialisation and greenhouse gas emission has caused global warming.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Global warming and climate change stated"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "(v) Deforestation is causing extinction of many species of plants and animals.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Deforestation and loss of biodiversity stated; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1238,
+      "completion_tokens": 394,
+      "total_tokens": 1632,
+      "cost": 0.000165968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 141,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000165968,
+      "gateway_cost": 0.000165968
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:45:02Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Pollution of air, water, land stated\",\"evidence\":\"2. **Environmental Degradation:** Uncontrolled exploitation of resources causes various forms of pollution (air, water, and land) and contributes to global warming and climate change, making the planet less habitable.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Depletion of resources threatens future generations\",\"evidence\":\"1. **Depletion of Non-renewable Resources:** Rapid and indiscriminate use of resources like fossil fuels (coal and petroleum) is leading to their exhaustion, which threatens the energy security of future generations.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Judicious use of renewables not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Global warming and climate change stated\",\"evidence\":\"2. **Environmental Degradation:** Uncontrolled exploitation of resources causes various forms of pollution (air, water, and land) and contributes to global warming and climate change, making the planet less habitable.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Deforestation and loss of biodiversity stated\",\"evidence\":\"3. **Ecological Imbalance:** Over-exploitation of natural resources leads to the loss of biodiversity, deforestation, and soil erosion, which disrupts the delicate ecological balance required to sustain life.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap of 3 reached; no additional point needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f269273fe314c8c41a38c403d4440c89b0dbae246cbdf0735830fa588e0c2fcb",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f4bc4d99ea644138de70550755a1c0ebed151f62442b9688750d01e931104c22",
+      "answer_sha256": "c2ef5b47102c74c33e909c83c0bc187b4f216cf7dec69b428c12352360c2c382",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c36220f78fbb10b53aee2c68a627830bede9ebfd1cfa45adb26f1a399e433b8a",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7881385a1400cab6c17dfaf6e223fc15c1393e60629e0d5e8c51a7da371ba91d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM86CQSKTRMEJJ3ZFAJGT1T",
+    "object": "chat.completion",
+    "created": 1798123503,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Pollution of air, water, land stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Depletion of resources threatens future generations\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Judicious use of renewables not mentioned\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Global warming and climate change stated\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Deforestation and loss of biodiversity stated\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap of 3 reached; no additional point needed\"}]}]}",
+          "reasoning": "E0002 \u2192 item1 (depletion). E0003 \u2192 item0 (pollution) and item3 (global warming) \u2014 but no double-counting same evidence across multiple steps? Policy says don't double-count same evidence across multiple steps. E0003 covers both pollution and global warming; can it credit two items? \"Do not double-count the same evidence\" \u2014 but the span genuinely contains two distinct points. I'll award both items 0 and 3 from E0003? Safer: award item0 (pollution) and item3 (global warming) \u2014 distinct content within span. E0004 \u2192 item4 (deforestation/extinction). Cap 3 anyway.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0002 \u2192 item1 (depletion). E0003 \u2192 item0 (pollution) and item3 (global warming) \u2014 but no double-counting same evidence across multiple steps? Policy says don't double-count same evidence across multiple steps. E0003 covers both pollution and global warming; can it credit two items? \"Do not double-count the same evidence\" \u2014 but the span genuinely contains two distinct points. I'll award both items 0 and 3 from E0003? Safer: award item0 (pollution) and item3 (global warming) \u2014 distinct content within span. E0004 \u2192 item4 (deforestation/extinction). Cap 3 anyway.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123500299,
+                        "endTime": 1798123503471,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9d1485a368c71c5c1e6b3233c5b0c770",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000165968",
+              "marketCost": "0.000165968",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000165968",
+              "inferenceCost": "0.000165968",
+              "inputInferenceCost": "0.00008047",
+              "outputInferenceCost": "0.000085498",
+              "generationId": "gen_01MAM86CQSKTRMEJJ3ZFAJGT1T"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1238,
+      "completion_tokens": 394,
+      "total_tokens": 1632,
+      "cost": 0.000165968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 141,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000165968,
+      "gateway_cost": 0.000165968
+    },
+    "system_fingerprint": "fp_2zx6y9plqb",
+    "generationId": "gen_01MAM86CQSKTRMEJJ3ZFAJGT1T"
+  }
+}

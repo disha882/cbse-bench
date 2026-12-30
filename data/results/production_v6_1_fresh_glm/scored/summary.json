@@ -1,0 +1,198 @@
+{
+  "by_model": {
+    "gemini-3.5-flash-lite": {
+      "deterministic_overlay": 0,
+      "eligible": 487,
+      "fresh": 0,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 200,
+      "pending_after_overlay": 200,
+      "previously_valid": 287,
+      "valid_after_overlay": 287
+    },
+    "gemma-4-26b": {
+      "deterministic_overlay": 117,
+      "eligible": 487,
+      "fresh": 313,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 36,
+      "pending_after_overlay": 349,
+      "previously_valid": 21,
+      "valid_after_overlay": 138
+    },
+    "glm-4.7-flash": {
+      "deterministic_overlay": 112,
+      "eligible": 487,
+      "fresh": 293,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 48,
+      "pending_after_overlay": 341,
+      "previously_valid": 34,
+      "valid_after_overlay": 146
+    },
+    "gpt-oss-120b": {
+      "deterministic_overlay": 0,
+      "eligible": 487,
+      "fresh": 0,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 195,
+      "pending_after_overlay": 195,
+      "previously_valid": 292,
+      "valid_after_overlay": 292
+    },
+    "gpt-oss-20b": {
+      "deterministic_overlay": 0,
+      "eligible": 487,
+      "fresh": 0,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 199,
+      "pending_after_overlay": 199,
+      "previously_valid": 288,
+      "valid_after_overlay": 288
+    },
+    "llama-4-scout": {
+      "deterministic_overlay": 0,
+      "eligible": 487,
+      "fresh": 0,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 255,
+      "pending_after_overlay": 255,
+      "previously_valid": 232,
+      "valid_after_overlay": 232
+    },
+    "meta-muse-ember": {
+      "deterministic_overlay": 28,
+      "eligible": 487,
+      "fresh": 112,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 114,
+      "pending_after_overlay": 226,
+      "previously_valid": 233,
+      "valid_after_overlay": 261
+    },
+    "minimax-m3.1-flash": {
+      "deterministic_overlay": 99,
+      "eligible": 487,
+      "fresh": 284,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 104,
+      "pending_after_overlay": 388,
+      "previously_valid": 0,
+      "valid_after_overlay": 99
+    },
+    "mistral-small-3.1": {
+      "deterministic_overlay": 0,
+      "eligible": 487,
+      "fresh": 0,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 199,
+      "pending_after_overlay": 199,
+      "previously_valid": 288,
+      "valid_after_overlay": 288
+    },
+    "nemotron-lightning": {
+      "deterministic_overlay": 101,
+      "eligible": 487,
+      "fresh": 348,
+      "heldout_excluded": 0,
+      "manual_review_excluded": 38,
+      "pending_after_overlay": 386,
+      "previously_valid": 0,
+      "valid_after_overlay": 101
+    }
+  },
+  "commands_file": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_fresh_glm\\scored\\COMMANDS.ps1",
+  "counts": {
+    "deterministic_overlay": 457,
+    "eligible": 4870,
+    "fresh_queued": 1350,
+    "heldout_excluded": 330,
+    "manual_review_excluded": 1388,
+    "pending_after_overlay": 2738,
+    "previously_valid": 1675,
+    "valid_after_overlay": 2132
+  },
+  "dataset_sha256": "a29aeb051ae07f8af1e170cd45ec01eadd4bf68a90732299bbb0268436ef1730",
+  "diagnostic": {
+    "case_file": "case.json",
+    "directory": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_fresh_glm\\scored\\diagnostic",
+    "input_files": [
+      "benchmark.jsonl",
+      "marking_schemes.jsonl",
+      "answers.jsonl"
+    ],
+    "model": "meta-muse-ember",
+    "question_id": "2023-sst-s5-q34"
+  },
+  "executed": true,
+  "generated_at": "2026-12-19T19:32:04Z",
+  "historical_files_changed": false,
+  "judge_model": "z-ai/glm-5.3-flash",
+  "judge_prompt_version": "auto_marker_v6_evidence_any_n_attempts",
+  "judge_provider": "nvidia",
+  "manual_review_by_model": {
+    "gemini-3.5-flash-lite": 200,
+    "gemma-4-26b": 36,
+    "glm-4.7-flash": 48,
+    "gpt-oss-120b": 195,
+    "gpt-oss-20b": 199,
+    "llama-4-scout": 255,
+    "meta-muse-ember": 114,
+    "minimax-m3.1-flash": 104,
+    "mistral-small-3.1": 199,
+    "nemotron-lightning": 38
+  },
+  "manual_review_by_reason": {
+    "ambiguous_mcq": 311,
+    "candidate_status_error": 83,
+    "missing_candidate_answer": 15,
+    "not_deterministic_subjective_or_other": 979
+  },
+  "marking_sha256": "de8f525d439a0870818e7fd5cb6bc6ae712ed63c1d69cea8396dca930db7d189",
+  "network_calls": 0,
+  "notes": [
+    "GLM 5.3 Flash via NVIDIA is the only judge.",
+    "Queues are isolated and contain no held-out or manual-review records.",
+    "The validated 457 deterministic overlay grades are skipped by resume.",
+    "No API calls were made during preparation."
+  ],
+  "phase": "scored",
+  "queues": {
+    "gemma-4-26b": {
+      "count": 313,
+      "path": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_fresh_glm\\scored\\queues\\gemma-4-26b.json",
+      "records_sha256": "23fe28de08cac1ae05c4a062ec6eeb89305c399c529d04d2efdd18a91904e483"
+    },
+    "glm-4.7-flash": {
+      "count": 293,
+      "path": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_fresh_glm\\scored\\queues\\glm-4.7-flash.json",
+      "records_sha256": "03a8950aa48293e3d682fcabf5d9aa0bbe02bce8c2682d581494649483ec94fb"
+    },
+    "meta-muse-ember": {
+      "count": 112,
+      "path": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_fresh_glm\\scored\\queues\\meta-muse-ember.json",
+      "records_sha256": "3d0447921a44d27367bf4103b0584fda9bb38ba9e6ad116d3408a0cc9843db90"
+    },
+    "minimax-m3.1-flash": {
+      "count": 284,
+      "path": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_fresh_glm\\scored\\queues\\minimax-m3.1-flash.json",
+      "records_sha256": "21a2f505b2fddd0bf68689f2ede384d75bab581242036be21e0ba214f19951a4"
+    },
+    "nemotron-lightning": {
+      "count": 348,
+      "path": "D:\\ai_ready_school\\aireadyschool\\CBSE-Bench\\data\\results\\production_v6_1_fresh_glm\\scored\\queues\\nemotron-lightning.json",
+      "records_sha256": "6963d03d140c3e812a103e9a880167935c963466ac6ff1acc22ebca37b191f5c"
+    }
+  },
+  "quotas": {
+    "quota_reset": false,
+    "quota_state": "data/quota_state_nvidia.json",
+    "rpd": 1000,
+    "rpm": 30,
+    "shared_across_models": true,
+    "tpm": 6000,
+    "zero_budget": true
+  },
+  "release": "v6_verified_1",
+  "scoring_engine_version": "scoring_engine_v6_1_verified_or"
+}

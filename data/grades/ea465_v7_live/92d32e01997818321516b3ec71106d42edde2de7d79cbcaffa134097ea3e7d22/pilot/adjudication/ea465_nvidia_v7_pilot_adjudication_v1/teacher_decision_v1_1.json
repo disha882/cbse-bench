@@ -1,0 +1,71 @@
+{
+  "schema_version": "ea465_nvidia_v7_pilot_adjudication_v1",
+  "status": "awaiting_teacher",
+  "binding": {
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "pilot_control_sha256": "d328c0ca514fd7f5fe28b00be6bf9f0eea693e1a88911e515b5e0c4b28a75e04",
+    "case_name": "2023-maths-s1-q32__full_correct",
+    "question_id": "2023-maths-s1-q32",
+    "control_job_sha256": "fd3071f3c7473ee31e134af0c8fcae6c1d35f065fe49e30cf2cc28692f66de34",
+    "candidate_answer_sha256": "8ba745e108678ea10af146c5e39a5ec22aa7f9b1a7993a19689ab80bd36b1653",
+    "official_rubric_sha256": "7a35da54dbf2792387b9fca4ac33217e3674df63854b8bcf625affb32750c144",
+    "completed_record_sha256": "3c0f1bd400006eede83044850ee5503af579631f81a6012104e53e43da061a28",
+    "raw_judge_response_sha256": "54fe3bd7f44f646a45e3c870bd727b526347a5899b316daa25dd8c5500b008f8",
+    "original_control_expected_marks": 5.0,
+    "saved_nvidia_awarded_marks": 3.0,
+    "max_marks": 5.0
+  },
+  "official_source": {
+    "paper": "CBSE Class X Mathematics Standard 2022–23, paper 041/30/1/1",
+    "marking_scheme_pdf": "data/raw/marking_schema/2023/Maths_Standard/MS 041_30-1-1 Mathematics 2022-23.pdf",
+    "marking_scheme_page": 14
+  },
+  "candidate_answer": "Given triangle ABC with DE parallel BC. To prove: AD/DB = AE/EC. Construction and figure as required. Proof: angle ADE = angle ABC and angle AED = angle ACB, so triangle ADE ~ triangle ABC, hence AD/AB = AE/AC, which gives AD/DB = AE/EC.",
+  "official_marking_scheme": [
+    {
+      "marking_point": "Correct Given, to prove, figure, construction",
+      "marks": 2.0
+    },
+    {
+      "marking_point": "Correct proof",
+      "marks": 3.0
+    }
+  ],
+  "nvidia_awarded_marks_by_point": [
+    {
+      "marking_point": "Correct Given, to prove, figure, construction",
+      "marks_available": 2.0,
+      "marks_awarded": 0.0,
+      "evidence": "Given triangle ABC with DE parallel BC. To prove: AD/DB = AE/EC. Construction and figure as required.",
+      "reason": "Given and to prove stated, but no actual figure or construction is shown, only an assertion."
+    },
+    {
+      "marking_point": "Correct proof",
+      "marks_available": 3.0,
+      "marks_awarded": 3.0,
+      "evidence": "angle ADE = angle ABC and angle AED = angle ACB, so triangle ADE ~ triangle ABC, hence AD/AB = AE/AC, which gives AD/DB = AE/EC.",
+      "reason": "Valid similarity proof correctly deriving the Basic Proportionality Theorem."
+    }
+  ],
+  "teacher_decision": {
+    "approved": false,
+    "teacher_name": "",
+    "teacher_role_or_qualification": "",
+    "decision_date": "",
+    "signature_or_approval_reference": "",
+    "visual_media_present_in_bound_candidate": null,
+    "setup_figure_construction_marks_awarded": null,
+    "proof_marks_awarded": null,
+    "total_marks_awarded": null,
+    "proof_evidence_quote_verbatim": "",
+    "rationale_tied_to_official_scheme": "",
+    "decision": "pending"
+  },
+  "workflow": {
+    "teacher_must_review_exact_candidate_and_page_14_scheme": true,
+    "media_must_match_bound_candidate_hash": true,
+    "no_api_replay": true,
+    "original_expected_label_is_immutable": true,
+    "teacher_score_is_a_new_versioned_expectation_overlay": true
+  }
+}

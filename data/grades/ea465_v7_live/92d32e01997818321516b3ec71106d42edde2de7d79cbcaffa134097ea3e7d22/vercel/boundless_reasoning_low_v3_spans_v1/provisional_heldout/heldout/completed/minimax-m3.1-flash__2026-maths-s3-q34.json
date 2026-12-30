@@ -1,0 +1,409 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-maths-s3-q34",
+    "job": "f85b93e155fa990b3d72ff8cb6d0c501ca96f572d9bb25bb2c1d3dc432cc80f4",
+    "candidate": "7efa53ec27d1b33e6ad344747d2716b19cc33c96acab75eec3d1391991a10a04",
+    "prompt_sha256": "8cebb857e1396520f7671ac3e90f3ae60a65ac19c1afffae002df56ddcc4aaec",
+    "request": "fea7f25e6c9b2264cbb89f585c9109f65a83debb1d5a91b0080031601e63376e",
+    "reserved": 5818,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q34",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Correct graph of equation x \u2013 2y = 3",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only table of points given; no actual graph drawn, so graph mark not earned. REVIEW:"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Correct graph of equation 3x \u2013 8y = 7",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only points listed; no actual graph drawn. REVIEW:"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Correct solution x = 5 and y = 1",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Intersection (5,1) stated with supporting points; x=5, y=1 correct.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "i",
+        "choice": "b",
+        "step": "x \u2013 3y = \u2013 10 and x \u2013 2y = 10",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both equations x\u22123y=\u221210 and x\u22122y=10 correctly formed.; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "ii",
+        "choice": "b",
+        "step": "\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}, consistent with unique solution",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "a1/a2 \u2260 b1/b2 shown; consistent with unique solution concluded.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "b",
+        "step": "Solving equations, x = 50 and y = 20",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equations solved by elimination giving y=20, x=50.; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "iii",
+        "choice": "b",
+        "step": "Present ages of Adil and Bharat are 50 years and 20 years respectively.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Present ages Adil 50 years, Bharat 20 years stated.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1831,
+      "completion_tokens": 481,
+      "total_tokens": 2312,
+      "cost": 0.000223392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 132,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000223392,
+      "gateway_cost": 0.000223392
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:24:53Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only table of points given; no actual graph drawn, so graph mark not earned. REVIEW:\",\"evidence\":\"**Line 1:** x \u2212 2y = 3 \u2192 points (3, 0), (5, 1), (1, \u22121)\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only points listed; no actual graph drawn. REVIEW:\",\"evidence\":\"**Line 2:** 3x \u2212 8y = 7 \u2192 points (5, 1), (\u22123, \u22122), (3, \u00bc)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Intersection (5,1) stated with supporting points; x=5, y=1 correct.\",\"evidence\":\"Plotting these points and drawing the two lines on the same graph, the lines intersect at the point **(5, 1)**.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Both equations x\u22123y=\u221210 and x\u22122y=10 correctly formed.\",\"evidence\":\"Five years ago: x \u2212 5 = 3(y \u2212 5) \u27f9 **x \u2212 3y = \u221210**\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"a1/a2 \u2260 b1/b2 shown; consistent with unique solution concluded.\",\"evidence\":\"a\u2081/a\u2082 = 1/1 = 1, but b\u2081/b\u2082 = (\u22123)/(\u22122) = 3/2 \u2260 1\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Equations solved by elimination giving y=20, x=50.\",\"evidence\":\"(x \u2212 2y) \u2212 (x \u2212 3y) = 10 \u2212 (\u221210) \u27f9 y = 20\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2,\"attempted\":true,\"reason\":\"Present ages Adil 50 years, Bharat 20 years stated.\",\"evidence\":\"**Present ages: Adil = 50 years, Bharat = 20 years.**\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 27,
+          "end": 82,
+          "quote": "**Line 1:** x \u2212 2y = 3 \u2192 points (3, 0), (5, 1), (1, \u22121)"
+        },
+        {
+          "start": 83,
+          "end": 140,
+          "quote": "**Line 2:** 3x \u2212 8y = 7 \u2192 points (5, 1), (\u22123, \u22122), (3, \u00bc)"
+        },
+        {
+          "start": 142,
+          "end": 253,
+          "quote": "Plotting these points and drawing the two lines on the same graph, the lines intersect at the point **(5, 1)**."
+        }
+      ],
+      "b": [
+        {
+          "start": 395,
+          "end": 446,
+          "quote": "Five years ago: x \u2212 5 = 3(y \u2212 5) \u27f9 **x \u2212 3y = \u221210**"
+        },
+        {
+          "start": 525,
+          "end": 573,
+          "quote": "a\u2081/a\u2082 = 1/1 = 1, but b\u2081/b\u2082 = (\u22123)/(\u22122) = 3/2 \u2260 1"
+        },
+        {
+          "start": 815,
+          "end": 856,
+          "quote": "(x \u2212 2y) \u2212 (x \u2212 3y) = 10 \u2212 (\u221210) \u27f9 y = 20"
+        },
+        {
+          "start": 908,
+          "end": 961,
+          "quote": "**Present ages: Adil = 50 years, Bharat = 20 years.**"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only table of points given; no actual graph drawn, so graph mark not earned. REVIEW:",
+        "evidence": "**Line 1:** x \u2212 2y = 3 \u2192 points (3, 0), (5, 1), (1, \u22121)"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only points listed; no actual graph drawn. REVIEW:",
+        "evidence": "**Line 2:** 3x \u2212 8y = 7 \u2192 points (5, 1), (\u22123, \u22122), (3, \u00bc)"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Intersection (5,1) stated with supporting points; x=5, y=1 correct.",
+        "evidence": "Plotting these points and drawing the two lines on the same graph, the lines intersect at the point **(5, 1)**."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Both equations x\u22123y=\u221210 and x\u22122y=10 correctly formed.",
+        "evidence": "Five years ago: x \u2212 5 = 3(y \u2212 5) \u27f9 **x \u2212 3y = \u221210**"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "a1/a2 \u2260 b1/b2 shown; consistent with unique solution concluded.",
+        "evidence": "a\u2081/a\u2082 = 1/1 = 1, but b\u2081/b\u2082 = (\u22123)/(\u22122) = 3/2 \u2260 1"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Equations solved by elimination giving y=20, x=50.",
+        "evidence": "(x \u2212 2y) \u2212 (x \u2212 3y) = 10 \u2212 (\u221210) \u27f9 y = 20"
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Present ages Adil 50 years, Bharat 20 years stated.",
+        "evidence": "**Present ages: Adil = 50 years, Bharat = 20 years.**"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "244025984d6a0301f5ef956181345b005e6df12074283f898df78d3d5af8d5eb",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "44351d60a417aea06137668d929485dbf821402ea05235173dc81a94f302f1d8",
+      "answer_sha256": "6c8918dc96be14c35485ddfe056bd002394b2f8112420b2371cb6e179e48d74e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "fea7f25e6c9b2264cbb89f585c9109f65a83debb1d5a91b0080031601e63376e",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "44335e9fd32357baaa4a8b1c1c42a62c588cee44b7f647c1f9332cdbdfea99a6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHB30WRDAN6CTT1Y2EC7VQ",
+    "object": "chat.completion",
+    "created": 1798133094,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Only table of points given; no actual graph drawn, so graph mark not earned. REVIEW:\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Only points listed; no actual graph drawn. REVIEW:\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Intersection (5,1) stated with supporting points; x=5, y=1 correct.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Both equations x\u22123y=\u221210 and x\u22122y=10 correctly formed.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"a1/a2 \u2260 b1/b2 shown; consistent with unique solution concluded.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Equations solved by elimination giving y=20, x=50.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"Present ages Adil 50 years, Bharat 20 years stated.\"}]}]}",
+          "reasoning": "Both parts answered; but rules cap choice a at 5 and b separately? Rules list both choices with caps \u2014 evaluate all items. Choice a: graphs \u2014 only points listed, no actual graph drawn. Policy: don't award figure marks unless figure provided. E0002/E0003 give points, E0004 claims plotting. No actual graph \u2192 items 0,1 not awarded (attempted true). Item 2: x=5,y=1 correct \u2014 but graphical solution; bare answer with points and intersection stated; award? Working shown (points, intersection). Award item 2.\n\nChoice b: items 3\u20136 all correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both parts answered; but rules cap choice a at 5 and b separately? Rules list both choices with caps \u2014 evaluate all items. Choice a: graphs \u2014 only points listed, no actual graph drawn. Policy: don't award figure marks unless figure provided. E0002/E0003 give points, E0004 claims plotting. No actual graph \u2192 items 0,1 not awarded (attempted true). Item 2: x=5,y=1 correct \u2014 but graphical solution; bare answer with points and intersection stated; award? Working shown (points, intersection). Award item 2.\n\nChoice b: items 3\u20136 all correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133091391,
+                        "endTime": 1798133094627,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e46c6f3ed9a8f3814fd0a0542e5d9535",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000223392",
+              "marketCost": "0.000223392",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000223392",
+              "inferenceCost": "0.000223392",
+              "inputInferenceCost": "0.000119015",
+              "outputInferenceCost": "0.000104377",
+              "generationId": "gen_01MAMHB30WRDAN6CTT1Y2EC7VQ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1831,
+      "completion_tokens": 481,
+      "total_tokens": 2312,
+      "cost": 0.000223392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 132,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000223392,
+      "gateway_cost": 0.000223392
+    },
+    "system_fingerprint": "fp_ghwmfbsmxt",
+    "generationId": "gen_01MAMHB30WRDAN6CTT1Y2EC7VQ"
+  }
+}

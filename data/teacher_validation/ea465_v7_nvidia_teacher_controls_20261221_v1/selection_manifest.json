@@ -1,0 +1,316 @@
+{
+  "version": "ea465_v7_nvidia_teacher_controls_20261221_v1",
+  "v7_snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+  "batch_config_version": "nvidia_glm_v7_batch5_v1_1",
+  "batch_config_sha256": "b8f5415e299d4aaa7b42c687c1fc14e1bc6570fa8dd5806df6285248d6bbf477",
+  "count": 20,
+  "subject_counts": {
+    "maths": 5,
+    "science": 5,
+    "sst": 5,
+    "english": 5
+  },
+  "heldout_count": 0,
+  "duplicate_of_previous_controls": 0,
+  "teacher_sheet_is_blinded": true,
+  "no_expected_scores_or_prior_scores_in_teacher_sheet": true,
+  "selection_identity_map": {
+    "TV01": {
+      "question_id": "2025-maths-s6-q5",
+      "model": "meta-muse-ember",
+      "pair_key": "teacher-01",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "6a0b0a935e691ac201867bc362eb71a01d75ffecf4c00024af881051e7147b6b",
+      "rubric_sha256": "31e965ee123b14f2948755148a8f5bf6e21fd21484bcecd5fd734afccfb54b09"
+    },
+    "TV02": {
+      "question_id": "2024-maths-s3-q11",
+      "model": "gpt-oss-20b",
+      "pair_key": "teacher-02",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "da32766724f896a2aa394bffcebe39309402f5bd526549e93fbf3e5cf7f9f74e",
+      "rubric_sha256": "cc838ef554c0c80c23282cdb9b214433c0d5e96240a603cb462aabf82c7c49d7"
+    },
+    "TV03": {
+      "question_id": "2022-maths-s1-q6",
+      "model": "glm-4.7-flash",
+      "pair_key": "teacher-03",
+      "split": "main",
+      "question_type": "very_short",
+      "contains_internal_choice": false,
+      "candidate_sha256": "1946dffed822ed80ecfcd90e03d138a4e584420be109a273ef387adfa961049a",
+      "rubric_sha256": "a179812db42feb0a6e2fbcb63166774b096d26f152b6901401ff52f2c2834157"
+    },
+    "TV04": {
+      "question_id": "2023-maths-s4-q29",
+      "model": "meta-muse-ember",
+      "pair_key": "teacher-04",
+      "split": "main",
+      "question_type": "short",
+      "contains_internal_choice": true,
+      "candidate_sha256": "1a52d862d4285a08f6c379056c0295bdfa7e8d26a95263fb8643643cd09639eb",
+      "rubric_sha256": "2565f98e172b8cacff39fd79c60061d40d0004530da093a75f6381fa96180d75"
+    },
+    "TV05": {
+      "question_id": "2024-maths-s5-q11",
+      "model": "gemini-3.5-flash-lite",
+      "pair_key": "teacher-05",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "97194df6a463ba55b1a063b093e68aa8f20e9591f7b6b500eea04f6d11cfb1ea",
+      "rubric_sha256": "28e168c89aef810031bb609190963af98efef767a0939ef7b41a68799efa8188"
+    },
+    "TV06": {
+      "question_id": "2024-science-s1-q6",
+      "model": "minimax-m3.1-flash",
+      "pair_key": "teacher-06",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "5d0e990d11c11996cfc82d72b510759a1d89fb54d02502d62574fb5feff4a860",
+      "rubric_sha256": "cd1aa979c1c9a27cfd61a05b0a9862d0379befeb06d9e0fc817bca3f2f64a7e4"
+    },
+    "TV07": {
+      "question_id": "2023-science-s6-q16",
+      "model": "gemma-4-26b",
+      "pair_key": "teacher-07",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "793215dd6f689e974bece6def24fcec547c6311b680008bd498aa1d6655da364",
+      "rubric_sha256": "831897695ac8ec44c85741ad8cf96655aada8b3be41752c42fd49664964ce3a3"
+    },
+    "TV08": {
+      "question_id": "2022-science-s1-q4",
+      "model": "glm-4.7-flash",
+      "pair_key": "teacher-08",
+      "split": "main",
+      "question_type": "short",
+      "contains_internal_choice": false,
+      "candidate_sha256": "afe21b7485de4367811bd4e8cd964e0abeb56b2b7b1d0ff6632bfd1bee69ab84",
+      "rubric_sha256": "75d5342848e18bc813c0cc5b08a1be8d6bb99166858f43d7c0d93e4341ab10bc"
+    },
+    "TV09": {
+      "question_id": "2023-science-s5-q23",
+      "model": "meta-muse-ember",
+      "pair_key": "teacher-09",
+      "split": "main",
+      "question_type": "very_short",
+      "contains_internal_choice": true,
+      "candidate_sha256": "008606c702c4bbe621eb494ec82e5d126d24b911ff491a99a605cf910d4ed9cd",
+      "rubric_sha256": "e138275df6ac66412b5238d4dee034e5e795c7e6aec5c1720e25ad5f0e8d28ab"
+    },
+    "TV10": {
+      "question_id": "2023-science-s4-q11",
+      "model": "minimax-m3.1-flash",
+      "pair_key": "teacher-10",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "83bd141b842712bdd3c030275b62091f816d47852ec130e6719ce057421bff13",
+      "rubric_sha256": "a1d8e260103f2b421dd21c8701f87def8eeb6baf59a0f174fceca107e72ae6eb"
+    },
+    "TV11": {
+      "question_id": "2023-sst-s1-q20",
+      "model": "meta-muse-ember",
+      "pair_key": "teacher-11",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "42020981b5acc087fcaee8a140989da9307af0ac3269ea2d2ed646a709ea627c",
+      "rubric_sha256": "650ddfa152e4a9bac36804ff21f3b1a09407a102051cd6cfdc0b460a1e3bc068"
+    },
+    "TV12": {
+      "question_id": "2023-sst-s2-q9",
+      "model": "gpt-oss-20b",
+      "pair_key": "teacher-12",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "0b9e7391c3c680df0fb995e47b44dd6608dda699be758668f47f9072039179ef",
+      "rubric_sha256": "ad2a2a2a2c9d0b73e4c299f16e2649ba90a15ec7aa832ff78ce1495b56a2b754"
+    },
+    "TV13": {
+      "question_id": "2023-sst-s5-q22",
+      "model": "meta-muse-ember",
+      "pair_key": "teacher-13",
+      "split": "main",
+      "question_type": "very_short",
+      "contains_internal_choice": false,
+      "candidate_sha256": "10da4ca810935c2324011721b908e4c649f83777ecc5e175aae33c80751bfbe2",
+      "rubric_sha256": "76868051d340625ef4b395809f5d090d76bdd4c329273e9e7b3f12fd0c6b73d9"
+    },
+    "TV14": {
+      "question_id": "2023-sst-s5-q23",
+      "model": "meta-muse-ember",
+      "pair_key": "teacher-14",
+      "split": "main",
+      "question_type": "very_short",
+      "contains_internal_choice": true,
+      "candidate_sha256": "0f65421e0638ced51cd8f5f30123baba452f5381f3129edf6ea787143d9bd7e8",
+      "rubric_sha256": "941c12ba008cdc310b822021233c1dcdc6d681202112966911e78305fe708f73"
+    },
+    "TV15": {
+      "question_id": "2023-sst-s1-q18",
+      "model": "gemini-3.5-flash-lite",
+      "pair_key": "teacher-15",
+      "split": "main",
+      "question_type": "mcq",
+      "contains_internal_choice": false,
+      "candidate_sha256": "d96a453ee409d7a530f19f8722e35d3fe9527f5513691845a13826e47d0beb67",
+      "rubric_sha256": "b8dff0699c909a6b087d07c7796ecc82aecfbd31256efcb7dced419d1b29d1fd"
+    },
+    "TV16": {
+      "question_id": "2022-english-s3-q5",
+      "model": "gemma-4-26b",
+      "pair_key": "teacher-16",
+      "split": "main",
+      "question_type": "very_short",
+      "contains_internal_choice": false,
+      "candidate_sha256": "b1f1c2dea74a39e0fba4bbb321b3df29b7812fb430c0f1b2bc2309f827a4f7dd",
+      "rubric_sha256": "4a374b8f84f409a2db61ee5ea7c659247871ab11b5f1ccb0e5871d4d164599cc"
+    },
+    "TV17": {
+      "question_id": "2022-english-s4-q5",
+      "model": "gemma-4-26b",
+      "pair_key": "teacher-17",
+      "split": "main",
+      "question_type": "short",
+      "contains_internal_choice": false,
+      "candidate_sha256": "234af02fb835a673dc36d198e0edd7207c5d8822cf2db13ba37ab795d3620d3d",
+      "rubric_sha256": "ba3367f956c2c3bec22e3dcfb5935613d842a75fdc97972ad83a57fb4a8a9566"
+    },
+    "TV18": {
+      "question_id": "2022-english-s3-q4",
+      "model": "gemma-4-26b",
+      "pair_key": "teacher-18",
+      "split": "main",
+      "question_type": "short",
+      "contains_internal_choice": false,
+      "candidate_sha256": "6909789cdf4d7eadff9461b4bfcba6888f5af4e7e24b0155301c8a3e4f04109f",
+      "rubric_sha256": "725f6e5f04bbe44598e8735d89a54ee14a0f6eb9e75832349ccc4b8f248e7192"
+    },
+    "TV19": {
+      "question_id": "2024-english-s4-q5",
+      "model": "gpt-oss-20b",
+      "pair_key": "teacher-19",
+      "split": "main",
+      "question_type": "long",
+      "contains_internal_choice": true,
+      "candidate_sha256": "d220a4de1ecf6c163a6e7acd4b94bbc8a9e73f8f110cd0b8ab3bb98e055c0c38",
+      "rubric_sha256": "8583ff719c58e2df4b6c1b0bceea81a33f8cc38efcf682cf7f460ccee06916b0"
+    },
+    "TV20": {
+      "question_id": "2022-english-s2-q5",
+      "model": "gemma-4-26b",
+      "pair_key": "teacher-20",
+      "split": "main",
+      "question_type": "very_short",
+      "contains_internal_choice": false,
+      "candidate_sha256": "b93a953c71d1c98abba19fcc5dd19eebb2cb11c5f41bac9fe6fb3722d8ca0263",
+      "rubric_sha256": "e1da39bd1bcc6cc601b3797d4909686b13cc8bfbe08cb2a306a757fc3f33c6f6"
+    }
+  },
+  "batch_plan": [
+    {
+      "batch": 1,
+      "eval_ids": [
+        "TV01",
+        "TV02",
+        "TV03",
+        "TV04"
+      ],
+      "case_count": 4,
+      "prompt_sha256": "e16c4bc6bda918e7a7461511bca16e1126f6cfd88aae979680f1127491c011ed",
+      "input_token_reservation": 4079,
+      "adaptive_output_cap": 1536,
+      "total_token_reservation": 5615,
+      "tpm_limit": 6000
+    },
+    {
+      "batch": 2,
+      "eval_ids": [
+        "TV05",
+        "TV06",
+        "TV07",
+        "TV08"
+      ],
+      "case_count": 4,
+      "prompt_sha256": "cc5610f2886959c0a5b8c399c942e1c46a54ac7d7309df35817ab97b4b978ad6",
+      "input_token_reservation": 3754,
+      "adaptive_output_cap": 2048,
+      "total_token_reservation": 5802,
+      "tpm_limit": 6000
+    },
+    {
+      "batch": 3,
+      "eval_ids": [
+        "TV09",
+        "TV10",
+        "TV11"
+      ],
+      "case_count": 3,
+      "prompt_sha256": "cca59db73cbb1269a753c19be7038935e5ba2e9ece3bb52ee88244c209417910",
+      "input_token_reservation": 3350,
+      "adaptive_output_cap": 2048,
+      "total_token_reservation": 5398,
+      "tpm_limit": 6000
+    },
+    {
+      "batch": 4,
+      "eval_ids": [
+        "TV12",
+        "TV13",
+        "TV14"
+      ],
+      "case_count": 3,
+      "prompt_sha256": "0811ad4eb5ea34947323c0cb85b96149a77da1678559e2cfd3f5d44a66f8b432",
+      "input_token_reservation": 3587,
+      "adaptive_output_cap": 2048,
+      "total_token_reservation": 5635,
+      "tpm_limit": 6000
+    },
+    {
+      "batch": 5,
+      "eval_ids": [
+        "TV15",
+        "TV16",
+        "TV17"
+      ],
+      "case_count": 3,
+      "prompt_sha256": "51cada45de3665689b2549ea6e4a8fa71d3a60d998677ccc4721a38603c97267",
+      "input_token_reservation": 3365,
+      "adaptive_output_cap": 2048,
+      "total_token_reservation": 5413,
+      "tpm_limit": 6000
+    },
+    {
+      "batch": 6,
+      "eval_ids": [
+        "TV18",
+        "TV19",
+        "TV20"
+      ],
+      "case_count": 3,
+      "prompt_sha256": "e5a732a07cb63d0dea75e709197cc2bd07701b4f092f35a59ec9a8477a349345",
+      "input_token_reservation": 4165,
+      "adaptive_output_cap": 1536,
+      "total_token_reservation": 5701,
+      "tpm_limit": 6000
+    }
+  ],
+  "nvidia_shared_quota_limits": {
+    "rpm": 30,
+    "tpm": 6000,
+    "rpd": 1000
+  },
+  "quota_scope": "existing account-shared NVIDIA limiter; key changes do not create separate quota",
+  "actual_prompt_estimation": "assembled_prompt_chars_div_4_floor_plus_256_chat_tokens",
+  "teacher_label_policy": "teacher enters marks and verbatim candidate evidence; no existing label is changed",
+  "output_is_separate_from_grades_and_pilots": true
+}

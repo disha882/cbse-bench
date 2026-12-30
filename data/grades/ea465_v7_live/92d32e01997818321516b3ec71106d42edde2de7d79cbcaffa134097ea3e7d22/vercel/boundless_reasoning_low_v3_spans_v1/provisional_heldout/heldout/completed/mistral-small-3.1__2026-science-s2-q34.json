@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s2-q34",
+    "job": "08e35c2f3c792ac35e6a0a4722faae3c17cc41fe466d71ee77c0c01545e6af76",
+    "candidate": "f1c07dcf17e9e2494c4e1fb676b3972ebe9bfb39f37109a2bcdc2cfca235eda2",
+    "prompt_sha256": "4e6f3b097c229d0b7166e038f1e06129a9d29e290c97e783dfc95db41f49a1ec",
+    "request": "cf74e1ed1ed2d353aba421d18eb3ee923d9dda7b9c36159b3f93b6ab0b7cce5c",
+    "reserved": 5552,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q34",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "If the distance of the object from the eye is increased, ciliary muscles relax, lens becomes thin and so the focal length increases.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Distant object: ciliary muscles relax, lens thinner, focal length increases."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "If the distance between the object from the eye is decreased, the ciliary muscles contract, lens becomes thick and the focal length decreases.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Nearby object: ciliary muscles contract, lens thicker, focal length decreases."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "In myopic eye image is formed in front of the retina. A concave lens / diverging lens of suitable power will bring the image back on to the retina.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1220,
+      "completion_tokens": 152,
+      "total_tokens": 1372,
+      "cost": 0.000112284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000112284,
+      "gateway_cost": 0.000112284
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:04:28Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Distant object: ciliary muscles relax, lens thinner, focal length increases.\",\"evidence\":\"viewing distant objects, the ciliary muscles relax, making the lens thinner and increasing its focal length.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Nearby object: ciliary muscles contract, lens thicker, focal length decreases.\",\"evidence\":\"(a) The focal length of the eye lens decreases as the distance of the object from the eyes decreases. This change is facilitated by the ciliary muscles, which adjust the shape of the lens to maintain a clear image on the retina, a process known as accommodation. When viewing nearby objects, the ciliary muscles contract, making the lens thicker and thus reducing its focal length. Conversely, when\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 0,
+          "end": 398,
+          "quote": "(a) The focal length of the eye lens decreases as the distance of the object from the eyes decreases. This change is facilitated by the ciliary muscles, which adjust the shape of the lens to maintain a clear image on the retina, a process known as accommodation. When viewing nearby objects, the ciliary muscles contract, making the lens thicker and thus reducing its focal length. Conversely, when"
+        },
+        {
+          "start": 399,
+          "end": 507,
+          "quote": "viewing distant objects, the ciliary muscles relax, making the lens thinner and increasing its focal length."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "314491271c44ceb6bb5e25bafe5aa8ca37db14eafb3cdb70612d0db769762b4e",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "de0a296d59fb54a8f8e096239ec7d0867ab963291d7a104f609e0227941c8003",
+      "answer_sha256": "23cefff011ac2421d87bb35d07879bf93b22009be2d9ca438863b01f46cd623f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "cf74e1ed1ed2d353aba421d18eb3ee923d9dda7b9c36159b3f93b6ab0b7cce5c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "3b40671dfb91788d51e994c45b7298431f03f6c7f76ce9a7032d6f04fc554c68"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKKK0ZTH8M23SY2P4CCZ7C",
+    "object": "chat.completion",
+    "created": 1798135469,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Distant object: ciliary muscles relax, lens thinner, focal length increases.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Nearby object: ciliary muscles contract, lens thicker, focal length decreases.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135467088,
+                        "endTime": 1798135469025,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "bcf604f9fbae8468cf4936ff6ca033e0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000112284",
+              "marketCost": "0.000112284",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000112284",
+              "inferenceCost": "0.000112284",
+              "inputInferenceCost": "0.0000793",
+              "outputInferenceCost": "0.000032984",
+              "generationId": "gen_01MAMKKK0ZTH8M23SY2P4CCZ7C"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1220,
+      "completion_tokens": 152,
+      "total_tokens": 1372,
+      "cost": 0.000112284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000112284,
+      "gateway_cost": 0.000112284
+    },
+    "system_fingerprint": "fp_0rle8bb6dw",
+    "generationId": "gen_01MAMKKK0ZTH8M23SY2P4CCZ7C"
+  }
+}

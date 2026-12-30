@@ -1,0 +1,351 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-science-s4-q29",
+    "job": "88a05b94cf2303f474fa89264c53443c4fc74a117be601b4685011774487bcd7",
+    "candidate": "577e31a69b631c42100bd636571191892ac825ddfeec87d98e9f4411f2fe5b89",
+    "prompt_sha256": "56fde346219718fc57ed0bcff899ad212d4873b602e4f2c3e37e7a3613307477",
+    "request": "71bf8414579fac9b2aab0663a114502775db7d206931e86c95fc3414e08f37da",
+    "reserved": 5030,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q29",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "a",
+        "step": "Carbon cannot form C4+ cation because removal of four electrons is energetically not possible. Carbon cannot form C4\u2212 anion because nucleus with six protons cannot hold ten electrons.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Cation: high ionization energy to remove 4 electrons; anion: instability/repulsion holding 10 electrons \u2014 both points covered."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "A series of compounds in which the same functional group substitutes for hydrogen in carbon chain is called a homologous series.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Same functional group series with successive \u2013CH2\u2013 difference; equivalent definition."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "Because of higher molecular mass of C4H10 than C3H8 or C2H6.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Higher molecular mass leading to stronger intermolecular forces \u2014 equivalent reasoning."
+      },
+      {
+        "step_index": 3,
+        "part": "(iii)",
+        "choice": "a",
+        "step": "Ethanoic acid / acetic acid / CH3COOH is formed / $CH_3-CH_2OH \\xrightarrow{acidified K_2Cr_2O_7 + Heat} CH_3COOH$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Oxidation to ethanoic acid stated."
+      },
+      {
+        "step_index": 4,
+        "part": "(i)(I)",
+        "choice": "b",
+        "step": "Propanal",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 5,
+        "part": "(i)(II)",
+        "choice": "b",
+        "step": "Propyne",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 6,
+        "part": "(ii)(I)",
+        "choice": "b",
+        "step": "Ester group",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 7,
+        "part": "(ii)(II)",
+        "choice": "b",
+        "step": "$CH_3COOH + C_2H_5OH \\xrightarrow{conc. H_2SO_4} CH_3COOC_2H_5 + H_2O$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 8,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "Soaps reacts with calcium and magnesium salts present in hard water to form scum (insoluble substance).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1952,
+      "completion_tokens": 418,
+      "total_tokens": 2370,
+      "cost": 0.000217586,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000217586,
+      "gateway_cost": 0.000217586
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:41:20Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Cation: high ionization energy to remove 4 electrons; anion: instability/repulsion holding 10 electrons \u2014 both points covered.\",\"evidence\":\"(i) Carbon has 4 valence electrons. Forming a C\u2074\u207a cation would require removing 4 electrons, which demands extremely high ionization energy, while forming a C\u2074\u207b anion would involve adding 4 electrons, causing severe electron\u2013electron repulsion and instability. Hence, carbon readily forms covalent bonds by sharing electrons instead of forming ionic species.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Same functional group series with successive \u2013CH2\u2013 difference; equivalent definition.\",\"evidence\":\"(ii) A homologous series is a class of carbon compounds that have the same functional group, the same general formula, similar chemical properties, and where any two successive members differ by a \u2013CH\u2082\u2013 group. The melting and boiling points of C\u2084H\u2081\u2080 (butane) are higher than those of C\u2083H\u2088 (propane) and C\u2082H\u2086 (ethane) because as the molecular mass increases, the van der Waals forces of attraction\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Higher molecular mass leading to stronger intermolecular forces \u2014 equivalent reasoning.\",\"evidence\":\"(ii) A homologous series is a class of carbon compounds that have the same functional group, the same general formula, similar chemical properties, and where any two successive members differ by a \u2013CH\u2082\u2013 group. The melting and boiling points of C\u2084H\u2081\u2080 (butane) are higher than those of C\u2083H\u2088 (propane) and C\u2082H\u2086 (ethane) because as the molecular mass increases, the van der Waals forces of attraction\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Oxidation to ethanoic acid stated.\",\"evidence\":\"(iii) When ethanol is heated with acidified potassium dichromate (K\u2082Cr\u2082O\u2087 + dil. H\u2082SO\u2084), it undergoes oxidation to form ethanoic acid (acetic acid). The orange-coloured potassium dichromate solution turns green due to the reduction of Cr\u2076\u207a to Cr\u00b3\u207a ions.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 16,
+          "end": 374,
+          "quote": "(i) Carbon has 4 valence electrons. Forming a C\u2074\u207a cation would require removing 4 electrons, which demands extremely high ionization energy, while forming a C\u2074\u207b anion would involve adding 4 electrons, causing severe electron\u2013electron repulsion and instability. Hence, carbon readily forms covalent bonds by sharing electrons instead of forming ionic species."
+        },
+        {
+          "start": 376,
+          "end": 772,
+          "quote": "(ii) A homologous series is a class of carbon compounds that have the same functional group, the same general formula, similar chemical properties, and where any two successive members differ by a \u2013CH\u2082\u2013 group. The melting and boiling points of C\u2084H\u2081\u2080 (butane) are higher than those of C\u2083H\u2088 (propane) and C\u2082H\u2086 (ethane) because as the molecular mass increases, the van der Waals forces of attraction"
+        },
+        {
+          "start": 855,
+          "end": 1108,
+          "quote": "(iii) When ethanol is heated with acidified potassium dichromate (K\u2082Cr\u2082O\u2087 + dil. H\u2082SO\u2084), it undergoes oxidation to form ethanoic acid (acetic acid). The orange-coloured potassium dichromate solution turns green due to the reduction of Cr\u2076\u207a to Cr\u00b3\u207a ions."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0f4737cf702d1602e3d6c540ef3b2b3b4a1c2000719514ea3e03cc7fbe1fef04",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "70f26111af451b08c64c00b4d80f120ff82614ef8433f896044694fd42bc25d6",
+      "answer_sha256": "a78698713c7e2cead92ed4a1f9f14eb1ba17320dfe877c6788a9567a0427ec62",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "71bf8414579fac9b2aab0663a114502775db7d206931e86c95fc3414e08f37da",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "26c539386707399aa9083df43d2f9ddb5ae0bda10a316c618334c564f60ed80c"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNQ0N6XE0ZKCTDM27Q0K90",
+    "object": "chat.completion",
+    "created": 1798137681,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cation: high ionization energy to remove 4 electrons; anion: instability/repulsion holding 10 electrons \u2014 both points covered.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Same functional group series with successive \u2013CH2\u2013 difference; equivalent definition.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Higher molecular mass leading to stronger intermolecular forces \u2014 equivalent reasoning.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Oxidation to ethanoic acid stated.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"}]}]}",
+          "reasoning": "Option A chosen. Items 0-3 evaluated; 4-8 not attempted (null attempted? attempted=false, awarded false, evidence null).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Option A chosen. Items 0-3 evaluated; 4-8 not attempted (null attempted? attempted=false, awarded false, evidence null).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137676473,
+                        "endTime": 1798137681043,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "abfd1fdc75f6fb2f0261772dec3d158a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000217586",
+              "marketCost": "0.000217586",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000217586",
+              "inferenceCost": "0.000217586",
+              "inputInferenceCost": "0.00012688",
+              "outputInferenceCost": "0.000090706",
+              "generationId": "gen_01MAMNQ0N6XE0ZKCTDM27Q0K90"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1952,
+      "completion_tokens": 418,
+      "total_tokens": 2370,
+      "cost": 0.000217586,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000217586,
+      "gateway_cost": 0.000217586
+    },
+    "system_fingerprint": "fp_fmjc970ley",
+    "generationId": "gen_01MAMNQ0N6XE0ZKCTDM27Q0K90"
+  }
+}

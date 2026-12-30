@@ -1,0 +1,493 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-maths-s1-q33",
+    "job": "87cc19c0ce026a383e9bd7ab6ffc37f363eee4974cffd986864c81324b0c2ccc",
+    "candidate": "24fb70d57e498000c9b25c3bf8093765a28fce8ca17963c41d6e4a4fd9740161",
+    "prompt_sha256": "a00c6cadc69f9739dc6bbe1bc3f50dc86ffcd888dd16f9ef623d19a7a175a7cc",
+    "request": "8b1d188db3a726a23d1d0294d3141f95aa0d441830aaf3e29ed289c35791bbba",
+    "reserved": 5261,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s1-q33",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let the speed of faster train be x km/h \\therefore speed of slower train = (x - 10) km/h",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Variables defined correctly; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "According to the question, \\frac{200}{x-10} - \\frac{200}{x} = 1",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equation 200/x + 1 = 200/(x-10) equivalent to scheme; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies x^2 - 10x - 2000 = 0",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Quadratic x^2 - 10x - 2000 = 0 derived; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies (x - 50)(x + 40) = 0 \\therefore x = 50, x = -40 \\text{ (Rejected)}",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "x = 50 or -40, negative rejected; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Hence, speed of faster train = 50 km/h and speed of slower train = 40 km/h",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Final speeds 50 and 40 km/h stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Let the sides of the two squares be x m and y m (x > y)",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sides a and b defined with a > b; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "x^2 + y^2 = 640 and 4x - 4y = 64 \\implies y = x - 16",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "a^2+b^2=640 and a-b=16 obtained; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "\\therefore x^2 + (x - 16)^2 = 640 \\implies x^2 - 16x - 192 = 0",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Substitution gives b^2+16b-192=0, equivalent to scheme; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "\\implies (x - 24)(x + 8) = 0 \\therefore x = 24, x = -8 \\text{ (Rejected)}",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "b = 8 or -24, negative rejected; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "\\implies y = 24 - 16 = 8",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "a = 8 + 16 = 24 m; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "Hence the sides of the two squares are 24 m and 8 m",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sides 24 m and 8 m stated; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2838,
+      "completion_tokens": 551,
+      "total_tokens": 3389,
+      "cost": 0.000304037,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 32,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000304037,
+      "gateway_cost": 0.000304037
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:57:02Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Variables defined correctly\",\"evidence\":\"Let the speed of the faster train be $x$ km/hr. Then, the speed of the slower train is $(x - 10)$ km/hr.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equation 200/x + 1 = 200/(x-10) equivalent to scheme\",\"evidence\":\"\\\\frac{200}{x} + 1 = \\\\frac{200}{x - 10}\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Quadratic x^2 - 10x - 2000 = 0 derived\",\"evidence\":\"x^2 - 10x - 2000 = 0\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"x = 50 or -40, negative rejected\",\"evidence\":\"x = 50 \\\\quad \\\\text{or} \\\\quad x = -40\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Final speeds 50 and 40 km/h stated\",\"evidence\":\"Thus, the speed of the faster train is $50$ km/hr and the speed of the slower train is $50 - 10 = 40$ km/hr.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sides a and b defined with a > b\",\"evidence\":\"Let the sides of the two squares be $a$ and $b$ meters, with $a > b$.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"a^2+b^2=640 and a-b=16 obtained\",\"evidence\":\"a - b = 16\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Substitution gives b^2+16b-192=0, equivalent to scheme\",\"evidence\":\"b^2 + 16b - 192 = 0\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"b = 8 or -24, negative rejected\",\"evidence\":\"b = 8 \\\\quad \\\\text{or} \\\\quad b = -24\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"a = 8 + 16 = 24 m\",\"evidence\":\"Thus, $a = b + 16 = 8 + 16 = 24$ m.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sides 24 m and 8 m stated\",\"evidence\":\"The sides of the two squares are $24$ m and $8$ m.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 5,
+          "end": 109,
+          "quote": "Let the speed of the faster train be $x$ km/hr. Then, the speed of the slower train is $(x - 10)$ km/hr."
+        },
+        {
+          "start": 592,
+          "end": 612,
+          "quote": "x^2 - 10x - 2000 = 0"
+        },
+        {
+          "start": 854,
+          "end": 890,
+          "quote": "x = 50 \\quad \\text{or} \\quad x = -40"
+        },
+        {
+          "start": 944,
+          "end": 1052,
+          "quote": "Thus, the speed of the faster train is $50$ km/hr and the speed of the slower train is $50 - 10 = 40$ km/hr."
+        }
+      ],
+      "b": [
+        {
+          "start": 1063,
+          "end": 1132,
+          "quote": "Let the sides of the two squares be $a$ and $b$ meters, with $a > b$."
+        },
+        {
+          "start": 1582,
+          "end": 1601,
+          "quote": "b^2 + 16b - 192 = 0"
+        },
+        {
+          "start": 1830,
+          "end": 1865,
+          "quote": "b = 8 \\quad \\text{or} \\quad b = -24"
+        },
+        {
+          "start": 1929,
+          "end": 1964,
+          "quote": "Thus, $a = b + 16 = 8 + 16 = 24$ m."
+        },
+        {
+          "start": 1966,
+          "end": 2016,
+          "quote": "The sides of the two squares are $24$ m and $8$ m."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "ambiguous",
+    "alternative_states": {
+      "a": "ambiguous",
+      "b": "ambiguous"
+    },
+    "alternative_review_reason": "insufficient_attempt_evidence",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Variables defined correctly",
+        "evidence": "Let the speed of the faster train be $x$ km/hr. Then, the speed of the slower train is $(x - 10)$ km/hr."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Equation 200/x + 1 = 200/(x-10) equivalent to scheme",
+        "evidence": "\\frac{200}{x} + 1 = \\frac{200}{x - 10}"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Quadratic x^2 - 10x - 2000 = 0 derived",
+        "evidence": "x^2 - 10x - 2000 = 0"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "attempted": true,
+        "reason": "x = 50 or -40, negative rejected",
+        "evidence": "x = 50 \\quad \\text{or} \\quad x = -40"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Final speeds 50 and 40 km/h stated",
+        "evidence": "Thus, the speed of the faster train is $50$ km/hr and the speed of the slower train is $50 - 10 = 40$ km/hr."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Sides a and b defined with a > b",
+        "evidence": "Let the sides of the two squares be $a$ and $b$ meters, with $a > b$."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "a^2+b^2=640 and a-b=16 obtained",
+        "evidence": "a - b = 16"
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Substitution gives b^2+16b-192=0, equivalent to scheme",
+        "evidence": "b^2 + 16b - 192 = 0"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "attempted": true,
+        "reason": "b = 8 or -24, negative rejected",
+        "evidence": "b = 8 \\quad \\text{or} \\quad b = -24"
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "a = 8 + 16 = 24 m",
+        "evidence": "Thus, $a = b + 16 = 8 + 16 = 24$ m."
+      },
+      {
+        "item": 10,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Sides 24 m and 8 m stated",
+        "evidence": "The sides of the two squares are $24$ m and $8$ m."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s1-q33"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6fc68b576d48c9f94f7218214d2dc8af3c24c29f410ed7987a81c8a61ba3b240",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "e0ce30c63ececb04fe9cac17206cf72b7e7be0f521ef432c27c54da927beae20",
+      "answer_sha256": "f386330a26703b53b66f242422f1baa4341c01a421acbf4d1bb1da1254843265",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8b1d188db3a726a23d1d0294d3141f95aa0d441830aaf3e29ed289c35791bbba",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ccf192c39e14ee5505e1731698a0f4acf676fcfcfd19c4d10d7db2878abdb7ed"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMK5ZRMQB6KRGV1R01BPVN0",
+    "object": "chat.completion",
+    "created": 1798135023,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Variables defined correctly\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Equation 200/x + 1 = 200/(x-10) equivalent to scheme\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"Quadratic x^2 - 10x - 2000 = 0 derived\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0040\",\"reason\":\"x = 50 or -40, negative rejected\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0043\",\"reason\":\"Final speeds 50 and 40 km/h stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0046\",\"reason\":\"Sides a and b defined with a > b\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0056\",\"reason\":\"a^2+b^2=640 and a-b=16 obtained\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0080\",\"reason\":\"Substitution gives b^2+16b-192=0, equivalent to scheme\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0096\",\"reason\":\"b = 8 or -24, negative rejected\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0099\",\"reason\":\"a = 8 + 16 = 24 m\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0100\",\"reason\":\"Sides 24 m and 8 m stated\"}]}]}",
+          "reasoning": "Both parts fully correct. Part a: items 0-4 all awarded. Part b: items 5-10 all awarded. Cap 5 each.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both parts fully correct. Part a: items 0-4 all awarded. Part b: items 5-10 all awarded. Cap 5 each.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135021415,
+                        "endTime": 1798135023321,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "b74f3f0551c0564b46a8e64d82b2cc7b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000304037",
+              "marketCost": "0.000304037",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000304037",
+              "inferenceCost": "0.000304037",
+              "inputInferenceCost": "0.00018447",
+              "outputInferenceCost": "0.000119567",
+              "generationId": "gen_01MAMK5ZRMQB6KRGV1R01BPVN0"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2838,
+      "completion_tokens": 551,
+      "total_tokens": 3389,
+      "cost": 0.000304037,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 32,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000304037,
+      "gateway_cost": 0.000304037
+    },
+    "system_fingerprint": "fp_kujy9xpltg",
+    "generationId": "gen_01MAMK5ZRMQB6KRGV1R01BPVN0"
+  }
+}

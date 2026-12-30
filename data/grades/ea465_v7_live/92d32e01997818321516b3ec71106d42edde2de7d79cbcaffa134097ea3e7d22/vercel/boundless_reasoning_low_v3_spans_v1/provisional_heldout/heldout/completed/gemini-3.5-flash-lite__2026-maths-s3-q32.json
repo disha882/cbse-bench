@@ -1,0 +1,373 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-maths-s3-q32",
+    "job": "b9e47e62fdd6368dc9ab22b937a09fabdc4a1d3c10766ea1d05ae4a76a05d51d",
+    "candidate": "d1ad28f35ba579a8799c2e82d9154850bef04bfd1eead93fb58fed1e0467e037",
+    "prompt_sha256": "8c1542d79bcc66524e07be2b07e858621424270890146e4158697ab3a11129c8",
+    "request": "6d8c49cd731fb162365cff488124bfcd1768647da11dd1c3482a048389ccbd5d",
+    "reserved": 5942,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q32",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Correct table with cumulative frequencies",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Median = 137 \\Rightarrow Median Class is 125 \u2013 145",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "125 + \\frac{\\frac{68}{2} - (9+x)}{20} \\times 20 = 137",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\Rightarrow x = 13",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "47 + x + y = 68 \\Rightarrow 47 + 13 + y = 68 \\Rightarrow y = 8",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Correct table with xi and fiui",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Full table with xi and fixi computed correctly (direct method, equivalent)"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "Mean = 35 + \\frac{-1}{50} \\times 10 = 34.8",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mean = 1740/50 = 34.8 correct"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "Modal class is 40 \u2013 50",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Modal class 40-50 identified"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "Mode = 40 + \\frac{13-10}{2(13)-10-3} \\times 10",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mode formula with correct values substituted"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "= 42.3 (approx.)",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Mode = 42.31 \u2248 42.3 correct"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2181,
+      "completion_tokens": 501,
+      "total_tokens": 2682,
+      "cost": 0.000250482,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 90,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250482,
+      "gateway_cost": 0.000250482
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T13:57:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Full table with xi and fixi computed correctly (direct method, equivalent)\",\"evidence\":\"*   0\u201310 : 3 (Mid-point $x_i = 5$, $f_i x_i = 15$)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mean = 1740/50 = 34.8 correct\",\"evidence\":\"$$\\\\text{Mean } (\\\\bar{x}) = \\\\frac{\\\\sum f_i x_i}{\\\\sum f_i} = \\\\frac{1740}{50} = 34.8$$\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Modal class 40-50 identified\",\"evidence\":\"*   Modal class = $40-50$\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mode formula with correct values substituted\",\"evidence\":\"$$\\\\text{Mode} = 40 + \\\\left(\\\\frac{13 - 10}{2(13) - 10 - 3}\\\\right) \\\\times 10$$\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Mode = 42.31 \u2248 42.3 correct\",\"evidence\":\"$$\\\\text{Mode} = 40 + \\\\frac{30}{13} = 40 + 2.31 = 42.31$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 96,
+          "end": 146,
+          "quote": "*   0\u201310 : 3 (Mid-point $x_i = 5$, $f_i x_i = 15$)"
+        },
+        {
+          "start": 654,
+          "end": 737,
+          "quote": "$$\\text{Mean } (\\bar{x}) = \\frac{\\sum f_i x_i}{\\sum f_i} = \\frac{1740}{50} = 34.8$$"
+        },
+        {
+          "start": 851,
+          "end": 876,
+          "quote": "*   Modal class = $40-50$"
+        },
+        {
+          "start": 1178,
+          "end": 1254,
+          "quote": "$$\\text{Mode} = 40 + \\left(\\frac{13 - 10}{2(13) - 10 - 3}\\right) \\times 10$$"
+        },
+        {
+          "start": 1321,
+          "end": 1377,
+          "quote": "$$\\text{Mode} = 40 + \\frac{30}{13} = 40 + 2.31 = 42.31$$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "657f5433d041e8415cbc058a46d5d54c163af74ebdfc92ba10e50dc86e456af2",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b090c213149ba647e9f4839b154f679bd7a1b8d1abdb8137f9ca0063197180d3",
+      "answer_sha256": "81626e38b38b496b54bf67c8dd514bc3284f83f603f2422011dde1f9cb007751",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6d8c49cd731fb162365cff488124bfcd1768647da11dd1c3482a048389ccbd5d",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6b3aa133e3c53d54f19837fd17cec368e96c5d42d339fc53a2380ec9417884fb"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5FCCF7X9G9WDP017R7MA6",
+    "object": "chat.completion",
+    "created": 1798120652,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Full table with xi and fixi computed correctly (direct method, equivalent)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Mean = 1740/50 = 34.8 correct\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Modal class 40-50 identified\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"Mode formula with correct values substituted\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0026\",\"reason\":\"Mode = 42.31 \u2248 42.3 correct\"}]}]}",
+          "reasoning": "Candidate did only part (b). Items 0\u20134 (choice a) not attempted. Items 5\u20139: table with xi and fixi (direct method, not assumed mean, but valid) \u2014 award 5. Mean 34.8 \u2014 award 6. Modal class 40\u201350 \u2014 award 7. Mode formula \u2014 award 8. 42.31 \u2248 42.3 \u2014 award 9.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate did only part (b). Items 0\u20134 (choice a) not attempted. Items 5\u20139: table with xi and fixi (direct method, not assumed mean, but valid) \u2014 award 5. Mean 34.8 \u2014 award 6. Modal class 40\u201350 \u2014 award 7. Mode formula \u2014 award 8. 42.31 \u2248 42.3 \u2014 award 9.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120649134,
+                        "endTime": 1798120652810,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "45ad5ae28335475393441478d97b7bdf",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000250482",
+              "marketCost": "0.000250482",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000250482",
+              "inferenceCost": "0.000250482",
+              "inputInferenceCost": "0.000141765",
+              "outputInferenceCost": "0.000108717",
+              "generationId": "gen_01MAM5FCCF7X9G9WDP017R7MA6"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2181,
+      "completion_tokens": 501,
+      "total_tokens": 2682,
+      "cost": 0.000250482,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 90,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250482,
+      "gateway_cost": 0.000250482
+    },
+    "system_fingerprint": "fp_tdlqgz5s7w",
+    "generationId": "gen_01MAM5FCCF7X9G9WDP017R7MA6"
+  }
+}

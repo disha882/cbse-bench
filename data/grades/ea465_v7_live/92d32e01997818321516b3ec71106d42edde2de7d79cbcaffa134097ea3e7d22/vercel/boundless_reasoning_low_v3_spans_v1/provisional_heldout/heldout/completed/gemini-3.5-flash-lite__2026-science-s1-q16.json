@@ -1,0 +1,475 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s1-q16",
+    "job": "1a1b6a755085fa1e2919f271b1960b839fbc6219ce8d8c3b967c29ab75c67894",
+    "candidate": "4f9b142be072e7be724c8a07f363ce6104dc56acc4ad65c4bf25ad985e95dc5b",
+    "prompt_sha256": "300ae262e716600b832fd22c811d2b300a81819fbc1c1d91151434bc81163ba6",
+    "request": "26bfe9a368bfe97a1e48120a4d2511291219a73b42771f48a203075ac07e5380",
+    "reserved": 5178,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s1-q16",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "a",
+        "step": "(i) Most of these bacteria would die, but the few variants resistant to heat would survive and grow further.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Heat-tolerant variants survive, most die; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "a",
+        "step": "(ii) Fertilization occurs to form a zygote.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Fertilization forms zygote; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "a",
+        "choice": "a",
+        "step": "(iii) Cross pollination may occur leading to fruit formation. / No fertilization. / No fruit formation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Cross-pollination required; no self-pollination; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "a",
+        "choice": "a",
+        "step": "(iv) If the egg is not fertilised, the thick and spongy lining of the uterus breaks and comes out through vagina as blood and mucus, known as menstruation. / Menstruation will take place.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Uterine lining shed as menstruation; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "a",
+        "choice": "a",
+        "step": "(v) The seed will develop into a seedling. / Germination will take place.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Seed germinates into seedling; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "b",
+        "choice": "b",
+        "step": "(i) When spores land on a substance and get adequate moisture and temperature, it will develop into new Rhizopus.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Spores on moist surface form new mycelium; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "b",
+        "choice": "b",
+        "step": "(ii) New plants grow from the buds located in the notches of the leaf.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Buds at notches form new plantlets; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "b",
+        "choice": "b",
+        "step": "(iii) The pollen tube will not be formed. / No fertilisation will take place.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "No pollen germination/tube growth, no fertilisation; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "b",
+        "choice": "b",
+        "step": "(iv) Fertilization /Pregnancy will be prevented.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Pregnancy prevented; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "b",
+        "choice": "b",
+        "step": "(v) Each fragment or piece grows into a new individual organism.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Each fragment grows into new individual; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1925,
+      "completion_tokens": 429,
+      "total_tokens": 2354,
+      "cost": 0.000218218,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000218218,
+      "gateway_cost": 0.000218218
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:00:44Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Heat-tolerant variants survive, most die\",\"evidence\":\"(i) **Impact:** The bacteria adapted to temperate waters would suffer heat stress, leading to a decrease in their population or possible extinction due to denaturation of their proteins, though heat-tolerant variants might survive.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Fertilization forms zygote\",\"evidence\":\"(ii) **Impact:** Fertilization takes place, resulting in the formation of a zygote which develops into an embryo.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Cross-pollination required; no self-pollination\",\"evidence\":\"(iii) **Impact:** Self-pollination is naturally impossible because the flower lacks stamens (male reproductive organs). Cross-pollination is required for reproduction.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Uterine lining shed as menstruation\",\"evidence\":\"(iv) **Impact:** The thickened lining of the uterus breaks down and is shed along with blood and mucus as menstruation.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Seed germinates into seedling\",\"evidence\":\"(v) **Impact:** The seed germinates into a seedling (develops into a new plant) using the favorable conditions of water, air, and suitable temperature.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Spores on moist surface form new mycelium\",\"evidence\":\"(i) **Impact:** The spores are carried by wind, air, or insects, and upon landing on a suitable moist and nutrient-rich surface (like bread), they germinate to form new fungal hyphae/mycelium.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Buds at notches form new plantlets\",\"evidence\":\"(ii) **Impact:** The buds present at the notches of the Bryophyllum leaves develop into new plantlets upon getting moisture and nutrients from the soil.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"No pollen germination/tube growth, no fertilisation\",\"evidence\":\"(iii) **Impact:** No fertilization occurs because pollen-stigma incompatibility prevents pollen germination or pollen tube growth.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Pregnancy prevented\",\"evidence\":\"(iv) **Impact:** It prevents pregnancy by blocking implantation of the fertilized egg in the uterus and/or preventing sperm from reaching the egg.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Each fragment grows into new individual\",\"evidence\":\"(v) **Impact:** Each fragment grows into a new individual Spirogyra filament through fragmentation (a method of asexual reproduction).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 21,
+          "end": 252,
+          "quote": "(i) **Impact:** The bacteria adapted to temperate waters would suffer heat stress, leading to a decrease in their population or possible extinction due to denaturation of their proteins, though heat-tolerant variants might survive."
+        },
+        {
+          "start": 253,
+          "end": 366,
+          "quote": "(ii) **Impact:** Fertilization takes place, resulting in the formation of a zygote which develops into an embryo."
+        },
+        {
+          "start": 367,
+          "end": 534,
+          "quote": "(iii) **Impact:** Self-pollination is naturally impossible because the flower lacks stamens (male reproductive organs). Cross-pollination is required for reproduction."
+        },
+        {
+          "start": 535,
+          "end": 654,
+          "quote": "(iv) **Impact:** The thickened lining of the uterus breaks down and is shed along with blood and mucus as menstruation."
+        },
+        {
+          "start": 655,
+          "end": 806,
+          "quote": "(v) **Impact:** The seed germinates into a seedling (develops into a new plant) using the favorable conditions of water, air, and suitable temperature."
+        }
+      ],
+      "b": [
+        {
+          "start": 825,
+          "end": 1017,
+          "quote": "(i) **Impact:** The spores are carried by wind, air, or insects, and upon landing on a suitable moist and nutrient-rich surface (like bread), they germinate to form new fungal hyphae/mycelium."
+        },
+        {
+          "start": 1018,
+          "end": 1170,
+          "quote": "(ii) **Impact:** The buds present at the notches of the Bryophyllum leaves develop into new plantlets upon getting moisture and nutrients from the soil."
+        },
+        {
+          "start": 1171,
+          "end": 1301,
+          "quote": "(iii) **Impact:** No fertilization occurs because pollen-stigma incompatibility prevents pollen germination or pollen tube growth."
+        },
+        {
+          "start": 1302,
+          "end": 1448,
+          "quote": "(iv) **Impact:** It prevents pregnancy by blocking implantation of the fertilized egg in the uterus and/or preventing sperm from reaching the egg."
+        },
+        {
+          "start": 1449,
+          "end": 1583,
+          "quote": "(v) **Impact:** Each fragment grows into a new individual Spirogyra filament through fragmentation (a method of asexual reproduction)."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Heat-tolerant variants survive, most die",
+        "evidence": "(i) **Impact:** The bacteria adapted to temperate waters would suffer heat stress, leading to a decrease in their population or possible extinction due to denaturation of their proteins, though heat-tolerant variants might survive."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Fertilization forms zygote",
+        "evidence": "(ii) **Impact:** Fertilization takes place, resulting in the formation of a zygote which develops into an embryo."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Cross-pollination required; no self-pollination",
+        "evidence": "(iii) **Impact:** Self-pollination is naturally impossible because the flower lacks stamens (male reproductive organs). Cross-pollination is required for reproduction."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Uterine lining shed as menstruation",
+        "evidence": "(iv) **Impact:** The thickened lining of the uterus breaks down and is shed along with blood and mucus as menstruation."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Seed germinates into seedling",
+        "evidence": "(v) **Impact:** The seed germinates into a seedling (develops into a new plant) using the favorable conditions of water, air, and suitable temperature."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Spores on moist surface form new mycelium",
+        "evidence": "(i) **Impact:** The spores are carried by wind, air, or insects, and upon landing on a suitable moist and nutrient-rich surface (like bread), they germinate to form new fungal hyphae/mycelium."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Buds at notches form new plantlets",
+        "evidence": "(ii) **Impact:** The buds present at the notches of the Bryophyllum leaves develop into new plantlets upon getting moisture and nutrients from the soil."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "No pollen germination/tube growth, no fertilisation",
+        "evidence": "(iii) **Impact:** No fertilization occurs because pollen-stigma incompatibility prevents pollen germination or pollen tube growth."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Pregnancy prevented",
+        "evidence": "(iv) **Impact:** It prevents pregnancy by blocking implantation of the fertilized egg in the uterus and/or preventing sperm from reaching the egg."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Each fragment grows into new individual",
+        "evidence": "(v) **Impact:** Each fragment grows into a new individual Spirogyra filament through fragmentation (a method of asexual reproduction)."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8aa5fc47d18c3212cb34a9b44a72a5058eceb717546cf911d3f03a6168f55d0d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2dcca8401d6f3ce6d75331b27d3eb824656db9e7832bdbe6950c8b8ef3b9dd58",
+      "answer_sha256": "c9850a08d6822a83a5ff0056ec691fcf6acd93ed9b48dc5f5b89120b7b4a8e93",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "26bfe9a368bfe97a1e48120a4d2511291219a73b42771f48a203075ac07e5380",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "41aa4a1ee3b18427143c8e33efb0846bad209de93f35d9a9d81e421106abbba3"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5N93A33GN1X2GN95AZXHP",
+    "object": "chat.completion",
+    "created": 1798120845,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Heat-tolerant variants survive, most die\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Fertilization forms zygote\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Cross-pollination required; no self-pollination\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Uterine lining shed as menstruation\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Seed germinates into seedling\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Spores on moist surface form new mycelium\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Buds at notches form new plantlets\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"No pollen germination/tube growth, no fertilisation\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Pregnancy prevented\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Each fragment grows into new individual\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120842369,
+                        "endTime": 1798120845306,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f4ccc05e631852d4b17d0441c3a4a005",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000218218",
+              "marketCost": "0.000218218",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000218218",
+              "inferenceCost": "0.000218218",
+              "inputInferenceCost": "0.000125125",
+              "outputInferenceCost": "0.000093093",
+              "generationId": "gen_01MAM5N93A33GN1X2GN95AZXHP"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1925,
+      "completion_tokens": 429,
+      "total_tokens": 2354,
+      "cost": 0.000218218,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000218218,
+      "gateway_cost": 0.000218218
+    },
+    "system_fingerprint": "fp_2ba52o5fhp",
+    "generationId": "gen_01MAM5N93A33GN1X2GN95AZXHP"
+  }
+}

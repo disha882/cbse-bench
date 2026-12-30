@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-20b__2026-sst-s3-q15",
+    "job": "eaa9d817db7b731311bb1f41c25096284fe0d20ca932e44ae74775d633d5de89",
+    "candidate": "65d04f4eb35ba1e083fcccdaf43c649e424a8d863dad68c71ffffd78d210c827",
+    "prompt_sha256": "f77ba1742e160d60f1786e71f8f204c46d91996be28efb56a722976b28f13d28",
+    "request": "6287ffb7a895324fa71fd4db6bc0004dfff2be204fa2f7290078a73a19af5890",
+    "reserved": 5650,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q15",
+    "evaluated_model_id": "openai/gpt-oss-20b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "In plantation type of farming, a single crop is grown on a large area.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Single crop grown over extensive areas stated."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "The plantation has an interface of agriculture and industry.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Interface of agriculture and industry not mentioned."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Plantation covers a large tract of land.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Large tract of land point covered within E0003 already credited to item 0; no separate distinct point."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "It requires huge capital.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "High investment in inputs indicates huge capital requirement."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "It is labour intensive.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Labour intensive not mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "The production is mainly for market.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Production mainly for export/market stated."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Example Tea, coffee and rubber.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Examples appear but same span already credited; cap of 3 points reached."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1303,
+      "completion_tokens": 485,
+      "total_tokens": 1788,
+      "cost": 0.00018994,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018994,
+      "gateway_cost": 0.00018994
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:17:38Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Single crop grown over extensive areas stated.\",\"evidence\":\"1. **Large\u2011scale monoculture** \u2013 Plantations cultivate a single cash crop (e.g., tea, coffee, rubber) over extensive areas, maximizing yield per hectare and reducing production costs.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Interface of agriculture and industry not mentioned.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Large tract of land point covered within E0003 already credited to item 0; no separate distinct point.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"High investment in inputs indicates huge capital requirement.\",\"evidence\":\"3. **Specialized input use** \u2013 High investment in fertilizers, pesticides, irrigation, and mechanization is made to achieve high productivity, characteristic of commercial agriculture.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Labour intensive not mentioned.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Production mainly for export/market stated.\",\"evidence\":\"2. **Export orientation** \u2013 The primary objective is to produce surplus for export markets, generating foreign exchange and contributing significantly to national income.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Examples appear but same span already credited; cap of 3 points reached.\",\"evidence\":\"1. **Large\u2011scale monoculture** \u2013 Plantations cultivate a single cash crop (e.g., tea, coffee, rubber) over extensive areas, maximizing yield per hectare and reducing production costs.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Profit-driven management is other relevant but cap of 3 already reached.\",\"evidence\":\"4. **Profit\u2011driven management** \u2013 Operations are organized around market prices, contract farming, and long\u2011term supply agreements, ensuring profitability for owners and investors.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e595e3511128d47567f38e62f40ef199f0333642ac34bc9362bf4ef491f247f0",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-20b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bd645502466347ff13080858d9278c02f9f3e344929c72685e16aa31f5a6ce19",
+      "answer_sha256": "6b28ebee225835edc1cfa7ccf23f04126346645ab71af988627c3876e8af3d31",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6287ffb7a895324fa71fd4db6bc0004dfff2be204fa2f7290078a73a19af5890",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "bac575d7e888ebbd2739e81ff2d0af6be3bfe4d2e126dcfe1d5d992ad419d126"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMDFY0KKHR3AED0ZXXPPRMB",
+    "object": "chat.completion",
+    "created": 1798129059,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Single crop grown over extensive areas stated.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Interface of agriculture and industry not mentioned.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Large tract of land point covered within E0003 already credited to item 0; no separate distinct point.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"High investment in inputs indicates huge capital requirement.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Labour intensive not mentioned.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Production mainly for export/market stated.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Examples appear but same span already credited; cap of 3 points reached.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Profit-driven management is other relevant but cap of 3 already reached.\"}]}]}",
+          "reasoning": "E0003 covers single crop large area (item 0) and example (item 6). E0004 covers production for market (item 5). E0005 covers huge capital (item 3). That's 3 points: items 0, 5, 3 (or 6). Cap 3. Award items 0, 5, 3? Choose three: 0 (E0003), 5 (E0004), 3 (E0005). Item 6 also in E0003 but don't double count same evidence. Award 0, 5, 3; others false.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0003 covers single crop large area (item 0) and example (item 6). E0004 covers production for market (item 5). E0005 covers huge capital (item 3). That's 3 points: items 0, 5, 3 (or 6). Cap 3. Award items 0, 5, 3? Choose three: 0 (E0003), 5 (E0004), 3 (E0005). Item 6 also in E0003 but don't double count same evidence. Award 0, 5, 3; others false.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798129055786,
+                        "endTime": 1798129059771,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "afcf7fad0e4f269c0cfa10ccb3951075",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00018994",
+              "marketCost": "0.00018994",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00018994",
+              "inferenceCost": "0.00018994",
+              "inputInferenceCost": "0.000084695",
+              "outputInferenceCost": "0.000105245",
+              "generationId": "gen_01MAMDFY0KKHR3AED0ZXXPPRMB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1303,
+      "completion_tokens": 485,
+      "total_tokens": 1788,
+      "cost": 0.00018994,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018994,
+      "gateway_cost": 0.00018994
+    },
+    "system_fingerprint": "fp_2v8tibqb17",
+    "generationId": "gen_01MAMDFY0KKHR3AED0ZXXPPRMB"
+  }
+}

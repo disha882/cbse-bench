@@ -1,0 +1,253 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s5-q12",
+    "job": "06069168b5325df06a16d7cce9923327c6a749c7d6547636d12207948770ba03",
+    "candidate": "558103d9d75320f5af07c6a76f880a631c327da4f808e468b77f73324e9ad6bb",
+    "prompt_sha256": "e1d4d4d9ca21b9d41bde8c7acb11cc7bffb04d25acd8ef6b4e066c51fbd5038b",
+    "request": "2203a56b52899eeab8e56294e1abd569be7390d8336487ba92f9413a7bfe73f2",
+    "reserved": 5618,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q12",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Oxygenated blood from lungs comes to left atrium which pushes it to left ventricle $\\rightarrow$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Oxygenated blood from lungs to left atrium then to left ventricle stated (E0007, E0009)."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Left ventricle contracts to push blood into aorta, to be sent to body parts $\\rightarrow$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Left ventricle pumps blood to body via aorta."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Deoxygenated blood from body parts is collected and sent to right atrium $\\rightarrow$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Deoxygenated blood from body collected to right atrium."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Right atrium pushes it to right ventricle, to be sent to lungs for oxygenation.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Right atrium to right ventricle, pumped to lungs for oxygenation."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1304,
+      "completion_tokens": 255,
+      "total_tokens": 1559,
+      "cost": 0.000140095,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140095,
+      "gateway_cost": 0.000140095
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:08:12Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Oxygenated blood from lungs to left atrium then to left ventricle stated (E0007, E0009).\",\"evidence\":\"- Oxygenated blood flows from the left atrium to the left ventricle through the mitral valve.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Left ventricle pumps blood to body via aorta.\",\"evidence\":\"- The left ventricle pumps the blood to the rest of the body through the aorta.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Deoxygenated blood from body collected to right atrium.\",\"evidence\":\"- Deoxygenated blood from the body returns to the right atrium via the superior and inferior vena cava.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Right atrium to right ventricle, pumped to lungs for oxygenation.\",\"evidence\":\"- The right ventricle pumps the blood to the lungs through the pulmonary artery.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q12"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b9431211c35d65441cca37a85faf07c9f09e3b2ad466ab784dfdbf1dd432a0f8",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b8fcec06374f73cb971619e59dc3331123955a4b43807a486bc2acaf4389962c",
+      "answer_sha256": "fd590cbd3f5b21ffbb55caa551699f1aecc85a2ecb9a363ffe7f4e574d80d4c7",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2203a56b52899eeab8e56294e1abd569be7390d8336487ba92f9413a7bfe73f2",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "404a2ceffdc10b68a113113900e54fe7a1861115d91372174523fbd2607172fa"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKTCE4F1P37WKAXPA5B7X0",
+    "object": "chat.completion",
+    "created": 1798135693,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Oxygenated blood from lungs to left atrium then to left ventricle stated (E0007, E0009).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Left ventricle pumps blood to body via aorta.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Deoxygenated blood from body collected to right atrium.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Right atrium to right ventricle, pumped to lungs for oxygenation.\"}]}]}",
+          "reasoning": "All four steps covered: [0] E0007/E0009, [1] E0010, [2] E0003, [3] E0004/E0005.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All four steps covered: [0] E0007/E0009, [1] E0010, [2] E0003, [3] E0004/E0005.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135689719,
+                        "endTime": 1798135693702,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ba9a897186b1b097c32b5b6f60252956",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000140095",
+              "marketCost": "0.000140095",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000140095",
+              "inferenceCost": "0.000140095",
+              "inputInferenceCost": "0.00008476",
+              "outputInferenceCost": "0.000055335",
+              "generationId": "gen_01MAMKTCE4F1P37WKAXPA5B7X0"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1304,
+      "completion_tokens": 255,
+      "total_tokens": 1559,
+      "cost": 0.000140095,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140095,
+      "gateway_cost": 0.000140095
+    },
+    "system_fingerprint": "fp_wkb6k0py0a",
+    "generationId": "gen_01MAMKTCE4F1P37WKAXPA5B7X0"
+  }
+}

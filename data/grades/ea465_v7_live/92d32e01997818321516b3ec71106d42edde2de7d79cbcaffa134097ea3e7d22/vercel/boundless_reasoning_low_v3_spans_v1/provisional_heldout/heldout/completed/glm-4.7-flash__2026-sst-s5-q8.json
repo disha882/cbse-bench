@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s5-q8",
+    "job": "734301dce08ebc83f063070619bd3b722b56f0624f866f75c243c5ac09ec58db",
+    "candidate": "33b74d34ce7078fba981a8c9844471f98e96a6befa35bab0a90daa3b82f5d983",
+    "prompt_sha256": "bf74cc104f7431867e6fbcc7161d645988ef4ec0fa62e6300dcdec2f56a23887",
+    "request": "340bd59cd64e7cfe2e5da8f9d00fa663b7b98807276d8915c09b63591b01b72f",
+    "reserved": 5094,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q8",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "8.1",
+        "choice": "",
+        "step": "Devotion to an icon like Bharat Mata came to be seen as evidence of one\u2019s nationalism in India.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Icons inspired feeling of nationalism/collective belonging, matching scheme point."
+      },
+      {
+        "step_index": 1,
+        "part": "8.1",
+        "choice": "",
+        "step": "Folk tradition in the form of songs, music and rhymes were encouraged in order to discover one\u2019s national identity and restore a sense of pride in one\u2019s past.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of folk traditions/songs."
+      },
+      {
+        "step_index": 2,
+        "part": "8.1",
+        "choice": "",
+        "step": "In carrying the national flag, holding it aloft, during marches became a symbol of defiance.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of national flag as symbol of defiance."
+      },
+      {
+        "step_index": 3,
+        "part": "8.2",
+        "choice": "",
+        "step": "The British through their writings saw Indians as backward and primitive, incapable of governing themselves. In response, Indians began looking into the past to discover India\u2019s great achievements.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States British portrayed Indians as backward and incapable of self-governance."
+      },
+      {
+        "step_index": 4,
+        "part": "8.2",
+        "choice": "",
+        "step": "These nationalist histories urged the readers to take pride in India\u2019s great achievements in the past and struggle to change the miserable conditions of life under British rule.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Pride in achievements mentioned but not struggle to change miserable conditions; cap already reached."
+      },
+      {
+        "step_index": 5,
+        "part": "8.3",
+        "choice": "",
+        "step": "Nationalist historians wrote about the glorious developments in ancient times when art and architecture, science and mathematics, religion and culture, law and philosophy, crafts and trade had flourished.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Glorious developments in art, architecture, science, culture in the past."
+      },
+      {
+        "step_index": 6,
+        "part": "8.3",
+        "choice": "",
+        "step": "This glorious time, in their view, was followed by a history of decline, when India was colonised.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Followed by period of decline under British colonisation."
+      },
+      {
+        "step_index": 7,
+        "part": "8.3",
+        "choice": "",
+        "step": "These nationalist histories urged the readers to take pride in India\u2019s great achievements in the past and struggle to change the miserable conditions of life under British rule.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Urge to take pride and struggle not stated; cap reached."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1719,
+      "completion_tokens": 509,
+      "total_tokens": 2228,
+      "cost": 0.000222188,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 105,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000222188,
+      "gateway_cost": 0.000222188
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:21:56Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Icons inspired feeling of nationalism/collective belonging, matching scheme point.\",\"evidence\":\"**(8.1) Icons helped to unite Indians by creating a sense of collective belonging and inspiring a feeling of nationalism.**\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of folk traditions/songs.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of national flag as symbol of defiance.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States British portrayed Indians as backward and incapable of self-governance.\",\"evidence\":\"**(8.2) Nationalists felt the need to rewrite Indian history to counter the British portrayal of Indians as backward and incapable of self-governance, and to instill a sense of pride in the nation's great achievements.**\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Pride in achievements mentioned but not struggle to change miserable conditions; cap already reached.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Glorious developments in art, architecture, science, culture in the past.\",\"evidence\":\"**(8.3) Nationalist histories portrayed the past as a time of glorious achievements in art, architecture, science, and culture, followed by a period of decline under British colonization.**\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Followed by period of decline under British colonisation.\",\"evidence\":\"**(8.3) Nationalist histories portrayed the past as a time of glorious achievements in art, architecture, science, and culture, followed by a period of decline under British colonization.**\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Urge to take pride and struggle not stated; cap reached.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond scheme.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q8"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "77ca883c537f703321f70e29b168192cd7debb5bb7108b6a8d6029b2afe617e2",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "e3c146b65615d64dc870c955b73b5a7429e56379bac4c4d1f5d04e2b4bef9794",
+      "answer_sha256": "a966692e3e5bd6b802a7ceed2001ac6a4e17fa0f00056c44f8baceb48007bf55",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "340bd59cd64e7cfe2e5da8f9d00fa663b7b98807276d8915c09b63591b01b72f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ea58eac2d552870165921cdb84fdea829c4da9942e0c04e5bd9c480edf40e50d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMA9X3H3R0V9S2JNDAC42FA",
+    "object": "chat.completion",
+    "created": 1798125717,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Icons inspired feeling of nationalism/collective belonging, matching scheme point.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of folk traditions/songs.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of national flag as symbol of defiance.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States British portrayed Indians as backward and incapable of self-governance.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Pride in achievements mentioned but not struggle to change miserable conditions; cap already reached.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Glorious developments in art, architecture, science, culture in the past.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Followed by period of decline under British colonisation.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Urge to take pride and struggle not stated; cap reached.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme.\"}]}]}",
+          "reasoning": "8.1: E0001 covers icons inspiring nationalism \u2014 item 0 yes; items 1,2 not. Cap 1.\n8.2: E0002 covers item 3 (British saw backward) yes; item 4? \"instill pride\" \u2014 partially; cap 1 anyway. Award item 3.\n8.3: E0003 covers item 5 (glorious developments) and item 6 (decline colonised). Cap 2. Award 5 and 6.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "8.1: E0001 covers icons inspiring nationalism \u2014 item 0 yes; items 1,2 not. Cap 1.\n8.2: E0002 covers item 3 (British saw backward) yes; item 4? \"instill pride\" \u2014 partially; cap 1 anyway. Award item 3.\n8.3: E0003 covers item 5 (glorious developments) and item 6 (decline colonised). Cap 2. Award 5 and 6.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798125712528,
+                        "endTime": 1798125717913,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9e528e965df7c926246c1a4818dc44ab",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000222188",
+              "marketCost": "0.000222188",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000222188",
+              "inferenceCost": "0.000222188",
+              "inputInferenceCost": "0.000111735",
+              "outputInferenceCost": "0.000110453",
+              "generationId": "gen_01MAMA9X3H3R0V9S2JNDAC42FA"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1719,
+      "completion_tokens": 509,
+      "total_tokens": 2228,
+      "cost": 0.000222188,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 105,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000222188,
+      "gateway_cost": 0.000222188
+    },
+    "system_fingerprint": "fp_pnq87z2l8w",
+    "generationId": "gen_01MAMA9X3H3R0V9S2JNDAC42FA"
+  }
+}

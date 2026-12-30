@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s3-q24",
+    "job": "3a8240e243607560db0e16c072f0c12c16979eae8ca6435a79d53cc927316b2f",
+    "candidate": "e3209d7a273f91cbfdff150b45cc4f4d4acba1e74c1c12dc318bdb3378d53e76",
+    "prompt_sha256": "062c35cf674267f4ea87ab9fc168d8c3681388d9a821b0fcb967693fc58c58ff",
+    "request": "2d7b0f84a53b10447f9a8be58302f3edd665ce28cd125117f6a7a339a3732eea",
+    "reserved": 5495,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q24",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Make it legally binding to have a fair proportion of women in the elected bodies.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Enforcing Women's Reservation Bill to reserve seats in elected bodies matches legally binding fair proportion."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "More seats should be reserved for women in the elected bodies.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Reserving 33% seats in Lok Sabha/Assemblies matches more seats reserved for women."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Encouraging women to participate actively in public life.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of encouraging women's active participation in public life."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1156,
+      "completion_tokens": 265,
+      "total_tokens": 1421,
+      "cost": 0.000132645,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000132645,
+      "gateway_cost": 0.000132645
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:15:05Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Enforcing Women's Reservation Bill to reserve seats in elected bodies matches legally binding fair proportion.\",\"evidence\":\"1.  **Reservation in Legislatures:** Enforcing the Women's Reservation Bill (Constitutional Amendment) to reserve 33% of seats in the Lok Sabha, State Assemblies, and Local Self-Government bodies for women.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Reserving 33% seats in Lok Sabha/Assemblies matches more seats reserved for women.\",\"evidence\":\"1.  **Reservation in Legislatures:** Enforcing the Women's Reservation Bill (Constitutional Amendment) to reserve 33% of seats in the Lok Sabha, State Assemblies, and Local Self-Government bodies for women.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of encouraging women's active participation in public life.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Party ticket reservation and voter awareness are other relevant points, but cap of 2 already reached.\",\"evidence\":\"2.  **Political Party Reforms:** Encouraging political parties to adopt internal mechanisms for reserving a specific percentage of tickets for women candidates.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q24"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "83c206ff5ae8758e3baed50801e7273a706df1f44bd7b3aa8da53edafa4b883e",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d2a50e670100379e81b7fb8e902500b5a6c0ccbd339379e99fc90a5c6f693336",
+      "answer_sha256": "96e1dd95504b48981fc5f6e7a8c9dc448aec9072c3b2d8d7e0ca0dae7c9b44cc",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2d7b0f84a53b10447f9a8be58302f3edd665ce28cd125117f6a7a339a3732eea",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "404b4ba199f4b6e3059ba51b816b390f5b4d2ecc19397f28d7670e71e795b6cc"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM9XF2JQCZR3B3ZQKEXHFV9",
+    "object": "chat.completion",
+    "created": 1798125306,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Enforcing Women's Reservation Bill to reserve seats in elected bodies matches legally binding fair proportion.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Reserving 33% seats in Lok Sabha/Assemblies matches more seats reserved for women.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of encouraging women's active participation in public life.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Party ticket reservation and voter awareness are other relevant points, but cap of 2 already reached.\"}]}]}",
+          "reasoning": "E0002 covers items 0 and 1 (legal binding reservation + more seats). E0003 is party ticket reservation \u2014 other relevant. E0004 voter awareness \u2014 other relevant. Any two points, cap 2. Award items 0 and 1.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0002 covers items 0 and 1 (legal binding reservation + more seats). E0003 is party ticket reservation \u2014 other relevant. E0004 voter awareness \u2014 other relevant. Any two points, cap 2. Award items 0 and 1.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798125304980,
+                        "endTime": 1798125306931,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "fd3fbc3cad6a4bd84d90839fe7b992f4",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000132645",
+              "marketCost": "0.000132645",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000132645",
+              "inferenceCost": "0.000132645",
+              "inputInferenceCost": "0.00007514",
+              "outputInferenceCost": "0.000057505",
+              "generationId": "gen_01MAM9XF2JQCZR3B3ZQKEXHFV9"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1156,
+      "completion_tokens": 265,
+      "total_tokens": 1421,
+      "cost": 0.000132645,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000132645,
+      "gateway_cost": 0.000132645
+    },
+    "system_fingerprint": "fp_rtlzjyb1dm",
+    "generationId": "gen_01MAM9XF2JQCZR3B3ZQKEXHFV9"
+  }
+}

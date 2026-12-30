@@ -1,0 +1,430 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-science-s5-q28",
+    "job": "43b2861087a81f7930fb35bbed79e6aabe853730dd1ad380ce1b9718afc88447",
+    "candidate": "bef49510d943de0eef92522bc7f2912873793250d8e619bcffb88535d215f393",
+    "prompt_sha256": "60368bf773b76ff75af0e3a71eba9df5bbef9d63a1a48b43b842bb83bda667c9",
+    "request": "3691d82c5b0af61500b27005a8661c3575bf2cc418933123b13503a2aec34dca",
+    "reserved": 5864,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q28",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{CH}_2 - \\text{CH}_2 - \\text{OH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct structural formula of butanol given"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Butanol",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Named Butanol"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Ethanol gets oxidised to form ethanoic acid.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Oxidation to ethanoic acid stated"
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "",
+        "step": "$\\text{CH}_3 - \\text{CH}_2 - \\text{OH} \\xrightarrow{\\text{alkaline KMnO}_4 + \\text{heat}} \\text{CH}_3\\text{COOH}$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equation showing ethanol to CH3COOH with alkaline KMnO4"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "$\\text{CH}_3\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4} \\text{CH}_3\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct esterification equation (conc. H2SO4 stated in E0006); not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Esterification reaction.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Named esterification; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Ethanol will get dehydrated to form ethene.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Dehydration implied by dehydrating agent; ethene not explicitly stated, REVIEW: dehydration to ethene not explicitly written; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "(c)",
+        "choice": "b",
+        "step": "$\\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{Conc. H}_2\\text{SO}_4\\text{ at 443K}} \\text{CH}_2=\\text{CH}_2 + \\text{H}_2\\text{O}$",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct equation C2H5OH to C2H4 + H2O at 443K (E0010); not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Dehydrating agent/ Catalyst",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Dehydrating agent stated; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1880,
+      "completion_tokens": 425,
+      "total_tokens": 2305,
+      "cost": 0.000214425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000214425,
+      "gateway_cost": 0.000214425
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:42:41Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct structural formula of butanol given\",\"evidence\":\"Structural formula: `CH\u2083CH\u2082CH\u2082CH\u2082OH` (or `C\u2084H\u2089OH`).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Named Butanol\",\"evidence\":\"**(a)** 4th member: **Butanol**.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Oxidation to ethanoic acid stated\",\"evidence\":\"**(b)** Ethanol is oxidised to ethanoic acid.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equation showing ethanol to CH3COOH with alkaline KMnO4\",\"evidence\":\"Chemical equation: `C\u2082H\u2085OH + Alkaline KMnO\u2084 \u2192 CH\u2083COOH + H\u2082O`.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct esterification equation (conc. H2SO4 stated in E0006)\",\"evidence\":\"`C\u2082H\u2085OH + CH\u2083COOH \u2192 CH\u2083COOC\u2082H\u2085 + H\u2082O`.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Named esterification\",\"evidence\":\"Name: **Esterification**.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Dehydration implied by dehydrating agent; ethene not explicitly stated, REVIEW: dehydration to ethene not explicitly written\",\"evidence\":\"Role of conc. `H\u2082SO\u2084`: Acts as a **dehydrating agent** (removes water and catalyses the reaction).\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct equation C2H5OH to C2H4 + H2O at 443K (E0010)\",\"evidence\":\"`C\u2082H\u2085OH \u2192 C\u2082H\u2084 + H\u2082O`.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Dehydrating agent stated\",\"evidence\":\"Role of conc. `H\u2082SO\u2084`: Acts as a **dehydrating agent** (removes water and catalyses the reaction).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 299,
+          "end": 337,
+          "quote": "`C\u2082H\u2085OH + CH\u2083COOH \u2192 CH\u2083COOC\u2082H\u2085 + H\u2082O`."
+        },
+        {
+          "start": 340,
+          "end": 365,
+          "quote": "Name: **Esterification**."
+        }
+      ],
+      "b": [
+        {
+          "start": 431,
+          "end": 453,
+          "quote": "`C\u2082H\u2085OH \u2192 C\u2082H\u2084 + H\u2082O`."
+        },
+        {
+          "start": 456,
+          "end": 554,
+          "quote": "Role of conc. `H\u2082SO\u2084`: Acts as a **dehydrating agent** (removes water and catalyses the reaction)."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct structural formula of butanol given",
+        "evidence": "Structural formula: `CH\u2083CH\u2082CH\u2082CH\u2082OH` (or `C\u2084H\u2089OH`)."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Named Butanol",
+        "evidence": "**(a)** 4th member: **Butanol**."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Oxidation to ethanoic acid stated",
+        "evidence": "**(b)** Ethanol is oxidised to ethanoic acid."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Equation showing ethanol to CH3COOH with alkaline KMnO4",
+        "evidence": "Chemical equation: `C\u2082H\u2085OH + Alkaline KMnO\u2084 \u2192 CH\u2083COOH + H\u2082O`."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct esterification equation (conc. H2SO4 stated in E0006)",
+        "evidence": "`C\u2082H\u2085OH + CH\u2083COOH \u2192 CH\u2083COOC\u2082H\u2085 + H\u2082O`."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Named esterification",
+        "evidence": "Name: **Esterification**."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Dehydration implied by dehydrating agent; ethene not explicitly stated, REVIEW: dehydration to ethene not explicitly written",
+        "evidence": "Role of conc. `H\u2082SO\u2084`: Acts as a **dehydrating agent** (removes water and catalyses the reaction)."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct equation C2H5OH to C2H4 + H2O at 443K (E0010)",
+        "evidence": "`C\u2082H\u2085OH \u2192 C\u2082H\u2084 + H\u2082O`."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Dehydrating agent stated",
+        "evidence": "Role of conc. `H\u2082SO\u2084`: Acts as a **dehydrating agent** (removes water and catalyses the reaction)."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q28"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e503d3c9928ef0081c1bc9eba185ca65b36c516079d6a6b87d377218b76d7b19",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "583b4ed6b0358de275c8aed046ed76b5b58bf9f0ad7cf603797c41c260d2f607",
+      "answer_sha256": "4831d4419c7a05a0a35b48f93c5765a528659e150aacc1d507923c61120f37e3",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3691d82c5b0af61500b27005a8661c3575bf2cc418933123b13503a2aec34dca",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "898f936b6548db9cd99574a3ed9b82d7f0def0aed2b7d641ab0cbfe243577e24"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNSFHTXBSNN4W55F91V1N7",
+    "object": "chat.completion",
+    "created": 1798137762,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correct structural formula of butanol given\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Named Butanol\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Oxidation to ethanoic acid stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Equation showing ethanol to CH3COOH with alkaline KMnO4\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Correct esterification equation (conc. H2SO4 stated in E0006)\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Named esterification\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Dehydration implied by dehydrating agent; ethene not explicitly stated, REVIEW: dehydration to ethene not explicitly written\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Correct equation C2H5OH to C2H4 + H2O at 443K (E0010)\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Dehydrating agent stated\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137757261,
+                        "endTime": 1798137762021,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a88f545b7c603cf9fc6afcf2d507a279",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000214425",
+              "marketCost": "0.000214425",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000214425",
+              "inferenceCost": "0.000214425",
+              "inputInferenceCost": "0.0001222",
+              "outputInferenceCost": "0.000092225",
+              "generationId": "gen_01MAMNSFHTXBSNN4W55F91V1N7"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1880,
+      "completion_tokens": 425,
+      "total_tokens": 2305,
+      "cost": 0.000214425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000214425,
+      "gateway_cost": 0.000214425
+    },
+    "system_fingerprint": "fp_t96n147kut",
+    "generationId": "gen_01MAMNSFHTXBSNN4W55F91V1N7"
+  }
+}

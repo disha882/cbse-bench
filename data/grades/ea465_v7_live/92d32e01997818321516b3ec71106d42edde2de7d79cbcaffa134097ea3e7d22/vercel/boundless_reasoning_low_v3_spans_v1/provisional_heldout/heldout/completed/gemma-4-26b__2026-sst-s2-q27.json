@@ -1,0 +1,337 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s2-q27",
+    "job": "247713bb9f1bc97363fa3e4e75ba608251bb199c28fe29a6a3b7b2fc7e148cf3",
+    "candidate": "0042b26f11285e69ac9ece0ba740dd8c50eeb625688b1525cef5a0064c561bb3",
+    "prompt_sha256": "aa931a4c698613943034b4eafbc3f67dc80d7b149edace2975f925361a5e4a13",
+    "request": "57ecdc6a819285c3e0879cc3961e985a308db4c8252532f587bd0e1e1a3a3c5d",
+    "reserved": 5936,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q27",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "27.1",
+        "choice": "",
+        "step": "Several parties compete for power.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States several parties compete for power."
+      },
+      {
+        "step_index": 1,
+        "part": "27.1",
+        "choice": "",
+        "step": "More than two parties have a reasonable chance of coming in power either on their own strength or in alliance with others.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Point present but cap of 1 for 27.1 already reached."
+      },
+      {
+        "step_index": 2,
+        "part": "27.1",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No additional relevant point beyond capped credit."
+      },
+      {
+        "step_index": 3,
+        "part": "27.2",
+        "choice": "",
+        "step": "It deprives the citizens the choice to choose who will form the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Equivalent idea present but cap of 1 for 27.2."
+      },
+      {
+        "step_index": 4,
+        "part": "27.2",
+        "choice": "",
+        "step": "It is almost like dictatorship.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not stated; cap reached anyway."
+      },
+      {
+        "step_index": 5,
+        "part": "27.2",
+        "choice": "",
+        "step": "One party system does not provide a meaningful choice to the voters.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "One-party system gives no meaningful choice to voters."
+      },
+      {
+        "step_index": 6,
+        "part": "27.2",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No additional relevant point beyond capped credit."
+      },
+      {
+        "step_index": 7,
+        "part": "27.3",
+        "choice": "",
+        "step": "In a multi-party system when no single party is able to muster the majority votes, it takes the support of other parties to form government.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Coalition formed when no single party secures majority."
+      },
+      {
+        "step_index": 8,
+        "part": "27.3",
+        "choice": "",
+        "step": "This system allows a variety of interest and opinions to enjoy the political representation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Variety of interests/opinions point not stated."
+      },
+      {
+        "step_index": 9,
+        "part": "27.3",
+        "choice": "",
+        "step": "It reduces the dominance of any one party to act according to its whims and fancies in the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Reduces dominance of one party not stated."
+      },
+      {
+        "step_index": 10,
+        "part": "27.3",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No other relevant point for 27.3."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1636,
+      "completion_tokens": 585,
+      "total_tokens": 2221,
+      "cost": 0.000233285,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 78,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000233285,
+      "gateway_cost": 0.000233285
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:39:32Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States several parties compete for power.\",\"evidence\":\"**(27.1)** In a multi-party system, several parties compete for power, and more than two parties have a reasonable chance of coming to power either on their own strength or through alliances.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Point present but cap of 1 for 27.1 already reached.\",\"evidence\":\"**(27.1)** In a multi-party system, several parties compete for power, and more than two parties have a reasonable chance of coming to power either on their own strength or through alliances.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No additional relevant point beyond capped credit.\",\"evidence\":\"**(27.1)** In a multi-party system, several parties compete for power, and more than two parties have a reasonable chance of coming to power either on their own strength or through alliances.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Equivalent idea present but cap of 1 for 27.2.\",\"evidence\":\"**(27.2)** A one-party system is not compatible with democracy because it does not offer voters a real choice between different political alternatives, which is a fundamental requirement of a democratic system.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Not stated; cap reached anyway.\",\"evidence\":\"**(27.2)** A one-party system is not compatible with democracy because it does not offer voters a real choice between different political alternatives, which is a fundamental requirement of a democratic system.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"One-party system gives no meaningful choice to voters.\",\"evidence\":\"**(27.2)** A one-party system is not compatible with democracy because it does not offer voters a real choice between different political alternatives, which is a fundamental requirement of a democratic system.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No additional relevant point beyond capped credit.\",\"evidence\":\"**(27.2)** A one-party system is not compatible with democracy because it does not offer voters a real choice between different political alternatives, which is a fundamental requirement of a democratic system.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Coalition formed when no single party secures majority.\",\"evidence\":\"**(27.3)** A coalition government is formed when several political parties join together to form a government because no single party has secured a clear majority in the legislature.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Variety of interests/opinions point not stated.\",\"evidence\":\"**(27.3)** A coalition government is formed when several political parties join together to form a government because no single party has secured a clear majority in the legislature.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Reduces dominance of one party not stated.\",\"evidence\":\"**(27.3)** A coalition government is formed when several political parties join together to form a government because no single party has secured a clear majority in the legislature.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No other relevant point for 27.3.\",\"evidence\":\"**(27.3)** A coalition government is formed when several political parties join together to form a government because no single party has secured a clear majority in the legislature.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No additional relevant point.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c566fc8e424f176e3da7b0e6b75138399c0742e75d2a568a541fc7d68752710c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "cc5c595750c6c1003e720f497ad1ef3e9b203e0ed123e2fea5df0f11110d872b",
+      "answer_sha256": "6f39a2985f6f05fba73e2002081abefeef0b3ce3e8594b257969716e24597be4",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "57ecdc6a819285c3e0879cc3961e985a308db4c8252532f587bd0e1e1a3a3c5d",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "fc04554c375271bba6a12cc4802b25922b19972b6c44fe51021cc38e79e378eb"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7W91YC4X11RCBSDGDG1Q7",
+    "object": "chat.completion",
+    "created": 1798123173,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States several parties compete for power.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Point present but cap of 1 for 27.1 already reached.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"No additional relevant point beyond capped credit.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Equivalent idea present but cap of 1 for 27.2.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Not stated; cap reached anyway.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"One-party system gives no meaningful choice to voters.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"No additional relevant point beyond capped credit.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Coalition formed when no single party secures majority.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Variety of interests/opinions point not stated.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Reduces dominance of one party not stated.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No other relevant point for 27.3.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No additional relevant point.\"}]}]}",
+          "reasoning": "27.1: E0001 covers both points; cap 1, any 1 \u2192 award item 0 (or 1). Award one, others false. 27.2: E0002 matches item 5 (no meaningful choice). 27.3: E0003 matches item 7; only one point, need 2 \u2192 award item 7 only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "27.1: E0001 covers both points; cap 1, any 1 \u2192 award item 0 (or 1). Award one, others false. 27.2: E0002 matches item 5 (no meaningful choice). 27.3: E0003 matches item 7; only one point, need 2 \u2192 award item 7 only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123168870,
+                        "endTime": 1798123173888,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "d691e9680cea13112bfa9ac260f14507",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000233285",
+              "marketCost": "0.000233285",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000233285",
+              "inferenceCost": "0.000233285",
+              "inputInferenceCost": "0.00010634",
+              "outputInferenceCost": "0.000126945",
+              "generationId": "gen_01MAM7W91YC4X11RCBSDGDG1Q7"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1636,
+      "completion_tokens": 585,
+      "total_tokens": 2221,
+      "cost": 0.000233285,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 78,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000233285,
+      "gateway_cost": 0.000233285
+    },
+    "system_fingerprint": "fp_mz3rdnju3d",
+    "generationId": "gen_01MAM7W91YC4X11RCBSDGDG1Q7"
+  }
+}

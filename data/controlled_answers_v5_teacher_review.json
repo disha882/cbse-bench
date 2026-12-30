@@ -1,0 +1,1601 @@
+[
+  {
+    "case_id": "2024-maths-s2-q1__contradictory_mcq",
+    "question_id": "2024-maths-s2-q1",
+    "variant": "contradictory_mcq",
+    "model_answer": "B, but the answer is also C",
+    "expected_marks": 0.0,
+    "method": "deterministic",
+    "reason": "Contradictory MCQ response; no single option can be credited.",
+    "question_type": "mcq",
+    "max_marks": 1.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "(B) 2",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-maths-s2-q35__partial",
+    "question_id": "2024-maths-s2-q35",
+    "variant": "partial",
+    "model_answer": "theta/360 x 2 x 22/7 x 5.6 + 11.2 = 20. Solving, theta = 90 degrees.",
+    "expected_marks": 3.0,
+    "method": "ai_judge",
+    "reason": "First two marking-scheme steps satisfied; area steps missing.",
+    "question_type": "long",
+    "max_marks": 5.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "$\\frac{\\theta}{360} \\times 2 \\pi r + 2r = 20 \\implies \\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 5.6 + 11.2 = 20$",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Solving, we get $\\theta = 90^\\circ$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Area of sector $= \\frac{90}{360} \\times \\frac{22}{7} \\times 5.6 \\times 5.6$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= $24.64 \\text{ m}^2$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-maths-s2-q35__final_answer_only",
+    "question_id": "2024-maths-s2-q35",
+    "variant": "final_answer_only",
+    "model_answer": "Area of the sector = 24.64 m^2.",
+    "expected_marks": 1.0,
+    "method": "ai_judge",
+    "reason": "Only the final numerical result is stated; working steps are missing.",
+    "question_type": "long",
+    "max_marks": 5.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "$\\frac{\\theta}{360} \\times 2 \\pi r + 2r = 20 \\implies \\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 5.6 + 11.2 = 20$",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Solving, we get $\\theta = 90^\\circ$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Area of sector $= \\frac{90}{360} \\times \\frac{22}{7} \\times 5.6 \\times 5.6$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= $24.64 \\text{ m}^2$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-maths-s2-q35__alternative_method",
+    "question_id": "2024-maths-s2-q35",
+    "variant": "alternative_method",
+    "model_answer": "Arc length l = 20 - 11.2 = 8.8; theta = (8.8/(2 x 22/7 x 5.6)) x 360 = 90 degrees. Area = 1/2 x l x r = 1/2 x 8.8 x 5.6 = 24.64 m^2.",
+    "expected_marks": 5.0,
+    "method": "ai_judge",
+    "reason": "Mathematically valid alternative route; all marking objectives satisfied.",
+    "question_type": "long",
+    "max_marks": 5.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "$\\frac{\\theta}{360} \\times 2 \\pi r + 2r = 20 \\implies \\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 5.6 + 11.2 = 20$",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Solving, we get $\\theta = 90^\\circ$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Area of sector $= \\frac{90}{360} \\times \\frac{22}{7} \\times 5.6 \\times 5.6$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "= $24.64 \\text{ m}^2$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2022-maths-s3-q12__partial",
+    "question_id": "2022-maths-s3-q12",
+    "variant": "partial",
+    "model_answer": "Correct figure. tan30 = h/(x+y) = 1/sqrt3, so x+y = sqrt3 h. tan60 = h/y = sqrt3, so h = sqrt3 y.",
+    "expected_marks": 3.0,
+    "method": "ai_judge",
+    "reason": "First three marking-scheme steps satisfied.",
+    "question_type": "long",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Correct Figure}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 30^\\circ = \\frac{h}{x + y} = \\frac{1}{\\sqrt{3}} \\implies x + y = \\sqrt{3}h \\dots (i)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 60^\\circ = \\frac{h}{y} = \\sqrt{3} \\implies h = \\sqrt{3}y \\dots (ii)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Using (i) and (ii), } \\frac{x + y}{\\sqrt{3}} = \\sqrt{3}y \\implies x = 2y",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Distance } x \\text{ is covered in 10 sec. } \\therefore \\text{Distance } y \\text{ is covered in 5 sec.} \\therefore \\text{Time taken by car to reach the foot of the tower is 5 sec}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2022-maths-s3-q12__alternative_method",
+    "question_id": "2022-maths-s3-q12",
+    "variant": "alternative_method",
+    "model_answer": "Let t be the required time; speed is constant, so x/y = 10/t. From the angles, x = 2y, hence 10/t = 2 and t = 5 s.",
+    "expected_marks": 4.0,
+    "method": "ai_judge",
+    "reason": "Valid alternative using the same geometric relation; full credit.",
+    "question_type": "long",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Correct Figure}",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 30^\\circ = \\frac{h}{x + y} = \\frac{1}{\\sqrt{3}} \\implies x + y = \\sqrt{3}h \\dots (i)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 60^\\circ = \\frac{h}{y} = \\sqrt{3} \\implies h = \\sqrt{3}y \\dots (ii)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Using (i) and (ii), } \\frac{x + y}{\\sqrt{3}} = \\sqrt{3}y \\implies x = 2y",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "\\text{Distance } x \\text{ is covered in 10 sec. } \\therefore \\text{Distance } y \\text{ is covered in 5 sec.} \\therefore \\text{Time taken by car to reach the foot of the tower is 5 sec}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "proposed_academic_correction",
+    "teacher_approved": false,
+    "correction_status": "proposed",
+    "proposed_expected_marks": 1.0,
+    "proposal_note": "proposed 4 to 1",
+    "approval_status": "not_approved"
+  },
+  {
+    "case_id": "2023-maths-s1-q32__partial",
+    "question_id": "2023-maths-s1-q32",
+    "variant": "partial",
+    "model_answer": "Given triangle ABC with DE parallel BC. To prove AD/DB = AE/EC. Figure drawn.",
+    "expected_marks": 2.0,
+    "method": "ai_judge",
+    "reason": "Only the given/figure/construction step is satisfied.",
+    "question_type": "long",
+    "max_marks": 5.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Correct Given, to prove, figure, construction",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Correct proof",
+        "marks": 3.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2023-maths-s2-q38__partial",
+    "question_id": "2023-maths-s2-q38",
+    "variant": "partial",
+    "model_answer": "(i) 80/1000 = 0.08.",
+    "expected_marks": 1.0,
+    "method": "ai_judge",
+    "reason": "Only part (i) is answered.",
+    "question_type": "case_based",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "P (more than 100 computers) = 80/1000 or 0·08",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "50 or fewer computers = 250 + 200 + 290 = 740",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "Required probability = 740/1000 or 0·74",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "No more than 20 computers = 250 + 200 = 450",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "Required probability = 450/1000 or 0·45",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "P (10 or less than 10 computer) = 250/1000 or 0·25",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2023-maths-s2-q38__internal_choice",
+    "question_id": "2023-maths-s2-q38",
+    "variant": "internal_choice",
+    "model_answer": "(i) 80/1000 = 0.08. (ii)(b) No more than 20 = 250+200 = 450; probability = 450/1000 = 0.45. (iii) 250/1000 = 0.25.",
+    "expected_marks": 4.0,
+    "method": "ai_judge",
+    "reason": "Valid internal OR choice (ii)(b) with all parts answered.",
+    "question_type": "case_based",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "P (more than 100 computers) = 80/1000 or 0·08",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "50 or fewer computers = 250 + 200 + 290 = 740",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "Required probability = 740/1000 or 0·74",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "No more than 20 computers = 250 + 200 = 450",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "(ii)",
+        "choice": "b",
+        "step": "Required probability = 450/1000 or 0·45",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "P (10 or less than 10 computer) = 250/1000 or 0·25",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-science-s4-q27__partial",
+    "question_id": "2024-science-s4-q27",
+    "variant": "partial",
+    "model_answer": "Plaster of Paris; Calcium sulphate hemihydrate.",
+    "expected_marks": 1.0,
+    "method": "ai_judge",
+    "reason": "Only the name/chemical name step is satisfied.",
+    "question_type": "short",
+    "max_marks": 3.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Plaster of Paris; Calcium sulphate hemihydrate",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Prepared from gypsum ($\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$) by heating it at 373K",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "$\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + 1\\frac{1}{2}\\text{H}_2\\text{O} \\rightarrow \\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2023-science-s1-q36__partial",
+    "question_id": "2023-science-s1-q36",
+    "variant": "partial",
+    "model_answer": "(a) Maximum: I = 880/220 = 4 A, R = 220/4 = 55 ohm.",
+    "expected_marks": 2.0,
+    "method": "ai_judge",
+    "reason": "Only the maximum-rate part is satisfied.",
+    "question_type": "long",
+    "max_marks": 5.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Maximum rate: Current I = 880/220 = 4 A, Resistance R = 220/4 = 55 Ω",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "",
+        "step": "Minimum rate: Current I = 330/220 = 1.5 A, Resistance R = 220/1.5 = 146.6 Ω",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "b",
+        "choice": "",
+        "step": "When electric current is passed through a resistor, electrical energy is dissipated and appears as heat energy.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "",
+        "step": "H = I²Rt / H = VIt",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2023-science-s1-q36__multi_part",
+    "question_id": "2023-science-s1-q36",
+    "variant": "multi_part",
+    "model_answer": "(a) Minimum: I = 330/220 = 1.5 A, R = 220/1.5 = 146.6 ohm. (b) Heating effect: electrical energy is dissipated as heat in a resistor.",
+    "expected_marks": 2.5,
+    "method": "ai_judge",
+    "reason": "Partial multi-part answer covering minimum rate and heating effect.",
+    "question_type": "long",
+    "max_marks": 5.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Maximum rate: Current I = 880/220 = 4 A, Resistance R = 220/4 = 55 Ω",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "",
+        "step": "Minimum rate: Current I = 330/220 = 1.5 A, Resistance R = 220/1.5 = 146.6 Ω",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "b",
+        "choice": "",
+        "step": "When electric current is passed through a resistor, electrical energy is dissipated and appears as heat energy.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "",
+        "step": "H = I²Rt / H = VIt",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2022-science-s1-q1__partial",
+    "question_id": "2022-science-s1-q1",
+    "variant": "partial",
+    "model_answer": "(a)(i) CH4 (ii) C3H8",
+    "expected_marks": 1.0,
+    "method": "ai_judge",
+    "reason": "Only the molecular formula steps are satisfied.",
+    "question_type": "short",
+    "max_marks": 2.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "CH₄",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "C₃H₈",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Intermolecular forces are weak / not strong",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2023-science-s2-q38__partial",
+    "question_id": "2023-science-s2-q38",
+    "variant": "partial",
+    "model_answer": "(a) Leishmania - Binary fission; Plasmodium - Multiple fission. (b) Sexual reproduction produces more variation useful for survival.",
+    "expected_marks": 2.0,
+    "method": "ai_judge",
+    "reason": "Only parts (a) and (b) are satisfied.",
+    "question_type": "case_based",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Leishmania – Binary fission ; Plasmodium – Multiple fission",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Sexual reproduction leads to more variations which are useful for ensuring the survival of a species.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "sugar solution provides nutrients for growth and multiplication whereas water does not do.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "a",
+        "step": "Moisture is required for the growth of Rhizopus.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "c",
+        "choice": "b",
+        "step": "Spirogyra",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "c",
+        "choice": "b",
+        "step": "Fragmentation – Spirogyra simply breaks up into smaller pieces upon maturation. Each piece grows into a new individual.",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2023-science-s2-q38__internal_choice",
+    "question_id": "2023-science-s2-q38",
+    "variant": "internal_choice",
+    "model_answer": "(a) Leishmania - Binary fission; Plasmodium - Multiple fission. (b) Sexual reproduction produces more variation useful for survival. (c) Spirogyra; it multiplies by fragmentation into smaller pieces that grow into new individuals.",
+    "expected_marks": 4.0,
+    "method": "ai_judge",
+    "reason": "Valid internal OR choice (c)(b) with all parts answered.",
+    "question_type": "case_based",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Leishmania – Binary fission ; Plasmodium – Multiple fission",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Sexual reproduction leads to more variations which are useful for ensuring the survival of a species.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "sugar solution provides nutrients for growth and multiplication whereas water does not do.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "a",
+        "step": "Moisture is required for the growth of Rhizopus.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "c",
+        "choice": "b",
+        "step": "Spirogyra",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "c",
+        "choice": "b",
+        "step": "Fragmentation – Spirogyra simply breaks up into smaller pieces upon maturation. Each piece grows into a new individual.",
+        "marks": 1.5,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-sst-s3-q3__contradictory_mcq",
+    "question_id": "2024-sst-s3-q3",
+    "variant": "contradictory_mcq",
+    "model_answer": "(A) but (R) is not the correct explanation",
+    "expected_marks": 0.0,
+    "method": "deterministic",
+    "reason": "Contradictory assertion-reason response; no single option can be credited.",
+    "question_type": "assertion_reason",
+    "max_marks": 1.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "A - Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2022-sst-s1-q7__partial",
+    "question_id": "2022-sst-s1-q7",
+    "variant": "partial",
+    "model_answer": "Nationalism revived Indian folklore.",
+    "expected_marks": 1.0,
+    "method": "ai_judge",
+    "reason": "Only one marking-scheme point is satisfied.",
+    "question_type": "short",
+    "max_marks": 3.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Idea of Nationalism was based on the revival of Indian folk lore.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Folk tales, folk songs and legends were sung by bards.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Rabindernath Tagore collected ballads, rhymes and myths.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "In Madras, Natesa Shastri published massive four volume collection of Tamil folk tales (The Folklore of Southern India).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Folklore was considered as manifestation of people’s real thought and characteristics.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Many Indian tried to instil a sense of pride in the Indian folk history.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2023-sst-s2-q34__partial",
+    "question_id": "2023-sst-s2-q34",
+    "variant": "partial",
+    "model_answer": "34.1 British mills were busy with war production for the army. 34.3 The economy of Britain crumbled.",
+    "expected_marks": 2.0,
+    "method": "ai_judge",
+    "reason": "Two marking-scheme points satisfied.",
+    "question_type": "case_based",
+    "max_marks": 4.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "34.1",
+        "choice": "",
+        "step": "Because British mills were busy with war production to meet the needs of army.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "34.2",
+        "choice": "",
+        "step": "Lack of modernisation and inability to compete with United State of America, Germany, and Japan.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "34.3",
+        "choice": "",
+        "step": "Crumbling of the environment of Britain.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "34.3",
+        "choice": "",
+        "step": "Decline of import of British goods.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "34.3",
+        "choice": "",
+        "step": "Indian Companies were in good condition to produce things.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-english-s4-q1__partial",
+    "question_id": "2024-english-s4-q1",
+    "variant": "partial",
+    "model_answer": "(i) (B) Rapidly increasing production of disposable plastic products overwhelms the world's ability to deal with them. (ii) Tone - Informative/Justifying/Assertive; rationale - informing even though plastics harmful, life without them unimaginable; plastic used in every sphere, revolutionized medicine, made space travel possible. (iii) (A) garbage and trash; (E) transformed and revolutionized. (iv) because it is caught up in ocean currents.",
+    "expected_marks": 5.0,
+    "method": "ai_judge",
+    "reason": "First seven marking-scheme steps satisfied.",
+    "question_type": "case_based",
+    "max_marks": 10.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "(B) Rapidly increasing production of disposable plastic products overwhelms the world’s ability to deal with them.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Tone – Informative/Justifying/Assertive",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Rationale - informing even though plastics harmful for us, life without them unimaginable.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Plastic being used in every sphere making it easier – revolutionized medicine with life-saving devices, made space travel possible, etc.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "",
+        "step": "(A) garbage and trash",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "(E) transformed and revolutionized",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 6,
+        "part": "(iv)",
+        "choice": "",
+        "step": "because it is caught up in ocean currents",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 7,
+        "part": "(v)",
+        "choice": "",
+        "step": "throw-away culture reveals plastics’ dark side",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 8,
+        "part": "(v)",
+        "choice": "",
+        "step": "single-use plastics 40% of the plastic produced every year, lifespan of mere minutes to hours, but persist in environment for hundreds of years.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 9,
+        "part": "(v)",
+        "choice": "",
+        "step": "millions of animals killed by plastics every year",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 10,
+        "part": "(vi)",
+        "choice": "",
+        "step": "a) entanglement/strangulation by abandoned fishing gear or discarded six-pack rings.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 11,
+        "part": "(vi)",
+        "choice": "",
+        "step": "(b) starvation",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 12,
+        "part": "(vii)",
+        "choice": "",
+        "step": "(B) by minimizing the use of single-use plastics",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 13,
+        "part": "(viii)",
+        "choice": "",
+        "step": "garbage collection systems in these nations are often inefficient or non-existent.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-english-s4-q1__partial_part_i_only",
+    "question_id": "2024-english-s4-q1",
+    "variant": "partial_part_i_only",
+    "model_answer": "(i) (B) Rapidly increasing production of disposable plastic products overwhelms the world's ability to deal with them.",
+    "expected_marks": 1.0,
+    "method": "ai_judge",
+    "reason": "Only part (i) is answered.",
+    "question_type": "case_based",
+    "max_marks": 10.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "(B) Rapidly increasing production of disposable plastic products overwhelms the world’s ability to deal with them.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Tone – Informative/Justifying/Assertive",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Rationale - informing even though plastics harmful for us, life without them unimaginable.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Plastic being used in every sphere making it easier – revolutionized medicine with life-saving devices, made space travel possible, etc.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "",
+        "step": "(A) garbage and trash",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "(E) transformed and revolutionized",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 6,
+        "part": "(iv)",
+        "choice": "",
+        "step": "because it is caught up in ocean currents",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 7,
+        "part": "(v)",
+        "choice": "",
+        "step": "throw-away culture reveals plastics’ dark side",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 8,
+        "part": "(v)",
+        "choice": "",
+        "step": "single-use plastics 40% of the plastic produced every year, lifespan of mere minutes to hours, but persist in environment for hundreds of years.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 9,
+        "part": "(v)",
+        "choice": "",
+        "step": "millions of animals killed by plastics every year",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 10,
+        "part": "(vi)",
+        "choice": "",
+        "step": "a) entanglement/strangulation by abandoned fishing gear or discarded six-pack rings.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 11,
+        "part": "(vi)",
+        "choice": "",
+        "step": "(b) starvation",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 12,
+        "part": "(vii)",
+        "choice": "",
+        "step": "(B) by minimizing the use of single-use plastics",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 13,
+        "part": "(viii)",
+        "choice": "",
+        "step": "garbage collection systems in these nations are often inefficient or non-existent.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2024-english-s4-q1__multi_part",
+    "question_id": "2024-english-s4-q1",
+    "variant": "multi_part",
+    "model_answer": "(i) (B) Rapidly increasing production of disposable plastic products overwhelms the world's ability to deal with them. (ii) Tone - Informative/Justifying/Assertive; rationale - informing even though plastics harmful, life without them unimaginable; plastic used in every sphere, revolutionized medicine, made space travel possible. (iii) (A) garbage and trash; (E) transformed and revolutionized. (iv) because it is caught up in ocean currents. (v) throw-away culture reveals plastics' dark side.",
+    "expected_marks": 6.0,
+    "method": "ai_judge",
+    "reason": "Multi-part answer covering parts (i)-(v) partially.",
+    "question_type": "case_based",
+    "max_marks": 10.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "(B) Rapidly increasing production of disposable plastic products overwhelms the world’s ability to deal with them.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Tone – Informative/Justifying/Assertive",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Rationale - informing even though plastics harmful for us, life without them unimaginable.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Plastic being used in every sphere making it easier – revolutionized medicine with life-saving devices, made space travel possible, etc.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "",
+        "step": "(A) garbage and trash",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "(E) transformed and revolutionized",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 6,
+        "part": "(iv)",
+        "choice": "",
+        "step": "because it is caught up in ocean currents",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 7,
+        "part": "(v)",
+        "choice": "",
+        "step": "throw-away culture reveals plastics’ dark side",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 8,
+        "part": "(v)",
+        "choice": "",
+        "step": "single-use plastics 40% of the plastic produced every year, lifespan of mere minutes to hours, but persist in environment for hundreds of years.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 9,
+        "part": "(v)",
+        "choice": "",
+        "step": "millions of animals killed by plastics every year",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 10,
+        "part": "(vi)",
+        "choice": "",
+        "step": "a) entanglement/strangulation by abandoned fishing gear or discarded six-pack rings.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 11,
+        "part": "(vi)",
+        "choice": "",
+        "step": "(b) starvation",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 12,
+        "part": "(vii)",
+        "choice": "",
+        "step": "(B) by minimizing the use of single-use plastics",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      },
+      {
+        "step_index": 13,
+        "part": "(viii)",
+        "choice": "",
+        "step": "garbage collection systems in these nations are often inefficient or non-existent.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  },
+  {
+    "case_id": "2022-english-s4-q4__partial",
+    "question_id": "2022-english-s4-q4",
+    "variant": "partial",
+    "model_answer": "(a) among - around/in; (b) Much - Most/Many.",
+    "expected_marks": 2.0,
+    "method": "ai_judge",
+    "reason": "Two marking-scheme steps satisfied.",
+    "question_type": "short",
+    "max_marks": 3.0,
+    "ambiguous_ground_truth": true,
+    "human_review_required": true,
+    "step_justifications": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Incorrect: among ; Correct: around / in",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Incorrect: Much ; Correct: Most/Many",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "Marking-scheme objective satisfied by the candidate answer."
+      },
+      {
+        "step_index": 2,
+        "part": "(c)",
+        "choice": "",
+        "step": "Incorrect: is ; Correct: are",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "reason": "Marking-scheme objective not satisfied by the candidate answer."
+      }
+    ],
+    "label_status": "ambiguous",
+    "teacher_approved": false,
+    "correction_status": "none"
+  }
+]

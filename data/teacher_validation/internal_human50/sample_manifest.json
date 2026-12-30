@@ -1,0 +1,847 @@
+{
+  "sample_size": 50,
+  "seed": 20261211,
+  "model_quotas": {
+    "Gemini": 13,
+    "GPT120": 13,
+    "GPT20": 12,
+    "Mistral": 12
+  },
+  "subject_quotas_per_model": {
+    "Gemini": {
+      "maths": 4,
+      "science": 3,
+      "sst": 3,
+      "english": 3
+    },
+    "GPT120": {
+      "maths": 3,
+      "science": 4,
+      "sst": 3,
+      "english": 3
+    },
+    "GPT20": {
+      "maths": 3,
+      "science": 3,
+      "sst": 3,
+      "english": 3
+    },
+    "Mistral": {
+      "maths": 3,
+      "science": 3,
+      "sst": 3,
+      "english": 3
+    }
+  },
+  "overall_subject_targets": {
+    "maths": 13,
+    "science": 13,
+    "sst": 12,
+    "english": 12
+  },
+  "eval_ids": [
+    "H001",
+    "H002",
+    "H003",
+    "H004",
+    "H005",
+    "H006",
+    "H007",
+    "H008",
+    "H009",
+    "H010",
+    "H011",
+    "H012",
+    "H013",
+    "H014",
+    "H015",
+    "H016",
+    "H017",
+    "H018",
+    "H019",
+    "H020",
+    "H021",
+    "H022",
+    "H023",
+    "H024",
+    "H025",
+    "H026",
+    "H027",
+    "H028",
+    "H029",
+    "H030",
+    "H031",
+    "H032",
+    "H033",
+    "H034",
+    "H035",
+    "H036",
+    "H037",
+    "H038",
+    "H039",
+    "H040",
+    "H041",
+    "H042",
+    "H043",
+    "H044",
+    "H045",
+    "H046",
+    "H047",
+    "H048",
+    "H049",
+    "H050"
+  ],
+  "question_ids": [
+    "2022-maths-s2-q9",
+    "2022-maths-s3-q3",
+    "2024-maths-s3-q38",
+    "2023-maths-s4-q35",
+    "2024-science-s4-q34",
+    "2024-science-s5-q23",
+    "2024-science-s4-q37",
+    "2022-sst-s1-q10",
+    "2023-sst-s2-q26",
+    "2022-sst-s1-q11",
+    "2025-english-s3-q5",
+    "2023-english-s1-q1",
+    "2023-english-s1-q8",
+    "2023-maths-s2-q29",
+    "2025-maths-s3-q32",
+    "2022-maths-s2-q3",
+    "2024-science-s4-q34",
+    "2024-science-s4-q26",
+    "2025-science-s1-q39",
+    "2023-science-s2-q29",
+    "2023-sst-s2-q23",
+    "2023-sst-s4-q29",
+    "2023-sst-s5-q30",
+    "2025-english-s1-q3",
+    "2023-english-s5-q9",
+    "2025-english-s2-q4",
+    "2024-maths-s4-q34",
+    "2024-maths-s5-q36",
+    "2023-maths-s2-q22",
+    "2023-science-s2-q27",
+    "2023-science-s4-q22",
+    "2023-science-s5-q38",
+    "2023-sst-s5-q32",
+    "2023-sst-s5-q28",
+    "2023-sst-s4-q21",
+    "2023-english-s1-q4",
+    "2023-english-s6-q1",
+    "2022-english-s4-q4",
+    "2023-maths-s5-q35",
+    "2022-maths-s1-q9",
+    "2023-maths-s4-q22",
+    "2022-science-s3-q7",
+    "2023-science-s2-q28",
+    "2023-science-s4-q38",
+    "2023-sst-s5-q25",
+    "2023-sst-s5-q23",
+    "2022-sst-s3-q11",
+    "2024-english-s5-q2",
+    "2025-english-s3-q8",
+    "2023-english-s2-q4"
+  ],
+  "answer_hashes": {
+    "H001": "8ffe1fd736ade485ec65174999e8c27c4f89213ede18f93010efd62008426cee",
+    "H002": "59d394309ee685373933de05769596ef3df91b003dd4c6388d51fb46ff7c3f9d",
+    "H003": "cbb3d03ba21cd28292eb26f09d18be5cb47ee8ea1366607775a246727f4d3f22",
+    "H004": "462548a982ec513f838f1f41191a316ff758fdbd060857e9fd35315ceae05619",
+    "H005": "765892ef4a0ca1bafa407d1a765c7fefb4e3a9327cd93510be74cdd9f1df3793",
+    "H006": "93df9cf7de9e24b45b87f45e185199eb262b1fedaf715538e734bb6cfad06c34",
+    "H007": "796f8fd08a6cf504468c29f5292475c6867daefd56b77ad876a48333440cb521",
+    "H008": "2a329f09785d7b3c0928ec439d7d1388d16ac3c4b8610a0cae1adccd20c5c578",
+    "H009": "0e42407cfa87057d0942a9675510e7187f5e0acf4b4c7ad9486f88e5bc3b01f2",
+    "H010": "5b31dddf424755347fc10c8a6e0c847da6ae9955dfc82cb1155a9436af7d4d7a",
+    "H011": "cb8e76e23646e84d57d46382a41d54aeb9ee231520478cc86578a8921bdbe85c",
+    "H012": "c4b8c94b130449447db7894a322762426a4ce84301187c29797d3ab7dd079723",
+    "H013": "b621961837263b9180e94e4dc28aec4b6ab38aa458091d10bdfb60e69d2630f4",
+    "H014": "135e05f50ed4ab42cccda03299c4ce1de6e83a0ad7a7f6322b9b49fe10c35418",
+    "H015": "375a6c658384b3725692373f69da3606d05b56b9068bf49f47e4a64a925e36d7",
+    "H016": "26665f45863a96a5055f4dcc868f821aad9e2950e1ededb20e8cba3c56321aa4",
+    "H017": "7cf333c3acfe095b61ebfaeb7a9a97d4af3f235a463447e44a4800e5063ae729",
+    "H018": "c051741267aae0e500e122ac91e71ca6077700120eb5d1bfcda630d6a40f0e45",
+    "H019": "eff41e5fa0c43cde485fef569119c63caad38dc13874efa31df23b66ab5ca0e9",
+    "H020": "54fae79ce6b720df8fd8ca930e48d15dd7145418db622f426ae5fb1b0448b88d",
+    "H021": "624141a0f5ad94a52bbabba15758a3c0470e29f078afef66033ea07234bbb7ec",
+    "H022": "c285ebc838e46b5a8b8b2031054ca968864cc79c592f4c6c7c8cbc816440b802",
+    "H023": "ca16fb65e38e46f7c22db13ac15b9f491130190f7c2e9d8755788fc8cf623a35",
+    "H024": "d8486367808a094c75e504af26c3b0ad90202745b31d446beaa1b4ade2c48b89",
+    "H025": "7268372cd1e5704988cb25b1c205547bfd45bd3c4ae0fb45178620fbcb108dd4",
+    "H026": "3146c4c6eb0ad44f6aca0c32021cfc335cd09e80d32436df941ba032ca3bb274",
+    "H027": "3ebb7c15c7c04bb0992679a58e22a573eb0b0881207d7b143af1c1ee73fe9ed7",
+    "H028": "ea0f1cf687609fb031d2f5ec5c446ee44c2a417cc72ed091c36db2e8fe4fc037",
+    "H029": "4c7b7062ac50e333ec4463e0b34334291dd58b0417a6f27ce0a68a2993fbbcd2",
+    "H030": "e399e4c2c2b64eeecb69df65c4d73a81612c25210aa863d5ab2442b88c0abc0c",
+    "H031": "49aad244e5dbcbca6a77198a8f0b73c86fb2ddd8ebcbeccbf5684b11bd5cd2df",
+    "H032": "0bb6198c2b363e8c1f2d902f794891ac843f229563e889c785291b04acbc3c7c",
+    "H033": "83cdf4713053452085576aae7c27afbaedb81ad85af576977051bce8fa8b83e0",
+    "H034": "f7ec21d6b7f4d43fe1e50c12c8b908a6165e93bf80a1a1924160587d0a750967",
+    "H035": "b40470031befaac38753d60af3f1ad4edac206243d2472b12af0de16069e19aa",
+    "H036": "39a42fda0a97a90d5f2e231778ca41a2db2b5d6800f02f587efb3c3448e1d104",
+    "H037": "2cb68e74353df77abf0ad211ea4add2669405dfd24ce1b782a6d532d10a67650",
+    "H038": "e02700d3cc53aca7cb6b57e0c2e567a074fdae0e59bc237809d35d17027a9b90",
+    "H039": "ed1e3c4c04dfe394ca3e8956285013906285424bad328e0b9083472ceeb46351",
+    "H040": "9c58e241fe64d689a33daa24e79ded00d36bd4c1d704d57fe487ac5bf96bb28d",
+    "H041": "78f3ce3d2548fa3fbb5003a17284af9396e9171cc8dced30c0fb867b1bb88e16",
+    "H042": "acd9769b84bbb75689d13b68baf470afe5cd155af056ed406637b383a11c951a",
+    "H043": "36286a9f3be42e5182737fd81d92719318080bd32b713bdb4d040a2764b6f6ba",
+    "H044": "59672dc7cd10a7e562473fc5376c0ed664917e2dc2c95844cb4bcfbb0a0c6160",
+    "H045": "3ee0273e2068d594db1f13ebdc6900b03123fa1c3f59c9093a94ec8f3149829d",
+    "H046": "879ebf2f8497a7ddbcb87decc15a6c1de8cf8141c81ebd301bae8099732a0f68",
+    "H047": "c39a6cfd540e1f4c181a667dfdb46003a75b070b49cfdeef1f03cf361eec562a",
+    "H048": "153d81280ea580cb91e9d147afb0e4833a2883ace8fe6da945a280b283949193",
+    "H049": "b1484bf9295332237a2115a5884bee61a4c259c57deb5aad1f0633fd13574325",
+    "H050": "a132eb2c9825e68e208f9f62d420e5b736a1809453fc7b3a0e994ea24c78089e"
+  },
+  "marking_scheme_hashes": {
+    "H001": "1194c97edeceb1117a5a4a24a4a09f7b8729210b24f261d5e028974c9be82c95",
+    "H002": "baa7f75ae3319a0ff6469e7daaf94f9c07fa9dc49755980d1c4ac0be9d0d6cfa",
+    "H003": "91b9ffb401eaa2885be96726083e889fa201edaa96c6558b10b288e5a25618b4",
+    "H004": "aecf7267de4565091f97275924b1a58c7a920b05a8d0e151b2e8df7f39ff38c4",
+    "H005": "186f059cf6c425665f6cd9dfccb7a4a67d823e65fd6af855a5d21820fbf6b05e",
+    "H006": "b39e86d0d454de932b9138c8dc1b28e5ac28ed2c45039c7b957069831953c463",
+    "H007": "e6b39b4b8bc412b4082c031f0afe3ad29886978ab586f83fb986da3c52c670af",
+    "H008": "c347058d6047e5384ee2047adc8b08b16a213b6b4352a3f37cf87a2fdd9a6c9b",
+    "H009": "574ce3acf0e2240d8dee6a20f8f0adec39e9f83efc9f5e045997bd8c33ca363d",
+    "H010": "fd750f6419a01aa2ba11d0624b8dbca9a3c8f8f326e1a500d84bdaffb0e48167",
+    "H011": "29a599d85d3fff25c528118957d8e6eac6a0a3d7d02912c02b7bb6689e454006",
+    "H012": "824cc1e15a8d0b8d1bb5f1773c6f73ca639290537377bdee6a78607ff1097cd5",
+    "H013": "93ff2468af585e798128992084fbb08438706959a71d9b2685279d3730f2d2d8",
+    "H014": "49994eab3aedd53a6de397dc98f642b148a86427c1f8c80f40177db592e9e581",
+    "H015": "c777831b3653da25f41a5cc2d5a451a650d1e241153ef75b03b251e0e564a419",
+    "H016": "e1e5fcddff65f0ab1efa887f44970b1a0afe0f90ffb10db26d4fd25e5d553804",
+    "H017": "186f059cf6c425665f6cd9dfccb7a4a67d823e65fd6af855a5d21820fbf6b05e",
+    "H018": "b40d13ebe06497a3181bbc333a7c1fd78019963f83ef22c980845be3a3d0e395",
+    "H019": "fd3ef6f05e7aec6c377264255d74241a583183a2fd89686a2540f250d0b02ca5",
+    "H020": "c9069cb14172a1d18a1a9939b02eddac13836cdc4f10d8a21e804bcf8b33b03f",
+    "H021": "fffa3e35420320572ee2fb10675d17549a0702f11323820130bd864dc99e32a4",
+    "H022": "7334362294ccb3abf51b76a1e12b14a66afb04d3358a6e4707a5b2a795771d0f",
+    "H023": "478d27021ece45ecaf80cee7faa1f715dd6ecb062930b4975578db38bfd752de",
+    "H024": "bc4e7292685c6abbc686e0de7d6f00c95e9932592206f2f64cf3e0edd27b4f91",
+    "H025": "943039bdf86e5b839afad02f3a15886878a7a63f82c6406747d4eb80db9c4c92",
+    "H026": "284c5b434bc1f8d834a97c7373914635d1f0d34e494dc37204b0b8577da3c8a2",
+    "H027": "2ede8a600192f708f81bf26483a0e5c530bb0d18645cf44d7d568a5e3f7be1b4",
+    "H028": "b7d61838e3394d72cb9da289807350c4c38c05821f6737445aeaaf756db648e3",
+    "H029": "01d94733765c6172c5f1b89024d5bf4ed6025993dc1d8ab0051525c4a6fce2dc",
+    "H030": "70e13b646261f17fd27dd15d1c5078e23ee9d9ae170d9dbe119792f3a5732a1e",
+    "H031": "07f991cee8e60c05ba21cdf822872aea7c07002b60a118263807204b2c97efcb",
+    "H032": "60185756b995f602009bd54c452855541013a5b8a3cabb5b9d3398606501eb4d",
+    "H033": "26c4f3cdb1a400ac40795e313e82d484b23f3e6da3dc94236e175c965ddc145a",
+    "H034": "f6f51e81bd3545b0e5390c7f649dfbe7e4697a71262461a1a02e0a3c7bd8a064",
+    "H035": "3b1b9553846022eea7adc17399674e6dfc58c441b4d58f24f33f5516928250d8",
+    "H036": "749236195509bc913ef2ce144001ce5c9d668234ac4d71b56dd578c108f756cd",
+    "H037": "8120ce169a5ed3a7d9b3f18207d93ac45252fc1e915127ca51f56b8bcbaa62fb",
+    "H038": "c6d63f0e50e3bf80786ea36acd9d07f4be5a6fe2fb8dc929b32b0c918e19eb4c",
+    "H039": "db5d1293ce8cd769bde10527f86167472973c79476fdeaf57614e09b6bc8229c",
+    "H040": "2d255f4184dc33adb807d351cc163b487046e0522e84bd045be1648608cbb3bc",
+    "H041": "49fb386c19a05d022be6a947b9a5e653fb9bef9352439b0bc99da5fd4b7fb3ae",
+    "H042": "d8fa8c0954ccbed76d230219f6da2504a537738548dcd3d314d0067682f9922a",
+    "H043": "2b06a8f258d0bb9673b92db8033164f25675ff02b21113912fd3c067fe03054d",
+    "H044": "d915ef444d2a2cb12ec3e79015f5dac620cdf6fb38b22bda4d654fff7fcf6602",
+    "H045": "bbd5eff6a47388ee2f59f9bf36ac7c596b8022d639b495759435d51c13b46cd4",
+    "H046": "9319514fbba8dee192c830653ffbf5167724b9508511d79670101b121cadacbb",
+    "H047": "4c123fd52ba8114091127f01d09f27d8fad455fd33eae29909c1d41c9d980021",
+    "H048": "8f5d4454478dd80e5f999223dcabac3e9b42173cf47ad03fa7114fe38039e597",
+    "H049": "10fa8125a6f67d257f8f7db4bb2afed720cc686cdf2d22844605350dc3403bd0",
+    "H050": "667f924dbef9eaddc622aadbdfac72990a8b7c99c2deded9691e7d654d803687"
+  },
+  "source_refs": {
+    "H001": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H002": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H003": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H004": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-1-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-2-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-4-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-5-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-6-1 Mathematics 2022-23.pdf"
+      ],
+      "question_paper": []
+    },
+    "H005": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2024\\Science\\X-086-31-4 -MS-UNSIGNED ALL SET....pdf",
+        "data\\raw\\marking_schema\\2024\\Social_Science\\32-4-1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2024\\SCIENCE\\31_4_1_Science.pdf",
+        "data\\raw\\question_paper\\2024\\SOCIAL_SCIENCE\\32_4_1_Social Science.pdf"
+      ]
+    },
+    "H006": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2024\\Science\\science(eng.)set 5.pdf",
+        "data\\raw\\marking_schema\\2024\\Social_Science\\32-5-1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2024\\SCIENCE\\31_5_1_Science.pdf",
+        "data\\raw\\question_paper\\2024\\SOCIAL_SCIENCE\\32_5_1_Social Science.pdf"
+      ]
+    },
+    "H007": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2024\\Science\\X-086-31-4 -MS-UNSIGNED ALL SET....pdf",
+        "data\\raw\\marking_schema\\2024\\Social_Science\\32-4-1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2024\\SCIENCE\\31_4_1_Science.pdf",
+        "data\\raw\\question_paper\\2024\\SOCIAL_SCIENCE\\32_4_1_Social Science.pdf"
+      ]
+    },
+    "H008": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2022\\social science\\087_32-2-1_Social Science (14.05.2022) (1).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_1_1_Social Science (14.05.2022).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_3_1_Social Science [27-05-22].pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_4_1_Social Science (14.05.2022).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2022\\Social Science\\32-1-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-2-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-3-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-4-1 Social Science.pdf"
+      ]
+    },
+    "H009": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_1_1 SOCIAL SCIENCE.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_2_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_6_1 Social Science.pdf"
+      ]
+    },
+    "H010": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2022\\social science\\087_32-2-1_Social Science (14.05.2022) (1).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_1_1_Social Science (14.05.2022).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_3_1_Social Science [27-05-22].pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_4_1_Social Science (14.05.2022).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2022\\Social Science\\32-1-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-2-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-3-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-4-1 Social Science.pdf"
+      ]
+    },
+    "H011": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_3_1.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-3-1_English Language and Literature.pdf"
+      ]
+    },
+    "H012": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280A 2-1-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280B 2-2-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280C 2-6-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285A 2-4-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285B 2-5-1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\Science(MS) Set 1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\Science(X) _31_6_MS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_4_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_5_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-1-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-2-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-4-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-5-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-6-1 ENGLISH L_L.pdf"
+      ]
+    },
+    "H013": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280A 2-1-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280B 2-2-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280C 2-6-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285A 2-4-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285B 2-5-1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\Science(MS) Set 1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\Science(X) _31_6_MS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_4_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_5_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-1-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-2-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-4-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-5-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-6-1 ENGLISH L_L.pdf"
+      ]
+    },
+    "H014": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-1-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-2-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-4-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-5-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-6-1 Mathematics 2022-23.pdf"
+      ],
+      "question_paper": []
+    },
+    "H015": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H016": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H017": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2024\\Science\\X-086-31-4 -MS-UNSIGNED ALL SET....pdf",
+        "data\\raw\\marking_schema\\2024\\Social_Science\\32-4-1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2024\\SCIENCE\\31_4_1_Science.pdf",
+        "data\\raw\\question_paper\\2024\\SOCIAL_SCIENCE\\32_4_1_Social Science.pdf"
+      ]
+    },
+    "H018": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2024\\Science\\X-086-31-4 -MS-UNSIGNED ALL SET....pdf",
+        "data\\raw\\marking_schema\\2024\\Social_Science\\32-4-1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2024\\SCIENCE\\31_4_1_Science.pdf",
+        "data\\raw\\question_paper\\2024\\SOCIAL_SCIENCE\\32_4_1_Social Science.pdf"
+      ]
+    },
+    "H019": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2025\\Science\\X_086_31-1-1 to 3 Science_MS.pdf",
+        "data\\raw\\marking_schema\\2025\\Science\\X_086_31-2-1 to 3_Science_MS.pdf",
+        "data\\raw\\marking_schema\\2025\\Science\\X_086_31_3-1 to 3_Science_MS.pdf",
+        "data\\raw\\marking_schema\\2025\\Science\\X_086_31_4-1 to 3_Science_MS.pdf",
+        "data\\raw\\marking_schema\\2025\\Science\\X_086_31_5-1 to 3_Sceicne_MS.pdf",
+        "data\\raw\\marking_schema\\2025\\Science\\X_086_31_6-1 to 3_Science_MS.pdf",
+        "data\\raw\\marking_schema\\2025\\Social Science\\087 Social Science (English Medium)\\X_087_Social Science_MS 32-1-1 E.pdf",
+        "data\\raw\\marking_schema\\2025\\Social Science\\087 Social Science (English Medium)\\X_087_Social Science_MS 32-2-1 E.pdf",
+        "data\\raw\\marking_schema\\2025\\Social Science\\087 Social Science (English Medium)\\X_087_Social Science_MS 32-3-1 E.pdf",
+        "data\\raw\\marking_schema\\2025\\Social Science\\087 Social Science (English Medium)\\X_087_Social Science_MS 32-4-1 E.pdf",
+        "data\\raw\\marking_schema\\2025\\Social Science\\087 Social Science (English Medium)\\X_087_Social Science_MS 32-5-1 E.pdf",
+        "data\\raw\\marking_schema\\2025\\Social Science\\087 Social Science (English Medium)\\X_087_Social Science_MS 32-6-1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2025\\Science\\31-1-1_Science.pdf",
+        "data\\raw\\question_paper\\2025\\Science\\31-2-1_Science.pdf",
+        "data\\raw\\question_paper\\2025\\Science\\31-3-1_Science.pdf",
+        "data\\raw\\question_paper\\2025\\Science\\31-4-1_Science.pdf",
+        "data\\raw\\question_paper\\2025\\Science\\31-5-1_Science.pdf",
+        "data\\raw\\question_paper\\2025\\Science\\31-6-1_Science.pdf",
+        "data\\raw\\question_paper\\2025\\Social_Science\\32-1-1_Social Science.pdf",
+        "data\\raw\\question_paper\\2025\\Social_Science\\32-2-1_Social Science.pdf",
+        "data\\raw\\question_paper\\2025\\Social_Science\\32-3-1_Social Science.pdf",
+        "data\\raw\\question_paper\\2025\\Social_Science\\32-4-1_Social Science.pdf",
+        "data\\raw\\question_paper\\2025\\Social_Science\\32-5-1_Social Science.pdf",
+        "data\\raw\\question_paper\\2025\\Social_Science\\32-6-1_Social Science.pdf"
+      ]
+    },
+    "H020": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SCIENCE\\31_2_1_Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_1_1 SOCIAL SCIENCE.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_2_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_6_1 Social Science.pdf"
+      ]
+    },
+    "H021": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_1_1 SOCIAL SCIENCE.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_2_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_6_1 Social Science.pdf"
+      ]
+    },
+    "H022": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf"
+      ]
+    },
+    "H023": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf"
+      ]
+    },
+    "H024": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_1_1_.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_2_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_3_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_4_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_5_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_6_1.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-1-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-2-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-3-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-4-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-5-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-6-1_English Language and Literature.pdf"
+      ]
+    },
+    "H025": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285A 2-4-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285B 2-5-1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_5_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-5-1 ENGLISH L_L.pdf"
+      ]
+    },
+    "H026": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_1_1_.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_2_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_3_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_4_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_5_1.pdf",
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_6_1.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-1-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-2-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-3-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-4-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-5-1_English Language and Literature.pdf",
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-6-1_English Language and Literature.pdf"
+      ]
+    },
+    "H027": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H028": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H029": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-1-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-2-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-4-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-5-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-6-1 Mathematics 2022-23.pdf"
+      ],
+      "question_paper": []
+    },
+    "H030": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SCIENCE\\31_2_1_Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_1_1 SOCIAL SCIENCE.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_2_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_6_1 Social Science.pdf"
+      ]
+    },
+    "H031": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_4_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SCIENCE\\31_4_1_ Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf"
+      ]
+    },
+    "H032": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_5_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SCIENCE\\31_5_1_Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf"
+      ]
+    },
+    "H033": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf"
+      ]
+    },
+    "H034": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf"
+      ]
+    },
+    "H035": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf"
+      ]
+    },
+    "H036": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280A 2-1-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280B 2-2-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280C 2-6-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285A 2-4-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285B 2-5-1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\Science(MS) Set 1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\Science(X) _31_6_MS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_4_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_5_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-1-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-2-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-4-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-5-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-6-1 ENGLISH L_L.pdf"
+      ]
+    },
+    "H037": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280C 2-6-1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\Science(X) _31_6_MS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_4_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_5_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-6-1 ENGLISH L_L.pdf"
+      ]
+    },
+    "H038": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2022\\English_Language_&_Literature\\X_184_MS211.pdf",
+        "data\\raw\\marking_schema\\2022\\English_Language_&_Literature\\X_184_MS221.pdf",
+        "data\\raw\\marking_schema\\2022\\English_Language_&_Literature\\X_184_MS231.pdf",
+        "data\\raw\\marking_schema\\2022\\English_Language_&_Literature\\X_184_MS241.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2022\\English_&_Lit\\2-4-1 (English L & L).pdf"
+      ]
+    },
+    "H039": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-5-1 Mathematics 2022-23.pdf"
+      ],
+      "question_paper": []
+    },
+    "H040": {
+      "marking_scheme": [],
+      "question_paper": []
+    },
+    "H041": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-1-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-2-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-4-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-5-1 Mathematics 2022-23.pdf",
+        "data\\raw\\marking_schema\\2023\\Maths_Standard\\MS 041_30-6-1 Mathematics 2022-23.pdf"
+      ],
+      "question_paper": []
+    },
+    "H042": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2022\\science\\X_086_31_1_MS_UNSIGNED (3).pdf",
+        "data\\raw\\marking_schema\\2022\\science\\X_086_31_2_MS UNSIGNED (1).pdf",
+        "data\\raw\\marking_schema\\2022\\science\\X_086_31_3_MS_UNSIGNED (1).pdf",
+        "data\\raw\\marking_schema\\2022\\science\\X_086_31_4_MS_UNSIGNED.pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32-2-1_Social Science (14.05.2022) (1).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_1_1_Social Science (14.05.2022).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_3_1_Social Science [27-05-22].pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_4_1_Social Science (14.05.2022).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2022\\Science\\31-1-1 Science.pdf",
+        "data\\raw\\question_paper\\2022\\Science\\31-2-1 Science.pdf",
+        "data\\raw\\question_paper\\2022\\Science\\31-3-1 Science.pdf",
+        "data\\raw\\question_paper\\2022\\Science\\31-4-1 Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-1-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-2-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-3-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-4-1 Social Science.pdf"
+      ]
+    },
+    "H043": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SCIENCE\\31_2_1_Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_1_1 SOCIAL SCIENCE.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_2_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_6_1 Social Science.pdf"
+      ]
+    },
+    "H044": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_4_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SCIENCE\\31_4_1_ Science.pdf",
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_4_1 Social Science.pdf"
+      ]
+    },
+    "H045": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf"
+      ]
+    },
+    "H046": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\SOCIAL_SCIENCE\\32_5_1 Social Science.pdf"
+      ]
+    },
+    "H047": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2022\\social science\\087_32-2-1_Social Science (14.05.2022) (1).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_1_1_Social Science (14.05.2022).pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_3_1_Social Science [27-05-22].pdf",
+        "data\\raw\\marking_schema\\2022\\social science\\087_32_4_1_Social Science (14.05.2022).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2022\\Social Science\\32-1-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-2-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-3-1 Social Science.pdf",
+        "data\\raw\\question_paper\\2022\\Social Science\\32-4-1 Social Science.pdf"
+      ]
+    },
+    "H048": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2024\\English_Language_Lit\\2-5-1.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2024\\ENGLISH_L&L\\2_5_1_English L & L.pdf"
+      ]
+    },
+    "H049": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2025\\English\\X_184_English Language & Litt._MS_2_3_1.pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2025\\English_Language_and_Literature\\2-3-1_English Language and Literature.pdf"
+      ]
+    },
+    "H050": {
+      "marking_scheme": [
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280A 2-1-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280B 2-2-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0280C 2-6-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285A 2-4-1.pdf",
+        "data\\raw\\marking_schema\\2023\\English Language _ Literature\\J0285B 2-5-1.pdf",
+        "data\\raw\\marking_schema\\2023\\Science_English_Medium\\X_086_31_2_MS_UNSIGNED_ALL SETS.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-1-1   FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-2-1 MARKING SCHEME- 2023- FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32-4-1 MARKING SCHEME 2023 FINAL.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_5_1 E.pdf",
+        "data\\raw\\marking_schema\\2023\\Social_Science_English_Medium\\32_6_1_MARKING SCHEME 2023 FINAL (2).pdf"
+      ],
+      "question_paper": [
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-1-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-2-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-4-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-5-1 ENGLISH L_L.pdf",
+        "data\\raw\\question_paper\\2023\\English_Language_Literature\\2-6-1 ENGLISH L_L.pdf"
+      ]
+    }
+  },
+  "exclusions": [
+    "mcq",
+    "assertion_reason",
+    "diagram-dependent",
+    "non-success answers"
+  ]
+}

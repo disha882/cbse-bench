@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-maths-s4-q34",
+    "job": "e0e953fbb1ba09fa2b0c1d39f52e7e5d08a70e1e9b4564b0b6f1d70672638697",
+    "candidate": "67446719a9336c62807876b9849b86bba4f7442e53c7480e0b0af65b207b3f4e",
+    "prompt_sha256": "c9d3dc1c51eed0e614f4e3739d012d5b60e00a03e5ebbc544da173b10dbbd4ef",
+    "request": "891e3ba21c04b0bdbe61c23fdb50b8fadbc043d8c1b78041fcefe23250a0ba44",
+    "reserved": 5877,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q34",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Correct figure",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No figure/diagram provided, only variable definitions"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 45^\\circ = 1 = \\frac{60}{GT} \\implies GT = 60 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "tan45=1=60/x giving x=60 m"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Also, \\tan 30^\\circ = \\frac{1}{\\sqrt{3}} = \\frac{KS}{SR} \\implies KS = 20\\sqrt{3} m \\text{ or } 34.6 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "tan30=1/\u221a3 gives 60\u2212h=20\u221a3 m"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Hence, TR = (60 \u2013 20\\sqrt{3}) m = 60 \u2013 34.6 = 25.4 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "h=60\u221234.6=25.4 m"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Also, \\sin 30^\\circ = \\frac{1}{2} = \\frac{KS}{KR} = \\frac{20\\sqrt{3}}{KR} \\implies KR = 40\\sqrt{3} = 69.2 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "sin30=1/2=20\u221a3/L gives L=40\u221a3"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore Length of the string = 69.2 m and height of roof from the ground = 25.4 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "String 69.2 m and roof height 25.4 m stated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1917,
+      "completion_tokens": 319,
+      "total_tokens": 2236,
+      "cost": 0.000193828,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 24,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000193828,
+      "gateway_cost": 0.000193828
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:28:10Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No figure/diagram provided, only variable definitions\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"tan45=1=60/x giving x=60 m\",\"evidence\":\"$$1 = \\\\frac{60}{x}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"tan30=1/\u221a3 gives 60\u2212h=20\u221a3 m\",\"evidence\":\"$$60 - h = 20\\\\sqrt{3}$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"h=60\u221234.6=25.4 m\",\"evidence\":\"$$h = 25.4\\\\text{ m}$$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"sin30=1/2=20\u221a3/L gives L=40\u221a3\",\"evidence\":\"$$L = 40\\\\sqrt{3}$$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"String 69.2 m and roof height 25.4 m stated\",\"evidence\":\"Length of the string = $69.2\\\\text{ m}$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4c8a10e2015a6e59b305f5142dafdfe8ef31de05d9bb9483dafd8bbd1cd923e6",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d9196b31f7c75eecd111964fa1cafe9e17502bc906e5df308cce8f96ef288077",
+      "answer_sha256": "e0364537574629809f156679ad4136f350a326e97a1aa3918f0f2ccf256bb868",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "891e3ba21c04b0bdbe61c23fdb50b8fadbc043d8c1b78041fcefe23250a0ba44",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "850d326aa1e64c9a607f067d08e6eb14f2db2539240a65171e6042689e11eeec"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM77HE9VE1JM2D7XDW4XDH2",
+    "object": "chat.completion",
+    "created": 1798122490,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No figure/diagram provided, only variable definitions\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"tan45=1=60/x giving x=60 m\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"tan30=1/\u221a3 gives 60\u2212h=20\u221a3 m\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"h=60\u221234.6=25.4 m\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0027\",\"reason\":\"sin30=1/2=20\u221a3/L gives L=40\u221a3\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0032\",\"reason\":\"String 69.2 m and roof height 25.4 m stated\"}]}]}",
+          "reasoning": "Item 0: figure \u2014 no figure drawn, only variables. Not awarded. Items 1\u20135 all present.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: figure \u2014 no figure drawn, only variables. Not awarded. Items 1\u20135 all present.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122489321,
+                        "endTime": 1798122490909,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c545848478e8281e31c8fbbe5fcfb992",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000193828",
+              "marketCost": "0.000193828",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000193828",
+              "inferenceCost": "0.000193828",
+              "inputInferenceCost": "0.000124605",
+              "outputInferenceCost": "0.000069223",
+              "generationId": "gen_01MAM77HE9VE1JM2D7XDW4XDH2"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1917,
+      "completion_tokens": 319,
+      "total_tokens": 2236,
+      "cost": 0.000193828,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 24,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000193828,
+      "gateway_cost": 0.000193828
+    },
+    "system_fingerprint": "fp_l80ert1zeg",
+    "generationId": "gen_01MAM77HE9VE1JM2D7XDW4XDH2"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-maths-s5-q29",
+    "job": "e73845f512af7439fabb861a176bd5e7c9db8c316b35078eb4347bac8b497de0",
+    "candidate": "39137aa7059fbf57b758e9534cf992588e2167bfac8c4165ce79745896d9061b",
+    "prompt_sha256": "3dfdd0a0120349c94a15aaabc8ff37b1313bbc9003c239841d1eeba7ba6fb4cd",
+    "request": "e2af32889f71f754e133b753e1f098e30f18d4989703936751a12aa029512340",
+    "reserved": 5668,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s5-q29",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Let centre be O(2,1) \\implies OA = OB",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States OA = OB with centre O(2,1)"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\sqrt{(5-2)^2 + (6-1)^2} = \\sqrt{(-3-2)^2 + (K-1)^2} \\implies 9 = (K-1)^2 \\implies K = -2, 4",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equates distances, (K-1)^2=9, K=4,-2"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "For K = -2, AB = \\sqrt{128} \\text{ or } 8\\sqrt{2}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "K=-2 gives AB=8\u221a2"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "For K = 4, AB = \\sqrt{68} \\text{ or } 2\\sqrt{17}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "K=4 gives AB=2\u221a17"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "AP: PB = 3: 2, Coordinates of P = \\left(\\frac{12-2}{5}, \\frac{-9+14}{5}\\right) = (2,1)",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Substituting x = 2 and y = 1 in the given equation L.H.S. = x - 3y = 2 - 3(1) = -1 = R.H.S. \\therefore P lies on the given line",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "PA = \\sqrt{(2+1)^2 + (1-7)^2} = \\sqrt{45} \\text{ or } 3\\sqrt{5}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "PB = \\sqrt{(2-4)^2 + (1+3)^2} = \\sqrt{20} \\text{ or } 2\\sqrt{5}",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1757,
+      "completion_tokens": 348,
+      "total_tokens": 2105,
+      "cost": 0.000189721,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189721,
+      "gateway_cost": 0.000189721
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:02:50Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States OA = OB with centre O(2,1)\",\"evidence\":\"Since $B(-3,K)$ lies on the circle, $OB = OA$:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equates distances, (K-1)^2=9, K=4,-2\",\"evidence\":\"$$(K-1)^2 = 9 \\\\implies K-1 = \\\\pm 3$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"K=-2 gives AB=8\u221a2\",\"evidence\":\"$$AB = \\\\sqrt{(5+3)^2+(6+2)^2} = \\\\sqrt{64+64} = \\\\sqrt{128} = 8\\\\sqrt{2}$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"K=4 gives AB=2\u221a17\",\"evidence\":\"$$AB = \\\\sqrt{(5+3)^2+(6-4)^2} = \\\\sqrt{64+4} = \\\\sqrt{68} = 2\\\\sqrt{17}$$\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 97,
+          "end": 143,
+          "quote": "Since $B(-3,K)$ lies on the circle, $OB = OA$:"
+        },
+        {
+          "start": 204,
+          "end": 240,
+          "quote": "$$(K-1)^2 = 9 \\implies K-1 = \\pm 3$$"
+        },
+        {
+          "start": 315,
+          "end": 385,
+          "quote": "$$AB = \\sqrt{(5+3)^2+(6-4)^2} = \\sqrt{64+4} = \\sqrt{68} = 2\\sqrt{17}$$"
+        },
+        {
+          "start": 410,
+          "end": 481,
+          "quote": "$$AB = \\sqrt{(5+3)^2+(6+2)^2} = \\sqrt{64+64} = \\sqrt{128} = 8\\sqrt{2}$$"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4f5ae9bb0dc87e2d01277be82fa0ce24be1c0e4638a7308faca478550c3be188",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "535852d029e07707d8130b4c75e79248753a2591ca8c31ba2a03db8e446ae9ed",
+      "answer_sha256": "2ab2067a51735acabb724e0e72e8a17da7b3e46db1e6076037bfafcfa0f9e2bc",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "e2af32889f71f754e133b753e1f098e30f18d4989703936751a12aa029512340",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "7a6ecd1fe6d8c7137123ae5499424818764d42c30c0e42c171debd34d19866da"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMG2PN51RT7Q3VN74832BR8",
+    "object": "chat.completion",
+    "created": 1798131771,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States OA = OB with centre O(2,1)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Equates distances, (K-1)^2=9, K=4,-2\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"K=-2 gives AB=8\u221a2\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"K=4 gives AB=2\u221a17\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR part (b) not attempted\"}]}]}",
+          "reasoning": "All steps (a) present.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps (a) present.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798131767992,
+                        "endTime": 1798131771358,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "1aeacdbfe6933108cf0270b101eb2f72",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000189721",
+              "marketCost": "0.000189721",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000189721",
+              "inferenceCost": "0.000189721",
+              "inputInferenceCost": "0.000114205",
+              "outputInferenceCost": "0.000075516",
+              "generationId": "gen_01MAMG2PN51RT7Q3VN74832BR8"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1757,
+      "completion_tokens": 348,
+      "total_tokens": 2105,
+      "cost": 0.000189721,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189721,
+      "gateway_cost": 0.000189721
+    },
+    "system_fingerprint": "fp_dkdtsee5h3",
+    "generationId": "gen_01MAMG2PN51RT7Q3VN74832BR8"
+  }
+}

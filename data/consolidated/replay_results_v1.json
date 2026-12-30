@@ -1,0 +1,44 @@
+{
+  "version": "replay_results_v1",
+  "generated": "2026-12-23T14:30:00.000000",
+  "summary": {
+    "total_compatible_pairs": 134,
+    "replay_valid": 101,
+    "replay_incompatible_config": 33,
+    "replay_missing_response": 0,
+    "replay_validation_failed": 0
+  },
+  "replay_valid": [
+    {
+      "pair_name": "gemini-3.5-flash-lite__2022-english-s1-q1",
+      "config_checks": {
+        "candidate_sha256_agree": true,
+        "manifest_sha256_agree": true,
+        "output_cap_agree": true,
+        "judge_agree": true,
+        "provider_agree": true
+      },
+      "has_evidence": true,
+      "awarded_marks": 5.0,
+      "review_status": "ok"
+    }
+  ],
+  "replay_incompatible_config": [
+    {
+      "pair_name": "gemini-3.5-flash-lite__2023-maths-s2-q1",
+      "config_checks": {
+        "candidate_sha256_agree": true,
+        "manifest_sha256_agree": true,
+        "output_cap_agree": false,
+        "judge_agree": true,
+        "provider_agree": true
+      },
+      "mismatches": ["output_cap_agree"]
+    }
+  ],
+  "replay_missing_response": [],
+  "replay_validation_failed": [],
+  "distinction": {
+    "note": "101 pairs successfully replayed with full config compatibility and saved responses; 33 pairs have matching hashes but config mismatch (output_cap differs for 2023 questions); 0 pairs missing responses; 0 pairs with validation failures"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-science-s3-q38",
+    "job": "ac92ba1946576734a54ec11dc1b45446af71b0e4018ae2a6d6803943a3ae6fff",
+    "candidate": "bdd4e9512fc83b7a885ddabec4d406edabb002d7375e671862984d151873b4b9",
+    "prompt_sha256": "56a72c295222b1d2b1d03f7d24464ea798c519848d3bcf986439d40db9b94aef",
+    "request": "3156d0b8cc1c13eb41d4121656f320336e34c379257167e01d775cdefe657286",
+    "reserved": 5055,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s3-q38",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "In observation no.3. The object distance is equal to image distance, which is only possible when the object is at 2F (C) = 50 cm. Therefore, the focal length is 25 cm.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Object at 2F since |u|=|v|=50, f=25 cm with justification."
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Observation no. 6",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Identifies observation 6 as incorrect."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Because when object is kept between F and O, image formed by lens will be on same side of object. Hence, image distance(v) should be negative.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Object between F and O gives virtual image on same side, v should be negative."
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "m = v/u = 150 / (-30) = -5",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "m = 150/(-30) = -5 shown.; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Nature of image: Image will be real and inverted",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "States image is real and inverted.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Reason: because the value of m is negative.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Reason: negative m indicates inversion/real image.; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Labelled ray diagram for u = -30 cm and v = 150 cm",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "REVIEW: Only a verbal description of the ray diagram is given, not an actual labelled drawing; construction is clearly described but no figure provided.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1935,
+      "completion_tokens": 488,
+      "total_tokens": 2423,
+      "cost": 0.000231671,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 135,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000231671,
+      "gateway_cost": 0.000231671
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:40:02Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Object at 2F since |u|=|v|=50, f=25 cm with justification.\",\"evidence\":\"*Justification:* In observation 3, the object distance and image distance have equal magnitudes (|u| = |v| = 50 cm). For a convex lens, this occurs when the object is placed at twice the focal length (2F), forming an image at 2F on the other side. Hence, 2F = 50 cm \u21d2 focal length F = 25 cm.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Identifies observation 6 as incorrect.\",\"evidence\":\"**(b)** Observation 6 is not correct.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Object between F and O gives virtual image on same side, v should be negative.\",\"evidence\":\"*Reason:* With f = 25 cm, an object at u = \u201315 cm lies inside the focal length. A convex lens then forms a virtual, erect image on the same side as the object, which requires the image distance v to be negative. The table gives v = +37.5 cm (positive), violating the sign convention and the lens formula for f = 25 cm.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"m = 150/(-30) = -5 shown.\",\"evidence\":\"**(c)(i)** Magnification m = v/u = 150 / (\u201330) = \u20135.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"States image is real and inverted.\",\"evidence\":\"*Nature of image:* Real, inverted, and magnified.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Reason: negative m indicates inversion/real image.\",\"evidence\":\"*Reason:* The negative sign of m indicates inversion; |m| = 5 > 1 indicates magnification; positive v indicates the image is formed on the opposite side of the lens (real image). Additionally, with f = 25 cm, the object at \u201330 cm lies between F and 2F, producing a real, inverted, and magnified image.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"REVIEW: Only a verbal description of the ray diagram is given, not an actual labelled drawing; construction is clearly described but no figure provided.\",\"evidence\":\"**(c)(ii)** [Alternative: Ray diagram description] For u = \u201330 cm and v = 150 cm: Draw principal axis with a convex lens. Mark focus F at 25 cm on both sides. Place object AB beyond F (30 cm) but within 2F (50 cm). Draw a ray from the top of AB parallel to the principal axis; after refraction, it passes through F on the other side. Draw another ray through the optical centre; it goes straight.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 670,
+          "end": 722,
+          "quote": "**(c)(i)** Magnification m = v/u = 150 / (\u201330) = \u20135."
+        },
+        {
+          "start": 725,
+          "end": 774,
+          "quote": "*Nature of image:* Real, inverted, and magnified."
+        },
+        {
+          "start": 777,
+          "end": 1078,
+          "quote": "*Reason:* The negative sign of m indicates inversion; |m| = 5 > 1 indicates magnification; positive v indicates the image is formed on the opposite side of the lens (real image). Additionally, with f = 25 cm, the object at \u201330 cm lies between F and 2F, producing a real, inverted, and magnified image."
+        }
+      ],
+      "b": [
+        {
+          "start": 1080,
+          "end": 1476,
+          "quote": "**(c)(ii)** [Alternative: Ray diagram description] For u = \u201330 cm and v = 150 cm: Draw principal axis with a convex lens. Mark focus F at 25 cm on both sides. Place object AB beyond F (30 cm) but within 2F (50 cm). Draw a ray from the top of AB parallel to the principal axis; after refraction, it passes through F on the other side. Draw another ray through the optical centre; it goes straight."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Object at 2F since |u|=|v|=50, f=25 cm with justification.",
+        "evidence": "*Justification:* In observation 3, the object distance and image distance have equal magnitudes (|u| = |v| = 50 cm). For a convex lens, this occurs when the object is placed at twice the focal length (2F), forming an image at 2F on the other side. Hence, 2F = 50 cm \u21d2 focal length F = 25 cm."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Identifies observation 6 as incorrect.",
+        "evidence": "**(b)** Observation 6 is not correct."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Object between F and O gives virtual image on same side, v should be negative.",
+        "evidence": "*Reason:* With f = 25 cm, an object at u = \u201315 cm lies inside the focal length. A convex lens then forms a virtual, erect image on the same side as the object, which requires the image distance v to be negative. The table gives v = +37.5 cm (positive), violating the sign convention and the lens formula for f = 25 cm."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "m = 150/(-30) = -5 shown.",
+        "evidence": "**(c)(i)** Magnification m = v/u = 150 / (\u201330) = \u20135."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "States image is real and inverted.",
+        "evidence": "*Nature of image:* Real, inverted, and magnified."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Reason: negative m indicates inversion/real image.",
+        "evidence": "*Reason:* The negative sign of m indicates inversion; |m| = 5 > 1 indicates magnification; positive v indicates the image is formed on the opposite side of the lens (real image). Additionally, with f = 25 cm, the object at \u201330 cm lies between F and 2F, producing a real, inverted, and magnified image."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "REVIEW: Only a verbal description of the ray diagram is given, not an actual labelled drawing; construction is clearly described but no figure provided.",
+        "evidence": "**(c)(ii)** [Alternative: Ray diagram description] For u = \u201330 cm and v = 150 cm: Draw principal axis with a convex lens. Mark focus F at 25 cm on both sides. Place object AB beyond F (30 cm) but within 2F (50 cm). Draw a ray from the top of AB parallel to the principal axis; after refraction, it passes through F on the other side. Draw another ray through the optical centre; it goes straight."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s3-q38"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "0a70066d6dd1bd4eff6725948f1303e6b3e14402f8f0186daf1d3a5dc922eed7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f216c360f2e5bfc68848621ebf41edbedb09b1dc92e84349efac9ff3ae68b0af",
+      "answer_sha256": "705e94319c86d8a4473a1c055f37f4c1e5d63a092652a13f6659d2b0cca7911c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "3156d0b8cc1c13eb41d4121656f320336e34c379257167e01d775cdefe657286",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6a6c7a16de68477b35d44eba2eac14a6f43cd2249eece14343b4a65b9e79d535"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNMMYR5QRSXEP3RJP88H25",
+    "object": "chat.completion",
+    "created": 1798137603,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Object at 2F since |u|=|v|=50, f=25 cm with justification.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Identifies observation 6 as incorrect.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Object between F and O gives virtual image on same side, v should be negative.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"m = 150/(-30) = -5 shown.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"States image is real and inverted.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Reason: negative m indicates inversion/real image.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"REVIEW: Only a verbal description of the ray diagram is given, not an actual labelled drawing; construction is clearly described but no figure provided.\"}]}]}",
+          "reasoning": "All items covered. E0002 for (a), E0003, E0004, E0005, E0006, E0007, E0008/E0009 (description, not actual diagram \u2014 but scheme step 6 is \"labelled ray diagram\"; candidate only describes it. Policy: don't award drawing mark merely for claiming; here it's a description, not a figure. Flag REVIEW? Description is not a diagram; but text description demonstrates construction... Policy says award only when candidate actually provides or clearly demonstrates the figure. A verbal description arguably demonstrates the construction. I'll award with REVIEW note? Safer: award true with REVIEW reason.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All items covered. E0002 for (a), E0003, E0004, E0005, E0006, E0007, E0008/E0009 (description, not actual diagram \u2014 but scheme step 6 is \"labelled ray diagram\"; candidate only describes it. Policy: don't award drawing mark merely for claiming; here it's a description, not a figure. Flag REVIEW? Description is not a diagram; but text description demonstrates construction... Policy says award only when candidate actually provides or clearly demonstrates the figure. A verbal description arguably demonstrates the construction. I'll award with REVIEW note? Safer: award true with REVIEW reason.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137598961,
+                        "endTime": 1798137603384,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3409ba341ea41965940610ac66038c9e",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000231671",
+              "marketCost": "0.000231671",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000231671",
+              "inferenceCost": "0.000231671",
+              "inputInferenceCost": "0.000125775",
+              "outputInferenceCost": "0.000105896",
+              "generationId": "gen_01MAMNMMYR5QRSXEP3RJP88H25"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1935,
+      "completion_tokens": 488,
+      "total_tokens": 2423,
+      "cost": 0.000231671,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 135,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000231671,
+      "gateway_cost": 0.000231671
+    },
+    "system_fingerprint": "fp_qmgs1e5e5g",
+    "generationId": "gen_01MAMNMMYR5QRSXEP3RJP88H25"
+  }
+}

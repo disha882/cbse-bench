@@ -1,0 +1,232 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-science-s2-q14",
+    "job": "740a9bfb8beb8706b161b750f212ca3827d78d8ced121e0d4d5e4ab1ebad8f39",
+    "candidate": "5e9278640c1fe399b5b34462cc289f3d620d720f067d2f7f26be559584988db4",
+    "prompt_sha256": "c090287d4240c7d15eb0f5001d9085dac8c5a5122699b41fdace30ba32f2385d",
+    "request": "bb30f633b2c545e1c1123c1a96758b28430b420b2eefb1f6b9177eec8d84542a",
+    "reserved": 5503,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q14",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "In a few reptiles, the temperature at which fertilised eggs are kept determine whether the animal developing from the eggs will be male or female.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Temperature-dependent sex determination stated; examples turtles/crocodiles are reptiles"
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "",
+        "step": "In snails, individuals can change sex.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Second example (turtles/crocodiles) both reptiles; snails changing sex not given"
+      },
+      {
+        "step_index": 2,
+        "part": "b",
+        "choice": "",
+        "step": "Male has a mismatched pair i.e, \u2018XY\u2019 chromosomes while Female has a perfect pair i.e. \u2018XX\u2019 chromosomes.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Male XY mismatched, female XX perfect pair correctly differentiated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1216,
+      "completion_tokens": 197,
+      "total_tokens": 1413,
+      "cost": 0.000121789,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000121789,
+      "gateway_cost": 0.000121789
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:31:05Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Temperature-dependent sex determination stated; examples turtles/crocodiles are reptiles\",\"evidence\":\"(a) In some animals, the sex of the offspring is determined by environmental factors (such as temperature during incubation) rather than by genes.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Second example (turtles/crocodiles) both reptiles; snails changing sex not given\",\"evidence\":\"1. Turtles\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Male XY mismatched, female XX perfect pair correctly differentiated\",\"evidence\":\"| **Sex Chromosomes** | Two identical chromosomes (**XX**) | Two different chromosomes (**XY**) |\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No additional relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f5335d6c00782015d5524f980f14e7905c0e1bc25624019c4251fec2d24548bb",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "203e5163f691d6349669165c5f90e1ffb1ccaa3c48d7e3aab5831a4d0b5b223c",
+      "answer_sha256": "817ffb0fefa590b9806e9fb4a4bac2d7b3834ec96293fa8297034936e0d11c30",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "bb30f633b2c545e1c1123c1a96758b28430b420b2eefb1f6b9177eec8d84542a",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f99140a5b6d10538b61572265d19960514fc75a07041766af634efb1d0ad76b7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7CWM8W7BWK6C3MAFB6NTB",
+    "object": "chat.completion",
+    "created": 1798122666,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Temperature-dependent sex determination stated; examples turtles/crocodiles are reptiles\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Second example (turtles/crocodiles) both reptiles; snails changing sex not given\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Male XY mismatched, female XX perfect pair correctly differentiated\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond scheme\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122664605,
+                        "endTime": 1798122666597,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3962761388d4409d922a956343182c4c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000121789",
+              "marketCost": "0.000121789",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000121789",
+              "inferenceCost": "0.000121789",
+              "inputInferenceCost": "0.00007904",
+              "outputInferenceCost": "0.000042749",
+              "generationId": "gen_01MAM7CWM8W7BWK6C3MAFB6NTB"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1216,
+      "completion_tokens": 197,
+      "total_tokens": 1413,
+      "cost": 0.000121789,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000121789,
+      "gateway_cost": 0.000121789
+    },
+    "system_fingerprint": "fp_946accc0r5",
+    "generationId": "gen_01MAM7CWM8W7BWK6C3MAFB6NTB"
+  }
+}

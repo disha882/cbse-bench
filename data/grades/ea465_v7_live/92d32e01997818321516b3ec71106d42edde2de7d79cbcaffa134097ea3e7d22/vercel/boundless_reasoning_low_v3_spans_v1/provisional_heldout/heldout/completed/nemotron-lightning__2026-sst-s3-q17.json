@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-sst-s3-q17",
+    "job": "8edc104410af11cc4e754acf5bc1abf8c72043f3aaae180659f29556711f69de",
+    "candidate": "766e82df597fcda534aff4168d86191a1c56a6c90b0460695bed2b4b87791141",
+    "prompt_sha256": "14e450d785a7c785794da3dbbd93369e95b57d140ba1ebbb0274bd4253e48e8a",
+    "request": "aab6aef40e5ac597873855a2c6e39c50476edd0d3bfd6e59197eba8e1646dd1f",
+    "reserved": 5001,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q17",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "17.1",
+        "choice": "",
+        "step": "To maintain ecological balance",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Preventing environmental degradation/restoring ecosystems is equivalent to maintaining ecological balance."
+      },
+      {
+        "step_index": 1,
+        "part": "17.1",
+        "choice": "",
+        "step": "To conserve wildlife.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Wildlife conservation not mentioned."
+      },
+      {
+        "step_index": 2,
+        "part": "17.2",
+        "choice": "",
+        "step": "Degraded Forest.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly states degraded forests are protected under JFM."
+      },
+      {
+        "step_index": 3,
+        "part": "17.3",
+        "choice": "",
+        "step": "In India, forests are home to some of the traditional communities.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Point about traditional communities not made."
+      },
+      {
+        "step_index": 4,
+        "part": "17.3",
+        "choice": "",
+        "step": "The inhabitants of five villages in the Alwar district of Rajasthan have declared 1200 hectares of forests as 'Bhairavodev Dakav Sonchuri' declaring their own set of rules and regulations.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Alwar district/Bhairavodev Dakav Sonchuri example not given."
+      },
+      {
+        "step_index": 5,
+        "part": "17.3",
+        "choice": "",
+        "step": "Local communities and the government can join hands in the conservation of forest.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Village institutions undertaking protection on forest department land shows communities and government joining hands."
+      },
+      {
+        "step_index": 6,
+        "part": "17.3",
+        "choice": "",
+        "step": "Local communities can suggest methods of forest conservation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Suggesting conservation methods not stated."
+      },
+      {
+        "step_index": 7,
+        "part": "17.3",
+        "choice": "",
+        "step": "Local communities can organize protests and movements to sensitize public about the need of forest conservation viz. Chipko and Navdanya movement.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Protests/movements like Chipko not mentioned."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1635,
+      "completion_tokens": 526,
+      "total_tokens": 2161,
+      "cost": 0.000220417,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 138,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000220417,
+      "gateway_cost": 0.000220417
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:48:01Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Preventing environmental degradation/restoring ecosystems is equivalent to maintaining ecological balance.\",\"evidence\":\"(17.1) Forests are conserved to prevent environmental degradation and restore ecosystems; their protection is necessary for sustainable natural resource management, as highlighted by the need for community involvement in combating destruction.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Wildlife conservation not mentioned.\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correctly states degraded forests are protected under JFM.\",\"evidence\":\"(17.2) Degraded forests (or degraded forest land) managed by the forest department are protected under the Joint Forest Management programme.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Point about traditional communities not made.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Alwar district/Bhairavodev Dakav Sonchuri example not given.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Village institutions undertaking protection on forest department land shows communities and government joining hands.\",\"evidence\":\"(17.3) Local communities form village institutions, undertake protection activities on degraded forest land, and receive intermediary benefits such as non-timber forest products and a share in harvested timber, incentivizing their role in conservation.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Suggesting conservation methods not stated.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Protests/movements like Chipko not mentioned.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond credited ones.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q17"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f219fd75f4c2870b2bd9a90623baf10b9dfededc24cb2c4450e6cc95e2c2ab45",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a8c1a688c74aee832e014ff8001e3662a5b58ac7f514dd823342eb99bb3aab16",
+      "answer_sha256": "9d9fb1b745d747b09c0c2c5ee84c2289c2f0bc107cc2b2cacf05343ab66e3873",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "aab6aef40e5ac597873855a2c6e39c50476edd0d3bfd6e59197eba8e1646dd1f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "3aa6273005a9ded53a8caac7e8c8ff796d60026cdf3e96c623d5f36b52f38be6"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMP398YBBM25QF1GA486T9P",
+    "object": "chat.completion",
+    "created": 1798138082,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Preventing environmental degradation/restoring ecosystems is equivalent to maintaining ecological balance.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Wildlife conservation not mentioned.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Correctly states degraded forests are protected under JFM.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Point about traditional communities not made.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Alwar district/Bhairavodev Dakav Sonchuri example not given.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Village institutions undertaking protection on forest department land shows communities and government joining hands.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Suggesting conservation methods not stated.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Protests/movements like Chipko not mentioned.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond credited ones.\"}]}]}",
+          "reasoning": "17.1: E0001 mentions ecological balance? \"prevent environmental degradation and restore ecosystems\" \u2014 equivalent to ecological balance. Award item 0. Item 1 wildlife not mentioned \u2014 not attempted.\n17.2: E0002 degraded forest \u2014 award item 2.\n17.3: E0003 covers protection activities \u2014 matches item 5? \"Local communities and government join hands\" \u2014 village institutions undertaking protection on forest dept land \u2248 item 5. Award item 5. Item 6? Not really. Cap 2, any 2 \u2014 only one point. Award item 5 only. Items 3,4,6,7,8 not awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "17.1: E0001 mentions ecological balance? \"prevent environmental degradation and restore ecosystems\" \u2014 equivalent to ecological balance. Award item 0. Item 1 wildlife not mentioned \u2014 not attempted.\n17.2: E0002 degraded forest \u2014 award item 2.\n17.3: E0003 covers protection activities \u2014 matches item 5? \"Local communities and government join hands\" \u2014 village institutions undertaking protection on forest dept land \u2248 item 5. Award item 5. Item 6? Not really. Cap 2, any 2 \u2014 only one point. Award item 5 only. Items 3,4,6,7,8 not awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798138078525,
+                        "endTime": 1798138082394,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c80a5ee561e171a22ac551c247505aed",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000220417",
+              "marketCost": "0.000220417",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000220417",
+              "inferenceCost": "0.000220417",
+              "inputInferenceCost": "0.000106275",
+              "outputInferenceCost": "0.000114142",
+              "generationId": "gen_01MAMP398YBBM25QF1GA486T9P"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1635,
+      "completion_tokens": 526,
+      "total_tokens": 2161,
+      "cost": 0.000220417,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 138,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000220417,
+      "gateway_cost": 0.000220417
+    },
+    "system_fingerprint": "fp_pzezplbrfj",
+    "generationId": "gen_01MAMP398YBBM25QF1GA486T9P"
+  }
+}

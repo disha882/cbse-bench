@@ -1,0 +1,57 @@
+{
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "base_url": null,
+  "api_key_env": null,
+  "mock": false,
+  "pilot": false,
+  "limit": null,
+  "benchmark": "data\\benchmark\\v2\\benchmark.jsonl",
+  "benchmark_hash": "5247e3847c864df780bef91b5499f6fa57d43bbf24617e599544d474304a5c70",
+  "started_at": "2026-12-11T04:22:21.159795+00:00",
+  "max_output_tokens": 4096,
+  "max_retries": 3,
+  "temperature": 0.0,
+  "reasoning_effort": "low",
+  "generation_config": {
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "temperature": 0.0,
+    "max_output_tokens": 4096,
+    "reasoning_effort": "low",
+    "base_url": null
+  },
+  "zero_budget": true,
+  "track_usage_only": true,
+  "quota_limits": null,
+  "finished_at": "2026-12-11T04:22:21.921980+00:00",
+  "processed_this_run": 0,
+  "completed_total": 21,
+  "cumulative_cost_usd": 0.0,
+  "cumulative_tokens": 66768,
+  "usage_totals": {
+    "questions": 21,
+    "requests": 21,
+    "successes": 14,
+    "errors": 0,
+    "empties": 7,
+    "prompt_tokens": 6596,
+    "completion_tokens": 60172,
+    "total_tokens": 66768,
+    "latency_ms": 562802,
+    "finish_reasons": {
+      "stop": 14,
+      "length": 7
+    },
+    "estimated_neurons": {
+      "input": 0.0,
+      "output": 0.0,
+      "total": 0.0
+    }
+  },
+  "stopped_reason": "daily_quota_exhausted",
+  "successful_total": 14,
+  "failed_total": 7,
+  "missing_total": 479,
+  "truncated_total": 7
+}

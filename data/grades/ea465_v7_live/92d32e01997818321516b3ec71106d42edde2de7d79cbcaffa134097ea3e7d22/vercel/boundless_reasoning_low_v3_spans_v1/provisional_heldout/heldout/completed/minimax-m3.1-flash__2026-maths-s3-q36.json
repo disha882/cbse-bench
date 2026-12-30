@@ -1,0 +1,367 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-maths-s3-q36",
+    "job": "f56ca976e2a3534693132f2056882e4621a230865103273b21cc9cc7e021c601",
+    "candidate": "f31e18634c00d93dfda36c2296d42f551adad20edf011203df1476d2d46c68db",
+    "prompt_sha256": "857b1bb9a3978969bb4e161cce18126db96e6fbe96efd28f7bf49127044456a4",
+    "request": "5af2487ed1b1917d6107e1483902c576f1e10b1e2024c4fc4ba9eec3a84fcc4f",
+    "reserved": 5628,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q36",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "i",
+        "choice": "",
+        "step": "p(1) = \u2013(1)^2 + 2(1) + 8 = 9. Height of the arch is 9 feet.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Vertex form p(x)=-(x-1)^2+9 gives max height 9; valid alternative method."
+      },
+      {
+        "step_index": 1,
+        "part": "ii",
+        "choice": "a",
+        "step": "p(x) = \u2013x^2 + 2x + 8 = \u2013(x \u2013 4)(x + 2). Zeroes are \u2013 2 and 4.",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Sets p(x)=0 and factors to (x-4)(x+2)=0.; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "ii",
+        "choice": "a",
+        "step": "Points B and A on the graph represent the zeroes.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of points A/B on graph representing zeroes."
+      },
+      {
+        "step_index": 3,
+        "part": "ii",
+        "choice": "b",
+        "step": "Zeroes are \u2013 2 and 4. Coordinates of point A and B are (4, 0) and (\u2013 2, 0).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Coordinates (4,0) and (-2,0) not stated; only zeroes given."
+      },
+      {
+        "step_index": 4,
+        "part": "ii",
+        "choice": "b",
+        "step": "Span of the arch AB = 4 + 2 = 6 feet.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Span = 4-(-2)=6 units with working shown.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "",
+        "step": "p(0) = \u2013(0)^2 + 2(0) + 8 = 8. Intersects y-axis at (0, 8).",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "p(0)=8, intersection (0,8) shown."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1564,
+      "completion_tokens": 400,
+      "total_tokens": 1964,
+      "cost": 0.00018846,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 93,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018846,
+      "gateway_cost": 0.00018846
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:25:04Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Vertex form p(x)=-(x-1)^2+9 gives max height 9; valid alternative method.\",\"evidence\":\"p(x) = -(x - 1)\u00b2 + 9, so the maximum value is **9 units** (at x = 1).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Sets p(x)=0 and factors to (x-4)(x+2)=0.\",\"evidence\":\"-x\u00b2 + 2x + 8 = 0 \u21d2 x\u00b2 - 2x - 8 = 0 \u21d2 (x - 4)(x + 2) = 0\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of points A/B on graph representing zeroes.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Coordinates (4,0) and (-2,0) not stated; only zeroes given.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Span = 4-(-2)=6 units with working shown.\",\"evidence\":\"Span = 4 - (-2) = **6 units**.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"p(0)=8, intersection (0,8) shown.\",\"evidence\":\"At x = 0, p(0) = 8, so the curve intersects the y-axis at **(0, 8)**.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 137,
+          "end": 192,
+          "quote": "-x\u00b2 + 2x + 8 = 0 \u21d2 x\u00b2 - 2x - 8 = 0 \u21d2 (x - 4)(x + 2) = 0"
+        }
+      ],
+      "b": [
+        {
+          "start": 254,
+          "end": 284,
+          "quote": "Span = 4 - (-2) = **6 units**."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      5
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.5,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Vertex form p(x)=-(x-1)^2+9 gives max height 9; valid alternative method.",
+        "evidence": "p(x) = -(x - 1)\u00b2 + 9, so the maximum value is **9 units** (at x = 1)."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "attempted": true,
+        "reason": "Sets p(x)=0 and factors to (x-4)(x+2)=0.",
+        "evidence": "-x\u00b2 + 2x + 8 = 0 \u21d2 x\u00b2 - 2x - 8 = 0 \u21d2 (x - 4)(x + 2) = 0"
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": false,
+        "reason": "No mention of points A/B on graph representing zeroes.",
+        "evidence": null
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Coordinates (4,0) and (-2,0) not stated; only zeroes given.",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Span = 4-(-2)=6 units with working shown.",
+        "evidence": "Span = 4 - (-2) = **6 units**."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "p(0)=8, intersection (0,8) shown.",
+        "evidence": "At x = 0, p(0) = 8, so the curve intersects the y-axis at **(0, 8)**."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a3dcbaf2390a4362eb44a547831581392ba59aa888f04f00eb021b47b88be09c",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "873e4e8739660a3ebab2a5dcc06b1c0134421015981e7511b5ef83f17268c77a",
+      "answer_sha256": "7e637687cc6e24cadb51693aca89f88d82aff9375ad3e6e949aed90330cfdca8",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "5af2487ed1b1917d6107e1483902c576f1e10b1e2024c4fc4ba9eec3a84fcc4f",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "ad45851a637fc97695c737d6ab85b3139cff015e5fa13904bfd6148df84ba272"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHBEW80J250KAMXQB1ND28",
+    "object": "chat.completion",
+    "created": 1798133105,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Vertex form p(x)=-(x-1)^2+9 gives max height 9; valid alternative method.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Sets p(x)=0 and factors to (x-4)(x+2)=0.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of points A/B on graph representing zeroes.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Coordinates (4,0) and (-2,0) not stated; only zeroes given.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Span = 4-(-2)=6 units with working shown.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"p(0)=8, intersection (0,8) shown.\"}]}]}",
+          "reasoning": "Item 0: height via vertex form \u2014 valid alternative, awarded. Item 1: factorization shown, awarded. Item 2: points B and A on graph \u2014 not shown, not attempted. Item 3: coordinates (4,0),(-2,0) \u2014 not stated; span uses 4-(-2) but no coordinates. Not awarded. Item 4: span 6 with working, awarded. Item 5: awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: height via vertex form \u2014 valid alternative, awarded. Item 1: factorization shown, awarded. Item 2: points B and A on graph \u2014 not shown, not attempted. Item 3: coordinates (4,0),(-2,0) \u2014 not stated; span uses 4-(-2) but no coordinates. Not awarded. Item 4: span 6 with working, awarded. Item 5: awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133103514,
+                        "endTime": 1798133105689,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f9ab355063b84471442fc0b94a993dd0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00018846",
+              "marketCost": "0.00018846",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00018846",
+              "inferenceCost": "0.00018846",
+              "inputInferenceCost": "0.00010166",
+              "outputInferenceCost": "0.0000868",
+              "generationId": "gen_01MAMHBEW80J250KAMXQB1ND28"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1564,
+      "completion_tokens": 400,
+      "total_tokens": 1964,
+      "cost": 0.00018846,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 93,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00018846,
+      "gateway_cost": 0.00018846
+    },
+    "system_fingerprint": "fp_tlavnqjqf0",
+    "generationId": "gen_01MAMHBEW80J250KAMXQB1ND28"
+  }
+}

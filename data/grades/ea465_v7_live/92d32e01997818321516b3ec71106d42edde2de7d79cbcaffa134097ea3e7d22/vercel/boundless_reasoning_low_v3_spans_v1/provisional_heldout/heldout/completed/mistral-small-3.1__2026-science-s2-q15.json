@@ -1,0 +1,326 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s2-q15",
+    "job": "f62efd0b3b266c673d48f011d24f89d65e47b8124edf53f05a5ffda8793008b7",
+    "candidate": "41231ebf0791a7e58204e6e973cfed95af17a94e8b06c7dc0f2d91d38bba5d92",
+    "prompt_sha256": "1e9877d80b3f363b8fed66856475600715a3e7d30601351cae88eef79f5c87ae",
+    "request": "312d1c32894c33fb1cd871c23faae29938d7cbb41a72421bc8eae412569659ce",
+    "reserved": 5847,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": true,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q15",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Actions which are controlled by forebrain / Actions which are under our control and are performed according to our will.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Consciously controlled, under will of person."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Cerebellum.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Cerebellum stated."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "Regulates involuntary functions like heart rate/ blood pressure/ breathing / sneezing/ vomiting.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Medulla regulates heart rate, blood pressure, breathing.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "b",
+        "step": "Animal muscles are made up of special proteins, that change both shape and arrangement in response to nervous electrical impulses, new arrangements of these proteins give the muscle cells a shorter form so, muscle cells move which help animals to move.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Describes sliding filaments/calcium, not special proteins changing shape/arrangement per nervous impulses; key scheme point missing. REVIEW:"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1482,
+      "completion_tokens": 204,
+      "total_tokens": 1686,
+      "cost": 0.000140598,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140598,
+      "gateway_cost": 0.000140598
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:03:49Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Consciously controlled, under will of person.\",\"evidence\":\"(a) **Voluntary actions** are movements that are consciously controlled by an individual. These actions are initiated and controlled by the brain and are under the will of the person performing them.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Cerebellum stated.\",\"evidence\":\"(b) The **cerebellum** is the part of the brain responsible for the precision of voluntary actions. It helps in coordinating movements, maintaining posture, and ensuring smooth and accurate muscle activity.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Medulla regulates heart rate, blood pressure, breathing.\",\"evidence\":\"(c) (i) The **medulla** plays a crucial role in regulating vital bodily functions. It controls automatic functions such as heart rate, blood pressure, and breathing. It also facilitates the transmission of signals between the brain and the spinal cord.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Describes sliding filaments/calcium, not special proteins changing shape/arrangement per nervous impulses; key scheme point missing. REVIEW:\",\"evidence\":\"(c) (ii) Animal muscles move through the process of **muscle contraction**. This occurs when nerve impulses from the brain travel through the spinal cord to the muscles. The nerve impulses trigger the release of calcium ions, which interact with proteins in the muscle fibers, causing them to slide past each other and contract. This contraction generates force, resulting in movement.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 409,
+          "end": 661,
+          "quote": "(c) (i) The **medulla** plays a crucial role in regulating vital bodily functions. It controls automatic functions such as heart rate, blood pressure, and breathing. It also facilitates the transmission of signals between the brain and the spinal cord."
+        }
+      ],
+      "b": [
+        {
+          "start": 667,
+          "end": 1052,
+          "quote": "(c) (ii) Animal muscles move through the process of **muscle contraction**. This occurs when nerve impulses from the brain travel through the spinal cord to the muscles. The nerve impulses trigger the release of calcium ions, which interact with proteins in the muscle fibers, causing them to slide past each other and contract. This contraction generates force, resulting in movement."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_incorrectly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Consciously controlled, under will of person.",
+        "evidence": "(a) **Voluntary actions** are movements that are consciously controlled by an individual. These actions are initiated and controlled by the brain and are under the will of the person performing them."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Cerebellum stated.",
+        "evidence": "(b) The **cerebellum** is the part of the brain responsible for the precision of voluntary actions. It helps in coordinating movements, maintaining posture, and ensuring smooth and accurate muscle activity."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Medulla regulates heart rate, blood pressure, breathing.",
+        "evidence": "(c) (i) The **medulla** plays a crucial role in regulating vital bodily functions. It controls automatic functions such as heart rate, blood pressure, and breathing. It also facilitates the transmission of signals between the brain and the spinal cord."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Describes sliding filaments/calcium, not special proteins changing shape/arrangement per nervous impulses; key scheme point missing. REVIEW:",
+        "evidence": "(c) (ii) Animal muscles move through the process of **muscle contraction**. This occurs when nerve impulses from the brain travel through the spinal cord to the muscles. The nerve impulses trigger the release of calcium ions, which interact with proteins in the muscle fibers, causing them to slide past each other and contract. This contraction generates force, resulting in movement."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "df444b96505cb52f04fccb42e45b9d6dc1fc8cf0c6489532d3adc23c40d715d2",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "467bad5301fc2f2be27f11ae315a3a38114010a13518b41751e62a6548cd962d",
+      "answer_sha256": "457b0945b58784099ecf353d4e641be6d489184b01c0784060217a8470299199",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "312d1c32894c33fb1cd871c23faae29938d7cbb41a72421bc8eae412569659ce",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c0918729eb9ad2cffb0194d1352c149e2310e05eb10c436ebf4b8237a1714cd5"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKJDBV25GY2HMJM8N0SANN",
+    "object": "chat.completion",
+    "created": 1798135430,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Consciously controlled, under will of person.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cerebellum stated.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Medulla regulates heart rate, blood pressure, breathing.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Describes sliding filaments/calcium, not special proteins changing shape/arrangement per nervous impulses; key scheme point missing. REVIEW:\"}]}]}",
+          "reasoning": "All correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135428496,
+                        "endTime": 1798135430916,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "676925055923ec4d39d68680a0b1e1eb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000140598",
+              "marketCost": "0.000140598",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000140598",
+              "inferenceCost": "0.000140598",
+              "inputInferenceCost": "0.00009633",
+              "outputInferenceCost": "0.000044268",
+              "generationId": "gen_01MAMKJDBV25GY2HMJM8N0SANN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1482,
+      "completion_tokens": 204,
+      "total_tokens": 1686,
+      "cost": 0.000140598,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000140598,
+      "gateway_cost": 0.000140598
+    },
+    "system_fingerprint": "fp_y291vear1h",
+    "generationId": "gen_01MAMKJDBV25GY2HMJM8N0SANN"
+  }
+}

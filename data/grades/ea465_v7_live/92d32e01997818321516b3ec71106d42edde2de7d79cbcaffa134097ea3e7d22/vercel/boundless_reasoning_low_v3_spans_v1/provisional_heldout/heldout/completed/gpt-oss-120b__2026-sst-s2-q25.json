@@ -1,0 +1,325 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-sst-s2-q25",
+    "job": "0543854e48657b3f043b254dc7491a2df46d4e1ec73324fb2bb486f1f6ddc2b7",
+    "candidate": "869179d028c4ed5a70aa8d310158772ab781fb8ea05d9a2fcbf67ef01ac55e1c",
+    "prompt_sha256": "8a6f6a94592379c7781666698811d761f8ed59d3053a6ebd87ed897b22193de1",
+    "request": "7db5761de5f33b33524e9bb3417e20acb5c05d3f78bfb5766210498465dd5e9f",
+    "reserved": 6000,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q25",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Some national leaders feared that creation of linguistic states would lead to the disintegration of country.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Fear of disintegration not mentioned"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Initially, the central government resisted demand for linguistic states for some time.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Central resistance to demand not mentioned"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "The boundaries of several old States of India were changed in order to create new states.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States Reorganisation Act 1956 created new states by changing boundaries"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The linguistic states were created to ensure that people who spoke the same language lived in the same State.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States created where majority spoke same language"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Far from undermining Indian unity, linguistic states have helped strengthen it.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Respecting demands while preserving national unity"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "The experience has shown that the formation of linguistic state has actually made the country more united.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap reached; not separately evidenced beyond item 4"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "It has reinforced trust of people in democracy.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Reinforced faith in democracy mentioned but cap of 3 reached"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "",
+        "step": "It has made administration easier.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Administrative efficiency mentioned but cap reached"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "",
+        "step": "It has strengthened the faith of the people in their elected representatives.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Faith in elected representatives not mentioned"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "SRC point is other-relevant but cap reached"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1610,
+      "completion_tokens": 608,
+      "total_tokens": 2218,
+      "cost": 0.000236586,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 167,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000236586,
+      "gateway_cost": 0.000236586
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:48:01Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Fear of disintegration not mentioned\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Central resistance to demand not mentioned\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"States Reorganisation Act 1956 created new states by changing boundaries\",\"evidence\":\"* Based on its recommendations, the **States Reorganisation Act, 1956** created new linguistic states (e.g., Andhra Pradesh, Karnataka, Kerala, Gujarat, Maharashtra, etc.).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"States created where majority spoke same language\",\"evidence\":\"The statement means that after independence India\u2019s first major challenge to its democratic system was to reorganise its territories on linguistic lines, i.e., to create states where the majority of people spoke the same language.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Respecting demands while preserving national unity\",\"evidence\":\"* Granting these demands required the government to respect popular will while preserving national unity, federal balance and administrative efficiency\u2014core democratic principles.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap reached; not separately evidenced beyond item 4\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Reinforced faith in democracy mentioned but cap of 3 reached\",\"evidence\":\"* The successful re\u2011organisation reinforced faith in democratic institutions and set a precedent for later state\u2011formation movements (e.g., creation of Jharkhand, Chhattisgarh, Uttarakhand, and Telangana).\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Administrative efficiency mentioned but cap reached\",\"evidence\":\"* Granting these demands required the government to respect popular will while preserving national unity, federal balance and administrative efficiency\u2014core democratic principles.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Faith in elected representatives not mentioned\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"SRC point is other-relevant but cap reached\",\"evidence\":\"* The Government set up the **States Reorganisation Commission (1953\u201154)**, consulted experts and the public, and submitted a report.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Other relevant point but cap reached\",\"evidence\":\"* Based on its recommendations, the **States Reorganisation Act, 1956** created new linguistic states (e.g., Andhra Pradesh, Karnataka, Kerala, Gujarat, Maharashtra, etc.).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "dd437bcbf68905337d68564d906c1d9b0bcbc82370bf9d02d56e6ff5fd44b9da",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "01dc0afa688e636764ee8ef0f952a40061916554f5a0fceb35f871d2842cec24",
+      "answer_sha256": "16e90fc60fbc6216b00e402cda4ac79e0b71138c5804a8259008ce4bb559be84",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7db5761de5f33b33524e9bb3417e20acb5c05d3f78bfb5766210498465dd5e9f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "8f4f0bbb9c77724460bc73ecd04f35d3f020fbe4d68379a3a90e18fa1e94aaf0"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBSNJY56484R6SF3W9R4GS",
+    "object": "chat.completion",
+    "created": 1798127282,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Fear of disintegration not mentioned\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Central resistance to demand not mentioned\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"States Reorganisation Act 1956 created new states by changing boundaries\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"States created where majority spoke same language\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Respecting demands while preserving national unity\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap reached; not separately evidenced beyond item 4\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Reinforced faith in democracy mentioned but cap of 3 reached\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Administrative efficiency mentioned but cap reached\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Faith in elected representatives not mentioned\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"SRC point is other-relevant but cap reached\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Other relevant point but cap reached\"}]}]}",
+          "reasoning": "Award 3 of: [0] fear of disintegration \u2014 not present. [1] central government resisted \u2014 not present. [2] boundaries changed to create new states \u2014 E0008 yes. [3] same language lived in same state \u2014 E0002 yes. [4] strengthened unity \u2014 E0005/E0010 yes. [5] more united \u2014 E0010. [6] reinforced trust in democracy \u2014 E0011. [7] administration easier \u2014 E0005 mentions administrative efficiency. [8] faith in elected representatives \u2014 no. [9]/[10] other relevant \u2014 SRC, States Reorganisation Act.\n\nCap 3. Pick earliest substantive: [2] E0008, [3] E0002, [4] E0005. Awarded marks 1 each.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award 3 of: [0] fear of disintegration \u2014 not present. [1] central government resisted \u2014 not present. [2] boundaries changed to create new states \u2014 E0008 yes. [3] same language lived in same state \u2014 E0002 yes. [4] strengthened unity \u2014 E0005/E0010 yes. [5] more united \u2014 E0010. [6] reinforced trust in democracy \u2014 E0011. [7] administration easier \u2014 E0005 mentions administrative efficiency. [8] faith in elected representatives \u2014 no. [9]/[10] other relevant \u2014 SRC, States Reorganisation Act.\n\nCap 3. Pick earliest substantive: [2] E0008, [3] E0002, [4] E0005. Awarded marks 1 each.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798127277743,
+                        "endTime": 1798127282705,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "144cd0a581b83e9d17420873cd391943",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000236586",
+              "marketCost": "0.000236586",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000236586",
+              "inferenceCost": "0.000236586",
+              "inputInferenceCost": "0.00010465",
+              "outputInferenceCost": "0.000131936",
+              "generationId": "gen_01MAMBSNJY56484R6SF3W9R4GS"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1610,
+      "completion_tokens": 608,
+      "total_tokens": 2218,
+      "cost": 0.000236586,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 167,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000236586,
+      "gateway_cost": 0.000236586
+    },
+    "system_fingerprint": "fp_o35n8pfant",
+    "generationId": "gen_01MAMBSNJY56484R6SF3W9R4GS"
+  }
+}

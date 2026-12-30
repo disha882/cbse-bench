@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s3-q21",
+    "job": "e603c22241d27eabd73ddbcc2db275595f7a86f3d725f1c6f415c1907f8fef6f",
+    "candidate": "bb3854f5c8284a045be68c7fe26f5cbfa1f38916ea7fb8c3093145ea19b245f3",
+    "prompt_sha256": "ca898c76bda990025cf093a5b57cbd4a395e562f7f531eb86cb60c782ebf6536",
+    "request": "519624cfa83b9193a39b43d9682723b4d678cb6ee8f354cbd3e2aa239d3521bf",
+    "reserved": 5538,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q21",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "4 m 20 cm = 420 cm and 5 m 4 cm = 504 cm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Both conversions to 420 cm and 504 cm shown"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Size of plank should be maximum, so we will find HCF (420, 504)",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "HCF of 420 and 504 identified as required"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "HCF (420, 504) = 84, \\therefore the required length of the plank is 84 cm",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "HCF computed as 84 cm with working"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1391,
+      "completion_tokens": 153,
+      "total_tokens": 1544,
+      "cost": 0.000123616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000123616,
+      "gateway_cost": 0.000123616
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:58:11Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Both conversions to 420 cm and 504 cm shown\",\"evidence\":\"*   $4\\\\text{ m } 20\\\\text{ cm} = 420\\\\text{ cm}$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"HCF of 420 and 504 identified as required\",\"evidence\":\"To find the length of the plank that can measure both lengths exactly, we need to find the **HCF (Highest Common Factor)** of the two given lengths.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"HCF computed as 84 cm with working\",\"evidence\":\"$$\\\\text{HCF} = 2^2 \\\\times 3 \\\\times 7 = 4 \\\\times 3 \\\\times 7 = 84\\\\text{ cm}$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q21"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "c608e0608d372f41dc6bdaf88297b5be3905dc7a34a7566bce4c8f5cd772794a",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9aae20e3186625207525cb38206e6be4d4b4b195949e798a4168b7eadda23960",
+      "answer_sha256": "dcbaadac1d84fb7fa90ded65f6f82191e31970a3136baaaa77b01ab59a11e09c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "519624cfa83b9193a39b43d9682723b4d678cb6ee8f354cbd3e2aa239d3521bf",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "afed59bae2cc30656427ac52d7f46067df41cb61fc83d29d93aa625b9d764c20"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM8YGJYVW2WMT04G1AS9BVW",
+    "object": "chat.completion",
+    "created": 1798124292,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Both conversions to 420 cm and 504 cm shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"HCF of 420 and 504 identified as required\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"HCF computed as 84 cm with working\"}]}]}",
+          "reasoning": "All steps present.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All steps present.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124290672,
+                        "endTime": 1798124292443,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "824ce5259da1bc80e3b57042ecbee3d2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000123616",
+              "marketCost": "0.000123616",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000123616",
+              "inferenceCost": "0.000123616",
+              "inputInferenceCost": "0.000090415",
+              "outputInferenceCost": "0.000033201",
+              "generationId": "gen_01MAM8YGJYVW2WMT04G1AS9BVW"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1391,
+      "completion_tokens": 153,
+      "total_tokens": 1544,
+      "cost": 0.000123616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000123616,
+      "gateway_cost": 0.000123616
+    },
+    "system_fingerprint": "fp_syehs5oj0i",
+    "generationId": "gen_01MAM8YGJYVW2WMT04G1AS9BVW"
+  }
+}

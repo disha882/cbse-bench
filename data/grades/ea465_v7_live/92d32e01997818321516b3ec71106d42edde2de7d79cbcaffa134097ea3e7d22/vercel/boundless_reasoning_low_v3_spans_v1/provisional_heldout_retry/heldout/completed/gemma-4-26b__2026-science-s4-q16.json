@@ -1,0 +1,489 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_retry",
+    "name": "gemma-4-26b__2026-science-s4-q16",
+    "candidate": "439f99ef37a4499fb074259406ed5f7cc7373f9363b5c35ce7e92bf528a9df58",
+    "request": "b248c53d2b65ea818310509f23aa0ce89ce4d290af222d57bdae64e1b20b5446",
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q16",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "a",
+        "step": "Diagram of open stomatal pore",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only a note describing how to draw; no actual diagram of open stomatal pore provided."
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "a",
+        "step": "Diagram of closed stomatal pore",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only a note describing how to draw; no actual diagram of closed stomatal pore provided."
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "a",
+        "step": "Absorption of light energy by chlorophyll.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.0,
+        "reason": "Absorption of light energy by chlorophyll stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(b)",
+        "choice": "a",
+        "step": "Conversion of light energy to chemical energy and splitting of water molecule into hydrogen and oxygen.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.0,
+        "reason": "Conversion of light to chemical energy and splitting of water stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(b)",
+        "choice": "a",
+        "step": "Reduction of carbon dioxide to carbohydrates.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.0,
+        "reason": "Reduction of CO2 to carbohydrates stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "a",
+        "step": "$6CO_2 + 12H_2O \\xrightarrow[chlorophyll]{sunlight} C_6H_{12}O_6 + 6O_2 + 6H_2O$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct balanced photosynthesis equation with conditions.; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(a)",
+        "choice": "b",
+        "step": "Diagram of nephron",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Only a note describing how to draw; no actual nephron diagram provided."
+      },
+      {
+        "step_index": 7,
+        "part": "(a)",
+        "choice": "b",
+        "step": "Labelling of any 4 parts",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Four parts listed as labels to draw, but no actual labelled diagram present."
+      },
+      {
+        "step_index": 8,
+        "part": "(b)",
+        "choice": "b",
+        "step": "Filtration of blood to remove wastes.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Filtration of blood by glomerulus correctly explained.; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "(c)",
+        "choice": "b",
+        "step": "It is a process by which useful substances like glucose, amino acids, vitamins, salts and most of water are reabsorbed from filtrate, back into the blood.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Selective reabsorption correctly defined with useful substances listed.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [
+      {
+        "rubric_index": 0,
+        "part": "(b)",
+        "choice": "a",
+        "label": "Content",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "not counted"
+      }
+    ],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2014,
+      "completion_tokens": 577,
+      "total_tokens": 2591,
+      "cost": 0.000256119,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 68,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000256119,
+      "gateway_cost": 0.000256119
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T14:25:41Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only a note describing how to draw; no actual diagram of open stomatal pore provided.\",\"evidence\":\"*(Note: In the exam, draw two sets of kidney-shaped guard cells. For the **Open Pore**, draw the guard cells as swollen/turgid with a visible gap between them. For the **Closed Pore**, draw the guard cells as shrunk/flaccid with no gap between them.)*\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only a note describing how to draw; no actual diagram of closed stomatal pore provided.\",\"evidence\":\"*(Note: In the exam, draw two sets of kidney-shaped guard cells. For the **Open Pore**, draw the guard cells as swollen/turgid with a visible gap between them. For the **Closed Pore**, draw the guard cells as shrunk/flaccid with no gap between them.)*\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Absorption of light energy by chlorophyll stated.\",\"evidence\":\"1. Absorption of light energy by chlorophyll.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Conversion of light to chemical energy and splitting of water stated.\",\"evidence\":\"2. Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Reduction of CO2 to carbohydrates stated.\",\"evidence\":\"3. Reduction of carbon dioxide to carbohydrates.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct balanced photosynthesis equation with conditions.\",\"evidence\":\"$6\\\\text{CO}_2 + 12\\\\text{H}_2\\\\text{O} \\\\xrightarrow[\\\\text{Chlorophyll}]{\\\\text{Sunlight}} \\\\text{C}_6\\\\text{H}_{12}\\\\text{O}_6 + 6\\\\text{O}_2 + 6\\\\text{H}_2\\\\text{O}$\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Only a note describing how to draw; no actual nephron diagram provided.\",\"evidence\":\"*(Note: In the exam, draw a cup-shaped structure connected to a long coiled tube. Label the following four parts:)*\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Four parts listed as labels to draw, but no actual labelled diagram present.\",\"evidence\":\"1. **Glomerulus** (the capillary cluster)\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Filtration of blood by glomerulus correctly explained.\",\"evidence\":\"The capillary cluster filters the blood under high pressure to produce the filtrate, which enters the Bowman's capsule.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Selective reabsorption correctly defined with useful substances listed.\",\"evidence\":\"Selective reabsorption is the process by which useful substances such as glucose, amino acids, salts, and a major amount of water are reabsorbed from the filtrate back into the blood capillaries in the tubular part of the nephron.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"All three main events of photosynthesis correctly listed; full content credit.\",\"evidence\":\"1. Absorption of light energy by chlorophyll.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 49,
+          "end": 300,
+          "quote": "*(Note: In the exam, draw two sets of kidney-shaped guard cells. For the **Open Pore**, draw the guard cells as swollen/turgid with a visible gap between them. For the **Closed Pore**, draw the guard cells as shrunk/flaccid with no gap between them.)*"
+        },
+        {
+          "start": 395,
+          "end": 440,
+          "quote": "1. Absorption of light energy by chlorophyll."
+        },
+        {
+          "start": 441,
+          "end": 548,
+          "quote": "2. Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen."
+        },
+        {
+          "start": 549,
+          "end": 597,
+          "quote": "3. Reduction of carbon dioxide to carbohydrates."
+        },
+        {
+          "start": 635,
+          "end": 792,
+          "quote": "$6\\text{CO}_2 + 12\\text{H}_2\\text{O} \\xrightarrow[\\text{Chlorophyll}]{\\text{Sunlight}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 + 6\\text{H}_2\\text{O}$"
+        }
+      ],
+      "b": [
+        {
+          "start": 850,
+          "end": 965,
+          "quote": "*(Note: In the exam, draw a cup-shaped structure connected to a long coiled tube. Label the following four parts:)*"
+        },
+        {
+          "start": 966,
+          "end": 1007,
+          "quote": "1. **Glomerulus** (the capillary cluster)"
+        },
+        {
+          "start": 1169,
+          "end": 1288,
+          "quote": "The capillary cluster filters the blood under high pressure to produce the filtrate, which enters the Bowman's capsule."
+        },
+        {
+          "start": 1322,
+          "end": 1552,
+          "quote": "Selective reabsorption is the process by which useful substances such as glucose, amino acids, salts, and a major amount of water are reabsorbed from the filtrate back into the blood capillaries in the tubular part of the nephron."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only a note describing how to draw; no actual diagram of open stomatal pore provided.",
+        "evidence": "*(Note: In the exam, draw two sets of kidney-shaped guard cells. For the **Open Pore**, draw the guard cells as swollen/turgid with a visible gap between them. For the **Closed Pore**, draw the guard cells as shrunk/flaccid with no gap between them.)*"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only a note describing how to draw; no actual diagram of closed stomatal pore provided.",
+        "evidence": "*(Note: In the exam, draw two sets of kidney-shaped guard cells. For the **Open Pore**, draw the guard cells as swollen/turgid with a visible gap between them. For the **Closed Pore**, draw the guard cells as shrunk/flaccid with no gap between them.)*"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "attempted": true,
+        "reason": "Absorption of light energy by chlorophyll stated.",
+        "evidence": "1. Absorption of light energy by chlorophyll."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "attempted": true,
+        "reason": "Conversion of light to chemical energy and splitting of water stated.",
+        "evidence": "2. Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "attempted": true,
+        "reason": "Reduction of CO2 to carbohydrates stated.",
+        "evidence": "3. Reduction of carbon dioxide to carbohydrates."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct balanced photosynthesis equation with conditions.",
+        "evidence": "$6\\text{CO}_2 + 12\\text{H}_2\\text{O} \\xrightarrow[\\text{Chlorophyll}]{\\text{Sunlight}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 + 6\\text{H}_2\\text{O}$"
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Only a note describing how to draw; no actual nephron diagram provided.",
+        "evidence": "*(Note: In the exam, draw a cup-shaped structure connected to a long coiled tube. Label the following four parts:)*"
+      },
+      {
+        "item": 7,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Four parts listed as labels to draw, but no actual labelled diagram present.",
+        "evidence": "1. **Glomerulus** (the capillary cluster)"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Filtration of blood by glomerulus correctly explained.",
+        "evidence": "The capillary cluster filters the blood under high pressure to produce the filtrate, which enters the Bowman's capsule."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Selective reabsorption correctly defined with useful substances listed.",
+        "evidence": "Selective reabsorption is the process by which useful substances such as glucose, amino acids, salts, and a major amount of water are reabsorbed from the filtrate back into the blood capillaries in the tubular part of the nephron."
+      },
+      {
+        "item": 10,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "All three main events of photosynthesis correctly listed; full content credit.",
+        "evidence": "1. Absorption of light energy by chlorophyll."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "804e954892d9fc8f625464db0184a6a8b6da3ec0d9d51d4efa1085dcd1fdbaec",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "462b4ea81e1b305c2d6fea1e3283501c65c7cdbbc218b6ce6121202270375890",
+      "answer_sha256": "529407d7b0da5eb6a509f5a19d197acf4016e2cd7a17523d3dd1f7eaddfa5a77",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "b248c53d2b65ea818310509f23aa0ce89ce4d290af222d57bdae64e1b20b5446",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "d23ef584fbee07e3a312e6b522622fde70d207754607199d9a7bcf911d9cb0df"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPSFDXB7GGA17K8H53J4T9D",
+    "object": "chat.completion",
+    "created": 1798208741,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Only a note describing how to draw; no actual diagram of open stomatal pore provided.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Only a note describing how to draw; no actual diagram of closed stomatal pore provided.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Absorption of light energy by chlorophyll stated.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Conversion of light to chemical energy and splitting of water stated.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Reduction of CO2 to carbohydrates stated.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Correct balanced photosynthesis equation with conditions.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Only a note describing how to draw; no actual nephron diagram provided.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Four parts listed as labels to draw, but no actual labelled diagram present.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"Filtration of blood by glomerulus correctly explained.\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"Selective reabsorption correctly defined with useful substances listed.\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"All three main events of photosynthesis correctly listed; full content credit.\"}]}]}",
+          "reasoning": "Diagrams not actually drawn \u2014 only notes. So (a) items 0,1 not awarded; item 6,7 not awarded. Items 2-4, 5, 8, 9 awarded. Rubric item 10: content of (b) choice a \u2014 all three events correct, award 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Diagrams not actually drawn \u2014 only notes. So (a) items 0,1 not awarded; item 6,7 not awarded. Items 2-4, 5, 8, 9 awarded. Rubric item 10: content of (b) choice a \u2014 all three events correct, award 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798208731083,
+                        "endTime": 1798208741813,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "479a7f95368c3d77d5e1f003230bc391",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000256119",
+              "marketCost": "0.000256119",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000256119",
+              "inferenceCost": "0.000256119",
+              "inputInferenceCost": "0.00013091",
+              "outputInferenceCost": "0.000125209",
+              "generationId": "gen_01MAPSFDXB7GGA17K8H53J4T9D"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2014,
+      "completion_tokens": 577,
+      "total_tokens": 2591,
+      "cost": 0.000256119,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 68,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000256119,
+      "gateway_cost": 0.000256119
+    },
+    "system_fingerprint": "fp_nw7qdwkr6h",
+    "generationId": "gen_01MAPSFDXB7GGA17K8H53J4T9D"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-science-s2-q26",
+    "job": "ac435f8dbfbab3d0f972e486604e1f9df26ae40329dcca7e4b816b3a8b24bb93",
+    "candidate": "eedcc0be4fc9cea06c9a71529a84ec3dc09cd9d607815f45bc3aadb10ae30504",
+    "prompt_sha256": "ec9810df871b615d9520a43769125c43f5a7ca21a9480ed1f7c1101d0dbc9cef",
+    "request": "84b793695bae126c1e7ae6a90a525cb54c3704927eb9dd705dcf8ef6ac74a6d0",
+    "reserved": 5703,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s2-q26",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Lithium (Li) / Sodium (Na) / Potassium (K)",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sodium given as soft metal"
+      },
+      {
+        "step_index": 1,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Graphite",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Graphite given as conducting non-metal"
+      },
+      {
+        "step_index": 2,
+        "part": "a.ii",
+        "choice": "a",
+        "step": "Mg (2,8,2) $\\rightarrow$ $Mg^{2+}$ + 2e- ; O (2,6) + 2e- $\\rightarrow$ $O^{2-}$ ; $Mg^{2+} + O^{2-} \\rightarrow MgO$ (or electron transfer diagram)",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Configurations, electron transfer, MgO formation all shown"
+      },
+      {
+        "step_index": 3,
+        "part": "b.i",
+        "choice": "b",
+        "step": "It is easier to obtain metal from its metal oxide / It is easier to reduce metal oxide to metal.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 4,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Aluminium oxide can react with both acids as well as bases to form salt and water.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "As they are highly reactive metals so exist in combined state.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1533,
+      "completion_tokens": 245,
+      "total_tokens": 1778,
+      "cost": 0.00015281,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00015281,
+      "gateway_cost": 0.00015281
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:38:25Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sodium given as soft metal\",\"evidence\":\"(a)(i) Metal: Sodium (Na). Non-metal: Graphite.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Graphite given as conducting non-metal\",\"evidence\":\"(a)(i) Metal: Sodium (Na). Non-metal: Graphite.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Configurations, electron transfer, MgO formation all shown\",\"evidence\":\"(a)(ii) Mg (atomic no. 12) electronic configuration: 2, 8, 2. Oxygen (atomic no. 8): 2, 6. Magnesium loses its 2 valence electrons to achieve a stable octet, forming Mg\u00b2\u207a. Oxygen gains 2 electrons to form O\u00b2\u207b. The electrostatic attraction between Mg\u00b2\u207a and O\u00b2\u207b ions results in the formation of magnesium oxide (MgO) via ionic bonding.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (b) not attempted\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 0,
+          "end": 47,
+          "quote": "(a)(i) Metal: Sodium (Na). Non-metal: Graphite."
+        },
+        {
+          "start": 50,
+          "end": 383,
+          "quote": "(a)(ii) Mg (atomic no. 12) electronic configuration: 2, 8, 2. Oxygen (atomic no. 8): 2, 6. Magnesium loses its 2 valence electrons to achieve a stable octet, forming Mg\u00b2\u207a. Oxygen gains 2 electrons to form O\u00b2\u207b. The electrostatic attraction between Mg\u00b2\u207a and O\u00b2\u207b ions results in the formation of magnesium oxide (MgO) via ionic bonding."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 3.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "bd891baea1e246a97b486e369bfa98719436c5213ef30008a6e9882c623c2cb7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "f4f6abd892502a51c9b0b6b7529a63234f482864e63f9ecd71148b822da619d4",
+      "answer_sha256": "e610a763102b1aaee6f45668b6c9564011962b52611a7c3478a1d68aaab0168c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "84b793695bae126c1e7ae6a90a525cb54c3704927eb9dd705dcf8ef6ac74a6d0",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "95f44a82a527aad34a782fa31c9b62cba0a8e3eff25a0bafbd96c77bd9a0c13a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMNHRRG9XYGACEAFN96TKVR",
+    "object": "chat.completion",
+    "created": 1798137506,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Sodium given as soft metal\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Graphite given as conducting non-metal\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Configurations, electron transfer, MgO formation all shown\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (b) not attempted\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798137504564,
+                        "endTime": 1798137506739,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f4853ca417467273ece5df4ab59b9bfb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00015281",
+              "marketCost": "0.00015281",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00015281",
+              "inferenceCost": "0.00015281",
+              "inputInferenceCost": "0.000099645",
+              "outputInferenceCost": "0.000053165",
+              "generationId": "gen_01MAMNHRRG9XYGACEAFN96TKVR"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1533,
+      "completion_tokens": 245,
+      "total_tokens": 1778,
+      "cost": 0.00015281,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00015281,
+      "gateway_cost": 0.00015281
+    },
+    "system_fingerprint": "fp_ay72j9crxz",
+    "generationId": "gen_01MAMNHRRG9XYGACEAFN96TKVR"
+  }
+}

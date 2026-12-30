@@ -1,0 +1,31 @@
+{
+ "paper": "2023_maths_s6",
+ "pages": [
+  12
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "gateway_provider": "gemini",
+ "actual_inference_provider": "google",
+ "requested_model": "gemini-3.5-flash-lite",
+ "returned_model": "gemini-3.5-flash-lite",
+ "qp_sha256": "d7930e81ad8b559ff90fcb5a7fa23c6c15273cc0dcceb1ca9dd17006b9fcfad0",
+ "ms_sha256": "27c8179b14dfcdbd43084ed26b7ea0d66072a72bd1860bac1efee850f005ec0a",
+ "prompt_sha256": "5e3bdaf8a1c95dc0",
+ "prompt_version": "5e3bdaf8a1c95dc0",
+ "protocol": 2,
+ "schema_version": 2,
+ "extracted_at": "2026-12-11T11:52:58",
+ "raw": "{\n  \"paper_max_marks\": 80,\n  \"questions\": [\n    {\n      \"qno\": \"23\",\n      \"section\": \"B\",\n      \"marks\": 2,\n      \"type\": \"short\",\n      \"question\": \"18 m ऊँचाई वाले खंबे की भूमि पर छाया की लंबाई ज्ञात करें जब सूर्य का उन्नयन कोण $\\\\theta$ ऐसा है कि $\\\\tan \\\\theta = \\\\frac{6}{7}$ है ।\\\\n\\\\nFind the length of the shadow on the ground of a pole of height 18 m when the angle of elevation $\\\\theta$ of the sun is such that $\\\\tan \\\\theta = \\\\frac{6}{7}$.\",\n      \"has_figure\": false,\n      \"marking_scheme\": [\n        {\n          \"part\": \"\",\n          \"choice\": \"\",\n          \"step\": \"\\\\tan \\\\theta = \\\\frac{18}{AP}\",\n          \"marks\": 1.0\n        },\n        {\n          \"part\": \"\",\n          \"choice\": \"\",\n          \"step\": \"\\\\frac{6}{7} = \\\\frac{18}{AP} \\\\implies AP = 21 \\\\text{ m}\",\n          \"marks\": 1.0\n        }\n      ],\n      \"rules\": [\n        {\n          \"part\": \"\",\n          \"choice\": \"\",\n          \"any_n\": null,\n          \"cap\": 2,\n          \"kind\": \"\"\n        }\n      ],\n      \"scheme_rule\": \"\",\n      \"accepts_other_relevant\": false,\n      \"reference_answer\": \"21 m\",\n      \"schema\": 3\n    },\n    {\n      \"qno\": \"24\",\n      \"section\": \"B\",\n      \"marks\": 2,\n      \"type\": \"short\",\n      \"question\": \"दी गई आकृति में, PA बाहरी बिंदु P से खींचे गए वृत्त की स्पर्श रेखा है और BC व्यास के साथ वृत्त की छेदक रेखा PBC है । यदि $\\\\angle AOC = 130^\\\\circ$ है, तो $\\\\angle APB$ की माप ज्ञात कीजिए, जहाँ O वृत्त का केंद्र है ।\\\\n\\\\nIn the given figure, PA is a tangent to the circle drawn from the external point P and PBC is the secant to the circle with BC as diameter. If $\\\\angle AOC = 130^\\\\circ$, then find the measure of $\\\\angle APB$, where O is the centre of the circle.\",\n      \"has_figure\": true,\n      \"marking_scheme\": [\n        {\n          \"part\": \"\",\n          \"choice\": \"\",\n          \"step\": \"\\\\angle AOB = 180^\\\\circ - 130^\\\\circ = 50^\\\\circ\",\n          \"marks\": 0.5\n        },\n        {\n          \"part\": \"\",\n          \"choice\": \"\",\n          \"step\": \"\\\\angle OAP = 90^\\\\circ\",\n          \"marks\": 0.5\n        },\n        {\n          \"part\": \"\",\n          \"choice\": \"\",\n          \"step\": \"\\\\therefore \\\\angle APB = 180^\\\\circ - (50^\\\\circ + 90^\\\\circ) = 40^\\\\circ\",\n          \"marks\": 1.0\n        }\n      ],\n      \"rules\": [\n        {\n          \"part\": \"\",\n          \"choice\": \"\",\n          \"any_n\": null,\n          \"cap\": 2,\n          \"kind\": \"\"\n        }\n      ],\n      \"scheme_rule\": \"\",\n      \"accepts_other_relevant\": false,\n      \"reference_answer\": \"40^\\\\circ\",\n      \"schema\": 3\n    },\n    {\n      \"qno\": \"25\",\n      \"section\": \"B\",\n      \"marks\": 2,\n      \"type\": \"short\",\n      \"question\": \"(A) दी गई आकृति में, ABC एक त्रिभुज है जिसमें $\\\\text{DE}\\\\parallel \\\\text{BC}$ । यदि $\\\\text{AD} = x$, $\\\\text{DB} = x - 2$, $\\\\text{AE} = x + 2$ और $\\\\text{EC} = x - 1$ है, तो $x$ का मान ज्ञात कीजिए ।\\\\n\\\\nOR\\\\n\\\\n(B) समलंब $\\\\text{ABCD}$, जिसमें $\\\\text{AB}\\\\parallel \\\\text{DC}$ है, के विकर्ण $\\\\text{AC}$ और $\\\\text{BD}$ एक दूसरे को बिंदु $\\\\text{O}$ पर प्रतिच्छेद करते हैं । दर्शाइए कि $\\\\frac{\\\\text{OA}}{\\\\text{OC}} = \\\\frac{\\\\text{OB}}{\\\\text{OD}}$ ।\\\\n\\\\n(A) In the given figure, ABC is a triangle in which $\\\\text{DE}\\\\parallel \\\\text{BC}$ . If $\\\\text{AD} = x$, $\\\\text{DB} = x - 2$, $\\\\text{AE} = x + 2$ and $\\\\text{EC} = x - 1$, then find the value of $x$.\\\\n\\\\nOR\\\\n\\\\n(B) Diagonals AC and BD of trapezium ABCD with $\\\\text{AB}\\\\parallel \\\\text{DC}$ intersect each other at point O. Show that $\\\\frac{\\\\text{OA}}{\\\\text{OC}} = \\\\frac{\\\\text{OB}}{\\\\text{OD}}$.\",\n      \"has_figure\": true,\n      \"marking_scheme\": [\n        {\n          \"part\": \"\",\n          \"choice\": \"a\",\n          \"step\": \"\\\\frac{AD}{DB} = \\\\frac{AE}{EC} \\\\implies \\\\frac{x}{x-2} = \\\\frac{x+2}{x-1}\",\n          \"marks\": 1.0\n        },\n        {\n          \"part\": \"\",\n          \"choice\": \"a\",\n          \"step\": \"x(x-1) = (x+2)(x-2) \\\\implies x^2 - x = x^2 - 4 \\\\implies x = 4\",\n          \"marks\": 1.0\n        },\n        {\n          \"part\": \"\",\n          \"choice\": \"b\",\n          \"step\": \"\\\\text{In } \\\\triangle \\\\text{AOB and } \\\\triangle \\\\text{COD}, \\\\angle \\\\text{OAB} = \\\\angle \\\\text{OCD}, \\\\angle \\\\text{OBA} = \\\\angle \\\\text{ODC} \\\\implies \\\\triangle \\\\text{AOB} \\\\sim \\\\triangle \\\\text{COD}\",\n          \"marks\": 1.5\n        },\n        {\n          \"part\": \"\",\n          \"choice\": \"b\",\n          \"step\": \"\\\\therefore \\\\frac{\\\\text{OA}}{\\\\text{OC}} = \\\\frac{\\\\text{OB}}{\\\\text{OD}}\",\n          \"marks\": 0.5\n        }\n      ],\n      \"rules\": [\n        {\n          \"part\": \"\",\n          \"choice\": \"a\",\n          \"any_n\": null,\n          \"cap\": 2,\n          \"kind\": \"\"\n        },\n        {\n          \"part\": \"\",\n          \"choice\": \"b\",\n          \"any_n\": null,\n          \"cap\": 2,\n          \"kind\": \"\"\n        }\n      ],\n      \"scheme_rule\": \"\",\n      \"accepts_other_relevant\": false,\n      \"reference_answer\": \"(a) x = 4 (b) Proof\",\n      \"schema\": 3\n    }\n  ]\n}",
+ "tokens": {
+  "prompt": 23896,
+  "completion": 1712,
+  "total": 25608
+ },
+ "token_usage": {
+  "prompt": 23896,
+  "completion": 1712,
+  "total": 25608
+ },
+ "cost_usd": 0.0,
+ "estimated_cost_usd": 0.0
+}

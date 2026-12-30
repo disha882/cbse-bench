@@ -1,0 +1,250 @@
+{
+  "generated_at": "2026-12-14T14:38:55.783534+05:30",
+  "generation": {
+    "gemini-3.5-flash-lite": {
+      "run_dir": "data/runs/gemini-3.5-flash-lite/full2000",
+      "processed": 1670,
+      "success": 1670,
+      "failed": 0,
+      "truncated": 24,
+      "eligible_total": 1670,
+      "coverage_pct": 100.0,
+      "stopped_reason": null,
+      "is_active": false
+    },
+    "gpt-oss-120b": {
+      "run_dir": "data/runs/groq-openai-gpt-oss-120b/full2000",
+      "processed": 1670,
+      "success": 1670,
+      "failed": 0,
+      "truncated": 3,
+      "eligible_total": 1670,
+      "coverage_pct": 100.0,
+      "stopped_reason": null,
+      "is_active": false
+    },
+    "gpt-oss-20b": {
+      "run_dir": "data/runs/groq-openai-gpt-oss-20b/full2000",
+      "processed": 1670,
+      "success": 1670,
+      "failed": 0,
+      "truncated": 5,
+      "eligible_total": 1670,
+      "coverage_pct": 100.0,
+      "stopped_reason": null,
+      "is_active": false
+    },
+    "mistral-small-3.1": {
+      "run_dir": "data/runs/cloudflare/mistral-small-3.1/full2000",
+      "processed": 1670,
+      "success": 1670,
+      "failed": 0,
+      "truncated": 2,
+      "eligible_total": 1670,
+      "coverage_pct": 100.0,
+      "stopped_reason": null,
+      "is_active": false
+    },
+    "llama-4-scout": {
+      "run_dir": "data/runs/cloudflare/llama-4-scout/full2000",
+      "processed": 1670,
+      "success": 1670,
+      "failed": 0,
+      "truncated": 0,
+      "eligible_total": 1670,
+      "coverage_pct": 100.0,
+      "stopped_reason": null,
+      "is_active": false
+    },
+    "meta-muse-ember": {
+      "run_dir": "data/runs/meta-muse-ember-1.1-free/full2000_meta_upstream",
+      "processed": 1670,
+      "success": 1408,
+      "failed": 5,
+      "truncated": 0,
+      "eligible_total": 1670,
+      "coverage_pct": 84.31,
+      "stopped_reason": "interrupted",
+      "is_active": false
+    },
+    "gemma-4-26b": {
+      "run_dir": "data/runs/gemini-gemma-4-26b-a4b-it/full2000",
+      "processed": 1670,
+      "success": 975,
+      "failed": 5,
+      "truncated": 7,
+      "eligible_total": 1670,
+      "coverage_pct": 58.38,
+      "stopped_reason": "interrupted",
+      "is_active": false
+    },
+    "glm-4.7-flash": {
+      "run_dir": "data/runs/cloudflare/glm-4.7-flash/full2000",
+      "processed": 1670,
+      "success": 1670,
+      "failed": 1,
+      "truncated": 5,
+      "eligible_total": 1670,
+      "coverage_pct": 100.0,
+      "stopped_reason": "interrupted",
+      "is_active": false
+    },
+    "nemotron-lightning": {
+      "run_dir": "data/runs/nvidia/nemotron-3.5-lightning/full2000",
+      "processed": 1670,
+      "success": 1664,
+      "failed": 6,
+      "truncated": 8,
+      "eligible_total": 1670,
+      "coverage_pct": 99.64,
+      "stopped_reason": null,
+      "is_active": false
+    },
+    "minimax-m3.1-flash": {
+      "run_dir": "data/runs/nvidia/minimax-m3.1-flash/full2000",
+      "processed": 1670,
+      "success": 665,
+      "failed": 2,
+      "truncated": 2,
+      "eligible_total": 1670,
+      "coverage_pct": 39.82,
+      "stopped_reason": "interrupted",
+      "is_active": true
+    }
+  },
+  "evaluation": {
+    "runs": [
+      {
+        "run_dir": "data\\grades\\glm-5.3-flash\\controlled_v3_batch5",
+        "judge_model": "z-ai/glm-5.3-flash",
+        "evaluated_model": "controlled_full_correct",
+        "records": 21,
+        "valid": 21,
+        "failed": 0,
+        "total": 21,
+        "finished_at": "2026-12-12T083930Z"
+      },
+      {
+        "run_dir": "data\\grades\\glm-5.3-flash\\controlled_v4_batch5",
+        "judge_model": "z-ai/glm-5.3-flash",
+        "evaluated_model": "controlled_full_correct",
+        "records": 69,
+        "valid": 68,
+        "failed": 0,
+        "total": 69,
+        "finished_at": "2026-12-12T093141Z"
+      },
+      {
+        "run_dir": "data\\grades\\glm-5.3-flash\\controlled_v5_verified_batch5",
+        "judge_model": "z-ai/glm-5.3-flash",
+        "evaluated_model": "controlled_full_correct",
+        "records": 22,
+        "valid": 22,
+        "failed": 0,
+        "total": 46,
+        "finished_at": "2026-12-13T143623Z"
+      },
+      {
+        "run_dir": "data\\grades\\gpt-oss-120b\\main500_scored_v1",
+        "judge_model": "gemini-3.1-flash-lite",
+        "evaluated_model": "GPT-OSS 120B",
+        "records": 254,
+        "valid": 213,
+        "failed": 41,
+        "total": 254,
+        "finished_at": "2026-12-11T11:52:25Z"
+      },
+      {
+        "run_dir": "data\\grades\\gpt-oss-20b\\main500_scored_v1",
+        "judge_model": "gemini-3.1-flash-lite",
+        "evaluated_model": "GPT-OSS 20B",
+        "records": 203,
+        "valid": 118,
+        "failed": 84,
+        "total": 203,
+        "finished_at": "2026-12-11T08:47:50Z"
+      },
+      {
+        "run_dir": "data\\grades\\judge_pilots\\glm-5.3-flash\\batch10",
+        "judge_model": "z-ai/glm-5.3-flash",
+        "evaluated_model": "GPT-OSS 120B",
+        "records": 20,
+        "valid": 18,
+        "failed": 1,
+        "total": 19,
+        "finished_at": "2026-12-12T07:47:24Z"
+      },
+      {
+        "run_dir": "data\\grades\\judge_pilots\\glm-5.3-flash\\batch5",
+        "judge_model": "z-ai/glm-5.3-flash",
+        "evaluated_model": "GPT-OSS 120B",
+        "records": 20,
+        "valid": 18,
+        "failed": 0,
+        "total": 20,
+        "finished_at": "2026-12-12T06:56:33Z"
+      },
+      {
+        "run_dir": "data\\grades\\judge_pilots\\glm-5.3-flash\\gpt-oss-120b",
+        "judge_model": "z-ai/glm-5.3-flash",
+        "evaluated_model": "GPT-OSS 120B",
+        "records": 20,
+        "valid": 20,
+        "failed": 0,
+        "total": 20,
+        "finished_at": "2026-12-12T06:36:42Z"
+      },
+      {
+        "run_dir": "data\\grades\\judge_pilots\\glm-5.3-flash\\v2_batch5",
+        "judge_model": "z-ai/glm-5.3-flash",
+        "evaluated_model": "GPT-OSS 120B",
+        "records": 20,
+        "valid": 20,
+        "failed": 0,
+        "total": 20,
+        "finished_at": "2026-12-12T07:58:48Z"
+      },
+      {
+        "run_dir": "data\\grades\\judge_pilots\\kimi-k3.1-pro\\gpt-oss-120b",
+        "judge_model": "moonshotai/kimi-k3.1-pro",
+        "evaluated_model": "GPT-OSS 120B",
+        "records": 20,
+        "valid": 13,
+        "failed": 7,
+        "total": 20,
+        "finished_at": "2026-12-12T02:26:29Z"
+      },
+      {
+        "run_dir": "data\\grades\\judge_pilots\\mistral-large-4\\gpt-oss-120b",
+        "judge_model": "mistralai/mistral-large-4-1t-a52b",
+        "evaluated_model": "GPT-OSS 120B",
+        "records": 5,
+        "valid": 0,
+        "failed": 5,
+        "total": 0,
+        "finished_at": "2026-12-12T06:09:20Z"
+      },
+      {
+        "run_dir": "data\\grades\\kimi-k3.1-pro\\gpt-oss-20b\\main500",
+        "judge_model": "moonshotai/kimi-k3.1-pro",
+        "evaluated_model": "GPT-OSS 20B",
+        "records": 26,
+        "valid": 10,
+        "failed": 16,
+        "total": 10,
+        "finished_at": "2026-12-12T02:29:32Z"
+      }
+    ],
+    "total_runs": 12
+  },
+  "blockers": [
+    "Pre-existing test_dataset_separation.test_reproducible_selection failure",
+    "Meta generation incomplete at 1408/1670 (resumable)",
+    "Gemma recovery active at 975/1670",
+    "MiniMax generation active at 665/1670",
+    "Nemotron Lightning 6 remaining",
+    "Production evaluation 1019/2435 records (899 valid)",
+    "Human grading remaining 48 cases"
+  ],
+  "quotas": {}
+}

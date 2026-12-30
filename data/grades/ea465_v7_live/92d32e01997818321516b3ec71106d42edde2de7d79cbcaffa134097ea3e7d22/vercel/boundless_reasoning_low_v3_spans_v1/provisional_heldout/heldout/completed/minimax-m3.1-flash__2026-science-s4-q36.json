@@ -1,0 +1,231 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s4-q36",
+    "job": "45529ba8f05b4b22945e80f44ad45dfa4c6972866a068f44a2a56ccf781b3f8e",
+    "candidate": "a9ec99b5de6ce017c8f502788078c97a120f8b9a80020990221efec13090aff3",
+    "prompt_sha256": "0871a38b52aee6f2ef7ad647565329534e9acd65a83b1d8426434ab37ff9a099",
+    "request": "ea7254a6a6f1f24e22262618e48fa3e97e636b79fb7fe284283e203068f5502b",
+    "reserved": 5813,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q36",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rainbow is caused by dispersion of sunlight by tiny water droplets, present in the atmosphere. The water droplets act like small prisms. They refract and disperse the incident sunlight, then reflect it internally, and finally refract it again when it comes out of the raindrop.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Explains dispersion of sunlight by water droplets acting as prisms: refraction, dispersion, internal reflection, and second refraction on emergence."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Labelled ray diagram showing dispersion, internal reflection, and refraction in raindrop.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "ASCII ray diagram with labels for dispersion, total internal reflection, and refraction at emergence is provided. REVIEW: ASCII diagram quality is borderline but labels and ray paths are shown."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1528,
+      "completion_tokens": 212,
+      "total_tokens": 1740,
+      "cost": 0.000145324,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 65,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000145324,
+      "gateway_cost": 0.000145324
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:31:41Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Explains dispersion of sunlight by water droplets acting as prisms: refraction, dispersion, internal reflection, and second refraction on emergence.\",\"evidence\":\"1. **Refraction and dispersion:** The white light rays entering the raindrop bend (refract) towards the normal and split into seven colours, since each colour has a different speed in water. Violet deviates the most and red the least.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"ASCII ray diagram with labels for dispersion, total internal reflection, and refraction at emergence is provided. REVIEW: ASCII diagram quality is borderline but labels and ray paths are shown.\",\"evidence\":\"*(At the point of entry the rays refract and disperse; at the back surface they undergo total internal reflection; at the front surface they refract again and emerge towards the eye.)*\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6854e95657a9e8a784b0c12ee4731a8b1ab463031fd5ce1c68beae2da705dae9",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2e30fef09a5ff3ba78fbdc5bc2b387abf7a8bb44530b17eba82bb4e79d91ac95",
+      "answer_sha256": "82431989076604bbd017494349797e06b143cfc29f8013b59e2d9b18a50f1032",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ea7254a6a6f1f24e22262618e48fa3e97e636b79fb7fe284283e203068f5502b",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "8fe0121d8afd43b8e15f911f335f6c6803221c9909ae65fbd88d481e12a840a7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHQHT6Z4RJJJ3GCVWKZ22B",
+    "object": "chat.completion",
+    "created": 1798133501,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Explains dispersion of sunlight by water droplets acting as prisms: refraction, dispersion, internal reflection, and second refraction on emergence.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0028\",\"reason\":\"ASCII ray diagram with labels for dispersion, total internal reflection, and refraction at emergence is provided. REVIEW: ASCII diagram quality is borderline but labels and ray paths are shown.\"}]}]}",
+          "reasoning": "Item 0: explanation covered (dispersion, refraction, internal reflection, second refraction) \u2014 awarded. Item 1: ASCII diagram attempts labelled ray diagram showing dispersion, TIR, refraction \u2014 it's a rough ASCII but demonstrates the figure with labels. Award, maybe REVIEW. I'll award with note.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: explanation covered (dispersion, refraction, internal reflection, second refraction) \u2014 awarded. Item 1: ASCII diagram attempts labelled ray diagram showing dispersion, TIR, refraction \u2014 it's a rough ASCII but demonstrates the figure with labels. Award, maybe REVIEW. I'll award with note.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133499770,
+                        "endTime": 1798133501871,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "aa240bbb6511c264396bd0050979b47c",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000145324",
+              "marketCost": "0.000145324",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000145324",
+              "inferenceCost": "0.000145324",
+              "inputInferenceCost": "0.00009932",
+              "outputInferenceCost": "0.000046004",
+              "generationId": "gen_01MAMHQHT6Z4RJJJ3GCVWKZ22B"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1528,
+      "completion_tokens": 212,
+      "total_tokens": 1740,
+      "cost": 0.000145324,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 65,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000145324,
+      "gateway_cost": 0.000145324
+    },
+    "system_fingerprint": "fp_j1qyyqzk84",
+    "generationId": "gen_01MAMHQHT6Z4RJJJ3GCVWKZ22B"
+  }
+}

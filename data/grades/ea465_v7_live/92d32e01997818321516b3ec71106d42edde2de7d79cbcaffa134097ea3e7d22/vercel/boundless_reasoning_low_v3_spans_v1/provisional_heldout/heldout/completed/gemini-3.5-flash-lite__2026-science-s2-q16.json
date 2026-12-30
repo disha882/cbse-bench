@@ -1,0 +1,491 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s2-q16",
+    "job": "c9bce46480184b3c5d06db50bd71f2d386d0d8bbdee0b607a64680b09b49ca5c",
+    "candidate": "3658ce9c158b856e88d71fcff0f7b3dbf7e9b6120b8529a2b49ede1f1b7f188c",
+    "prompt_sha256": "7e97291bbf5e77c2f62cf66c580e826a491fe7fd5e54400fb91eb3a6f7ae7354",
+    "request": "39809e69c133f34ea41efe53a14b2edcd5845cacc5dd7866e4cff69e4befb5c1",
+    "reserved": 5973,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q16",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Organ - Testes",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Testis named; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "a.i",
+        "choice": "a",
+        "step": "Conditions - Requires a lower temperature than the normal body temperature/Secretion of testosterone.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Lower temperature condition stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "a.ii",
+        "choice": "a",
+        "step": "The sperms formed in the testes are carried by Vas deferens and delivered to urethra (Common passage for both sperms and urine). / Testes \u2192 Vas deferens \u2192 Urethra",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Testes \u2192 Vas deferens \u2192 Urethra pathway given; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "a.iii",
+        "choice": "a",
+        "step": "Long tail of sperms.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Long tail mentioned; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "b.i",
+        "choice": "b",
+        "step": "Mechanical barrier / Female condom (Diaphragm)/ similar covering worn in vagina",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Barrier method (condoms); not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "b.i",
+        "choice": "b",
+        "step": "Oral contraceptives/ Oral pills / Copper - T / loops.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Oral contraceptive pills; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Vas deferens in the male is blocked / Vasectomy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Vasectomy named; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "b.ii",
+        "choice": "b",
+        "step": "Fallopian tube in the female is blocked / Tubectomy",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Tubectomy named; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "Bacteria - Gonorrhoea / Syphilis",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Gonorrhoea/Syphilis bacterial; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "b.iii",
+        "choice": "b",
+        "step": "Virus - Warts / AIDS",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "AIDS/Warts viral; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1845,
+      "completion_tokens": 517,
+      "total_tokens": 2362,
+      "cost": 0.000232114,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000232114,
+      "gateway_cost": 0.000232114
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:02:12Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Testis named\",\"evidence\":\"(i) **Organ:** Testis.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Lower temperature condition stated\",\"evidence\":\"**Condition:** A lower temperature than the normal body temperature (about 2\u20132.5\u00b0C lower), which is provided by the scrotum.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Testes \u2192 Vas deferens \u2192 Urethra pathway given\",\"evidence\":\"(ii) **Pathway:** Testis $\\\\rightarrow$ Vas deferens $\\\\rightarrow$ Urethra $\\\\rightarrow$ Female vagina (site of fertilisation).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Long tail mentioned\",\"evidence\":\"(iii) **Physical feature:** The presence of a long **tail** that helps in its motility.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Barrier method (condoms)\",\"evidence\":\"1. Use of barrier methods (e.g., condoms).\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Oral contraceptive pills\",\"evidence\":\"2. Use of hormonal methods (e.g., oral contraceptive pills).\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Vasectomy named\",\"evidence\":\"1. Vasectomy (in males)\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Tubectomy named\",\"evidence\":\"2. Tubectomy (in females)\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Gonorrhoea/Syphilis bacterial\",\"evidence\":\"*   **Bacterial:** Gonorrhoea (or Syphilis)\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"AIDS/Warts viral\",\"evidence\":\"*   **Viral:** HIV-AIDS (or Warts)\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No extra relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 8,
+          "end": 30,
+          "quote": "(i) **Organ:** Testis."
+        },
+        {
+          "start": 32,
+          "end": 156,
+          "quote": "**Condition:** A lower temperature than the normal body temperature (about 2\u20132.5\u00b0C lower), which is provided by the scrotum."
+        },
+        {
+          "start": 158,
+          "end": 284,
+          "quote": "(ii) **Pathway:** Testis $\\rightarrow$ Vas deferens $\\rightarrow$ Urethra $\\rightarrow$ Female vagina (site of fertilisation)."
+        },
+        {
+          "start": 286,
+          "end": 373,
+          "quote": "(iii) **Physical feature:** The presence of a long **tail** that helps in its motility."
+        }
+      ],
+      "b": [
+        {
+          "start": 426,
+          "end": 468,
+          "quote": "1. Use of barrier methods (e.g., condoms)."
+        },
+        {
+          "start": 469,
+          "end": 529,
+          "quote": "2. Use of hormonal methods (e.g., oral contraceptive pills)."
+        },
+        {
+          "start": 559,
+          "end": 582,
+          "quote": "1. Vasectomy (in males)"
+        },
+        {
+          "start": 583,
+          "end": 608,
+          "quote": "2. Tubectomy (in females)"
+        },
+        {
+          "start": 658,
+          "end": 701,
+          "quote": "*   **Bacterial:** Gonorrhoea (or Syphilis)"
+        },
+        {
+          "start": 702,
+          "end": 736,
+          "quote": "*   **Viral:** HIV-AIDS (or Warts)"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Testis named",
+        "evidence": "(i) **Organ:** Testis."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Lower temperature condition stated",
+        "evidence": "**Condition:** A lower temperature than the normal body temperature (about 2\u20132.5\u00b0C lower), which is provided by the scrotum."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Testes \u2192 Vas deferens \u2192 Urethra pathway given",
+        "evidence": "(ii) **Pathway:** Testis $\\rightarrow$ Vas deferens $\\rightarrow$ Urethra $\\rightarrow$ Female vagina (site of fertilisation)."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Long tail mentioned",
+        "evidence": "(iii) **Physical feature:** The presence of a long **tail** that helps in its motility."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Barrier method (condoms)",
+        "evidence": "1. Use of barrier methods (e.g., condoms)."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Oral contraceptive pills",
+        "evidence": "2. Use of hormonal methods (e.g., oral contraceptive pills)."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Vasectomy named",
+        "evidence": "1. Vasectomy (in males)"
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Tubectomy named",
+        "evidence": "2. Tubectomy (in females)"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Gonorrhoea/Syphilis bacterial",
+        "evidence": "*   **Bacterial:** Gonorrhoea (or Syphilis)"
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "AIDS/Warts viral",
+        "evidence": "*   **Viral:** HIV-AIDS (or Warts)"
+      },
+      {
+        "item": 10,
+        "awarded": false,
+        "attempted": null,
+        "reason": "No extra relevant point beyond scheme",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q16"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ab00299d6851b602b4d51463dec1602f299667b2df33c24d8f9f398e2050c092",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "6f0ea59150f2588023385a4fe4b11869ce956b1c43be2e98fb3706e090ec66bf",
+      "answer_sha256": "16b1d95a3fdefbbe878f1b6d6bfe73afc8c6790a79d0a60ccc8412253e112d9b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "39809e69c133f34ea41efe53a14b2edcd5845cacc5dd7866e4cff69e4befb5c1",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4bb11597bce7ed03780ce4493d41622dc92f0fd90f58650194a697af10a7298a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5QX6EWVFY613MMJ8DEDMN",
+    "object": "chat.completion",
+    "created": 1798120932,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Testis named\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Lower temperature condition stated\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Testes \u2192 Vas deferens \u2192 Urethra pathway given\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Long tail mentioned\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Barrier method (condoms)\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Oral contraceptive pills\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Vasectomy named\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Tubectomy named\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Gonorrhoea/Syphilis bacterial\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"AIDS/Warts viral\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme\"}]}]}",
+          "reasoning": "Both parts answered; evaluate only chosen branch? Candidate answered both. Scheme says attempt either. Typically award the chosen one; but candidate answered both \u2014 mark both? Rules say report every item. I'll evaluate all items; award both since both answered correctly (independent evaluation). Actually CBSE would take first attempt. But instructions: evaluate each item independently. I'll award both branches as correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both parts answered; evaluate only chosen branch? Candidate answered both. Scheme says attempt either. Typically award the chosen one; but candidate answered both \u2014 mark both? Rules say report every item. I'll evaluate all items; award both since both answered correctly (independent evaluation). Actually CBSE would take first attempt. But instructions: evaluate each item independently. I'll award both branches as correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120928485,
+                        "endTime": 1798120932959,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a5f652fbc038f3e0e6e59346b43f62bf",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000232114",
+              "marketCost": "0.000232114",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000232114",
+              "inferenceCost": "0.000232114",
+              "inputInferenceCost": "0.000119925",
+              "outputInferenceCost": "0.000112189",
+              "generationId": "gen_01MAM5QX6EWVFY613MMJ8DEDMN"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1845,
+      "completion_tokens": 517,
+      "total_tokens": 2362,
+      "cost": 0.000232114,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000232114,
+      "gateway_cost": 0.000232114
+    },
+    "system_fingerprint": "fp_bponavzg1p",
+    "generationId": "gen_01MAM5QX6EWVFY613MMJ8DEDMN"
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-maths-s3-q22",
+    "job": "0be7fe9e1c9c4e3c1517c9fdea797ff085cb965b4732f72f3eb2713877c887ea",
+    "candidate": "705029fc2bff6566f26ae469ed1d459f82d20ac3948072fb73cdfb7a9db55516",
+    "prompt_sha256": "4a536a0aa1aa50d29a811ae116a4f8865135e6d447f3b82635958dade6988812",
+    "request": "324bc6827b700fda765ad2385ed61ead1e697fe77b7d8f8337182a1d2485730f",
+    "reserved": 5691,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q22",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Here a = 32, l = \u2013 10 and d = \u2013 2",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "a=32, l=-10, d=-2 stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "32 + (n \u2013 1)( \u2013 2) = \u2013 10 \\Rightarrow n = 22",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equation solved to n=22; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "S22 = \\frac{22}{2} \\times [32 + (\u2013 10)]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "S22 = 22/2 (32 + (-10)) shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "= 242",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sum = 242; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "a1 = 3 (1) \u2013 2 = 1 and a28 = 3 (28) \u2013 2 = 82",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "a1=1 and a28=82 computed; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "S28 = \\frac{28}{2} \\times (1 + 82)",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "S28 = 28/2 (1+82) shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "= 1162",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Sum = 1162; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1788,
+      "completion_tokens": 321,
+      "total_tokens": 2109,
+      "cost": 0.000185877,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185877,
+      "gateway_cost": 0.000185877
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:26:19Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"a=32, l=-10, d=-2 stated\",\"evidence\":\"First term ($a$) = $32$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equation solved to n=22\",\"evidence\":\"$-10 = 32 + (n - 1)(-2)$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"S22 = 22/2 (32 + (-10)) shown\",\"evidence\":\"$S_{22} = \\\\frac{22}{2}(32 + (-10))$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sum = 242\",\"evidence\":\"$S_{22} = 242$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"a1=1 and a28=82 computed\",\"evidence\":\"$a_1 = 3(1) - 2 = 1$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"S28 = 28/2 (1+82) shown\",\"evidence\":\"$S_{28} = \\\\frac{28}{2}(1 + 82)$\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Sum = 1162\",\"evidence\":\"$S_{28} = 1162$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 15,
+          "end": 38,
+          "quote": "First term ($a$) = $32$"
+        },
+        {
+          "start": 170,
+          "end": 194,
+          "quote": "$-10 = 32 + (n - 1)(-2)$"
+        },
+        {
+          "start": 330,
+          "end": 365,
+          "quote": "$S_{22} = \\frac{22}{2}(32 + (-10))$"
+        },
+        {
+          "start": 384,
+          "end": 398,
+          "quote": "$S_{22} = 242$"
+        }
+      ],
+      "b": [
+        {
+          "start": 555,
+          "end": 575,
+          "quote": "$a_1 = 3(1) - 2 = 1$"
+        },
+        {
+          "start": 731,
+          "end": 762,
+          "quote": "$S_{28} = \\frac{28}{2}(1 + 82)$"
+        },
+        {
+          "start": 787,
+          "end": 802,
+          "quote": "$S_{28} = 1162$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "a=32, l=-10, d=-2 stated",
+        "evidence": "First term ($a$) = $32$"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Equation solved to n=22",
+        "evidence": "$-10 = 32 + (n - 1)(-2)$"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "S22 = 22/2 (32 + (-10)) shown",
+        "evidence": "$S_{22} = \\frac{22}{2}(32 + (-10))$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Sum = 242",
+        "evidence": "$S_{22} = 242$"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "a1=1 and a28=82 computed",
+        "evidence": "$a_1 = 3(1) - 2 = 1$"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "S28 = 28/2 (1+82) shown",
+        "evidence": "$S_{28} = \\frac{28}{2}(1 + 82)$"
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Sum = 1162",
+        "evidence": "$S_{28} = 1162$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q22"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "d30b4841d0c4829ded9a9b11847e3e8e7589fc02eba3899ab3edc3acc15fa1ec",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "62fa3e0151c7035af0e99550b4a7d91bdc2e2b44c2a2f2a62fe4bd62159c8bdf",
+      "answer_sha256": "c326fd50211d4c847f69636480f3f0c414574a2ede1421b15fd4de0a52dca1d8",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "324bc6827b700fda765ad2385ed61ead1e697fe77b7d8f8337182a1d2485730f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "57a278479e2a77bfc2234783bdc312f356d773c7e0cde62e4d646fdc3d47fd13"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM745AGXZ3ZJH8HK8BWT1AG",
+    "object": "chat.completion",
+    "created": 1798122380,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"a=32, l=-10, d=-2 stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Equation solved to n=22\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"S22 = 22/2 (32 + (-10)) shown\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Sum = 242\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0026\",\"reason\":\"a1=1 and a28=82 computed\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0031\",\"reason\":\"S28 = 28/2 (1+82) shown\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0033\",\"reason\":\"Sum = 1162\"}]}]}",
+          "reasoning": "Both parts fully correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Both parts fully correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122378596,
+                        "endTime": 1798122380294,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "df7638ac20948e48a68cba9884df66d0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000185877",
+              "marketCost": "0.000185877",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000185877",
+              "inferenceCost": "0.000185877",
+              "inputInferenceCost": "0.00011622",
+              "outputInferenceCost": "0.000069657",
+              "generationId": "gen_01MAM745AGXZ3ZJH8HK8BWT1AG"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1788,
+      "completion_tokens": 321,
+      "total_tokens": 2109,
+      "cost": 0.000185877,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000185877,
+      "gateway_cost": 0.000185877
+    },
+    "system_fingerprint": "fp_e7x9y2u9cb",
+    "generationId": "gen_01MAM745AGXZ3ZJH8HK8BWT1AG"
+  }
+}

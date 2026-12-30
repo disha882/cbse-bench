@@ -1,0 +1,318 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s2-q15",
+    "job": "90188eb1bf2e9c6009de784499c632001e247053cde99fd41884f2f73db20085",
+    "candidate": "03115ae45b42e9ae386b4323759aab4780a50a3e04363df78cbf3c695400120a",
+    "prompt_sha256": "0c9028a21f195c9179453fcf6aaa125a1c61036a7f799bdedaaecad392e512de",
+    "request": "ce49143bc815c26583e5990c2495aa4d13537e21aa702cc29d23a043e43f6a05",
+    "reserved": 5736,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": true,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q15",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Actions which are controlled by forebrain / Actions which are under our control and are performed according to our will.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Actions under conscious control of individual - equivalent to scheme."
+      },
+      {
+        "step_index": 1,
+        "part": "b",
+        "choice": "",
+        "step": "Cerebellum.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Cerebellum correct."
+      },
+      {
+        "step_index": 2,
+        "part": "c",
+        "choice": "a",
+        "step": "Regulates involuntary functions like heart rate/ blood pressure/ breathing / sneezing/ vomiting.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Medulla regulates involuntary functions: blood pressure, vomiting, heart rate, respiration.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "c",
+        "choice": "b",
+        "step": "Animal muscles are made up of special proteins, that change both shape and arrangement in response to nervous electrical impulses, new arrangements of these proteins give the muscle cells a shorter form so, muscle cells move which help animals to move.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Special proteins change shape/arrangement in response to nerve impulses, causing shortening - matches scheme.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1407,
+      "completion_tokens": 203,
+      "total_tokens": 1610,
+      "cost": 0.000135506,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000135506,
+      "gateway_cost": 0.000135506
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:02:03Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Actions under conscious control of individual - equivalent to scheme.\",\"evidence\":\"(a) Voluntary actions are those actions that are under the conscious control of an individual, such as speaking, writing, or riding a bicycle.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Cerebellum correct.\",\"evidence\":\"(b) Cerebellum.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Medulla regulates involuntary functions: blood pressure, vomiting, heart rate, respiration.\",\"evidence\":\"(c) (i) The medulla (part of the hindbrain) controls involuntary actions such as blood pressure, salivation, vomiting, heart rate, and respiration.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Special proteins change shape/arrangement in response to nerve impulses, causing shortening - matches scheme.\",\"evidence\":\"(c) (ii) Animal muscles move by changing their shape in response to electrical impulses sent by the nervous system. Muscle cells contain special proteins that change their shape and arrangement in the cell in response to electrical nerve impulses, causing the muscles to shorten (contract).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 161,
+          "end": 308,
+          "quote": "(c) (i) The medulla (part of the hindbrain) controls involuntary actions such as blood pressure, salivation, vomiting, heart rate, and respiration."
+        }
+      ],
+      "b": [
+        {
+          "start": 318,
+          "end": 608,
+          "quote": "(c) (ii) Animal muscles move by changing their shape in response to electrical impulses sent by the nervous system. Muscle cells contain special proteins that change their shape and arrangement in the cell in response to electrical nerve impulses, causing the muscles to shorten (contract)."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Actions under conscious control of individual - equivalent to scheme.",
+        "evidence": "(a) Voluntary actions are those actions that are under the conscious control of an individual, such as speaking, writing, or riding a bicycle."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Cerebellum correct.",
+        "evidence": "(b) Cerebellum."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Medulla regulates involuntary functions: blood pressure, vomiting, heart rate, respiration.",
+        "evidence": "(c) (i) The medulla (part of the hindbrain) controls involuntary actions such as blood pressure, salivation, vomiting, heart rate, and respiration."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Special proteins change shape/arrangement in response to nerve impulses, causing shortening - matches scheme.",
+        "evidence": "(c) (ii) Animal muscles move by changing their shape in response to electrical impulses sent by the nervous system. Muscle cells contain special proteins that change their shape and arrangement in the cell in response to electrical nerve impulses, causing the muscles to shorten (contract)."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "f6ab1c27eed6eede160127054ea9931fc4ebd6e42f9742acbf06339dd4ea7522",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "467bad5301fc2f2be27f11ae315a3a38114010a13518b41751e62a6548cd962d",
+      "answer_sha256": "7a64f113a3b6243fb78caf73ee9ddfe8ad37e1ed12241c9d648cab5103b10d3c",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ce49143bc815c26583e5990c2495aa4d13537e21aa702cc29d23a043e43f6a05",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "8471a81262916e156e0dcab38421eeb81f804366c1a19bd1ef720aef92a4864a"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5QQA0XSKZ8TJSWWRAYDES",
+    "object": "chat.completion",
+    "created": 1798120924,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Actions under conscious control of individual - equivalent to scheme.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cerebellum correct.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Medulla regulates involuntary functions: blood pressure, vomiting, heart rate, respiration.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Special proteins change shape/arrangement in response to nerve impulses, causing shortening - matches scheme.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120922456,
+                        "endTime": 1798120924096,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "676925055923ec4d39d68680a0b1e1eb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000135506",
+              "marketCost": "0.000135506",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000135506",
+              "inferenceCost": "0.000135506",
+              "inputInferenceCost": "0.000091455",
+              "outputInferenceCost": "0.000044051",
+              "generationId": "gen_01MAM5QQA0XSKZ8TJSWWRAYDES"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1407,
+      "completion_tokens": 203,
+      "total_tokens": 1610,
+      "cost": 0.000135506,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000135506,
+      "gateway_cost": 0.000135506
+    },
+    "system_fingerprint": "fp_q297hm9lcl",
+    "generationId": "gen_01MAM5QQA0XSKZ8TJSWWRAYDES"
+  }
+}

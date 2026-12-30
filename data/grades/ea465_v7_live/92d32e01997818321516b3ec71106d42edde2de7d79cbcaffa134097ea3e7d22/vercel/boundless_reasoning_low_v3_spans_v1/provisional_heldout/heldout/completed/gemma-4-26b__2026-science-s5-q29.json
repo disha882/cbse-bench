@@ -1,0 +1,689 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-science-s5-q29",
+    "job": "2351c2c4a4dedb31d0c16989190ec3cfec40227a07c5ed202f1c0d93179d2614",
+    "candidate": "ad75cde3b1d9aff7fb4a319bb4167f6f80e7acb161aa30957c248f44712cf82c",
+    "prompt_sha256": "759266c35e4d8005e24c53671d92e1d3d77904df9d80fcc592dac96fece000bd",
+    "request": "379bd5a533b480885068446a34d01835a71c86525e7283481874bea96c69d292",
+    "reserved": 5667,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q29",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)(I)",
+        "choice": "a",
+        "step": "A considerable amount of energy is required to break strong inter-ionic attraction. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Strong electrostatic attraction requiring large energy to break; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)(I)",
+        "choice": "a",
+        "step": "A considerable amount of energy is required to break strong inter-ionic attraction. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equivalent correction given; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "(i)(II)",
+        "choice": "a",
+        "step": "Solder has low melting point. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Solder has low melting point stated; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "(i)(II)",
+        "choice": "a",
+        "step": "Solder has low melting point. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Reason for use in welding given; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(i)(III)",
+        "choice": "a",
+        "step": "Because Na or Mg have more affinity for oxygen than carbon. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Carbon less reactive than Na/Mg, cannot displace; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(i)(III)",
+        "choice": "a",
+        "step": "Because Na or Mg have more affinity for oxygen than carbon. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equivalent reasoning to affinity for oxygen; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(ii)(I)",
+        "choice": "a",
+        "step": "$\\text{Fe}_2\\text{O}_3$/ Iron (III) oxide",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "X identified as Fe2O3; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "(ii)(II)",
+        "choice": "a",
+        "step": "Thermit reaction",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Thermite reaction named; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "(ii)(III)",
+        "choice": "a",
+        "step": "$\\text{Fe}_2\\text{O}_3(s) + 2\\text{Al}(s) \\rightarrow 2\\text{Fe}(l) + \\text{Al}_2\\text{O}_3(s) + \\text{Heat}$ [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct balanced equation with heat; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "(ii)(III)",
+        "choice": "a",
+        "step": "$\\text{Fe}_2\\text{O}_3(s) + 2\\text{Al}(s) \\rightarrow 2\\text{Fe}(l) + \\text{Al}_2\\text{O}_3(s) + \\text{Heat}$ [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation correct; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "(i)(I)",
+        "choice": "b",
+        "step": "$2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\rightarrow 6\\text{Cu}(s) + \\text{SO}_2(g)$ [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Wrote roasting of Cu2S, not Cu2O+Cu2S reaction"
+      },
+      {
+        "step_index": 11,
+        "part": "(i)(I)",
+        "choice": "b",
+        "step": "$2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\rightarrow 6\\text{Cu}(s) + \\text{SO}_2(g)$ [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Incorrect equation for Cu2O + Cu2S heating"
+      },
+      {
+        "step_index": 12,
+        "part": "(i)(II)",
+        "choice": "b",
+        "step": "$2\\text{ZnS}(s) + 3\\text{O}_2(g) \\rightarrow 2\\text{ZnO}(s) + 2\\text{SO}_2(g)$ [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct balanced ZnS roasting equation; not counted by enforced rule"
+      },
+      {
+        "step_index": 13,
+        "part": "(i)(II)",
+        "choice": "b",
+        "step": "$2\\text{ZnS}(s) + 3\\text{O}_2(g) \\rightarrow 2\\text{ZnO}(s) + 2\\text{SO}_2(g)$ [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation correct; not counted by enforced rule"
+      },
+      {
+        "step_index": 14,
+        "part": "(ii)(I)",
+        "choice": "b",
+        "step": "PVC provides insulation on the current carrying wires. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "PVC is insulator, prevents shocks; not counted by enforced rule"
+      },
+      {
+        "step_index": 15,
+        "part": "(ii)(I)",
+        "choice": "b",
+        "step": "PVC provides insulation on the current carrying wires. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Insulation reason credited; not counted by enforced rule"
+      },
+      {
+        "step_index": 16,
+        "part": "(ii)(II)",
+        "choice": "b",
+        "step": "Copper does not react with cold water, hot water and steam. / Copper is a better conductor than steel. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Copper resists corrosion, good conductor; not counted by enforced rule"
+      },
+      {
+        "step_index": 17,
+        "part": "(ii)(II)",
+        "choice": "b",
+        "step": "Copper does not react with cold water, hot water and steam. / Copper is a better conductor than steel. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Equivalent to scheme reason; not counted by enforced rule"
+      },
+      {
+        "step_index": 18,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "Electron dot structure representation showing transfer of 2 electrons from Ca to O to form $\\text{Ca}^{2+}\\text{O}^{2-}$. [identification of the error]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Dot structure showing Ca2+ and O2- with transfer; not counted by enforced rule"
+      },
+      {
+        "step_index": 19,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "Electron dot structure representation showing transfer of 2 electrons from Ca to O to form $\\text{Ca}^{2+}\\text{O}^{2-}$. [correction]",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Electron dot structure of CaO shown; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 3032,
+      "completion_tokens": 1028,
+      "total_tokens": 4060,
+      "cost": 0.000420156,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 203,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000420156,
+      "gateway_cost": 0.000420156
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:36:04Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Strong electrostatic attraction requiring large energy to break\",\"evidence\":\"(I) Ionic compounds have strong electrostatic forces of attraction between the oppositely charged ions, which require a large amount of energy to break.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equivalent correction given\",\"evidence\":\"(I) Ionic compounds have strong electrostatic forces of attraction between the oppositely charged ions, which require a large amount of energy to break.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Solder has low melting point stated\",\"evidence\":\"(II) Solder has a low melting point, making it easy to melt and use for joining electrical wires.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Reason for use in welding given\",\"evidence\":\"(II) Solder has a low melting point, making it easy to melt and use for joining electrical wires.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Carbon less reactive than Na/Mg, cannot displace\",\"evidence\":\"(III) Carbon is less reactive than sodium (Na) and magnesium (Mg), so it cannot displace them from their oxides.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equivalent reasoning to affinity for oxygen\",\"evidence\":\"(III) Carbon is less reactive than sodium (Na) and magnesium (Mg), so it cannot displace them from their oxides.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"X identified as Fe2O3\",\"evidence\":\"(I) Compound \u2018X\u2019 is Iron(III) oxide ($\\\\text{Fe}_2\\\\text{O}_3$).\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Thermite reaction named\",\"evidence\":\"(II) Thermite reaction.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct balanced equation with heat\",\"evidence\":\"(III) $\\\\text{Fe}_2\\\\text{O}_3 + 2\\\\text{Al} \\\\rightarrow \\\\text{Al}_2\\\\text{O}_3 + 2\\\\text{Fe} + \\\\text{Heat}$\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation correct\",\"evidence\":\"(III) $\\\\text{Fe}_2\\\\text{O}_3 + 2\\\\text{Al} \\\\rightarrow \\\\text{Al}_2\\\\text{O}_3 + 2\\\\text{Fe} + \\\\text{Heat}$\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Wrote roasting of Cu2S, not Cu2O+Cu2S reaction\",\"evidence\":\"(I) $2\\\\text{Cu}_2\\\\text{S} + 3\\\\text{O}_2 \\\\rightarrow 2\\\\text{Cu}_2\\\\text{O} + 2\\\\text{SO}_2$\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Incorrect equation for Cu2O + Cu2S heating\",\"evidence\":\"(I) $2\\\\text{Cu}_2\\\\text{S} + 3\\\\text{O}_2 \\\\rightarrow 2\\\\text{Cu}_2\\\\text{O} + 2\\\\text{SO}_2$\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct balanced ZnS roasting equation\",\"evidence\":\"(II) $2\\\\text{ZnS} + 3\\\\text{O}_2 \\\\rightarrow 2\\\\text{ZnO} + 2\\\\text{SO}_2$\"},{\"item\":13,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation correct\",\"evidence\":\"(II) $2\\\\text{ZnS} + 3\\\\text{O}_2 \\\\rightarrow 2\\\\text{ZnO} + 2\\\\text{SO}_2$\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"PVC is insulator, prevents shocks\",\"evidence\":\"(I) PVC (Polyvinyl chloride) is an insulator; it prevents electric shocks and leakage of current.\"},{\"item\":15,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Insulation reason credited\",\"evidence\":\"(I) PVC (Polyvinyl chloride) is an insulator; it prevents electric shocks and leakage of current.\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Copper resists corrosion, good conductor\",\"evidence\":\"(II) Copper is highly resistant to corrosion and is a good conductor of heat, whereas steel (iron-based) would corrode easily in water.\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Equivalent to scheme reason\",\"evidence\":\"(II) Copper is highly resistant to corrosion and is a good conductor of heat, whereas steel (iron-based) would corrode easily in water.\"},{\"item\":18,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Dot structure showing Ca2+ and O2- with transfer\",\"evidence\":\"$[\\\\text{Ca}]^{2+} \\\\left[ :\\\\ddot{\\\\text{O}}: \\\\right]^{2-}$\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Electron dot structure of CaO shown\",\"evidence\":\"$[\\\\text{Ca}]^{2+} \\\\left[ :\\\\ddot{\\\\text{O}}: \\\\right]^{2-}$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 24,
+          "end": 176,
+          "quote": "(I) Ionic compounds have strong electrostatic forces of attraction between the oppositely charged ions, which require a large amount of energy to break."
+        },
+        {
+          "start": 177,
+          "end": 274,
+          "quote": "(II) Solder has a low melting point, making it easy to melt and use for joining electrical wires."
+        },
+        {
+          "start": 275,
+          "end": 387,
+          "quote": "(III) Carbon is less reactive than sodium (Na) and magnesium (Mg), so it cannot displace them from their oxides."
+        },
+        {
+          "start": 398,
+          "end": 460,
+          "quote": "(I) Compound \u2018X\u2019 is Iron(III) oxide ($\\text{Fe}_2\\text{O}_3$)."
+        },
+        {
+          "start": 461,
+          "end": 484,
+          "quote": "(II) Thermite reaction."
+        },
+        {
+          "start": 485,
+          "end": 588,
+          "quote": "(III) $\\text{Fe}_2\\text{O}_3 + 2\\text{Al} \\rightarrow \\text{Al}_2\\text{O}_3 + 2\\text{Fe} + \\text{Heat}$"
+        }
+      ],
+      "b": [
+        {
+          "start": 627,
+          "end": 715,
+          "quote": "(I) $2\\text{Cu}_2\\text{S} + 3\\text{O}_2 \\rightarrow 2\\text{Cu}_2\\text{O} + 2\\text{SO}_2$"
+        },
+        {
+          "start": 716,
+          "end": 787,
+          "quote": "(II) $2\\text{ZnS} + 3\\text{O}_2 \\rightarrow 2\\text{ZnO} + 2\\text{SO}_2$"
+        },
+        {
+          "start": 798,
+          "end": 895,
+          "quote": "(I) PVC (Polyvinyl chloride) is an insulator; it prevents electric shocks and leakage of current."
+        },
+        {
+          "start": 896,
+          "end": 1031,
+          "quote": "(II) Copper is highly resistant to corrosion and is a good conductor of heat, whereas steel (iron-based) would corrode easily in water."
+        },
+        {
+          "start": 1249,
+          "end": 1305,
+          "quote": "$[\\text{Ca}]^{2+} \\left[ :\\ddot{\\text{O}}: \\right]^{2-}$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 4.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Strong electrostatic attraction requiring large energy to break",
+        "evidence": "(I) Ionic compounds have strong electrostatic forces of attraction between the oppositely charged ions, which require a large amount of energy to break."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Equivalent correction given",
+        "evidence": "(I) Ionic compounds have strong electrostatic forces of attraction between the oppositely charged ions, which require a large amount of energy to break."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Solder has low melting point stated",
+        "evidence": "(II) Solder has a low melting point, making it easy to melt and use for joining electrical wires."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Reason for use in welding given",
+        "evidence": "(II) Solder has a low melting point, making it easy to melt and use for joining electrical wires."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Carbon less reactive than Na/Mg, cannot displace",
+        "evidence": "(III) Carbon is less reactive than sodium (Na) and magnesium (Mg), so it cannot displace them from their oxides."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Equivalent reasoning to affinity for oxygen",
+        "evidence": "(III) Carbon is less reactive than sodium (Na) and magnesium (Mg), so it cannot displace them from their oxides."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "X identified as Fe2O3",
+        "evidence": "(I) Compound \u2018X\u2019 is Iron(III) oxide ($\\text{Fe}_2\\text{O}_3$)."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Thermite reaction named",
+        "evidence": "(II) Thermite reaction."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct balanced equation with heat",
+        "evidence": "(III) $\\text{Fe}_2\\text{O}_3 + 2\\text{Al} \\rightarrow \\text{Al}_2\\text{O}_3 + 2\\text{Fe} + \\text{Heat}$"
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Balanced equation correct",
+        "evidence": "(III) $\\text{Fe}_2\\text{O}_3 + 2\\text{Al} \\rightarrow \\text{Al}_2\\text{O}_3 + 2\\text{Fe} + \\text{Heat}$"
+      },
+      {
+        "item": 10,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "attempted": true,
+        "reason": "Wrote roasting of Cu2S, not Cu2O+Cu2S reaction",
+        "evidence": "(I) $2\\text{Cu}_2\\text{S} + 3\\text{O}_2 \\rightarrow 2\\text{Cu}_2\\text{O} + 2\\text{SO}_2$"
+      },
+      {
+        "item": 11,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "attempted": true,
+        "reason": "Incorrect equation for Cu2O + Cu2S heating",
+        "evidence": "(I) $2\\text{Cu}_2\\text{S} + 3\\text{O}_2 \\rightarrow 2\\text{Cu}_2\\text{O} + 2\\text{SO}_2$"
+      },
+      {
+        "item": 12,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Correct balanced ZnS roasting equation",
+        "evidence": "(II) $2\\text{ZnS} + 3\\text{O}_2 \\rightarrow 2\\text{ZnO} + 2\\text{SO}_2$"
+      },
+      {
+        "item": 13,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Balanced equation correct",
+        "evidence": "(II) $2\\text{ZnS} + 3\\text{O}_2 \\rightarrow 2\\text{ZnO} + 2\\text{SO}_2$"
+      },
+      {
+        "item": 14,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "PVC is insulator, prevents shocks",
+        "evidence": "(I) PVC (Polyvinyl chloride) is an insulator; it prevents electric shocks and leakage of current."
+      },
+      {
+        "item": 15,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Insulation reason credited",
+        "evidence": "(I) PVC (Polyvinyl chloride) is an insulator; it prevents electric shocks and leakage of current."
+      },
+      {
+        "item": 16,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Copper resists corrosion, good conductor",
+        "evidence": "(II) Copper is highly resistant to corrosion and is a good conductor of heat, whereas steel (iron-based) would corrode easily in water."
+      },
+      {
+        "item": 17,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Equivalent to scheme reason",
+        "evidence": "(II) Copper is highly resistant to corrosion and is a good conductor of heat, whereas steel (iron-based) would corrode easily in water."
+      },
+      {
+        "item": 18,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Dot structure showing Ca2+ and O2- with transfer",
+        "evidence": "$[\\text{Ca}]^{2+} \\left[ :\\ddot{\\text{O}}: \\right]^{2-}$"
+      },
+      {
+        "item": 19,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Electron dot structure of CaO shown",
+        "evidence": "$[\\text{Ca}]^{2+} \\left[ :\\ddot{\\text{O}}: \\right]^{2-}$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1c4916d4dda2b49dc75f25e5c3380b1bf8527f408d4c081b055cfd527288135f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "835220b614120f4203d3fd290108eb5ee3c4cceba9255f6695491a4b35faa0d8",
+      "answer_sha256": "47f58f777f6f315a3195daa47f934cb138ba05d238e56980dfd54f9ea9dc984a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "379bd5a533b480885068446a34d01835a71c86525e7283481874bea96c69d292",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c99f90d004520210760335447b110a4b4c9998230ed7012b10cdc311708b67fc"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM7NT7YN0VTXE032EVKB2ZW",
+    "object": "chat.completion",
+    "created": 1798122965,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Strong electrostatic attraction requiring large energy to break\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Equivalent correction given\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Solder has low melting point stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Reason for use in welding given\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Carbon less reactive than Na/Mg, cannot displace\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Equivalent reasoning to affinity for oxygen\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"X identified as Fe2O3\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Thermite reaction named\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Correct balanced equation with heat\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Balanced equation correct\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Wrote roasting of Cu2S, not Cu2O+Cu2S reaction\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Incorrect equation for Cu2O + Cu2S heating\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Correct balanced ZnS roasting equation\"},{\"item\":13,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Balanced equation correct\"},{\"item\":14,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"PVC is insulator, prevents shocks\"},{\"item\":15,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Insulation reason credited\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0018\",\"reason\":\"Copper resists corrosion, good conductor\"},{\"item\":17,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0018\",\"reason\":\"Equivalent to scheme reason\"},{\"item\":18,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"Dot structure showing Ca2+ and O2- with transfer\"},{\"item\":19,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0025\",\"reason\":\"Electron dot structure of CaO shown\"}]}]}",
+          "reasoning": "Candidate answered both options. Evaluate both branches? Rules say report both OR alternatives independently. Option A: all correct. Item 0/1: E0003 correct. 2/3: E0004. 4/5: E0005 \u2014 \"less reactive than Na and Mg\" \u2014 equivalent to Na/Mg more affinity for oxygen? Acceptable equivalent. 6: E0007. 7: E0008. 8/9: E0009 balanced correct.\n\nOption B: 10/11: E0014 is roasting of Cu2S, not the Cu2O+Cu2S reaction \u2014 incorrect. 12/13: E0015 correct. 14/15: E0017 correct. 16/17: E0018 \u2014 copper doesn't react with water / better conductor \u2014 acceptable. 18/19: E0025 shows dot structure with transfer \u2014 [Ca]2+ [:O:]2- \u2014 acceptable representation. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate answered both options. Evaluate both branches? Rules say report both OR alternatives independently. Option A: all correct. Item 0/1: E0003 correct. 2/3: E0004. 4/5: E0005 \u2014 \"less reactive than Na and Mg\" \u2014 equivalent to Na/Mg more affinity for oxygen? Acceptable equivalent. 6: E0007. 7: E0008. 8/9: E0009 balanced correct.\n\nOption B: 10/11: E0014 is roasting of Cu2S, not the Cu2O+Cu2S reaction \u2014 incorrect. 12/13: E0015 correct. 14/15: E0017 correct. 16/17: E0018 \u2014 copper doesn't react with water / better conductor \u2014 acceptable. 18/19: E0025 shows dot structure with transfer \u2014 [Ca]2+ [:O:]2- \u2014 acceptable representation. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798122957102,
+                        "endTime": 1798122965220,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e6ed6a2ea3479aa117cbb8db382a5a2b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000420156",
+              "marketCost": "0.000420156",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000420156",
+              "inferenceCost": "0.000420156",
+              "inputInferenceCost": "0.00019708",
+              "outputInferenceCost": "0.000223076",
+              "generationId": "gen_01MAM7NT7YN0VTXE032EVKB2ZW"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3032,
+      "completion_tokens": 1028,
+      "total_tokens": 4060,
+      "cost": 0.000420156,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 203,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000420156,
+      "gateway_cost": 0.000420156
+    },
+    "system_fingerprint": "fp_hmlyjcs9ri",
+    "generationId": "gen_01MAM7NT7YN0VTXE032EVKB2ZW"
+  }
+}

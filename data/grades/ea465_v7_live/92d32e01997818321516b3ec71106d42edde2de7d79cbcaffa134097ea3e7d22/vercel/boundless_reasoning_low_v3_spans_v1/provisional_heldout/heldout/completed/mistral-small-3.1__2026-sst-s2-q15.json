@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s2-q15",
+    "job": "95bcaee8cf3085b481fdac0eaf44068d73716e8c2d4640accf7db2e20c8cb9da",
+    "candidate": "80438e683f6f8fa220fef1e57d6d344e034146f3887dc1f9bc5782315411f936",
+    "prompt_sha256": "81495d37e7c0ac741eb6720ce770255667931d4c0628b97b042fecc96efad133",
+    "request": "fd980e625789c6c1a66a78fe18fa5b35c70aac6b660ed890668ce8924f4b33ff",
+    "reserved": 5658,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q15",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Mining sites are abandoned after excavation work is complete leaving deep scars and traces of over-burdening.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Mining sites not mentioned"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Deforestation due to mining has caused severe land degradation.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Deforestation causing soil erosion and loss of fertility explained"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Overgrazing is one of the main reasons for land degradation in many parts of the country.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Overgrazing explained as cause of degradation"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Over irrigation is responsible for land degradation due to water logging leading to increase in salinity and alkalinity in the soil.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Salinity and waterlogging from unsustainable practices explained"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "The mineral processing like grinding of limestone generates huge quantity of dust in the atmosphere which retards the process of infiltration of water into the soil after it settles down on the land.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Mineral processing dust not mentioned"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Not needed; three points already credited"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1293,
+      "completion_tokens": 320,
+      "total_tokens": 1613,
+      "cost": 0.000153485,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153485,
+      "gateway_cost": 0.000153485
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:12:56Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Mining sites not mentioned\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Deforestation causing soil erosion and loss of fertility explained\",\"evidence\":\"1. **Deforestation**: Clearing forests for agriculture, urban development, or logging leads to soil erosion and loss of soil fertility. Trees help bind soil, and their removal exposes the soil to wind and water erosion.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Overgrazing explained as cause of degradation\",\"evidence\":\"2. **Overgrazing**: Excessive grazing by livestock removes vegetation cover, making the soil vulnerable to erosion. It also reduces the soil's organic matter, leading to a decline in soil fertility.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Salinity and waterlogging from unsustainable practices explained\",\"evidence\":\"3. **Unsustainable Agricultural Practices**: Intensive farming, excessive use of chemical fertilizers and pesticides, and monocropping deplete the soil of nutrients and harm soil structure, leading to degradation. These practices can also cause soil salinity and waterlogging.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Mineral processing dust not mentioned\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not needed; three points already credited\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Not needed; three points already credited\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "1d95afe276155a5a45ef65b28c52aa06d637f49698114b8bf7c7344b4c08cbc4",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "fb95016c46b0181548415930c11cc15acecb3fba13bc14ad18b3d50267d98dea",
+      "answer_sha256": "5e5bde28e1cf9f84523fd437fe0fea5405714087282e103e69b3ace5ac87cee0",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "fd980e625789c6c1a66a78fe18fa5b35c70aac6b660ed890668ce8924f4b33ff",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6728f7de04feb9425e229b8a7d5e8c5a1202321c2cfe6c94fe84a540938ca76d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMM334MA6Y3ECV9FFDNGZ6V",
+    "object": "chat.completion",
+    "created": 1798135977,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Mining sites not mentioned\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Deforestation causing soil erosion and loss of fertility explained\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Overgrazing explained as cause of degradation\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Salinity and waterlogging from unsustainable practices explained\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Mineral processing dust not mentioned\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not needed; three points already credited\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Not needed; three points already credited\"}]}]}",
+          "reasoning": "Deforestation (matches step 1), overgrazing (step 2), unsustainable agriculture incl. salinity/waterlogging (step 3/4-ish). Award 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Deforestation (matches step 1), overgrazing (step 2), unsustainable agriculture incl. salinity/waterlogging (step 3/4-ish). Award 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135975084,
+                        "endTime": 1798135977718,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "3cb1fb6ad7b81137cd73c4a3d9953e9b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000153485",
+              "marketCost": "0.000153485",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000153485",
+              "inferenceCost": "0.000153485",
+              "inputInferenceCost": "0.000084045",
+              "outputInferenceCost": "0.00006944",
+              "generationId": "gen_01MAMM334MA6Y3ECV9FFDNGZ6V"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1293,
+      "completion_tokens": 320,
+      "total_tokens": 1613,
+      "cost": 0.000153485,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153485,
+      "gateway_cost": 0.000153485
+    },
+    "system_fingerprint": "fp_bbhlsut6f3",
+    "generationId": "gen_01MAMM334MA6Y3ECV9FFDNGZ6V"
+  }
+}

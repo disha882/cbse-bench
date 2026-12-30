@@ -1,0 +1,615 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_retry",
+    "name": "nemotron-lightning__2026-sst-s2-q38",
+    "candidate": "a499b2b143ff333d87078fbc754e6c8b83a154d2c28dd1aaa66b4d95501e2fbe",
+    "request": "ba641920f92d3f4a4d81bac4d2c1d4b87f8b1f11dfe8555a60a7be884b0761a3",
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s2-q38",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "RBI supervises them.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Formal sources regulated by RBI stated"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Low interest rate.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Formal charge lower interest rates"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Repayment is easier.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Repayment easier not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Low cost for borrower.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Low cost for borrower not stated"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Terms of credit are predefined.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Terms of credit predefined not stated; documentation is different point"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "Collateral is required.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Formal require collateral stated"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "Banks and cooperative groups are major sources.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Banks and cooperative societies as formal sources"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "Any other relevant point",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Financial inclusion point valid but 5-mark cap reached"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "a",
+        "step": "No supervising authority.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Informal not regulated by any authority"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "a",
+        "step": "High interest rate",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "High interest rate valid but 5-mark cap reached"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "a",
+        "step": "Chances to get in debt trap is higher.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Debt trap point valid but 5-mark cap reached"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "a",
+        "step": "High cost for borrowers.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "High cost for borrowers not explicitly stated"
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "a",
+        "step": "Terms of credit may not be defined prior.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Terms not defined prior not stated"
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "a",
+        "step": "Collateral may not be required.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Informal often no collateral valid but 5-mark cap reached"
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "a",
+        "step": "Friends, employer, landlords, money lenders are major sources.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Moneylenders, relatives, friends as informal sources valid but cap reached"
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "a",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Documentation difference valid but 5-mark cap reached"
+      },
+      {
+        "step_index": 16,
+        "part": "",
+        "choice": "b",
+        "step": "The idea behind self-help group is to organise rural poor, especially women.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 17,
+        "part": "",
+        "choice": "b",
+        "step": "A typical Self-help group has 15-20 members, usually belonging to one neighbourhood.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 18,
+        "part": "",
+        "choice": "b",
+        "step": "These members meet and save regularly.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 19,
+        "part": "",
+        "choice": "b",
+        "step": "They collect a pool of Rs.25 to Rs.100 or more depending on their ability to save.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 20,
+        "part": "",
+        "choice": "b",
+        "step": "Most of the important decisions regarding the savings and loan activities are taken by the group members.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 21,
+        "part": "",
+        "choice": "b",
+        "step": "The members decide on - the purpose, amount, interest to be charged, repayment schedule etc.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 22,
+        "part": "",
+        "choice": "b",
+        "step": "Members can take small loans from the group itself to meet their needs \\u2013 releasing mortgaged land, meeting working capital needs, arranging for housing materials, acquiring assets.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 23,
+        "part": "",
+        "choice": "b",
+        "step": "The group charges interest on loans which is less than that charged by money lenders.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 24,
+        "part": "",
+        "choice": "b",
+        "step": "After a year or two, if the group is regular in savings, it becomes eligible for availing loan from the bank.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 25,
+        "part": "",
+        "choice": "b",
+        "step": "Banks are willing to lend to the SHGs, even though they have no collateral as such.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 26,
+        "part": "",
+        "choice": "b",
+        "step": "The group meets regularly to discuss and act on a variety of social issues.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 27,
+        "part": "",
+        "choice": "b",
+        "step": "Any other relevant point.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2031,
+      "completion_tokens": 1364,
+      "total_tokens": 3395,
+      "cost": 0.000428003,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 244,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000428003,
+      "gateway_cost": 0.000428003
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T14:47:56Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Formal sources regulated by RBI stated\",\"evidence\":\"- Regulated by RBI and government policies.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Formal charge lower interest rates\",\"evidence\":\"- Charge lower interest rates.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Repayment easier not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Low cost for borrower not stated\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Terms of credit predefined not stated; documentation is different point\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Formal require collateral stated\",\"evidence\":\"- Require collateral and proper documentation.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Banks and cooperative societies as formal sources\",\"evidence\":\"- Include banks, cooperative societies, and NBFCs.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Financial inclusion point valid but 5-mark cap reached\",\"evidence\":\"- Aim at productive use and financial inclusion.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Informal not regulated by any authority\",\"evidence\":\"- Not regulated by any formal authority.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"High interest rate valid but 5-mark cap reached\",\"evidence\":\"- Charge higher interest rates.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Debt trap point valid but 5-mark cap reached\",\"evidence\":\"- May lead to debt traps due to unfair terms.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"High cost for borrowers not explicitly stated\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Terms not defined prior not stated\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Informal often no collateral valid but 5-mark cap reached\",\"evidence\":\"- Often do not require collateral; based on personal trust.\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Moneylenders, relatives, friends as informal sources valid but cap reached\",\"evidence\":\"- Include moneylenders, traders, relatives, and friends.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Documentation difference valid but 5-mark cap reached\",\"evidence\":\"4. **Documentation**: Formal require paperwork; informal rely on verbal agreements.\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":23,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":24,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":25,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":26,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":27,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Other relevant point present but 5-mark cap reached\",\"evidence\":\"5. **Impact**: Formal promote economic development; informal may exploit borrowers.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 168,
+          "end": 218,
+          "quote": "- Include banks, cooperative societies, and NBFCs."
+        },
+        {
+          "start": 221,
+          "end": 264,
+          "quote": "- Regulated by RBI and government policies."
+        },
+        {
+          "start": 267,
+          "end": 297,
+          "quote": "- Charge lower interest rates."
+        },
+        {
+          "start": 300,
+          "end": 346,
+          "quote": "- Require collateral and proper documentation."
+        },
+        {
+          "start": 349,
+          "end": 397,
+          "quote": "- Aim at productive use and financial inclusion."
+        },
+        {
+          "start": 432,
+          "end": 488,
+          "quote": "- Include moneylenders, traders, relatives, and friends."
+        },
+        {
+          "start": 491,
+          "end": 531,
+          "quote": "- Not regulated by any formal authority."
+        },
+        {
+          "start": 534,
+          "end": 565,
+          "quote": "- Charge higher interest rates."
+        },
+        {
+          "start": 568,
+          "end": 627,
+          "quote": "- Often do not require collateral; based on personal trust."
+        },
+        {
+          "start": 630,
+          "end": 675,
+          "quote": "- May lead to debt traps due to unfair terms."
+        },
+        {
+          "start": 912,
+          "end": 995,
+          "quote": "4. **Documentation**: Formal require paperwork; informal rely on verbal agreements."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s2-q38"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ece0f9de44cd78ef602276f880ef01e31ef2d2da9031ae00373efaf06a6b6d65",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "15eee2d821761b6303ba59477ca7ea53787a19fe2faf537824eb3ec880751f62",
+      "answer_sha256": "e0bdd7d8853c848eeefeee7c56de636f2d2b7110bd57149361a5d3a8d764650b",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "ba641920f92d3f4a4d81bac4d2c1d4b87f8b1f11dfe8555a60a7be884b0761a3",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "73cd48679bd4ac4adb23095197050ac653394604bbc48b64003c3acfaf858f4c"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPTQTBB6KCH1E8MBN1BWS11",
+    "object": "chat.completion",
+    "created": 1798210076,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Formal sources regulated by RBI stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Formal charge lower interest rates\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Repayment easier not mentioned\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Low cost for borrower not stated\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Terms of credit predefined not stated; documentation is different point\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Formal require collateral stated\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Banks and cooperative societies as formal sources\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Financial inclusion point valid but 5-mark cap reached\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Informal not regulated by any authority\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"High interest rate valid but 5-mark cap reached\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Debt trap point valid but 5-mark cap reached\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"High cost for borrowers not explicitly stated\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Terms not defined prior not stated\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Informal often no collateral valid but 5-mark cap reached\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Moneylenders, relatives, friends as informal sources valid but cap reached\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"Documentation difference valid but 5-mark cap reached\"},{\"item\":16,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":18,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":19,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":20,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":21,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":22,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":23,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":24,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":25,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":26,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":27,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":28,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0020\",\"reason\":\"Other relevant point present but 5-mark cap reached\"}]}]}",
+          "reasoning": "Choice (a). Award 5 points max. Points: RBI supervision (E0005/E0016), low interest (E0006/E0017), collateral required (E0007/E0018), major sources banks/cooperatives (E0004), no supervising authority (E0011), high interest (E0012), collateral may not be required (E0013), debt trap (E0014), terms predefined (E0007 documentation? terms of credit predefined \u2014 E0019 documentation is different; E0007 \"proper documentation\" not terms). Other relevant: financial inclusion (E0008), documentation (E0019), impact (E0020).\n\nPick 5: [0] RBI supervises (E0005), [1] low interest (E0006), [5] collateral required (E0007), [6] banks and cooperatives (E0004), [8] no supervising authority (E0011). Others attempted but capped at 5. Report all items; awarded true for those 5, others attempted true but awarded false (cap). Actually should I mark attempted for extra points? Yes attempted true, awarded false due to cap.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Choice (a). Award 5 points max. Points: RBI supervision (E0005/E0016), low interest (E0006/E0017), collateral required (E0007/E0018), major sources banks/cooperatives (E0004), no supervising authority (E0011), high interest (E0012), collateral may not be required (E0013), debt trap (E0014), terms predefined (E0007 documentation? terms of credit predefined \u2014 E0019 documentation is different; E0007 \"proper documentation\" not terms). Other relevant: financial inclusion (E0008), documentation (E0019), impact (E0020).\n\nPick 5: [0] RBI supervises (E0005), [1] low interest (E0006), [5] collateral required (E0007), [6] banks and cooperatives (E0004), [8] no supervising authority (E0011). Others attempted but capped at 5. Report all items; awarded true for those 5, others attempted true but awarded false (cap). Actually should I mark attempted for extra points? Yes attempted true, awarded false due to cap.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798210054533,
+                        "endTime": 1798210076071,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e9d3b2e5edff9e21c802b81107ca0503",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000428003",
+              "marketCost": "0.000428003",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000428003",
+              "inferenceCost": "0.000428003",
+              "inputInferenceCost": "0.000132015",
+              "outputInferenceCost": "0.000295988",
+              "generationId": "gen_01MAPTQTBB6KCH1E8MBN1BWS11"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2031,
+      "completion_tokens": 1364,
+      "total_tokens": 3395,
+      "cost": 0.000428003,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 244,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000428003,
+      "gateway_cost": 0.000428003
+    },
+    "system_fingerprint": "fp_nomptpt9cp",
+    "generationId": "gen_01MAPTQTBB6KCH1E8MBN1BWS11"
+  }
+}

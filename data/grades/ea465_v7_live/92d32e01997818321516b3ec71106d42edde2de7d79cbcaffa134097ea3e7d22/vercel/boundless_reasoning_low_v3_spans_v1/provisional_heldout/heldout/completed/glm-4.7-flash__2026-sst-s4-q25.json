@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-sst-s4-q25",
+    "job": "762ec007effccdf4bb6c8449983eab6a421175d373dcf69b1fa98e3fbc7b631f",
+    "candidate": "2e49a2e0112c756e04435b2a13d199444f6cf5f1b9558cd8dc3054295065b34c",
+    "prompt_sha256": "ec6ab9255a180e24f28166d817ed168228eb7bbbecaa6b70a0b56e589e9ec2c7",
+    "request": "48f5ccd3de2d472180747e449eb2399d1c84e8827fa02f78f00204ae4f6556ee",
+    "reserved": 5583,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q25",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: It is a form of Government where people elect their leaders. / Dictatorship: A form of government where people have no role in selecting the ruler.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Election of leaders mentioned only within accountability point; not a distinct stated difference"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Government is accountable to the citizens. / Dictatorship: Government is not accountable to the citizens.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Democracy accountable vs dictatorship not accountable (E0003/E0007)"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Power lies with the people / Dictatorship: Power lies with one person or small group of people.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Power with people vs single leader/small group (E0002/E0006)"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: Free & fair elections are held at regular intervals. / Dictatorship: Either elections are not held or they are nor free and fair.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Free and fair elections point not made"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Democracy: People enjoy rights and freedom / Dictatorship: People do not get rights and freedom.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Rights point present but cap of 2 already reached"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1260,
+      "completion_tokens": 301,
+      "total_tokens": 1561,
+      "cost": 0.000147217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000147217,
+      "gateway_cost": 0.000147217
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:17:14Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Election of leaders mentioned only within accountability point; not a distinct stated difference\",\"evidence\":\"*   **Rule:** The government is elected by the people and is accountable to them.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Democracy accountable vs dictatorship not accountable (E0003/E0007)\",\"evidence\":\"*   **Rule:** The government is elected by the people and is accountable to them.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Power with people vs single leader/small group (E0002/E0006)\",\"evidence\":\"*   **Power:** Power is vested in the people.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Free and fair elections point not made\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Rights point present but cap of 2 already reached\",\"evidence\":\"*   **Rights:** It guarantees fundamental rights and freedoms to citizens.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No other relevant point beyond scheme; cap reached\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q25"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "e3a6b0478239106dc15a12b7b67e15ce77e115947a19d66ad6671e91fd856c0c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "26036fc8d60d3db6e73f862455911c94e2af5fd4c2e1dfa4b2c2f1493db49413",
+      "answer_sha256": "079e6a5c3ba6ed821af367fe69ae6f9558e64e28948e357c90deac8b8a84e513",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "48f5ccd3de2d472180747e449eb2399d1c84e8827fa02f78f00204ae4f6556ee",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a3df57cb8e57aa2530bfeb68fe379af7281c3ddb131bb39c926018c67dadb126"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMA1BRDNTWH1JQWRBY9CN81",
+    "object": "chat.completion",
+    "created": 1798125435,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Election of leaders mentioned only within accountability point; not a distinct stated difference\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Democracy accountable vs dictatorship not accountable (E0003/E0007)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Power with people vs single leader/small group (E0002/E0006)\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Free and fair elections point not made\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Rights point present but cap of 2 already reached\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No other relevant point beyond scheme; cap reached\"}]}]}",
+          "reasoning": "Three distinct differences: power (item 2), accountability (item 1), rights (item 4). Cap 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Three distinct differences: power (item 2), accountability (item 1), rights (item 4). Cap 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798125432642,
+                        "endTime": 1798125435106,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "af2a65f7ddb340458319bbd05350d7ad",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000147217",
+              "marketCost": "0.000147217",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000147217",
+              "inferenceCost": "0.000147217",
+              "inputInferenceCost": "0.0000819",
+              "outputInferenceCost": "0.000065317",
+              "generationId": "gen_01MAMA1BRDNTWH1JQWRBY9CN81"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1260,
+      "completion_tokens": 301,
+      "total_tokens": 1561,
+      "cost": 0.000147217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000147217,
+      "gateway_cost": 0.000147217
+    },
+    "system_fingerprint": "fp_51n812zp1h",
+    "generationId": "gen_01MAMA1BRDNTWH1JQWRBY9CN81"
+  }
+}

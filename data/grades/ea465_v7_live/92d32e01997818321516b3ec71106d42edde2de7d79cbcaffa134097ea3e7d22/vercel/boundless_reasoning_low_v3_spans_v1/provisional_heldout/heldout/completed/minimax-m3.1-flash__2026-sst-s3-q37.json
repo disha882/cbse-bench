@@ -1,0 +1,279 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-sst-s3-q37",
+    "job": "e594a56ae338a441de6b1c2e03c650723a192bbef1980e4db915546e7c637d0e",
+    "candidate": "1e2e11d88351b1c5f1a1ce47886ce34cf313ec07c8a7c33492213fc2de97d048",
+    "prompt_sha256": "689247108a7f76ca0533f0cca2c1aec6d1b9b75f99e18ff8b0dda245864fe55a",
+    "request": "1e95ca1c51e0b6a55a10b9f1a581da47d3a5bb361b8ea3667979f1518b791c50",
+    "reserved": 5539,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s3-q37",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Identification and promotion of local industries.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Promotion of cottage/agro-based local industries matches scheme point."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Setting up Grameen Banks and Cooperatives.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of Grameen Banks or cooperatives."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Supporting Self Help Groups (SHGs).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of SHGs."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "More schemes like Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA/VB-G Ram G) should be introduced.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Expansion of MGNREGA-type rural works programmes matches scheme point."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Development of infrastructure like schools, hospitals etc.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Development of rural infrastructure matches scheme point."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Promotion of local tourism.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of local tourism."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1212,
+      "completion_tokens": 343,
+      "total_tokens": 1555,
+      "cost": 0.000153211,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153211,
+      "gateway_cost": 0.000153211
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:40:32Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Promotion of cottage/agro-based local industries matches scheme point.\",\"evidence\":\"1. **Promote cottage industries and small-scale rural enterprises** (handicrafts, food processing, agro-based industries) to expand non-farm employment.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":false,\"reason\":\"No mention of Grameen Banks or cooperatives.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":false,\"reason\":\"No mention of SHGs.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Expansion of MGNREGA-type rural works programmes matches scheme point.\",\"evidence\":\"3. **Expand rural works programmes (e.g., MGNREGA) and vocational skill training** to provide wage employment and enhance the employability of rural workers.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Development of rural infrastructure matches scheme point.\",\"evidence\":\"2. **Improve rural infrastructure** \u2014 roads, irrigation, electricity, storage and marketing facilities \u2014 to raise agricultural productivity and create allied jobs.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":false,\"reason\":\"No mention of local tourism.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Three scheme points already credited; cap reached.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s3-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "bd6c40b13383e702d541a0a2f0579230850ebaf468429ee3d94fa0dde08b76e5",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "dc6c24b13047dad6cbe63c7280daf008dcc955e51647f0aeb28a83db51ab2177",
+      "answer_sha256": "21e0ef06730646244a3a580c219edb78fbe5d6f15bcc907a930e4923df34b039",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "1e95ca1c51e0b6a55a10b9f1a581da47d3a5bb361b8ea3667979f1518b791c50",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f9bdd7f56c12a0461a006259d03c7b36d04391826a20e1c2beb3a9f9447ff565"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMJ7RG128CDDKSWKW26QF65",
+    "object": "chat.completion",
+    "created": 1798134033,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Promotion of cottage/agro-based local industries matches scheme point.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of Grameen Banks or cooperatives.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of SHGs.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Expansion of MGNREGA-type rural works programmes matches scheme point.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Development of rural infrastructure matches scheme point.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of local tourism.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Three scheme points already credited; cap reached.\"}]}]}",
+          "reasoning": "E0002 matches [0] local industries. E0003 matches [4] infrastructure. E0004 matches [3] MGNREGA. Three points, cap 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "E0002 matches [0] local industries. E0003 matches [4] infrastructure. E0004 matches [3] MGNREGA. Three points, cap 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798134030870,
+                        "endTime": 1798134033933,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f184ab95a6bbb8221f8635b6740549b0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000153211",
+              "marketCost": "0.000153211",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000153211",
+              "inferenceCost": "0.000153211",
+              "inputInferenceCost": "0.00007878",
+              "outputInferenceCost": "0.000074431",
+              "generationId": "gen_01MAMJ7RG128CDDKSWKW26QF65"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1212,
+      "completion_tokens": 343,
+      "total_tokens": 1555,
+      "cost": 0.000153211,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153211,
+      "gateway_cost": 0.000153211
+    },
+    "system_fingerprint": "fp_9cf6rifa15",
+    "generationId": "gen_01MAMJ7RG128CDDKSWKW26QF65"
+  }
+}

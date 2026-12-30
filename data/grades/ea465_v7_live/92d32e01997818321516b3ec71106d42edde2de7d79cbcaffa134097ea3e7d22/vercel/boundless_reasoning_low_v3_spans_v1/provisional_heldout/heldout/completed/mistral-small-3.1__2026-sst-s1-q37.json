@@ -1,0 +1,299 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s1-q37",
+    "job": "bac42a341921f6b1bf4d6600f908a8d584d9d5e532b5bd917fe784d505590cf4",
+    "candidate": "1c3cde73ba5d726148722b301045d2cc0b95f06629a04c737d4f69592cf3b5f5",
+    "prompt_sha256": "b449c3819bc6844a31a5cb86412154e96a6b965c61bb2c6a7dc2aada9fa27a44",
+    "request": "c33833441afa4c6b31ec37686ccff6df571436a754d6558a59d9a1633a57601c",
+    "reserved": 5806,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s1-q37",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Sustainable development is environment friendly economic development.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Defines sustainable development as responsible/efficient use with environmental benefits"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "It is essential to conserve resources for future generation.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Meets needs of present without compromising future generations"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Resources are to be utilized in consonance with their availability.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Utilization in consonance with availability not stated"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Present requirements are to be managed in sustainable and judicious manner.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Judicious management of present requirements not explicitly covered"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Scientists, economists, philosophers and other social scientists are working together for sustainable development.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of scientists/economists working together"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Groundwater is an example of renewable resources. These resources are replenished by nature as in the case of crops and plants.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Groundwater/renewable resource replenishment example absent"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Our future is linked with essential resources are getting depleted at a fast rate.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Depletion of resources at fast rate not stated"
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1375,
+      "completion_tokens": 412,
+      "total_tokens": 1787,
+      "cost": 0.000178779,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 71,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000178779,
+      "gateway_cost": 0.000178779
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:11:34Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Defines sustainable development as responsible/efficient use with environmental benefits\",\"evidence\":\"Sustainable development is essential to meet the needs of the present without compromising the ability of future generations to meet their own needs. It ensures that resources are used efficiently and responsibly, promoting long-term environmental, social, and economic benefits.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Meets needs of present without compromising future generations\",\"evidence\":\"Sustainable development is essential to meet the needs of the present without compromising the ability of future generations to meet their own needs. It ensures that resources are used efficiently and responsibly, promoting long-term environmental, social, and economic benefits.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Utilization in consonance with availability not stated\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Judicious management of present requirements not explicitly covered\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of scientists/economists working together\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Groundwater/renewable resource replenishment example absent\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Depletion of resources at fast rate not stated\",\"evidence\":null},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: valid examples (renewable energy, sustainable agriculture)\",\"evidence\":\"1. **Renewable Energy:** Transitioning from fossil fuels to renewable energy sources like solar and wind power reduces carbon emissions and mitigates climate change. This ensures that future generations have access to clean energy.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "ea59b099057464f5af581e646787a557416ef6d8734f5f4a2b1286d3da66d10d",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "172fda6ca5310c39033a5883ff1f86a6c21f12ab6039683e5105bafcb3c2f13f",
+      "answer_sha256": "57b999dcfbda9d9b23a6fa4c40614b3f6e2559817173ec29af6917c2ad837f69",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c33833441afa4c6b31ec37686ccff6df571436a754d6558a59d9a1633a57601c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4ccf02605e991b4c89b60088adb16dac98dc9ebb6c913e8f8e5c83c1bdab0ef4"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMM0G46X493VC4A0X4VDD3B",
+    "object": "chat.completion",
+    "created": 1798135895,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Defines sustainable development as responsible/efficient use with environmental benefits\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Meets needs of present without compromising future generations\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Utilization in consonance with availability not stated\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Judicious management of present requirements not explicitly covered\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of scientists/economists working together\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Groundwater/renewable resource replenishment example absent\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Depletion of resources at fast rate not stated\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Other relevant: valid examples (renewable energy, sustainable agriculture)\"}]}]}",
+          "reasoning": "Award items 0 (environment friendly development \u2014 E0001 \"used efficiently and responsibly... environmental benefits\" \u2014 arguably yes), 1 (conserve for future generations \u2014 yes), 6 (resources depleting \u2014 not really), 7 other relevant (examples like renewable energy \u2014 yes). Cap 3. Pick 0,1,7.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Award items 0 (environment friendly development \u2014 E0001 \"used efficiently and responsibly... environmental benefits\" \u2014 arguably yes), 1 (conserve for future generations \u2014 yes), 6 (resources depleting \u2014 not really), 7 other relevant (examples like renewable energy \u2014 yes). Cap 3. Pick 0,1,7.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135890082,
+                        "endTime": 1798135895414,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "520c2dde264abcda4822009ebb66f7b1",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000178779",
+              "marketCost": "0.000178779",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000178779",
+              "inferenceCost": "0.000178779",
+              "inputInferenceCost": "0.000089375",
+              "outputInferenceCost": "0.000089404",
+              "generationId": "gen_01MAMM0G46X493VC4A0X4VDD3B"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1375,
+      "completion_tokens": 412,
+      "total_tokens": 1787,
+      "cost": 0.000178779,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 71,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000178779,
+      "gateway_cost": 0.000178779
+    },
+    "system_fingerprint": "fp_2svx4108ln",
+    "generationId": "gen_01MAMM0G46X493VC4A0X4VDD3B"
+  }
+}

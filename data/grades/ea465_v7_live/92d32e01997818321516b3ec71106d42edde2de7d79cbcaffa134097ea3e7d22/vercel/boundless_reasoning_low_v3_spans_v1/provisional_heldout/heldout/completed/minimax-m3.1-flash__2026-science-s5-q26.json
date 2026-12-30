@@ -1,0 +1,279 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s5-q26",
+    "job": "291a908e390147c9f835dadc43df5ed6838db739e36cf0d81ad767b2515d74aa",
+    "candidate": "8bc9dcc579f535ac2c5df191e2f64f15cd409c8e425009c413630b08b0d00ba1",
+    "prompt_sha256": "39075c46ac5c4049bcd71362aa941c7bd680b354cab7acec16883ea0a1efe1e8",
+    "request": "0f37afa3c004a6588f980a4adb31a15f08b59b846540ce4097234123b403e282",
+    "reserved": 5609,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s5-q26",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "",
+        "step": "Brown fumes of nitrogen dioxide are formed.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Brown fumes of NO2 stated"
+      },
+      {
+        "step_index": 1,
+        "part": "(i)",
+        "choice": "",
+        "step": "$2\\text{Pb(NO}_3)_2(s) \\xrightarrow{\\text{Heat}} 2\\text{PbO}(s) + 4\\text{NO}_2(g) + \\text{O}_2(g)$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation correct"
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "",
+        "step": "Smell of burning sulphur is observed/ Colour of crystal changes.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Colour change (reddish-brown Fe2O3) stated"
+      },
+      {
+        "step_index": 3,
+        "part": "(ii)",
+        "choice": "",
+        "step": "$2\\text{FeSO}_4(s) \\xrightarrow{\\text{Heat}} \\text{Fe}_2\\text{O}_3(s) + \\text{SO}_2(g) + \\text{SO}_3(g)$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation correct"
+      },
+      {
+        "step_index": 4,
+        "part": "(iii)",
+        "choice": "",
+        "step": "White silver chloride turns grey.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Grey deposit of silver stated"
+      },
+      {
+        "step_index": 5,
+        "part": "(iii)",
+        "choice": "",
+        "step": "$2\\text{AgCl}(s) \\xrightarrow{\\text{Sunlight}} 2\\text{Ag}(s) + \\text{Cl}_2(g)$",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Balanced equation correct"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1468,
+      "completion_tokens": 349,
+      "total_tokens": 1817,
+      "cost": 0.000171153,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 97,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000171153,
+      "gateway_cost": 0.000171153
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:32:25Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Brown fumes of NO2 stated\",\"evidence\":\"It decomposes to form lead(II) oxide, nitrogen dioxide (brown fumes) and oxygen.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation correct\",\"evidence\":\"2Pb(NO\u2083)\u2082 \u2192 2PbO + 4NO\u2082 + O\u2082\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Colour change (reddish-brown Fe2O3) stated\",\"evidence\":\"It decomposes to form reddish-brown iron(III) oxide, sulphur dioxide and sulphur trioxide.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation correct\",\"evidence\":\"2FeSO\u2084 \u2192 Fe\u2082O\u2083 + SO\u2082 + SO\u2083\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Grey deposit of silver stated\",\"evidence\":\"It decomposes into silver (grey deposit) and chlorine gas.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Balanced equation correct\",\"evidence\":\"2AgCl \u2192 2Ag + Cl\u2082\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q26"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8b7189966c14eb4bb0ebcd71888e96f970c5244cafd3eb831e92af6bb1837ae2",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "15fc959f131163e5174903c0a0eb740f3d327b890510a1c8bc81338d4c7f9633",
+      "answer_sha256": "c56a7373347e9d9259c2e57e8e26e25c87f8891e4554b40c6c82249547662195",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0f37afa3c004a6588f980a4adb31a15f08b59b846540ce4097234123b403e282",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6c545fdea427ed8975535a50993ced865f58e1cbe33f5aae2615977fb4c8c719"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHRX0B05J93BAAFQ63ZYTX",
+    "object": "chat.completion",
+    "created": 1798133546,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Brown fumes of NO2 stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Balanced equation correct\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Colour change (reddish-brown Fe2O3) stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Balanced equation correct\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Grey deposit of silver stated\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Balanced equation correct\"}]}]}",
+          "reasoning": "Item 0: brown fumes NO2 \u2014 E0002 yes. Item 1: equation balanced, missing heat condition but acceptable? Equation correct and balanced \u2014 award. Item 2: smell of burning sulphur/colour change \u2014 E0005 says reddish-brown iron(III) oxide (colour change) \u2014 award. Item 3: equation correct. Item 4: turns grey \u2014 E0008 grey deposit \u2014 award. Item 5: equation correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: brown fumes NO2 \u2014 E0002 yes. Item 1: equation balanced, missing heat condition but acceptable? Equation correct and balanced \u2014 award. Item 2: smell of burning sulphur/colour change \u2014 E0005 says reddish-brown iron(III) oxide (colour change) \u2014 award. Item 3: equation correct. Item 4: turns grey \u2014 E0008 grey deposit \u2014 award. Item 5: equation correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133543969,
+                        "endTime": 1798133546837,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2492d99421e91e1eaaf77e2c3e640bc0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000171153",
+              "marketCost": "0.000171153",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000171153",
+              "inferenceCost": "0.000171153",
+              "inputInferenceCost": "0.00009542",
+              "outputInferenceCost": "0.000075733",
+              "generationId": "gen_01MAMHRX0B05J93BAAFQ63ZYTX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1468,
+      "completion_tokens": 349,
+      "total_tokens": 1817,
+      "cost": 0.000171153,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 97,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000171153,
+      "gateway_cost": 0.000171153
+    },
+    "system_fingerprint": "fp_9s0h1mr37y",
+    "generationId": "gen_01MAMHRX0B05J93BAAFQ63ZYTX"
+  }
+}

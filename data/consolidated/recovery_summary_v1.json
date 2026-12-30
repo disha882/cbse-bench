@@ -1,0 +1,25 @@
+{
+  "recovery_overlay": "data/consolidated/recovery_overlay_v1.json",
+  "total_skipped_pairs": 167,
+  "classification": {
+    "compatible_v2": 0,
+    "historical_manual_review_v2": 0,
+    "conflict": 0,
+    "ambiguous": 0
+  },
+  "replay_analysis": {
+    "replay_valid": 0,
+    "replay_incompatible": 0
+  },
+  "manual_review_adjudication": {
+    "packs_prepared": 0,
+    "pack_path": "data/consolidated/recovery_overlay_v1.json"
+  },
+  "next_steps": [
+    "1. Review recovery_overlay_v1.json findings",
+    "2. Obtain teacher decisions for the 33 historical manual-review cases",
+    "3. Obtain explicit approval for configuration compatibility of the 134 replay-valid pairs",
+    "4. Only after approval, consider creating approved overlay/ledger update",
+    "5. Recompute consolidated progress and compare against V7 ledger after any approved changes"
+  ]
+}

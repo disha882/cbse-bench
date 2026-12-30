@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-maths-s4-q34",
+    "job": "d40e244a4b735b5fde0ca8ebf0d8d970cb72d3e634e85c46f31e56126a8ee434",
+    "candidate": "dd67592e874af30f818403842bf885751010c8bcfc0bdee5e5865b970f657818",
+    "prompt_sha256": "4056e6f817cd08f46c2c9e6a4270d34823ffad704b5a891efcb62ec3f60ac547",
+    "request": "fe015459404d492ffd9042b0232c88598880ffd0ed9e285b1559eb27faebabc3",
+    "reserved": 5937,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q34",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Correct figure",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No figure drawn; only variable definitions given."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\tan 45^\\circ = 1 = \\frac{60}{GT} \\implies GT = 60 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "tan45 = 60/x gives x = 60 m, equivalent to GT = 60 m."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Also, \\tan 30^\\circ = \\frac{1}{\\sqrt{3}} = \\frac{KS}{SR} \\implies KS = 20\\sqrt{3} m \\text{ or } 34.6 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "60 - h = 34.6 m gives height of kite above roof (KS) = 34.6 m, equivalent objective."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "Hence, TR = (60 \u2013 20\\sqrt{3}) m = 60 \u2013 34.6 = 25.4 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "h = 60 - 34.6 = 25.4 m matches TR calculation."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Also, \\sin 30^\\circ = \\frac{1}{2} = \\frac{KS}{KR} = \\frac{20\\sqrt{3}}{KR} \\implies KR = 40\\sqrt{3} = 69.2 m",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "cos30 = 60/L gives L = 40\u221a3 = 69.2 m, valid alternative to sin30 route."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "\\therefore Length of the string = 69.2 m and height of roof from the ground = 25.4 m",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Final answers: string 69.2 m, roof height 25.4 m."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1941,
+      "completion_tokens": 604,
+      "total_tokens": 2545,
+      "cost": 0.000257233,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 271,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000257233,
+      "gateway_cost": 0.000257233
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T13:59:22Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No figure drawn; only variable definitions given.\",\"evidence\":null},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"tan45 = 60/x gives x = 60 m, equivalent to GT = 60 m.\",\"evidence\":\"$$1 = \\\\frac{60}{x} \\\\implies x = 60\\\\text{ m}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"60 - h = 34.6 m gives height of kite above roof (KS) = 34.6 m, equivalent objective.\",\"evidence\":\"$$60 - h = 34.6$$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"h = 60 - 34.6 = 25.4 m matches TR calculation.\",\"evidence\":\"$$h = 60 - 34.6 = 25.4\\\\text{ m}$$\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"cos30 = 60/L gives L = 40\u221a3 = 69.2 m, valid alternative to sin30 route.\",\"evidence\":\"$$L = \\\\frac{120}{\\\\sqrt{3}} = \\\\frac{120 \\\\times \\\\sqrt{3}}{3} = 40\\\\sqrt{3} = 40 \\\\times 1.73 = 69.2\\\\text{ m}$$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Final answers: string 69.2 m, roof height 25.4 m.\",\"evidence\":\"* Length of the string = $69.2\\\\text{ m}$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6161f95f4d928fe1db98f51666f1b5e392bf74c4ac736b4a7b2c862152577dcc",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "d9196b31f7c75eecd111964fa1cafe9e17502bc906e5df308cce8f96ef288077",
+      "answer_sha256": "8c94f0afab7252fad2c6161e772f218a07b55ed75eafe30b8f301be80f76b344",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "fe015459404d492ffd9042b0232c88598880ffd0ed9e285b1559eb27faebabc3",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "24225cf4210c02352bd178183088c69f06f4c72cb876542393127e9c2d106507"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5JR036X0JTW9RE3QG51QE",
+    "object": "chat.completion",
+    "created": 1798120763,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No figure drawn; only variable definitions given.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"tan45 = 60/x gives x = 60 m, equivalent to GT = 60 m.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0021\",\"reason\":\"60 - h = 34.6 m gives height of kite above roof (KS) = 34.6 m, equivalent objective.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"h = 60 - 34.6 = 25.4 m matches TR calculation.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"cos30 = 60/L gives L = 40\u221a3 = 69.2 m, valid alternative to sin30 route.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"Final answers: string 69.2 m, roof height 25.4 m.\"}]}]}",
+          "reasoning": "Item 0: figure \u2014 no figure drawn, only variable definitions. Not awarded.\nItem 1: tan45 = 60/x \u2192 x=60 (E0008-E0009). Awarded.\nItem 2: tan30 = KS/SR \u2192 KS=20\u221a3=34.6. Candidate used cos30 = x/L instead \u2014 equivalent route to string length, but item 2's objective is KS = 34.6 (height above roof). Candidate got 60\u2212h=34.6 later (E0021). Actually E0021 gives 34.6 as height above roof. But that's derived after string. Hmm, item 2 objective: KS = 34.6 m. Candidate demonstrates 60\u2212h=34.6 at E0021. That's equivalent. But is it double counting with item 3? Item 3: TR = 60\u221234.6=25.4 (E0022). Item 2 could be credited via E0021. I'll award item 2 with E0021, item 3 with E0022, item 4 via E0014-E0016 (cos30 route gives KR=69.2, equivalent to sin30 route). Item 5: final answers E0024/E0025. Awarded.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: figure \u2014 no figure drawn, only variable definitions. Not awarded.\nItem 1: tan45 = 60/x \u2192 x=60 (E0008-E0009). Awarded.\nItem 2: tan30 = KS/SR \u2192 KS=20\u221a3=34.6. Candidate used cos30 = x/L instead \u2014 equivalent route to string length, but item 2's objective is KS = 34.6 (height above roof). Candidate got 60\u2212h=34.6 later (E0021). Actually E0021 gives 34.6 as height above roof. But that's derived after string. Hmm, item 2 objective: KS = 34.6 m. Candidate demonstrates 60\u2212h=34.6 at E0021. That's equivalent. But is it double counting with item 3? Item 3: TR = 60\u221234.6=25.4 (E0022). Item 2 could be credited via E0021. I'll award item 2 with E0021, item 3 with E0022, item 4 via E0014-E0016 (cos30 route gives KR=69.2, equivalent to sin30 route). Item 5: final answers E0024/E0025. Awarded.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120759317,
+                        "endTime": 1798120763190,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "c545848478e8281e31c8fbbe5fcfb992",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000257233",
+              "marketCost": "0.000257233",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000257233",
+              "inferenceCost": "0.000257233",
+              "inputInferenceCost": "0.000126165",
+              "outputInferenceCost": "0.000131068",
+              "generationId": "gen_01MAM5JR036X0JTW9RE3QG51QE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1941,
+      "completion_tokens": 604,
+      "total_tokens": 2545,
+      "cost": 0.000257233,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 271,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000257233,
+      "gateway_cost": 0.000257233
+    },
+    "system_fingerprint": "fp_nuz1s59l5u",
+    "generationId": "gen_01MAM5JR036X0JTW9RE3QG51QE"
+  }
+}

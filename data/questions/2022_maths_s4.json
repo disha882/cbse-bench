@@ -1,0 +1,820 @@
+[
+ {
+  "qno": "1",
+  "section": "A",
+  "marks": 2,
+  "type": "short",
+  "question": "The mode of a grouped frequency distribution is 75 and the modal class is 65-80. The frequency of the class preceding the modal class is 6 and the frequency of the class succeeding the modal class is 8. Find the frequency of the modal class.",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Identified $l=65, f_0=6, f_2=8$ and formula for Mode",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Substitution in formula: $75 = 65 + \\frac{f_1-6}{2f_1-6-8} \\times 15$",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Solving to get $f_1 = 10$",
+    "marks": 0.5
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "10",
+  "schema": 3,
+  "id": "2022-maths-s4-q1",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "2",
+  "section": "A",
+  "marks": 2,
+  "type": "short",
+  "question": "How many natural numbers are there between 1 and 1000 which are divisible by 5 but not by 2 ?",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Identifying AP: 5, 15, 25, 35, ..., 995",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Setting up $a=5, d=10, a_n = 995$",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Solving for $n=100$",
+    "marks": 0.5
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "100",
+  "schema": 3,
+  "id": "2022-maths-s4-q2",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "3",
+  "section": "A",
+  "marks": 2,
+  "type": "short",
+  "question": "(a) If the sum of the roots of the quadratic equation $ky^2 - 11y + (k - 23) = 0$ is $\\frac{13}{21}$ more than the product of the roots, then find the value of k.\\nOR\\n(b) If $x = -2$ is the common solution of quadratic equations $ax^2 + x - 3a = 0$ and $x^2 + bx + b = 0$, then find the value of $a^2b$.",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Finding sum of roots $= \\frac{11}{k}$ and product of roots $= \\frac{k-23}{k}$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Setting up equation $\\frac{11}{k} - \\frac{k-23}{k} = \\frac{13}{21}$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Solving to get $k = 21$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Substituting $x = -2$ in $ax^2 + x - 3a = 0$ to get $a = 2$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Substituting $x = -2$ in $x^2 + bx + b = 0$ to get $b = 4$",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Finding $a^2b = 16$",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "a",
+    "choice": "a",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) $k = 21$ (b) $16$",
+  "schema": 3,
+  "id": "2022-maths-s4-q3",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "4",
+  "section": "A",
+  "marks": 2,
+  "type": "short",
+  "question": "Find the mean of the following frequency distribution :\\nClass: 1–5 | 5–9 | 9–13 | 13–17\\nFrequency: 4 | 8 | 7 | 6",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Correct table with $x_i$ and $x_i f_i$ values",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Finding $\\sum f_i = 25$ and $\\sum x_i f_i = 235$",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Calculating Mean $= \\frac{235}{25} = 9.4$",
+    "marks": 0.5
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "9.4",
+  "schema": 3,
+  "id": "2022-maths-s4-q4",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "5",
+  "section": "A",
+  "marks": 2,
+  "type": "short",
+  "question": "In Fig. 1, there are two concentric circles with centre O. If ARC and AQB are tangents to the smaller circle from the point A lying on the larger circle, find the length of AC, if AQ = 5 cm.",
+  "has_figure": true,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "State $AQ = AR = 5$ cm (tangents from external point)",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Join $OR$ and state $OR \\perp AC$",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "State perpendicular from centre bisects the chord, so $AR = RC = 5$ cm",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Calculate $AC = 5 + 5 = 10$ cm",
+    "marks": 0.5
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "10 cm",
+  "schema": 3,
+  "id": "2022-maths-s4-q5",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "6",
+  "section": "A",
+  "marks": 2,
+  "type": "short",
+  "question": "(a) The curved surface area of a right circular cylinder is $176\\text{ sq cm}$ and its volume is $1232\\text{ cu cm}$. What is the height of the cylinder?\\nOR\\n(b) The largest sphere is carved out of a solid cube of side 21 cm. Find the volume of the sphere.",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Setting up CSA $= 2\\pi rh = 176$ and Volume $= \\pi r^2 h = 1232$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Dividing volume by CSA to get $r = 14$ cm",
+    "marks": 1.0
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Substituting $r$ to get $h = 2$ cm",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Stating radius of sphere $= \\frac{21}{2}$ cm",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Applying formula for volume of sphere $= \\frac{4}{3} \\pi r^3$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Calculating volume $= 4851\\text{ cm}^3$",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "a",
+    "choice": "a",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "any_n": null,
+    "cap": 2,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) 2 cm (b) $4851\\text{ cm}^3$",
+  "schema": 3,
+  "id": "2022-maths-s4-q6",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "7",
+  "section": "B",
+  "marks": 3,
+  "type": "short",
+  "question": "Construct a pair of tangents to a circle of radius 4 cm which are inclined to each other at an angle of 60°.",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Neat and accurate construction",
+    "marks": 3.0
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "Construction",
+  "schema": 3,
+  "id": "2022-maths-s4-q7",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "8",
+  "section": "B",
+  "marks": 3,
+  "type": "short",
+  "question": "(a) Find the value of 'p' for which the quadratic equation $p(x-4)(x-2) + (x-1)^2 = 0$ has real and equal roots.\\nOR\\n(b) Had Aarush scored 8 more marks in a Mathematics test, out of 35 marks, 7 times these marks would have been 4 less than square of his actual marks. How many marks did he get in the test?",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Expanding and rearranging into standard quadratic form: $(p+1)x^2 - (6p+2)x + (8p+1) = 0$",
+    "marks": 1.5
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Setting $D = b^2 - 4ac = 0$",
+    "marks": 1.0
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Solving to get $p = 0, 3$",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Setting up equation: $7(x+8) = x^2 - 4$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Simplifying to $x^2 - 7x - 60 = 0$",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Solving to get $x = 12$ and rejecting $x = -5$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Stating actual marks = 12",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "a",
+    "choice": "a",
+    "any_n": null,
+    "cap": 3,
+    "kind": ""
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "any_n": null,
+    "cap": 3,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) $p = 0, 3$ (b) 12",
+  "schema": 3,
+  "id": "2022-maths-s4-q8",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "9",
+  "section": "B",
+  "marks": 3,
+  "type": "short",
+  "question": "An aeroplane when flying at a height of 3125 m from the ground passes vertically below another plane at an instant when the angles of elevation of the two planes from the same point on the ground are 30° and 60° respectively. Find the distance between the two planes at that instant.",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Correct figure",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Using $\\tan 30^\\circ$ to find horizontal distance $y = 3125\\sqrt{3}$ m",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Using $\\tan 60^\\circ$ for the upper plane",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Calculating distance between planes = 6250 m",
+    "marks": 0.5
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "6250 m",
+  "schema": 3,
+  "id": "2022-maths-s4-q9",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "10",
+  "section": "B",
+  "marks": 3,
+  "type": "short",
+  "question": "If the last term of an A.P. of 30 terms is 119 and the $8^{\\text{th}}$ term from the end (towards the first term) is 91, then find the common difference of the A.P. Hence, find the sum of all the terms of the A.P.",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Setting $a_{30} = 119 \\Rightarrow a + 29d = 119$",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Setting $8^{\\text{th}}$ term from end $= 23^{\\text{rd}}$ term from beginning $\\Rightarrow a + 22d = 91$",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Solving to get $a = 3$ and $d = 4$",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Applying $S_{30} = \\frac{n}{2}(a + l)$",
+    "marks": 0.5
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Calculating $S_{30} = 1830$",
+    "marks": 0.5
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "$d = 4, S_{30} = 1830$",
+  "schema": 3,
+  "id": "2022-maths-s4-q10",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "11",
+  "section": "C",
+  "marks": 4,
+  "type": "long",
+  "question": "(a) In Fig. 2, if a circle touches the side QR of $\\triangle PQR$ at S and extended sides PQ and PR at M and N, respectively, then prove that $\\text{PM} = \\frac{1}{2}(\\text{PQ} + \\text{QR} + \\text{PR})$\\nOR\\n(b) In Fig. 3, a triangle ABC is drawn to circumscribe a circle of radius 4 cm such that the segments BD and DC into which BC is divided by the point of contact D are of lengths 6 cm and 8 cm respectively. If the area of $\\triangle ABC$ is $84\\text{ cm}^2$, find the lengths of sides AB and AC.",
+  "has_figure": true,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Stating tangents from external point are equal: $QS = QM, RS = RN, PM = PN$",
+    "marks": 1.0
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Expressing $2\\text{PM} = \\text{PM} + \\text{PN} = (PQ + QM) + (PR + RN)$",
+    "marks": 1.0
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Substituting $QM = QS$ and $RN = RS$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Simplifying to $\\text{PQ} + \\text{QR} + \\text{PR}$",
+    "marks": 1.0
+   },
+   {
+    "part": "a",
+    "choice": "a",
+    "step": "Concluding $\\text{PM} = \\frac{1}{2}(\\text{PQ} + \\text{QR} + \\text{PR})$",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Assigning tangents $BF = BD = 6$, $CE = CD = 8$, $AF = AE = x$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Expressing sides in terms of $x$: $AB = x+6, AC = x+8, BC = 14$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Using area formula $\\frac{1}{2} \\times \\text{perimeter} \\times r = 84 \\Rightarrow \\frac{1}{2}(28+2x) \\times 4 = 84$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Solving for $x = 7$",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "step": "Finding $AB = 13$ cm and $AC = 15$ cm",
+    "marks": 0.5
+   }
+  ],
+  "rules": [
+   {
+    "part": "a",
+    "choice": "a",
+    "any_n": null,
+    "cap": 4,
+    "kind": ""
+   },
+   {
+    "part": "b",
+    "choice": "b",
+    "any_n": null,
+    "cap": 4,
+    "kind": ""
+   }
+  ],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) Proof (b) $AB = 13$ cm, $AC = 15$ cm",
+  "schema": 3,
+  "id": "2022-maths-s4-q11",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": false,
+  "review_reasons": [],
+  "include_in_benchmark": true
+ },
+ {
+  "qno": "12",
+  "section": "C",
+  "marks": 4,
+  "type": "long",
+  "question": "The angle of elevation of the top of a building from the foot of the tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. If the tower is 50 m high, find the height of the building. (Note: The diagram corresponding to this is similar to Q12 in MS where building is 8m, wait, let's copy the text from QP strictly: wait, QP text for 12 is missing in prompt? Let's check MS for Q12: AB = height of building = 8 m, CD = height of tower = h m, DBE = 60°, ACB = 45°).",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "",
+    "choice": "",
+    "step": "Correct figure",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Using $\\tan 45^\\circ$ in $\\triangle ABC$ to get $AC = y = 8$ m",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Using $\\tan 60^\\circ$ in $\\triangle BDE$ to set up equation for tower height",
+    "marks": 1.0
+   },
+   {
+    "part": "",
+    "choice": "",
+    "step": "Simplifying and calculating height $h = 21.856$ m",
+    "marks": 1.0
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "21.856 m",
+  "schema": 3,
+  "id": "2022-maths-s4-q12",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "13",
+  "section": "C",
+  "marks": 4,
+  "type": "case_based",
+  "question": "Case Study 1: Yoga is an ancient practice which is a form of meditation and exercise... (Table of Age Group and Number of People given)\\n(a) Find the median age of people enrolled for the camp.\\n(b) If x more people of age group 65–75 had enrolled for the camp, the mean age would have been 58. Find the value of x.",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "",
+    "step": "Correct table with cumulative frequency (cf)",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "Identifying median class 55–65 and values $l=55, f=40, cf=58, h=10$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "Applying median formula and calculating Median = 58",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "Any student who has attempted the question (even if deleted) will be awarded full credit of 2 marks",
+    "marks": 2.0
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) 58 (b) Full credit",
+  "schema": 3,
+  "id": "2022-maths-s4-q13",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ },
+ {
+  "qno": "14",
+  "section": "C",
+  "marks": 4,
+  "type": "case_based",
+  "question": "Case Study 2: Khurja is a city in the Indian state of Uttar Pradesh famous for the pottery...\\n(a) The internal radius of hemispherical bowl (filled completely with water) in I is 9 cm and radius and height of cylindrical jar in II is 1.5 cm and 4 cm respectively. If the hemispherical bowl is to be emptied in cylindrical jars, then how many cylindrical jars are required?\\n(b) If in the cylindrical jar full of water, a conical funnel of same height and same diameter is immersed, then how much water will flow out of the jar ?",
+  "has_figure": false,
+  "marking_seed": [],
+  "marking_scheme": [
+   {
+    "part": "a",
+    "choice": "",
+    "step": "Volume of cylinder formula and substitution: $\\pi \\times (1.5)^2 \\times 4$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "Volume of hemisphere formula and substitution: $\\frac{2}{3} \\pi \\times (9)^3$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "Equating $n \\times \\text{Vol of cylinder} = \\text{Vol of hemisphere}$",
+    "marks": 0.5
+   },
+   {
+    "part": "a",
+    "choice": "",
+    "step": "Calculating number of jars required = 54",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "Stating radius $r = \\frac{3}{2}$ cm, height $h = 4$ cm for conical funnel",
+    "marks": 0.5
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "Calculating volume of cone $= \\frac{1}{3} \\pi r^2 h$",
+    "marks": 1.0
+   },
+   {
+    "part": "b",
+    "choice": "",
+    "step": "Finding volume of water that flows out $= \\frac{66}{7}\\text{ cm}^3$",
+    "marks": 0.5
+   }
+  ],
+  "rules": [],
+  "scheme_rule": "",
+  "accepts_other_relevant": false,
+  "reference_answer": "(a) 54 (b) $\\frac{66}{7}\\text{ cm}^3$",
+  "schema": 3,
+  "id": "2022-maths-s4-q14",
+  "year": 2022,
+  "subject": "maths",
+  "series": 4,
+  "split": "older",
+  "needs_review": true,
+  "review_reasons": [
+   "no rules"
+  ],
+  "include_in_benchmark": false
+ }
+]

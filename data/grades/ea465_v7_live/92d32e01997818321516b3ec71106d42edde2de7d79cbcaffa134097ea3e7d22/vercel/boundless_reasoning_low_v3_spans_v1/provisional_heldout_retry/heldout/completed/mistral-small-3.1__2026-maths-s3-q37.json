@@ -1,0 +1,369 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_retry",
+    "name": "mistral-small-3.1__2026-maths-s3-q37",
+    "candidate": "f39883ad57da0dbee6dfada5a62ff633c459eb771547256da91cac8fe017248f",
+    "request": "5e948bd16b7e69de2db5556c31357f2ae68906910a8c5d6bb31781b9dd7bfb97",
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q37",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "i",
+        "choice": "",
+        "step": "Total number of cards = 2 \\times 52 \u2013 3 = 101. P(a face card) = \\frac{23}{101}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Total 101 correct but P(face card)=24/101, scheme expects 23/101; final probability incorrect."
+      },
+      {
+        "step_index": 1,
+        "part": "ii",
+        "choice": "",
+        "step": "P(either a king or a queen) = \\frac{15}{101}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate gives 16/101; scheme expects 15/101 (one king/queen dropped). Incorrect."
+      },
+      {
+        "step_index": 2,
+        "part": "iii",
+        "choice": "a",
+        "step": "Yes. P(queen without drop) = \\frac{8}{104}, P(queen with drop) = \\frac{7}{101}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "P(queen without drop)=8/104 correct, but P(queen with drop) not computed as 7/101; conclusion wrong."
+      },
+      {
+        "step_index": 3,
+        "part": "iii",
+        "choice": "a",
+        "step": "\\frac{8}{104} > \\frac{7}{101} as 808 > 728. Higher if none dropped.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Concludes probability higher when dropped; scheme says higher if none dropped. Incorrect."
+      },
+      {
+        "step_index": 4,
+        "part": "iii",
+        "choice": "b",
+        "step": "P(jack with drop) = \\frac{8}{101}, P(jack without drop) = \\frac{8}{104}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "P(jack with drop)=8/101 and P(jack without drop)=8/104 both correctly stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "b",
+        "step": "\\frac{8}{101} > \\frac{8}{104}. Probability is higher when 3 cards dropped.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correctly compares 8/101 > 8/104 and concludes higher when cards dropped.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2025,
+      "completion_tokens": 535,
+      "total_tokens": 2560,
+      "cost": 0.00024772,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 194,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00024772,
+      "gateway_cost": 0.00024772
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T14:42:58Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Total 101 correct but P(face card)=24/101, scheme expects 23/101; final probability incorrect.\",\"evidence\":\"\\\\text{Probability of getting a face card} = \\\\frac{\\\\text{Number of face cards}}{\\\\text{Total remaining cards}} = \\\\frac{24}{101}\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate gives 16/101; scheme expects 15/101 (one king/queen dropped). Incorrect.\",\"evidence\":\"\\\\text{Probability of getting either a king or a queen} = \\\\frac{\\\\text{Number of kings or queens}}{\\\\text{Total remaining cards}} = \\\\frac{16}{101}\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"P(queen without drop)=8/104 correct, but P(queen with drop) not computed as 7/101; conclusion wrong.\",\"evidence\":\"\\\\text{Probability of getting a queen if no cards were dropped} = \\\\frac{8}{104} = \\\\frac{2}{26} = \\\\frac{1}{13}\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Concludes probability higher when dropped; scheme says higher if none dropped. Incorrect.\",\"evidence\":\"Since \\\\(\\\\frac{16}{101} > \\\\frac{1}{13}\\\\), the probability of getting a queen is higher when cards were dropped.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"P(jack with drop)=8/101 and P(jack without drop)=8/104 both correctly stated.\",\"evidence\":\"\\\\text{Probability of getting a jack when cards were dropped} = \\\\frac{8}{101}\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correctly compares 8/101 > 8/104 and concludes higher when cards dropped.\",\"evidence\":\"Since \\\\(\\\\frac{8}{101} > \\\\frac{1}{13}\\\\), the probability of getting a jack is higher when cards were dropped.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 1056,
+          "end": 1164,
+          "quote": "\\text{Probability of getting a queen if no cards were dropped} = \\frac{8}{104} = \\frac{2}{26} = \\frac{1}{13}"
+        },
+        {
+          "start": 1169,
+          "end": 1279,
+          "quote": "Since \\(\\frac{16}{101} > \\frac{1}{13}\\), the probability of getting a queen is higher when cards were dropped."
+        }
+      ],
+      "b": [
+        {
+          "start": 1449,
+          "end": 1525,
+          "quote": "\\text{Probability of getting a jack when cards were dropped} = \\frac{8}{101}"
+        },
+        {
+          "start": 1647,
+          "end": 1755,
+          "quote": "Since \\(\\frac{8}{101} > \\frac{1}{13}\\), the probability of getting a jack is higher when cards were dropped."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_incorrectly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Total 101 correct but P(face card)=24/101, scheme expects 23/101; final probability incorrect.",
+        "evidence": "\\text{Probability of getting a face card} = \\frac{\\text{Number of face cards}}{\\text{Total remaining cards}} = \\frac{24}{101}"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Candidate gives 16/101; scheme expects 15/101 (one king/queen dropped). Incorrect.",
+        "evidence": "\\text{Probability of getting either a king or a queen} = \\frac{\\text{Number of kings or queens}}{\\text{Total remaining cards}} = \\frac{16}{101}"
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "P(queen without drop)=8/104 correct, but P(queen with drop) not computed as 7/101; conclusion wrong.",
+        "evidence": "\\text{Probability of getting a queen if no cards were dropped} = \\frac{8}{104} = \\frac{2}{26} = \\frac{1}{13}"
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Concludes probability higher when dropped; scheme says higher if none dropped. Incorrect.",
+        "evidence": "Since \\(\\frac{16}{101} > \\frac{1}{13}\\), the probability of getting a queen is higher when cards were dropped."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "P(jack with drop)=8/101 and P(jack without drop)=8/104 both correctly stated.",
+        "evidence": "\\text{Probability of getting a jack when cards were dropped} = \\frac{8}{101}"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correctly compares 8/101 > 8/104 and concludes higher when cards dropped.",
+        "evidence": "Since \\(\\frac{8}{101} > \\frac{1}{13}\\), the probability of getting a jack is higher when cards were dropped."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2b34076eed84ce3c147108e60117ffe1190570377f5a3736d9e2f052ac896661",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "7791fb31d132bc7d2231671d0b0812e7dbc2e7d7f4d1c583a4251441085f8c6a",
+      "answer_sha256": "b7987ee7a80bc26718acc7ac4eb50a7f76acc57ae486dc64780446633667f4ee",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "5e948bd16b7e69de2db5556c31357f2ae68906910a8c5d6bb31781b9dd7bfb97",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "146dce02ad2d82a5e34d97842bcafe7ebe9ab09133a13fd3830ee8cf4ddf9068"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPTF1RNMS3GYXD2Q8JWHTQH",
+    "object": "chat.completion",
+    "created": 1798209778,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Total 101 correct but P(face card)=24/101, scheme expects 23/101; final probability incorrect.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Candidate gives 16/101; scheme expects 15/101 (one king/queen dropped). Incorrect.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0020\",\"reason\":\"P(queen without drop)=8/104 correct, but P(queen with drop) not computed as 7/101; conclusion wrong.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0022\",\"reason\":\"Concludes probability higher when dropped; scheme says higher if none dropped. Incorrect.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0026\",\"reason\":\"P(jack with drop)=8/101 and P(jack without drop)=8/104 both correctly stated.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0031\",\"reason\":\"Correctly compares 8/101 > 8/104 and concludes higher when cards dropped.\"}]}]}",
+          "reasoning": "Item 0: candidate says 24 face cards, P=24/101. Official expects 23/101 (assuming dropped cards include a face card? Actually official: 23/101). Candidate's count 24 is wrong per scheme. Total 101 correct but P wrong. Step [0] combines both; award? The step includes total and P=23/101. Candidate's P incorrect. Not awarded.\n\nItem 1: 16/101 vs 15/101 \u2014 incorrect. Not awarded.\n\nItems 2,3 (choice a): candidate says higher when dropped \u2014 wrong. Not awarded.\n\nItems 4,5 (choice b): P(jack with drop)=8/101 correct, P without=8/104 correct. Item 4 awarded (E0026/E0029). Item 5: comparison 8/101 > 1/13, correct conclusion higher when dropped. Awarded (E0031).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: candidate says 24 face cards, P=24/101. Official expects 23/101 (assuming dropped cards include a face card? Actually official: 23/101). Candidate's count 24 is wrong per scheme. Total 101 correct but P wrong. Step [0] combines both; award? The step includes total and P=23/101. Candidate's P incorrect. Not awarded.\n\nItem 1: 16/101 vs 15/101 \u2014 incorrect. Not awarded.\n\nItems 2,3 (choice a): candidate says higher when dropped \u2014 wrong. Not awarded.\n\nItems 4,5 (choice b): P(jack with drop)=8/101 correct, P without=8/104 correct. Item 4 awarded (E0026/E0029). Item 5: comparison 8/101 > 1/13, correct conclusion higher when dropped. Awarded (E0031).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798209767249,
+                        "endTime": 1798209778250,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "79667e0459434dd8dafa6218ef611939",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.00024772",
+              "marketCost": "0.00024772",
+              "surchargeCost": "0",
+              "gatewayCost": "0.00024772",
+              "inferenceCost": "0.00024772",
+              "inputInferenceCost": "0.000131625",
+              "outputInferenceCost": "0.000116095",
+              "generationId": "gen_01MAPTF1RNMS3GYXD2Q8JWHTQH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2025,
+      "completion_tokens": 535,
+      "total_tokens": 2560,
+      "cost": 0.00024772,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 194,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.00024772,
+      "gateway_cost": 0.00024772
+    },
+    "system_fingerprint": "fp_r9eo4rgebu",
+    "generationId": "gen_01MAPTF1RNMS3GYXD2Q8JWHTQH"
+  }
+}

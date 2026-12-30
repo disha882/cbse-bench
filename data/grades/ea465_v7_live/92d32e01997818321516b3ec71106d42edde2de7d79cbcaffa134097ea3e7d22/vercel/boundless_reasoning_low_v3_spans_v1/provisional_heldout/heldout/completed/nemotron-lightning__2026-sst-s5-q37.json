@@ -1,0 +1,299 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-sst-s5-q37",
+    "job": "f71804d6122de925e6d223e52d568b2b15e670867494e91c6f839371e95c4b2c",
+    "candidate": "e59e8aecf2d3a38d165492709a12fd6bdc30c72c41ae9b32681fbec112970a89",
+    "prompt_sha256": "963ce35ad5d89ba6c264394936d9b4105079c8954835cf801aa8d1fadb5d18fe",
+    "request": "f51831b13dd81de911f111ef8ac13fe9997a4f174055d9c07862668f166249e6",
+    "reserved": 5844,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q37",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Aspirations and aims are different for all as development or progress means different to different persons.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Explains that development means different things to different persons."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "For example- A landless rural labourer aspires to have more days of work and better wages; local school for quality education for their children; no social discrimination and opportunity to become leaders in the village.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Specific landless labourer example not given; generic worker wages only."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Prosperous farmers from Punjab aspire for a high family income through higher support prices for their crops and through hardworking and cheap labourers so that they are able to able to settle their children abroad.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Punjab prosperous farmer example not given; generic farmer crop prices only."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "A girl from a rich urban family gets as much freedom as her brother and is able to decide what she wants to do in life. She is able to pursue her studies abroad.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Rich urban girl example not given; generic girl freedom only."
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "",
+        "step": "Two persons or groups of persons may seek things which are conflicting. A girl expects as much freedom and opportunity as her brother, and that he also shares in the household work. Her brother may not like this.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Conflicting goals point not made."
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "",
+        "step": "Similarly, to get more electricity, industrialists may want more dams. But this may submerge the land and disrupt the lives of people who are displaced \u2013 such as tribals. They might resent this and may prefer small check dams or tanks to irrigate their land.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Dams/industrialists vs tribals point not made."
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "",
+        "step": "Sometimes, what maybe development for one may not be development for the other. It may even be destructive for the other.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Development for one destructive for other not stated."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1442,
+      "completion_tokens": 562,
+      "total_tokens": 2004,
+      "cost": 0.000215684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 200,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000215684,
+      "gateway_cost": 0.000215684
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:54:57Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Explains that development means different things to different persons.\",\"evidence\":\"The statement means that development is subjective; people prioritise different goals based on their age, income, occupation, and life circumstances. What one person seeks as progress may differ from another's needs.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Specific landless labourer example not given; generic worker wages only.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Punjab prosperous farmer example not given; generic farmer crop prices only.\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Rich urban girl example not given; generic girl freedom only.\",\"evidence\":null},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Conflicting goals point not made.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Dams/industrialists vs tribals point not made.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Development for one destructive for other not stated.\",\"evidence\":null},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: valid alternative examples (farmer/worker, entrepreneur/low-income family, girl) illustrating varied goals.\",\"evidence\":\"- A farmer may want higher crop prices and better irrigation facilities, while a factory worker may demand higher wages and safer working conditions.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q37"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3b50ba0925e9b3036fdcdd2c4e9c6f7b5976fc973b6511b992e1e4b585d48371",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "9ddd0a9b8b6c4e8192e65b71b61564e0dd54f84cddf6c4b6d578cbe0d43c6a8d",
+      "answer_sha256": "f8373bd77810635960e884eba02ae4ae3068bb397b0eb37404374d875487d591",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "f51831b13dd81de911f111ef8ac13fe9997a4f174055d9c07862668f166249e6",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "8a9548315fc7a1d4667ce16ac8f28d08fa86d7a7e65c3c14b6051e502b1fc07c"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMPFXF7QNVT9TPWBQK8RYBK",
+    "object": "chat.completion",
+    "created": 1798138498,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Explains that development means different things to different persons.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Specific landless labourer example not given; generic worker wages only.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Punjab prosperous farmer example not given; generic farmer crop prices only.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Rich urban girl example not given; generic girl freedom only.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Conflicting goals point not made.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Dams/industrialists vs tribals point not made.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Development for one destructive for other not stated.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Other relevant: valid alternative examples (farmer/worker, entrepreneur/low-income family, girl) illustrating varied goals.\"}]}]}",
+          "reasoning": "Item 0: E0001 explains idea \u2014 yes. Items 1-6: examples differ from scheme but equivalent examples? Scheme says \"any three points to be explained\" \u2014 examples given: farmer higher crop prices (similar to item 2 partially), worker wages (item 1 partially), girl freedom (item 3 partially). These are candidate's own examples, not the specific scheme ones. Marking scheme typically requires specific examples? \"Any three points\" \u2014 points are the specific examples. Candidate gives different examples illustrating the same idea. Accept other relevant? accepts_other_relevant=true. But items 1-6 are specific examples; candidate's examples are different but valid illustrations. I'd award item 7 (other relevant) for their examples? Better: award item 0 (E0001), and award item 7 for equivalent examples (E0003/E0004/E0005). Items 1-6 not matching specific examples \u2014 not awarded. Cap 3.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: E0001 explains idea \u2014 yes. Items 1-6: examples differ from scheme but equivalent examples? Scheme says \"any three points to be explained\" \u2014 examples given: farmer higher crop prices (similar to item 2 partially), worker wages (item 1 partially), girl freedom (item 3 partially). These are candidate's own examples, not the specific scheme ones. Marking scheme typically requires specific examples? \"Any three points\" \u2014 points are the specific examples. Candidate gives different examples illustrating the same idea. Accept other relevant? accepts_other_relevant=true. But items 1-6 are specific examples; candidate's examples are different but valid illustrations. I'd award item 7 (other relevant) for their examples? Better: award item 0 (E0001), and award item 7 for equivalent examples (E0003/E0004/E0005). Items 1-6 not matching specific examples \u2014 not awarded. Cap 3.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798138492419,
+                        "endTime": 1798138498848,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "df8b7704978c9bd63150d15988c5eb59",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000215684",
+              "marketCost": "0.000215684",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000215684",
+              "inferenceCost": "0.000215684",
+              "inputInferenceCost": "0.00009373",
+              "outputInferenceCost": "0.000121954",
+              "generationId": "gen_01MAMPFXF7QNVT9TPWBQK8RYBK"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1442,
+      "completion_tokens": 562,
+      "total_tokens": 2004,
+      "cost": 0.000215684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 200,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000215684,
+      "gateway_cost": 0.000215684
+    },
+    "system_fingerprint": "fp_jehr5vpzne",
+    "generationId": "gen_01MAMPFXF7QNVT9TPWBQK8RYBK"
+  }
+}

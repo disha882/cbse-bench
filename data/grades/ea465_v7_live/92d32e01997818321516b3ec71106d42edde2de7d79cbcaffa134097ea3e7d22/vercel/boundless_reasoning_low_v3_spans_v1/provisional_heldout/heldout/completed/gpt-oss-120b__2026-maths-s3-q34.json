@@ -1,0 +1,402 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-maths-s3-q34",
+    "job": "65c72108b8a77a97507c904e73d080980ac113d0e5741c7eefe1266626af2f33",
+    "candidate": "d98146c1dbf70d6a53510fc1318409923b7cac9b547a56467f043e880aa52c92",
+    "prompt_sha256": "d45241606d4c278cb9b01ed1bbf1e6337b96b97e44f664dd07e8f75157899fbd",
+    "request": "0065dc55fd8432c53b73559309b15aa528f1c8bfd237a9faa40d3c822639f4ee",
+    "reserved": 5966,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q34",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Correct graph of equation x \u2013 2y = 3",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Solved algebraically; no graph of x-2y=3 drawn"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Correct graph of equation 3x \u2013 8y = 7",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No graph of 3x-8y=7 drawn"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Correct solution x = 5 and y = 1",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct solution (5,1) obtained; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "i",
+        "choice": "b",
+        "step": "x \u2013 3y = \u2013 10 and x \u2013 2y = 10",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both equations A-3B=-10 and A-2B=10 formed correctly; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "ii",
+        "choice": "b",
+        "step": "\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}, consistent with unique solution",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Determinant non-zero shows unique consistent solution; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "b",
+        "step": "Solving equations, x = 50 and y = 20",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Solved equations, B=20, A=50; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "iii",
+        "choice": "b",
+        "step": "Present ages of Adil and Bharat are 50 years and 20 years respectively.",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Present ages 50 and 20 stated; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2131,
+      "completion_tokens": 391,
+      "total_tokens": 2522,
+      "cost": 0.000223362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000223362,
+      "gateway_cost": 0.000223362
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:32:51Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Solved algebraically; no graph of x-2y=3 drawn\",\"evidence\":\"**(a)  Graphical solution of the system**\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"No graph of 3x-8y=7 drawn\",\"evidence\":\"**(a)  Graphical solution of the system**\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Correct solution (5,1) obtained\",\"evidence\":\"\\\\boxed{(x,y) = (5,\\\\,1)}\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Both equations A-3B=-10 and A-2B=10 formed correctly\",\"evidence\":\"\\\\(\\\\displaystyle\\\\Rightarrow A-5 = 3B-15 \\\\;\\\\Longrightarrow\\\\; A-3B = -10\\\\) \u2026(1)\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Determinant non-zero shows unique consistent solution\",\"evidence\":\"Its determinant \\\\(= (1)(-2) - (1)(-3) = -2 + 3 = 1 \\\\neq 0\\\\).\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"reason\":\"Solved equations, B=20, A=50\",\"evidence\":\"-\\\\,B = -20 \\\\;\\\\Longrightarrow\\\\; B = 20\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2,\"attempted\":true,\"reason\":\"Present ages 50 and 20 stated\",\"evidence\":\"\\\\boxed{\\\\text{Adil is } 50 \\\\text{ years old, \\\\; Bharat is } 20 \\\\text{ years old.}}\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 0,
+          "end": 41,
+          "quote": "**(a)  Graphical solution of the system**"
+        },
+        {
+          "start": 292,
+          "end": 315,
+          "quote": "\\boxed{(x,y) = (5,\\,1)}"
+        }
+      ],
+      "b": [
+        {
+          "start": 572,
+          "end": 648,
+          "quote": "\\(\\displaystyle\\Rightarrow A-5 = 3B-15 \\;\\Longrightarrow\\; A-3B = -10\\) \u2026(1)"
+        },
+        {
+          "start": 917,
+          "end": 977,
+          "quote": "Its determinant \\(= (1)(-2) - (1)(-3) = -2 + 3 = 1 \\neq 0\\)."
+        },
+        {
+          "start": 1158,
+          "end": 1195,
+          "quote": "-\\,B = -20 \\;\\Longrightarrow\\; B = 20"
+        },
+        {
+          "start": 1311,
+          "end": 1392,
+          "quote": "\\boxed{\\text{Adil is } 50 \\text{ years old, \\; Bharat is } 20 \\text{ years old.}}"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Solved algebraically; no graph of x-2y=3 drawn",
+        "evidence": "**(a)  Graphical solution of the system**"
+      },
+      {
+        "item": 1,
+        "awarded": false,
+        "attempted": true,
+        "reason": "No graph of 3x-8y=7 drawn",
+        "evidence": "**(a)  Graphical solution of the system**"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct solution (5,1) obtained",
+        "evidence": "\\boxed{(x,y) = (5,\\,1)}"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Both equations A-3B=-10 and A-2B=10 formed correctly",
+        "evidence": "\\(\\displaystyle\\Rightarrow A-5 = 3B-15 \\;\\Longrightarrow\\; A-3B = -10\\) \u2026(1)"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Determinant non-zero shows unique consistent solution",
+        "evidence": "Its determinant \\(= (1)(-2) - (1)(-3) = -2 + 3 = 1 \\neq 0\\)."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Solved equations, B=20, A=50",
+        "evidence": "-\\,B = -20 \\;\\Longrightarrow\\; B = 20"
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Present ages 50 and 20 stated",
+        "evidence": "\\boxed{\\text{Adil is } 50 \\text{ years old, \\; Bharat is } 20 \\text{ years old.}}"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "126721546a88491f3fe60917051d9a13040581831d17131930719ecec504f64f",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "44351d60a417aea06137668d929485dbf821402ea05235173dc81a94f302f1d8",
+      "answer_sha256": "2edfe25b983377189c1948c3e8faba6b8c0cff90049caba229df031ed7c0a018",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "0065dc55fd8432c53b73559309b15aa528f1c8bfd237a9faa40d3c822639f4ee",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4d1e2929839019d26fc5742b732e7e756f9b53854db2f0d1aa50c729915693f5"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMAXWPYEDE56QRQMG9X9XGX",
+    "object": "chat.completion",
+    "created": 1798126372,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Solved algebraically; no graph of x-2y=3 drawn\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"No graph of 3x-8y=7 drawn\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Correct solution (5,1) obtained\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0027\",\"reason\":\"Both equations A-3B=-10 and A-2B=10 formed correctly\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0038\",\"reason\":\"Determinant non-zero shows unique consistent solution\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1,\"attempted\":true,\"evidence_id\":\"E0044\",\"reason\":\"Solved equations, B=20, A=50\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2,\"attempted\":true,\"evidence_id\":\"E0051\",\"reason\":\"Present ages 50 and 20 stated\"}]}]}",
+          "reasoning": "Part (a): solved algebraically, no graphs drawn. Items 0,1: no graph \u2014 not awarded. Item 2: correct solution x=5,y=1 \u2014 but graphical solution requested; solution correct via algebra. Marking point is \"Correct solution x=5 and y=1\" \u2014 awarded (E0017). Part b: all correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a): solved algebraically, no graphs drawn. Items 0,1: no graph \u2014 not awarded. Item 2: correct solution x=5,y=1 \u2014 but graphical solution requested; solution correct via algebra. Marking point is \"Correct solution x=5 and y=1\" \u2014 awarded (E0017). Part b: all correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798126367496,
+                        "endTime": 1798126372097,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e46c6f3ed9a8f3814fd0a0542e5d9535",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000223362",
+              "marketCost": "0.000223362",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000223362",
+              "inferenceCost": "0.000223362",
+              "inputInferenceCost": "0.000138515",
+              "outputInferenceCost": "0.000084847",
+              "generationId": "gen_01MAMAXWPYEDE56QRQMG9X9XGX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2131,
+      "completion_tokens": 391,
+      "total_tokens": 2522,
+      "cost": 0.000223362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000223362,
+      "gateway_cost": 0.000223362
+    },
+    "system_fingerprint": "fp_k37klblv44",
+    "generationId": "gen_01MAMAXWPYEDE56QRQMG9X9XGX"
+  }
+}

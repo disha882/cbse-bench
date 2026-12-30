@@ -1,0 +1,2296 @@
+{
+  "answer_source": "data/runs/nvidia/minimax-m3.1-flash/main500_reconciled/answers.jsonl",
+  "count": 284,
+  "created_at": "2026-12-19T19:32:04Z",
+  "dataset_sha256": "a29aeb051ae07f8af1e170cd45ec01eadd4bf68a90732299bbb0268436ef1730",
+  "exclusions": {
+    "deterministic_overlay_overlap": 0,
+    "heldout_in_queue": 0,
+    "manual_review_overlap": 0,
+    "previously_valid_overlap": 0
+  },
+  "judge_model": "z-ai/glm-5.3-flash",
+  "judge_prompt_version": "auto_marker_v6_evidence_any_n_attempts",
+  "judge_provider": "nvidia",
+  "marking_sha256": "de8f525d439a0870818e7fd5cb6bc6ae712ed63c1d69cea8396dca930db7d189",
+  "model": "minimax-m3.1-flash",
+  "model_id": "minimaxai/minimax-m3.1-flash",
+  "phase": "scored",
+  "records": [
+    {
+      "answer_sha256": "809c811eb5569a0d0e43ffcc9cd338c68adf85ae9383353e6fa3a773089afd15",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s1-q1",
+      "question_type": "short",
+      "rubric_sha256": "0f41aca21f773d7727b0506e96a95ad16afecc1791abae2b22eb0b06365aad7c"
+    },
+    {
+      "answer_sha256": "2dbcc290c179fb088fde9af7597636359a59086545d7fd8f08cb82bcad1752c0",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s1-q2",
+      "question_type": "short",
+      "rubric_sha256": "a4e03bbe6645bdee90853ef5083f17b5a8b125bdd84bc0e676f9978a15bcc3d0"
+    },
+    {
+      "answer_sha256": "368508040071170e802fd27c2eeb579082858f8faac2913ffa4c07d126e6df6f",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s1-q4",
+      "question_type": "very_short",
+      "rubric_sha256": "cd68d7ab5660fe786f60b13482c770092dab252002ba7ca3696f3e4424b3c300"
+    },
+    {
+      "answer_sha256": "b209311c1a0f08abfbe879cc6962f8ce498a3a79b3c73e280334178cc620c522",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s1-q5",
+      "question_type": "very_short",
+      "rubric_sha256": "638b4b836ebc729c878d2633ff6af66a547582c0bcaec68d48a557f2d0809f87"
+    },
+    {
+      "answer_sha256": "283b22e21658e85717b6122247394d6a7d556666021bfbb0916891f97ad10d6b",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s2-q4",
+      "question_type": "very_short",
+      "rubric_sha256": "3a06ab159427f5093b3c4d4b098b3fa5cb0ebc6c637649be7d34d6a82f90c2dd"
+    },
+    {
+      "answer_sha256": "c9d612e5357f4f96b4f68e0b9fb17e34afb323a9f073849ef95647577fe70c61",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s2-q5",
+      "question_type": "very_short",
+      "rubric_sha256": "e1da39bd1bcc6cc601b3797d4909686b13cc8bfbe08cb2a306a757fc3f33c6f6"
+    },
+    {
+      "answer_sha256": "236cd0e5030b638249059abab8a22bd386959019444437043a4780c4448b1dc5",
+      "marks": 8,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s2-q7",
+      "question_type": "long",
+      "rubric_sha256": "b572fe7d8cb9438604e21109d4b4bd8c27c5e7d2a92b0538ced12e1707449d9e"
+    },
+    {
+      "answer_sha256": "98faf2d911b96b3693ee0382294ef6f419cb0bf27b5b0c3545a030b9f6100112",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s3-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "f27329d1655e2beee1cfe2997e3707f513605fff48976104130912779703700d"
+    },
+    {
+      "answer_sha256": "cfb11505f320752b012e3a1f4aa307b7f36f7ee2fa5a19e87c77219bec742d17",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s3-q2",
+      "question_type": "case_based",
+      "rubric_sha256": "ad2f1ec810f19c69075ba21500db4203d1a53ffef853ff992fb963cbb1a7aa31"
+    },
+    {
+      "answer_sha256": "cd03ec2ae44d7ec9c2a9b9832bef90003db59d329d67b4f466addd3281266035",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s3-q4",
+      "question_type": "short",
+      "rubric_sha256": "725f6e5f04bbe44598e8735d89a54ee14a0f6eb9e75832349ccc4b8f248e7192"
+    },
+    {
+      "answer_sha256": "3fc9001eba1f4af8479c644917484d35cdbf044c6e7399a1e47703e56199199e",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s3-q5",
+      "question_type": "very_short",
+      "rubric_sha256": "4a374b8f84f409a2db61ee5ea7c659247871ab11b5f1ccb0e5871d4d164599cc"
+    },
+    {
+      "answer_sha256": "6bc7d96b4b035cec33c612753052730caa27c17260101f630a2c3840d12fb22a",
+      "marks": 8,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s3-q7",
+      "question_type": "long",
+      "rubric_sha256": "856d8078f0b7cee3e3b2a37786e82e6ad2fcb2d8a1cf7d2d187d6f71cd4833fe"
+    },
+    {
+      "answer_sha256": "c8b699432949c869214027e00a00d51fa6559c81d8b804b6e160d93e7c647b4b",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s4-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "eb4aa690974d3d2982f2c07d468d0762a7127270be3c3ea76efa0e6b95a8f6cb"
+    },
+    {
+      "answer_sha256": "1ec3c3b9d9da8408cdd41da127968d18f1477288482032f91599b0c3bf194c0e",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s4-q4",
+      "question_type": "short",
+      "rubric_sha256": "bb0932f4e9065281b7c40d8d701884272e8fea669eedb62134e56fd21991e7f9"
+    },
+    {
+      "answer_sha256": "0bfaedbb05ce353030c28fe40f7f77f9241c9ab26d6a81a9f814ee9f387bf4d1",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s4-q5",
+      "question_type": "short",
+      "rubric_sha256": "ba3367f956c2c3bec22e3dcfb5935613d842a75fdc97972ad83a57fb4a8a9566"
+    },
+    {
+      "answer_sha256": "3f32533acd1e3152d8c9b2b70165eb11ec2e78fcabba9116a861d183c173d77c",
+      "marks": 12,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-english-s4-q6",
+      "question_type": "short",
+      "rubric_sha256": "ad97840581fbe075f2820df770c6398b27fdbb08494221057f8b3fe0c713e3d3"
+    },
+    {
+      "answer_sha256": "cb4fe244719ad511a4cf83419d34dd7184da2f5f7b33bc77af6d1c80e285037b",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q1",
+      "question_type": "very_short",
+      "rubric_sha256": "64a0bfc728388268d1eb9a5b5c5fb8ee774055f49eeb32f6886f8319d5c4697b"
+    },
+    {
+      "answer_sha256": "84589f8ea2163c232d478aea550af6667f466979e33c1ab6176047c15ed0ef35",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q10",
+      "question_type": "short",
+      "rubric_sha256": "3b98b5de29dc5ca3f2a26154429947d2ef73a6590e9e626c424332c35a79359c"
+    },
+    {
+      "answer_sha256": "21bc09fcbec84d9b645be946a433457391666a568f550ce6250071117fae4697",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q11",
+      "question_type": "long",
+      "rubric_sha256": "e50f3b9768dc5e75ba44b39aea0286adc3657cf03de1734a7900f67761853a70"
+    },
+    {
+      "answer_sha256": "54b1fe81fe0b44749d728d12752a86320542b632d6a95901d41a1315b30f199d",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q2",
+      "question_type": "very_short",
+      "rubric_sha256": "cc2cffd9552df15a10ad8d1167b9e848c6183b18bc19e726e61ecdc62f7f3e98"
+    },
+    {
+      "answer_sha256": "0a8100fbf3764eb1f4135f7a7ad9b416df620991c4f24b4086e7b4c7bd46ce61",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q3",
+      "question_type": "very_short",
+      "rubric_sha256": "f69d9db31fccfe64b76fc90ec54ad37a3a1d3359da0caa6f5779d3fb64690b07"
+    },
+    {
+      "answer_sha256": "9e2287163a012ad3247da812f36495d399e83e60faddfa12d18b57cbafc104c4",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q4",
+      "question_type": "very_short",
+      "rubric_sha256": "0df3a6bf3c8bed670f23bfb52caa741def2f910b39da60b9273995b404a4c144"
+    },
+    {
+      "answer_sha256": "f5e76f99471ca667430240b9738020d435116ccb9f3267cd8b4c43e89a571e04",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q5",
+      "question_type": "very_short",
+      "rubric_sha256": "d1048128bcda5015d1943816809992048c23e5859572af98e651b8412d953483"
+    },
+    {
+      "answer_sha256": "18577c67df2678f713d1f2f8e045f79cd5f41fe249052be68fb283ac93b93b7c",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q6",
+      "question_type": "very_short",
+      "rubric_sha256": "a179812db42feb0a6e2fbcb63166774b096d26f152b6901401ff52f2c2834157"
+    },
+    {
+      "answer_sha256": "12faa7658e2ce22bf9b5a326931858cdb58daffe0fac627e5c404b0306b4bc33",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q7",
+      "question_type": "short",
+      "rubric_sha256": "52854d512c7560e05b8080535ee51eab080dc04f0abef5503785762dd13d5c1f"
+    },
+    {
+      "answer_sha256": "e4f776b1c1d4a593ab98a0f0f62362e6b2ee72ac2d88a34aeefa4cbe4c197a6b",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s1-q9",
+      "question_type": "short",
+      "rubric_sha256": "1cae9438c86ea8ed3eb5403c44fa41a75f71346b0ea5205dd7fa6124444d09eb"
+    },
+    {
+      "answer_sha256": "a076a22eebc1f0b41c3077f2c6e221edb1db61cd5c524c77dc4c514c0ffd5227",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q1",
+      "question_type": "very_short",
+      "rubric_sha256": "e981969671294ebc3fa4cd34a184e6a686a85b9f37005a5df198b811ea24c2aa"
+    },
+    {
+      "answer_sha256": "f49b71d5391ea5fb47881360228a1280a96815ba5dbfed5505e7bb891b9a2310",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q10",
+      "question_type": "short",
+      "rubric_sha256": "a5d0496d165bc9317076e8b093e24417ff4020f7799825a7c026cf1d36e04aa6"
+    },
+    {
+      "answer_sha256": "b88793714e6451644f5d2579d2ea76c9159ff3a350c0f2f6f24514704a20d261",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q12",
+      "question_type": "long",
+      "rubric_sha256": "9d102f9c6423ae68feb2082f543bcefa0b74fb30ddcf1dec726bc97874794ddf"
+    },
+    {
+      "answer_sha256": "c4924f0ef776ff8975b858dec029ea34cf4c608f98e034ebc2250f9f418f7e0f",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q2",
+      "question_type": "very_short",
+      "rubric_sha256": "a69dddc2accdc0663f8d9a74d49a33069ec40bed406bc471713f21dae348abe0"
+    },
+    {
+      "answer_sha256": "0ec152c92e7594e737151d2b7746f2670a671b46cc7355cae9b021314ad8ba98",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q3",
+      "question_type": "very_short",
+      "rubric_sha256": "7f60b6e52dc8e0591d9047527a3d24e642a0bc8de586963bf52fe0b7e086846f"
+    },
+    {
+      "answer_sha256": "bd5cb31e8ca7b349adab2a51d61c4263d8a27d7abfba25a95680bccb73beb009",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q5",
+      "question_type": "very_short",
+      "rubric_sha256": "1e4b3a0b707bc2c33fc9d9746c5b2a31646edb5a7c0d872f01b1f23dd2406723"
+    },
+    {
+      "answer_sha256": "46ad583eb8e8817777abba2822e6f40e45ec328c53fadeaf29c08a095ec27ce8",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q6",
+      "question_type": "very_short",
+      "rubric_sha256": "a48f29abc7378cda7198963c95409736ce1d07043bb269bcd1faa89cf22cf574"
+    },
+    {
+      "answer_sha256": "75210706f2e2b10d0b89bb6976344642af9819de0d72155a63f9f7562e5ba56b",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s2-q9",
+      "question_type": "short",
+      "rubric_sha256": "15b0b8942c1c5ff911edbdc2a4af4d81d7d2e3c6e5fade448c5674ba655505e0"
+    },
+    {
+      "answer_sha256": "6ff94e50fea35069d0f3621a1bc7f8ef952b9209f3646ec77ce21e9e40ac2ec2",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q1",
+      "question_type": "very_short",
+      "rubric_sha256": "cab5d69dacd65f9322d5990fa9ecd6274cb8182bb9b39493e797bd7c2bfa554a"
+    },
+    {
+      "answer_sha256": "e7632e39ef885b744b21adfb2b3af02608d49e830ac75ff1066a284325099924",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q10",
+      "question_type": "short",
+      "rubric_sha256": "d201dd41c5720927288dfe82c80a3e1ce8ad53c38c648d47d3c9b4f275f296cd"
+    },
+    {
+      "answer_sha256": "296c7bfeb7c11cf4e54eca405c5a264f2c19d7bf3002c2797a912fbaa3f8389c",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q12",
+      "question_type": "long",
+      "rubric_sha256": "e7e19a1a5c899aeb7433100f5950f476496d1b33554a6a9f126bc0e0e028ca6c"
+    },
+    {
+      "answer_sha256": "9bf65788ac761d50970ca908af1bcd97534ef5641f37879a2231032d1cb64ce6",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q2",
+      "question_type": "very_short",
+      "rubric_sha256": "aad07522632ed2c596540495956fe359930868ff703b63ac4d42572a8b5b6530"
+    },
+    {
+      "answer_sha256": "a95d8a5d9324c68494dbfb535ccb2355fe807ae1489aa4cdb662dfc7fc4d31c1",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q3",
+      "question_type": "very_short",
+      "rubric_sha256": "16a8fefda469251635dac75e9afbdaacc318e7f4ab24274572f2fab075c5e9e0"
+    },
+    {
+      "answer_sha256": "eb6f1918f9e8f024383f8e7e67d1131a58d0f9e02bcc4af52dd966ef6e010df1",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q5",
+      "question_type": "very_short",
+      "rubric_sha256": "771bd615e866ae6250ad501053be3d4737ce8d2bef63479c9c554ddff3af90fe"
+    },
+    {
+      "answer_sha256": "c6d15a232754f809d2978bc0e0d58143123b586e055288d214effb5285c67cf7",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q8",
+      "question_type": "short",
+      "rubric_sha256": "360a4d37d2a41ab3b1930044d727d50365874a59dd9edeca347483544576238c"
+    },
+    {
+      "answer_sha256": "45f5dd3edb4f9310edc49af9a4bcaedb19a158b30dc531b200a4847e7ae8c0b3",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-maths-s3-q9",
+      "question_type": "short",
+      "rubric_sha256": "b67c6b4e8f880ba9070de7f42536397a3ee5f3504c6dd792ddab1fc50d6df548"
+    },
+    {
+      "answer_sha256": "cb0ca90bf6209e37a19ad9f514bb749046f82a03961b28f7550e0b5642c2040c",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q1",
+      "question_type": "short",
+      "rubric_sha256": "c4ed1eb27c544254ab63db869e210bb773f83e30ccae29f5f8eb8596cf4807a6"
+    },
+    {
+      "answer_sha256": "f9653cbdf5c6228af192d43789fc715f8287b9087093e717ea61e1bea5cf0e02",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q10",
+      "question_type": "short",
+      "rubric_sha256": "1b76253bcb09c835bb8f752292f08ab7ee87ee78b6073edb013e3e6623fca1a5"
+    },
+    {
+      "answer_sha256": "acd2528a15064f831f4e2371c8690468c382a767275b7f13192beaf4b0ac86ee",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q12",
+      "question_type": "short",
+      "rubric_sha256": "9a24798ecd7c7dac1346a6d5b4bdbea35a93448c27af956d218c3b17215abf1a"
+    },
+    {
+      "answer_sha256": "0231c418d8618f4879bf883148d8feb864de4f34d35ee3dd9099dc68a790171e",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q13",
+      "question_type": "short",
+      "rubric_sha256": "7fcd22d18c8fb0126d9e03ca0ca09d990a8ad25a8876d23d5298a8a6ebf376d2"
+    },
+    {
+      "answer_sha256": "96a646be7582f087c0e9894f8382ecb6eecff488fcf4c47deffe970e2fb51c34",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q14",
+      "question_type": "case_based",
+      "rubric_sha256": "0ea5fed93305efdcd2f8a3d659b4f6ed5fd3762e99f6e2d1e5c26fdaea3a94f1"
+    },
+    {
+      "answer_sha256": "8fb8ff801e000dae790d9253aef57670b921efc700b459eadd940f08763d7b0c",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q2",
+      "question_type": "short",
+      "rubric_sha256": "ef60d78c4b6a79d3724a174fe36e27412040287dfacb106b824a36563bd9a51b"
+    },
+    {
+      "answer_sha256": "4dc92e5916f9b20c308744a6216ba3765c1e1bf87a49fb50ef0bf91423018086",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q3",
+      "question_type": "short",
+      "rubric_sha256": "f87b1a966893f215aa30818f2ccf14983fa93ac5e2a6defd9b27a92f827f9b4c"
+    },
+    {
+      "answer_sha256": "3e813159f2e083e4b0e00943459ade4fd2aa5812eea701367f3ac5ddd506b987",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q4",
+      "question_type": "short",
+      "rubric_sha256": "75d5342848e18bc813c0cc5b08a1be8d6bb99166858f43d7c0d93e4341ab10bc"
+    },
+    {
+      "answer_sha256": "c26bacdf753a7e861792a8f474cd73064de4fbcc6c22102fd1222bd0a02f42b4",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q5",
+      "question_type": "short",
+      "rubric_sha256": "8c382b28ab81d0f17cc181f1165917021948a656b0cb56e20381459aa61331eb"
+    },
+    {
+      "answer_sha256": "6056add114a07c8ffd648a534413ffab534ae3c34cb994eb870ca31ef8cc3a47",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q7",
+      "question_type": "short",
+      "rubric_sha256": "188a08ef27ab39244f3517b21f34fba0c793da419da19890e819f3dfd0a17032"
+    },
+    {
+      "answer_sha256": "bfc02b276c6751a7562801ae3b5c284ff8d0a4e36e0824966d1a33f10ab1206b",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s1-q8",
+      "question_type": "short",
+      "rubric_sha256": "74a64d69f6c669a72ef032a15efe5988ae5462fb8ac5be5b7bc43aafb8111f83"
+    },
+    {
+      "answer_sha256": "af4bf1251a15193cd239c6f01998a2ab5ccfbdf7cc3ab937b0261a2c9051e8bc",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q1",
+      "question_type": "short",
+      "rubric_sha256": "ac4fc10e505851c425ae5e060ea002cd2a1aee753dbf8f5398b8de4c8e8615bb"
+    },
+    {
+      "answer_sha256": "27ca4f0191bea50c4fb185fec454cb30da6d844a299410f12e1f9b277d75de01",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q10",
+      "question_type": "short",
+      "rubric_sha256": "adf7803e44b4aeac712dc7b51b6f9105cee2bde5175e374de15877560a2121d4"
+    },
+    {
+      "answer_sha256": "c56e0f004e663bee9a25809739c52bde8549a9b8744f8f5f84689d77c20fe576",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q13",
+      "question_type": "short",
+      "rubric_sha256": "b30bfa13ce78e3293195e1c084fdac172e00ab707d3a352d751dc80f9c0ccc5a"
+    },
+    {
+      "answer_sha256": "05aaa7407f419129fd7d38b7c967c85a170336a5f5b6c16b460e028513dd33b0",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q15",
+      "question_type": "case_based",
+      "rubric_sha256": "b693ac8cd6ef6c656db59971f47637e5557158d6128940d160fb138b8201ed77"
+    },
+    {
+      "answer_sha256": "b515f41c5847966996abe6230968c04cb91d28452f84a2d052b91ce6d2d79ec9",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q3",
+      "question_type": "short",
+      "rubric_sha256": "540dcba85035f3fd22f2b46d56fd0f994b5023410956130e10a80d41b367562a"
+    },
+    {
+      "answer_sha256": "88ea4801d1de5d16f15a55315d46dd78f5e7d09563010dd59fca2e8719aaf721",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q5",
+      "question_type": "short",
+      "rubric_sha256": "2b47fae828f437a60dff37acf119706899197250a70858a9b8975671a242db93"
+    },
+    {
+      "answer_sha256": "4db78153c750702890625e101ac56c933a48ad77be688188079324594a1be3fe",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q6",
+      "question_type": "short",
+      "rubric_sha256": "07f0ccddc46929e614cd03e09a47492aaadd4b5e2fbaf96be1a9ade0e80ebe88"
+    },
+    {
+      "answer_sha256": "ccb55b4b24c2433f36474d744b631c57025b682ed0e6da15ed826d0b1e4dd10d",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q7",
+      "question_type": "very_short",
+      "rubric_sha256": "fecbbcff0364b17ea052e22bca95436be7323bab413b10d72ff20feef7059e25"
+    },
+    {
+      "answer_sha256": "9295fb32ff2fc6142ea5792777ba214c8a5391ab7545acf4bae04d357a3a6194",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q8",
+      "question_type": "short",
+      "rubric_sha256": "deebeae6e848fbc3b1679d3dec53546e9f9f9284b19503773ebce4c9a5b82502"
+    },
+    {
+      "answer_sha256": "12d497de272742559ebf24b4c72665432d5621fdb90eb86c7602e7ee19469280",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-science-s3-q9",
+      "question_type": "short",
+      "rubric_sha256": "766e60bfdc4445e865dc290323870fb73497dbf1f8ea4c94ae203731a380b824"
+    },
+    {
+      "answer_sha256": "060fa4d2d974690a7f253418a180ca9744a173395eb9ef6e81b1f52c758e55bc",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q1",
+      "question_type": "very_short",
+      "rubric_sha256": "1c0b9c92bf48f46665e7f7d4e1053ed71dd497273d783f7c7433e565bf791c77"
+    },
+    {
+      "answer_sha256": "ccf17d3a407aa93ec41612c93a424196f40198a6b195f8c224dc48c20be38b66",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q10",
+      "question_type": "long",
+      "rubric_sha256": "7352a0e065175ec2d4c3524c810168d4f50d9dacc3b000bd5fc3e37ab10c3de3"
+    },
+    {
+      "answer_sha256": "529fdf4f5808195ad1c9e039c10519c17b325e30cab4c102e4a066e08dd94dee",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q11",
+      "question_type": "case_based",
+      "rubric_sha256": "1bdaeaa1fe381784a37b212f2b34932a3922b6c433607a50f4ce404f4ef2e25d"
+    },
+    {
+      "answer_sha256": "a615ea516e0ce99696bef18aa46e4d6b8f6c70933a498db5439fe6c0ed17909d",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q12",
+      "question_type": "case_based",
+      "rubric_sha256": "2c0a2abe5d3175ca794bfa02933198ec83c321436e9ddd9c680af5b45ac57e60"
+    },
+    {
+      "answer_sha256": "c0060b477aa4387bb6f92423a6e9a66ec75b0bd693573a5dd7a182e6ae110172",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q2",
+      "question_type": "very_short",
+      "rubric_sha256": "279f5e13312e160c290bc4234aced1e8c2832c3d7b6a430d87f760c832b59169"
+    },
+    {
+      "answer_sha256": "45f80d8aba5a4518e9b9bf80c428ca03c3340f1c5a0507a2d98b51694beef259",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q3",
+      "question_type": "very_short",
+      "rubric_sha256": "f11932e6f6636b76b566c8cb8412664d9833c749ce51657e8e1512e140aa1bb5"
+    },
+    {
+      "answer_sha256": "5174e54fbe00cefb58fda5d555e88506ed47b5ddd6514cf95a2c654cb61ba99a",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q4",
+      "question_type": "very_short",
+      "rubric_sha256": "8de87d03f977d95bc35b09713b83d59df996f527f3445733d4c58b225eebfdd4"
+    },
+    {
+      "answer_sha256": "be32337c77d425c2f08d9b244d17eb6ef8cbe620a412707bd8ccb854d24b7837",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q6",
+      "question_type": "short",
+      "rubric_sha256": "0429fab510900ff453552618c4857da84422a1c4e77d9ad08c6a7ee100a8288a"
+    },
+    {
+      "answer_sha256": "36e14b2690d8c48c644db4b1125d0af3454056101ca887126b08c7cf5a8181fb",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q8",
+      "question_type": "short",
+      "rubric_sha256": "dae7f1dab427df7ced7abc51fe1b5eb78cbdf30b738fd282bd6fc93b60376e61"
+    },
+    {
+      "answer_sha256": "561895f099666fdd9aea67979a825c1499b63cc786e0ed60fb3664674a1ee2ec",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s1-q9",
+      "question_type": "long",
+      "rubric_sha256": "1d2acae001f01b131ba5995c6e4f840e335c5e3246e72d7f01d85136b51314a8"
+    },
+    {
+      "answer_sha256": "ecacc1cfc4872194d10b36b9f25aa29d216374d1312f130322e661ee7392c528",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q1",
+      "question_type": "very_short",
+      "rubric_sha256": "e53c672b95ca8e3b8681560359cfd7ce03bb987372345281e00a9383d1fc01bf"
+    },
+    {
+      "answer_sha256": "62710f799e8cdb350d0cd3188565c7ba11efa6572d0f60675e025f6d23da2b7b",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q10",
+      "question_type": "long",
+      "rubric_sha256": "9ad21ab65668212f8144f79a0cb25e203d245f08be03298f32db5f5948b8d8e1"
+    },
+    {
+      "answer_sha256": "c4102f6067aee33c50854c1409a12b22647133912d4bd9f01fe0508719b5c6ed",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q11",
+      "question_type": "case_based",
+      "rubric_sha256": "6f3e18880c6103297a45790e82fc6e31fa3096fc70825b085923423cab32b144"
+    },
+    {
+      "answer_sha256": "57c29323481097ab3695f4c358ca38502a5824f10057805ba7cf4848d70186cd",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q12",
+      "question_type": "case_based",
+      "rubric_sha256": "4daf360db5ec5bd66b23214a908b8a3f8fd0c2561b4d834a8fdfd40d9bd9f624"
+    },
+    {
+      "answer_sha256": "c8c3ce5c9140a313a5b1c159157dadfdc5b338c130dc759ea35250b0bfe1f9ec",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q2",
+      "question_type": "very_short",
+      "rubric_sha256": "61935bd509075e84cd4fb6c3e371b6cc077fcf6a2266b931c3717321e7f3a5a4"
+    },
+    {
+      "answer_sha256": "31041872420cff5597e4c74970c4dbe77d2edc7660d818a7107e309de13bcf32",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q4",
+      "question_type": "very_short",
+      "rubric_sha256": "2a7cc0acb543f9ccf114240b85d619ef3b041b3a779c00c6a7772eb37ad5bcbe"
+    },
+    {
+      "answer_sha256": "f95df5c0379febc8b829c98149fd2e209e1d3fdae7fef21cd7d14777803b1858",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q5",
+      "question_type": "very_short",
+      "rubric_sha256": "3b12dce4f3b7738316ad15ca5292ec4c830398f9632feb184fee9bd2a9e5eed3"
+    },
+    {
+      "answer_sha256": "6c00455d77f5374d05c9369afa9dadb0a11558cdc5a276f6265698bd2f69a7c0",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q6",
+      "question_type": "short",
+      "rubric_sha256": "656cecbbd97cf7ce734097ec411910d9a545a2fe47eb6410dbd7f9d168fb0bf7"
+    },
+    {
+      "answer_sha256": "ccac505fb356df6a7a375e12d480626e350d06368cf29165d30230425220bb70",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q7",
+      "question_type": "short",
+      "rubric_sha256": "3d71fc3a7fa57d6ae5da0b358bb20b6dfce763b9cbd7ce1b5f1a93b3d1f7b189"
+    },
+    {
+      "answer_sha256": "188b31cc2b23eebd629f948b263a36cdc53e0b923c5f752253b054298a7b650b",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q8",
+      "question_type": "short",
+      "rubric_sha256": "e8db63d7046ad5c683fcc948f13cb493bcb91abecdb25e7f9ac0c90edb010df8"
+    },
+    {
+      "answer_sha256": "14bce28b3fe1c72f8fef0937a641f836857ea2f1dbb649dd8fc0161733166cb1",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2022-sst-s3-q9",
+      "question_type": "long",
+      "rubric_sha256": "685e47ba248d8d9777736cf62e57682549017cbb0faf170367785cedd6f930f7"
+    },
+    {
+      "answer_sha256": "03f9fe3f677f6b97182c6adbd7686e4becea822b2294a1f7c3bf66d7a52b785e",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "4432f8135c2e0ad6a98a68de516537f5bf9933e36b043fa3d1a667b01ececa9c"
+    },
+    {
+      "answer_sha256": "befa2061a62b7652f1d30bccac1f334154172434583712aaac9480f484d17f8f",
+      "marks": 6,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q10",
+      "question_type": "long",
+      "rubric_sha256": "e9ab6f5f902fbeff39c17c0ec6661831a60a56e06c4402f1f6e1ceef433a742d"
+    },
+    {
+      "answer_sha256": "df19b47aebd0e01350add279a19d76b078090e4d7b12f3cfddc532012d0defa9",
+      "marks": 6,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q11",
+      "question_type": "long",
+      "rubric_sha256": "7d370bd637dbbd38e5b86a5c2d9d023b3969c2eaa63005f95373d49dad0fab49"
+    },
+    {
+      "answer_sha256": "16c01a15c832ced55d309cd1dc7525abc2e2546928ff51104219f6fa1a15192d",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q2",
+      "question_type": "case_based",
+      "rubric_sha256": "f65e0a4943b93598bbb60f37d4003d7222b8c1396e8f74b4575b30087e47b7f6"
+    },
+    {
+      "answer_sha256": "18a7a6faa8624b3ea3456ccb217ce578bd5f818ff34488ae2f84813358cbad4a",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q3",
+      "question_type": "very_short",
+      "rubric_sha256": "3dd2daed23263de76c1263d7a0351090a8e8472236b48ba9433da20841b0dfcd"
+    },
+    {
+      "answer_sha256": "1cafb66435d95dd66c2e61c53adf9d08d71771cfdc9ef691f605b70d268b0124",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q4",
+      "question_type": "long",
+      "rubric_sha256": "86fa37214acf7a345f43d2221fdbfa873f619795532182c659d1084f3d2d640e"
+    },
+    {
+      "answer_sha256": "beae0da029b0e2b326b72cb7cd542c2ee2b780d6e07126e3c807ba4fa42ff59f",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q6",
+      "question_type": "case_based",
+      "rubric_sha256": "0f708e5b79d8b803837d773515a997fde99284f1f4e5eb30785884208d44eba8"
+    },
+    {
+      "answer_sha256": "b688de07ac8da736871b092d23ad0feb2fa88bd0a927cd410dd3549e05a9b753",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q7",
+      "question_type": "case_based",
+      "rubric_sha256": "4146c8891a4ddf18f1ae2d8282e7e14714391320fcc3ac1f6b5ff056ea88ccae"
+    },
+    {
+      "answer_sha256": "09191b0b25528f1f45d86db5a2089db2376c4c35dc2844a0fcaf6e4828ee0809",
+      "marks": 6,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s1-q9",
+      "question_type": "short",
+      "rubric_sha256": "137d1509351c4af8585d42947c7911ef40308f57bbb9be96a7c7b0bda6e2dbff"
+    },
+    {
+      "answer_sha256": "7e5cacd144bd2f43c4cb467da621ac232ad93cbd6108c3116fe7d473e92fe397",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "2f64ea5a82ab91c83381ee20e619d7f79d95e95f584f201a0af0c5f97f998709"
+    },
+    {
+      "answer_sha256": "048f5ff3fbd534a8564cfb1ee0fad7768d1c2fe58f1180d8fd8b8679abbcb9fd",
+      "marks": 6,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q10",
+      "question_type": "long",
+      "rubric_sha256": "866c617be0708bb86fdaa5309e473107768c3b3d2de6d180b649d2ab4d0f628f"
+    },
+    {
+      "answer_sha256": "90c6c846e3bc21f624564c27ac37f9f7404b31100329a3b451cf1e48ec92c2b3",
+      "marks": 6,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q11",
+      "question_type": "long",
+      "rubric_sha256": "feb53f279aba50d0cde24deb7a0ff9ba00619ddcfe0ffd96d209571698b53c11"
+    },
+    {
+      "answer_sha256": "88b7f283aa9778ae610dd1db922d7c5e40918206aadc3105f42abbb8920d9bee",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q3",
+      "question_type": "short",
+      "rubric_sha256": "f22fc48cd18674a9ab3b87d1b8ba3a043d3dafef092e7a7ee318a31e4a76790b"
+    },
+    {
+      "answer_sha256": "ae04673272ac8f43760fd1ef4dcc3a7759529288562380c23f75d4e0084d080a",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q4",
+      "question_type": "long",
+      "rubric_sha256": "eb5b89898b1eaac9012c81d358b9560507faf664e4e0f9fbef0c7ae460b471c9"
+    },
+    {
+      "answer_sha256": "0ff62008b2a45c0a6ec8195d84ca833bea1fd2cf09a1655e61e386bd3f4c93f9",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q6",
+      "question_type": "short",
+      "rubric_sha256": "bbe2e67a8bf37115d03bd9dc0a9fba2523421fd98c69aa010a884f03cd51e851"
+    },
+    {
+      "answer_sha256": "85a26ac2d66065932f0698b19e660525a6312b5b3cf535a77b449cfcc1e4466d",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q7",
+      "question_type": "short",
+      "rubric_sha256": "213dfa36165bd19a4442702dd206cbbdce4b449d59f63cedba09f46e56087e81"
+    },
+    {
+      "answer_sha256": "07530bbf9f6a81c24e94aaf497912fde6ccbe1a1219d10a21a44db67edecc314",
+      "marks": 6,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s2-q9",
+      "question_type": "short",
+      "rubric_sha256": "120695e5cc5e827203f51467d450cddd9e9f31a5f355bd260b766c48e3914193"
+    },
+    {
+      "answer_sha256": "0bce573b4434eb568728eaa5a2f9caee14b522e9736d2819b3c4dbd9f06fe163",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s5-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "d0287fe1302da0f6d225db9c55108c904282a2473adb35c7d36806e98791fafd"
+    },
+    {
+      "answer_sha256": "a024223a121a9a26417edbedfd5b037d01b7b0316d9bfdc072704f267b929617",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s5-q3",
+      "question_type": "very_short",
+      "rubric_sha256": "d7b1879304b5adc97d9d10439ceaf2614824f2fdd82499fd1e7064dcdd284f28"
+    },
+    {
+      "answer_sha256": "74f4d171862b52fcf0cff7839c88ae7e3f0358f95f39d9882a6b040dc9f515d7",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s5-q4",
+      "question_type": "long",
+      "rubric_sha256": "f77efb656225cb757950f424363e1ce14bad885f54caeee54ba8348f7d6f89a4"
+    },
+    {
+      "answer_sha256": "908166611bcb21c563a3f88185610c9381db3732ef537114a52255c6c6ecb908",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s5-q6",
+      "question_type": "case_based",
+      "rubric_sha256": "4eb7d7736b7fa1550ae72c2ac7af641852d63d5a5920ad1b37d96d16128301dc"
+    },
+    {
+      "answer_sha256": "d34ea1cbf84e2f7998843c3aab1e5d8b326a2ee51f6ecaf99430b5061d641e13",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s5-q7",
+      "question_type": "case_based",
+      "rubric_sha256": "43515c6de066a7ec3784806fc712f57b85a229672a2e1ea8794864982f725c94"
+    },
+    {
+      "answer_sha256": "7b93de7bce43e14a78c76625254f9a032b99e3a157b1f8c50342ccde6dcd268f",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s6-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "2fa65f70f048acf9f0553c0e05517d21821dd98baf0eae667aa2aecfb9436f93"
+    },
+    {
+      "answer_sha256": "4c78312a80af3c57fe0af19fdd210fcbd10d3c8f476ec05664223e2dc1b2a816",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s6-q2",
+      "question_type": "case_based",
+      "rubric_sha256": "96039a9d6d4e88d1673a4e83a9adc18d1c2fff3737112eab964e2cef9549c40a"
+    },
+    {
+      "answer_sha256": "10296aa8b08f31c0f04843ccef9fb9511ad518cb438ccc8114ba25e9f0fd0c61",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s6-q3",
+      "question_type": "mcq",
+      "rubric_sha256": "ef3f7a476e77637d87464e541cf622df18b18dc85fb74de84188b84fb30f03cf"
+    },
+    {
+      "answer_sha256": "04a2394d2e1fff000d6a0f8eb3827024fb81497161dd544f6261eeb5084af26a",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s6-q6",
+      "question_type": "short",
+      "rubric_sha256": "45569154f7a1bec47b1cd32593d5dd01a52734c1bdaf0774c1c6a439b8454637"
+    },
+    {
+      "answer_sha256": "807e39ad333007860c99098c693c8a155375351e9fbd2578de22d8535c81a349",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-english-s6-q7",
+      "question_type": "short",
+      "rubric_sha256": "0860dfd5bfaf7af22c76ac89c46437dcc5f12bc05b4e39250acf7053dfe1f4e9"
+    },
+    {
+      "answer_sha256": "ba5f624259ade3af414406105158558e80ec615e26b056c715a6bed034781c92",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "3e0e3ba3e047612b5dedbf1fd2caa1e9f4529cfa8ebdf867fd638bdc35e00ba7"
+    },
+    {
+      "answer_sha256": "c46186dccdbf35f447b448b3c2360f01b4374a3a0203fff4903d63a0277414ad",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "fd49452c482af38554861ab86cc74c7f05179de456726428738da82a98a3c28a"
+    },
+    {
+      "answer_sha256": "c1db0f07f5668bba1be5f258ce3ae4b9081db26d5059934c019640e7cff33dd1",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "3efc9059b37bc3346231dfde8a9153b71e6b350f9ad557e7c4c25a1c8572c7c3"
+    },
+    {
+      "answer_sha256": "66bdeba8645b2c3cb9cb78d9dd25bad0d475fee1124a1d7417305865e604a05f",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "5bc059d92a4920f6d14ad3142287f0cf11c20667ded2cd3185890464327cc289"
+    },
+    {
+      "answer_sha256": "21eae4e35141958ff0df5c9599cd8606edf1f280ab906e8ad67357b3901b6be2",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q26",
+      "question_type": "short",
+      "rubric_sha256": "b6fa89ed16415549cbed7943093e2f3ee219756b665071d40362d6d97ab20025"
+    },
+    {
+      "answer_sha256": "592c8bd32c9021b7906ecbb90f30457618e22be75a87d780cfd73ac6028c6097",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q27",
+      "question_type": "short",
+      "rubric_sha256": "389e38b84a630d19b82d0178fe6d33ea9c79924e29ad597ccac3e3ebd0fbb9c6"
+    },
+    {
+      "answer_sha256": "38f8c665cad7f66dd9913f5f2e95f35fa1b62dbb55c753ed889512b06e0156d1",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q28",
+      "question_type": "short",
+      "rubric_sha256": "2658b7559682ee440780745fc41b3dd258e75b7c9110a81f38eea180978b1265"
+    },
+    {
+      "answer_sha256": "d0c210b0d1dea388c4ffeb4d39ca6457c153a17058594c23013d98b80c497eca",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q29",
+      "question_type": "short",
+      "rubric_sha256": "bd853b91038fc17084c54875ef6a25645ef350ca19a082ba4104d3f7de0fe355"
+    },
+    {
+      "answer_sha256": "87dd100bdd46f4b496cddc0d234fca9f3a69d3a3419e3c7825b3934644745f57",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q30",
+      "question_type": "short",
+      "rubric_sha256": "404c5b621b80dab355ce984ef141dc05c16bd5f4a81ef759e9019b24f59875c2"
+    },
+    {
+      "answer_sha256": "bd60d31fe4493ee1a7acdcf0b8f705adbbd409b5ffd4e3aae61c3dee6323796a",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q32",
+      "question_type": "long",
+      "rubric_sha256": "834f435c5b0336dcf208728418c2837dc9a3e178bedefaac420b893b0d9f5643"
+    },
+    {
+      "answer_sha256": "905184a7f951af35c7fd1ab34982ba43eb0fd040ef2b40d8722ac40cd76a97be",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q33",
+      "question_type": "long",
+      "rubric_sha256": "3cc6c96246a3adac99c21bb7781d66b0235f7f6a390d43c36b789273affaa2ec"
+    },
+    {
+      "answer_sha256": "67291d7e2b598e0dcc6ed64658952a4b4b737559c11e422d4a8199dcf2f2f56a",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q34",
+      "question_type": "long",
+      "rubric_sha256": "c2fb3906899b22230c6699b72177823c7441b166b22132820b4bd6ab26bdf40c"
+    },
+    {
+      "answer_sha256": "de0d488c8cb54d5416ecd2e64ba31280349695157243fd848d5a31842e3e98b8",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q35",
+      "question_type": "long",
+      "rubric_sha256": "c7cdf88d567d9c698caeb6acd7eacf42ec3ccf8c34e3d0b1ff02bd51a64b9484"
+    },
+    {
+      "answer_sha256": "87b459a16e9d8d787d45cab0b5367e94541141b4eb003bb5893d3591c40868d4",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s2-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "64c06c1e85fffd3142089b7de24f0a8365e97e9853f2cf3f10805e8c51b7183d"
+    },
+    {
+      "answer_sha256": "8affd92edcdbe82e205d092b2669822d73a1fe0204aba421e8ab81af8d13427e",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "0ad25545bbe823017e8fbc672027b76ec4f023e724ff10b3065f7a368c75bd99"
+    },
+    {
+      "answer_sha256": "81108032689aefe1e7554e4e716a85ee2cbf7336a4569f1391424e55149649f8",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "2bde9546617773a2250be7900d819bbdee9b17cb47b387c30acfcdca1cbb194d"
+    },
+    {
+      "answer_sha256": "355e745b790d2ea03800fa4f6ba2a9046a7cdc8051ea9034505bb6ac239b89fc",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "e6d2d19634e88965a35e3ed39543e99b71effdbadd90cea51154e1336d1c6c84"
+    },
+    {
+      "answer_sha256": "637236e47ad6a7018e92632c40fd84b8be7a6963b1853bc5686e37c6f7e85aa2",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "956814ddfb36e3ccbf80c2ccc1350e4cad46cc846a480907706927c4f944ea9e"
+    },
+    {
+      "answer_sha256": "6468f7f473f7c17a26081f577b028d54fdcd4352a7afbe70d936c7ddd98e29d0",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q25",
+      "question_type": "very_short",
+      "rubric_sha256": "dd9fd453d2b7b64ea8a23b711e9620411db17d7da7c4eb75370507b55d0fc113"
+    },
+    {
+      "answer_sha256": "eb1f01ef9cfdf955257e0a7c5b08c00c049efe2891ea60fb672b4b0b58246359",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q26",
+      "question_type": "short",
+      "rubric_sha256": "bd99d4b0e630b21d1ac85d8686d76aa5030cbcf55e8db706a53bfe3c1270c1d2"
+    },
+    {
+      "answer_sha256": "c44a7d1928b34184ba8902134d02bfe99819207df21d39145ae732e86a13a423",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q28",
+      "question_type": "short",
+      "rubric_sha256": "cc6e275554b7b26a491907c6d9697d497ca217bf30951d1ec62129e9e2efb901"
+    },
+    {
+      "answer_sha256": "e2c917cb658ee179efa0f9bfde6a23afa22630bf587e93fcba00044b2fc6f7c1",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q29",
+      "question_type": "short",
+      "rubric_sha256": "2565f98e172b8cacff39fd79c60061d40d0004530da093a75f6381fa96180d75"
+    },
+    {
+      "answer_sha256": "dbe211bb8bd1deafe77ae86f5960d639160ef00827253a043bdc522651a6342c",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q30",
+      "question_type": "short",
+      "rubric_sha256": "991cb383fd31a538485f96b6b306d6dff9457a42bf7fc9db11c09f824632843c"
+    },
+    {
+      "answer_sha256": "1e5a08ed663a7c9adc8b962931b59e60dda4ef3bed6551336e702747bb1e79be",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q31",
+      "question_type": "short",
+      "rubric_sha256": "b894ec08bc4321f6364f5ecb6cd88c844da5ff59548e886b7cf76e44fe88c146"
+    },
+    {
+      "answer_sha256": "0341299017bf4c3b3651a102135f80c0d42d1b676b660079b98d4d9d46c1b8fd",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q32",
+      "question_type": "long",
+      "rubric_sha256": "36c6a48801674d0e0776adec52f2e15ece5a3073e66b79b00bcbf9dd40b06654"
+    },
+    {
+      "answer_sha256": "d29ef8878a622273761b490dc80bd6d014e8f55093ad7321cbe51ce86c4d7202",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q33",
+      "question_type": "long",
+      "rubric_sha256": "832da133c452910f515784ba26358972931d8acde971493a887519bc053cd7f0"
+    },
+    {
+      "answer_sha256": "8885d72b858dfd2ce15eb08b9a7f76802dea5eb08e5b4c0c7185ff7bb372a940",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q34",
+      "question_type": "long",
+      "rubric_sha256": "4a10378086456d81e1ff6ee71b28ff1bd714e54a17e77977496bb1c9c6fa74fc"
+    },
+    {
+      "answer_sha256": "c9e7499e48d0d65a37b16dd90e189d5873893aa0844b6ca4c2f54c91166c8a50",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q35",
+      "question_type": "long",
+      "rubric_sha256": "0bfe1d46908f89af56a93fc8f19dbc264fd592b2aad5afb2cf08dbf72ac53ff6"
+    },
+    {
+      "answer_sha256": "8b6563eca16210a1e74d9c0feb9f65bbcaf613841e33a327a6268457f87bea75",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s4-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "68bf9cdde42a1f087904504e7bcfb9e18cb8e506b13e0d9c91da989422b1eba9"
+    },
+    {
+      "answer_sha256": "43b12a5a26bc190bd25e37ac623254b28230826bf5fd2dda1b4ef5d06f346651",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "6bb5081e7c36b2b2ea68a86aab956e9f5d572c883893593f534fb1fe68a8c376"
+    },
+    {
+      "answer_sha256": "7261ce312998acea4c727029bbbc9232fcef38688ebcf06232723cbe16333557",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q26",
+      "question_type": "short",
+      "rubric_sha256": "36d04f21042983b25cbc18d45ed2e6c0fa89a3b7e17f8709f95de40ca5eeb5f2"
+    },
+    {
+      "answer_sha256": "3fedc1c7420e1cc74a51da48daa087826ee2b474bb8dffaad0570bca3062d302",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q27",
+      "question_type": "short",
+      "rubric_sha256": "86010f6b94f78e4348088b41c6aa58cb15d1a504098ce8f26f34748e03900319"
+    },
+    {
+      "answer_sha256": "61a37dd8dddffa169a5ce96b8bfbcd63133889ca076cb57bc80ca2088a3e41d1",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q29",
+      "question_type": "short",
+      "rubric_sha256": "1f93f870b76ce53bf9449cba607a9d18f05a13417bf02a86d4cc5852ac1ca2db"
+    },
+    {
+      "answer_sha256": "417c0712f49be11af215eacb8b25671c96b7968f86733040cf5b5c117acfd539",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q30",
+      "question_type": "short",
+      "rubric_sha256": "8712a3c633e0724fd2cbd4fadb21f3e9725b1d5ffa98efaf9cd0fb05e787c40b"
+    },
+    {
+      "answer_sha256": "3f4d958d300ec43585cc5b8064bd6f10c98b94b1219def56aaed981b672d352c",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q31",
+      "question_type": "short",
+      "rubric_sha256": "1195a0bd6625ea14babcd99554dae880619bfd736bc6eb3bf6e17092754fc4f5"
+    },
+    {
+      "answer_sha256": "9023a5da35401bb70b2ec47670a947e26cc19a3dd7787f9c3e418f5831f1eb11",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q32",
+      "question_type": "long",
+      "rubric_sha256": "2d9618e192c4d57abc548f056d4ba71e645da3acad88ad41a94c6d85ac97290e"
+    },
+    {
+      "answer_sha256": "55e483f8f6c950698bfaa9af4ed95ed63b3e859beb0ac7961a71b40e14dce813",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q34",
+      "question_type": "long",
+      "rubric_sha256": "19e782ec8565a9951a99364365c4898de42018d04601aa701c3ec592fccd2ccc"
+    },
+    {
+      "answer_sha256": "778fa998576340891af6a86f5164d5b4685f3b6d632288be0c0d7ca47ebc96e8",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-maths-s5-q35",
+      "question_type": "long",
+      "rubric_sha256": "7c56006b7e1845e2d5934a9656d8ec34fabe47b67cf6cf0b5f093c199ef17c58"
+    },
+    {
+      "answer_sha256": "4182d5e20e15ca076b272b8854a47f952eef33ba4e64601edd8aeba69e1ffc49",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "c3c3a3542f8b1543d1e0487be655ef124e49d927ed9be6c40323da7ede565cce"
+    },
+    {
+      "answer_sha256": "8c68b727ae4039a91b5776542f637ddc88f7dd0b620f529ced86d725197ea349",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "deb9b2974b1dcc29f4e6f88dd849baac7ded4fd2089415c7e03fa1bbec094a59"
+    },
+    {
+      "answer_sha256": "ccaa10492f72fb0789a8013e95e4a0543bd2af7890c00a917484d32b7ecab83f",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "97f868a98434d8b136a55952f5643d7309246521b9d8bb4dbc207a223295b1d8"
+    },
+    {
+      "answer_sha256": "b231d068eba7940d325b65f23c18d5f5d509a58a835ca75af7c16e4e6cd8e953",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q26",
+      "question_type": "very_short",
+      "rubric_sha256": "82dac081c847fc6b83a38fa12dfdba6fffd61c22f535345c4d676ce4a5b7eeef"
+    },
+    {
+      "answer_sha256": "32cf549e4eed51ca10937314bc0a41e282fcf125786c2578fca68e98c6960859",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q27",
+      "question_type": "short",
+      "rubric_sha256": "b9b8ea15007ff71ea6e8f9eaaf86e4dedd8223be77ee79cd61df3fb1dba1f35a"
+    },
+    {
+      "answer_sha256": "5a25c157483394643d539cccdfd1d8437870492e8e717138355a62080010ef99",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q28",
+      "question_type": "short",
+      "rubric_sha256": "9fad363e379219923505e15041ec15a31926ba8d715a3fbf1d3a16a3ed3263ce"
+    },
+    {
+      "answer_sha256": "10c2e781d80d6fef12cc86e6ddf7e88e212f65195177f9b64ac5fd633fcc2733",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q29",
+      "question_type": "short",
+      "rubric_sha256": "26c754fbde13e5454d4482f8ddc5952ec3a113ddd2c7fb515701a0eb872c2fb3"
+    },
+    {
+      "answer_sha256": "2a7c9e1e80071196d1c59343ff7992d5436d5cc2793f6c88bc07539b8d7463c8",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q31",
+      "question_type": "short",
+      "rubric_sha256": "8f0bd1ef445ad9b0c4cd001fc528e89b1c876c251a298a106fb5343a82febf34"
+    },
+    {
+      "answer_sha256": "9969e5837c6de8ba580fb1118f11d3afb6e647a8f1dfd9fc30de6c83ee5675f0",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q35",
+      "question_type": "long",
+      "rubric_sha256": "f29361b5455948e03c4e0da4ae67085aeede1c4881f9fa3a5140b6a205d21934"
+    },
+    {
+      "answer_sha256": "c84a97452937643d7d2d857d9099a6e4f88930c9e6817bfc4bcdfbda07a65f96",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q37",
+      "question_type": "case_based",
+      "rubric_sha256": "93d36ea511b76cbe2f00ca7d6315efa29d4a8a11f68b179553dfad04ce2d9646"
+    },
+    {
+      "answer_sha256": "96a21454488fd07b2833ed090843bef2efddb26897cd67a20827a1daa632109f",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s2-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "6670de40ad10b393c3c932a3736a372e997cce7d81b641ea1e1434bc3e07d8c3"
+    },
+    {
+      "answer_sha256": "c34e9680cdc1879ef44cafc143e1fde5f448e4798b2e90793e382fce729738e9",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "2da72f01164dfdddc103fff006e2eee64dd1e9bc41d75c31eec96b7480d0ec6c"
+    },
+    {
+      "answer_sha256": "a6a61be1b9cea519303cf2911741c68d5a8a64c50541e978834116e669b73b7e",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "ee8863e850aaa8670affe4d3db0a25dc9eaf0f3cd2dbf502f1ca154b4cf5845e"
+    },
+    {
+      "answer_sha256": "04c5673814d9b3d1f3e99a3721b3ea235c6efc7ef76edf9bb782af8cda1afb93",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "98d29d79a1d0a396c0100f47783444f818e9f454eaad81178252f6359816b4c6"
+    },
+    {
+      "answer_sha256": "be6bb9ff7217431cac9b099b130a0b76aae866c838a5b1dad52f93c54bc49969",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "ee68c56070738dc79c3b360d6a42e2b96899350cf466caedebdbdce54d6c023a"
+    },
+    {
+      "answer_sha256": "9e20aec33a032f5f06c3ca487a7ba195e25acbaa02eb0bfb84efebc91faf4f1d",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q26",
+      "question_type": "very_short",
+      "rubric_sha256": "21c6b62b4460716d975294fb2b08e64de8d94e2e5419ffa9495272e4d580167a"
+    },
+    {
+      "answer_sha256": "935a8e095153c30038b5dfd129869556553fb8cfd03c04786f95a09ef87f4c1e",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q37",
+      "question_type": "case_based",
+      "rubric_sha256": "19067a8890cabb6362af6e5e2ccbef73b29390ecb28b5c284a8779f6c2470e1e"
+    },
+    {
+      "answer_sha256": "71b68256dd53019a29f62e505ab5044ac4dd943b3e52dde47f4670bef09da1a4",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "3c1bce19f8d9e241a69b9eb1d9907312ae3a14e48762baefac885a60734e29e9"
+    },
+    {
+      "answer_sha256": "d9b608773994065a06598bd92db9268482cfcef76fd15a12262746f2cdc26346",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s4-q39",
+      "question_type": "case_based",
+      "rubric_sha256": "c91a9b886bd78d6451aa1c901d0c1cf2c4235d784bc455be4f213a229a54d987"
+    },
+    {
+      "answer_sha256": "2e9f222d6fc9454e96e68f70853b2197c5d1776e19bf57571af58e0a5948dab4",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "ace6748f3a8aa98803ced5e339b9ca9854b8b4b481c7ff8144695daaec5227a0"
+    },
+    {
+      "answer_sha256": "7de1cedf45b6d8f4d258593bc2476a80c322be0acab0bc47287baa244647e777",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "e138275df6ac66412b5238d4dee034e5e795c7e6aec5c1720e25ad5f0e8d28ab"
+    },
+    {
+      "answer_sha256": "b80cb25254212ce90eae00de1f9c75e00031ea69e02ebd50f2b3cb32ca103fee",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "fa478747aec78c33a7a93ff5bdd2673da04f2c47b07d7bfc030670afe9312e6c"
+    },
+    {
+      "answer_sha256": "d66af45d1fe6766a04d04bf7e17b48d7758db5edd5c45f997fc34386f0f47261",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q26",
+      "question_type": "very_short",
+      "rubric_sha256": "c4eb7e453beb0d90164e17afa0163aad31b9d2f74745d99abc5dde97bde91e12"
+    },
+    {
+      "answer_sha256": "c0874fec5b87c97b50b206176f19b6f6403626ca9b47e06813751f0b40ae77b7",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q34",
+      "question_type": "long",
+      "rubric_sha256": "1d3a3321bac598b9384429256f5935fcdacb9831a4a1567e92830dbce586bc1d"
+    },
+    {
+      "answer_sha256": "79a57f936adc39272c359fb3c20f7eb03367aef7170e338af2a2b904a373204c",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q35",
+      "question_type": "long",
+      "rubric_sha256": "dede6e7e961a2516968e573df30a59738038d2dd524352a40c8e3435c9b1e094"
+    },
+    {
+      "answer_sha256": "66c1be1fe0146f3b75ae0a64aed807df0a1db942207e087ab104aac6abb4c6f5",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q37",
+      "question_type": "case_based",
+      "rubric_sha256": "d3af74ecee3f002ad49f33d271bc717b49ac186ecb3de34eefeec5dfd32961d6"
+    },
+    {
+      "answer_sha256": "b684724427d15502d474d8c2c6740958c1b6abf6258695ca9846661cb316e21a",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-science-s5-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "6a69f4cff57e7cb72e588a836f78c2443ea66f0ddbf8d599989e6b3c4b088373"
+    },
+    {
+      "answer_sha256": "e2a4fc1f71b441be6784e33a153a78fd7ce5658095cd9f2194acf4516949c50a",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "e4b996ccb0df3d6b805b2ee462478e1b130cc67f407661068717c009c7ac0504"
+    },
+    {
+      "answer_sha256": "a726446b747744fc0a06e8ce5dafc528bf308267332fcba19bf9970716bfa31f",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "d53c5c048d5054dd29fa858a3ce3f03e2f7a60e2e2ac8d32327a86e033c897aa"
+    },
+    {
+      "answer_sha256": "c35f3fbc78ba60bf0903084cdfecafcd2efc495cae5a056c38d4155a36296340",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "33eb6944877be11f1b0949175b264da3540f2b3004ff6ea3f5a8e7b503c8cfc1"
+    },
+    {
+      "answer_sha256": "c46475ef5625193298ddbb0e784aecd1589b8f0a86b2f22f577e27bd3f5b1fd3",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "0b41f3d9a5d6f7794017d2f63b108ff84e683db232321769d82e626dacdee334"
+    },
+    {
+      "answer_sha256": "7c32f493ec7d4cea50bf7bb0960260cedf307772d4501a3b15cd8649a40c3def",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q25",
+      "question_type": "short",
+      "rubric_sha256": "f41e9443a8b448bfcceebf58cf01c3a33b38b6010e2aa50978c7b4dbe23aadbc"
+    },
+    {
+      "answer_sha256": "fdc3f0f52284fec3231a155b64dd1583bb31641f2be49a5db1ea05e6124ed8bc",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q26",
+      "question_type": "short",
+      "rubric_sha256": "6db61792ee778658ba566d0da849042a0d96f858905a7b1cc5f3a9382045c9f0"
+    },
+    {
+      "answer_sha256": "6898aa9c70c7c476fdc2dc3868e727904e28013562b86334d7ad597eaa4fffed",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q27",
+      "question_type": "short",
+      "rubric_sha256": "1e32f2e6ddfd69e4ac093a16ed42f0373b02eb0213a55b4195b4e3a6a10ca949"
+    },
+    {
+      "answer_sha256": "0bbb27ed75c6d7e5960681be90ef5216191437ddd8fec8874c943d070bc04d25",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q28",
+      "question_type": "short",
+      "rubric_sha256": "1de06c12b995f873d3a4a202e8313f452f7fc37dfb8d2ccad9d35ad8e77965e5"
+    },
+    {
+      "answer_sha256": "85d816b772483f38f99e80dda569a8c4e127f6cf7b0789ec964ce23520ea23f5",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q29",
+      "question_type": "short",
+      "rubric_sha256": "9c7a7c120f9f15f631dd28fe77864672b65b2c2c9ddb7f61c7d18fc20c2898c3"
+    },
+    {
+      "answer_sha256": "7a68e9faf0ad23331623f0faa84bba21d1b0797e56711d90f2a2acae32948dc5",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q31",
+      "question_type": "long",
+      "rubric_sha256": "381bf2b07165a3c8cef1703bd101b38955a1edf5308654071c436a42fd47a65d"
+    },
+    {
+      "answer_sha256": "992315b8734b790f1e5b4e26e76509909810c447563dd312959dca9603b8e691",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q32",
+      "question_type": "long",
+      "rubric_sha256": "f65f52ed2502e814b671f97189095926d5957de2f6c59b669b9d2a06c4efb408"
+    },
+    {
+      "answer_sha256": "594b831c0a4e9af8f862081bc0a2db170906e08e73a1dc0ca5f324cacefe9f07",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q33",
+      "question_type": "long",
+      "rubric_sha256": "044cc5a4e05ac0b3659c331011421e0e1f2cc4f2884320dc995e260703dd281a"
+    },
+    {
+      "answer_sha256": "6fbeaa6dc0123b68cd2523bc75073f8c5f03edbd3de954560c87ff65dfb81c74",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q34",
+      "question_type": "case_based",
+      "rubric_sha256": "a73b50f06f367b579c582f463b9c46b7249c1fa5d45bc8564b9c22dda445ee92"
+    },
+    {
+      "answer_sha256": "3b29d72669a8951b540bced9f10f9dfbeb2b83e6ccb9afaa1b99896bc7a73c61",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q35",
+      "question_type": "case_based",
+      "rubric_sha256": "50a2d63859df6dd9cb74d1ce88b5f87351f6acdf0f14a44513ec043cf27a4995"
+    },
+    {
+      "answer_sha256": "6a9812a2491508ec5b8beaaebf214fbff5485a8a81e404ed607b38c6df8037a3",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s2-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "43236f19ff49a4becbe47618ab45b0ab75154659f3aff5c5a333a975d06cf0b1"
+    },
+    {
+      "answer_sha256": "8886c0f678e8b91f76232b6e7c9b97788e44e0bb140b8a06a4a6ddefae0de901",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "058f9eccd664b01bba0b90dc63da891305b2d81936fb771f5df2e2402a4fb52b"
+    },
+    {
+      "answer_sha256": "e80c5dee93e035a4a9b97f98f479968ea3e57483f8519bb1008a2624772463ad",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "489599aef5f09e8dc5e4cb22f2ec804f944f3dd253fef8db95f4847f9f14685b"
+    },
+    {
+      "answer_sha256": "c2eff142142b3446eafb3561ed7f6318f18aec371cad2c7d3422f09c44e5caba",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "609e53505720fe269128e5ed3000803b8829d0e83bc42d577eb06ff646cd7573"
+    },
+    {
+      "answer_sha256": "737d3b44dc1606544739716ceddf2dc2ee4f95bd521a7d70c7b869194859c161",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "72003080b2bcd1422050ae4e69d2772f9fdc10ed974ed475d173b0d8858ff96f"
+    },
+    {
+      "answer_sha256": "3a638c67f0573360a85a275214f37cbca5a60c3f3acf3cf751abe4bfaa8d6aab",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q25",
+      "question_type": "short",
+      "rubric_sha256": "e43a29b25fa7a1f7b9683a7a02ede5c77d68a82abaabe19d375d9276a4a3a177"
+    },
+    {
+      "answer_sha256": "228596ad1923fb26c2fd967b65f878cef37c27a261133482274ac6067f2f6e6f",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q26",
+      "question_type": "short",
+      "rubric_sha256": "3c7a05ec04282ba002c854ccdd5696538f692dbfb5f436c044bff18669f5ceff"
+    },
+    {
+      "answer_sha256": "75fa9ac31d9a83f136f9c37414d6244206b9d4424dfad1c1e13d1996291ff382",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q27",
+      "question_type": "short",
+      "rubric_sha256": "0b2281759b3b3a0ac8c827f502dc1bdaaa8a67c48e5f0041180723dcca9cfa46"
+    },
+    {
+      "answer_sha256": "86f0602887c924d230fb131c8bcbcb9b152c9ece83f90f31a0ec16a00f72b318",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q28",
+      "question_type": "short",
+      "rubric_sha256": "b52e50ec4c30f80a48f1d25947266461542a817627a49435631d61b9a6d81d79"
+    },
+    {
+      "answer_sha256": "6e17a760f8a927b1cb111b5f0616e75ec806646738242d0b0029d12cd809334d",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q29",
+      "question_type": "short",
+      "rubric_sha256": "e4b867403a7b2749b64390f6faa9804f6ca6fbd5fd9db9ae49247b35d3975c2f"
+    },
+    {
+      "answer_sha256": "e3e1b00d21c1207493ccb9842809ef45026a0dded743a6c11dd8969eae711434",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q32",
+      "question_type": "long",
+      "rubric_sha256": "54093e6787473bfb803f70edbe9bd45510d2e6c719e7352bb36c9267d618eef1"
+    },
+    {
+      "answer_sha256": "40dcb0a5003be2aec63a8bf53e3fd3ef878248e9b524ae689dd87cec3f960c0d",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q33",
+      "question_type": "long",
+      "rubric_sha256": "ed5c3b7e49c57ad74e42626a61ed90a7b1ac02f54b9b5c1d347477f7727cdc17"
+    },
+    {
+      "answer_sha256": "67f58675aa4c3dfa7a86b5f5dcf73c703450f9c92b708dcd7ef89cf670bebfc8",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q34",
+      "question_type": "case_based",
+      "rubric_sha256": "3db279d5dd3ba42b584087ef9a49377e6ec10421d1cf8d94e350733b36ec6505"
+    },
+    {
+      "answer_sha256": "ab0e4eb07c5e6e6fdba82be38c60ca5bc0dc77774d47a769f497a1cf536da889",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q35",
+      "question_type": "case_based",
+      "rubric_sha256": "3300fb6040f55f91f126ebe37f28d7645a669efa6828bd572ebd051120f31334"
+    },
+    {
+      "answer_sha256": "82f6accf3a1284cd217fe0fc08db833c1bd9b1852cb391476d498976ff9f5455",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s4-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "756c46bae2394afb2fab30afc53eeda8545a390e3363402156d4227231843f00"
+    },
+    {
+      "answer_sha256": "762b3a490bb7b47b5bd55495045031ac922e5da32c0a209bc406a2d481a48033",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "2c0d549d31edaaa5dcbb6e53f630ec84db2827697b794b60f5d556d25f68df50"
+    },
+    {
+      "answer_sha256": "10f1f0e908d380effec57c24ac5120698f477ee49f5a696646cc98f3509a9dcc",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "76868051d340625ef4b395809f5d090d76bdd4c329273e9e7b3f12fd0c6b73d9"
+    },
+    {
+      "answer_sha256": "841a409464be0226f4b32f032b7aa3eb0e0965832fbaad2a78c814aab8108250",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "941c12ba008cdc310b822021233c1dcdc6d681202112966911e78305fe708f73"
+    },
+    {
+      "answer_sha256": "a9fa3d08eaf9efe7cad8b026d9ef92e654ac77882e0cd5f90253b4a4c6c8fe73",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "20553c453fef1c8cbbf58344ed7ccb1135bcd8477eea7acf10d81515f34f244f"
+    },
+    {
+      "answer_sha256": "5ada5886faf9657add68ec0b2d45012757c7f32b25fc6def062ffb1e937c63a3",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q25",
+      "question_type": "short",
+      "rubric_sha256": "a97a456e2998a8cfdbd46875e1ab22090b88ee1f6da9048e20e38fdbb54239d0"
+    },
+    {
+      "answer_sha256": "63573e1fce2d08449e050062dd9be4a76f9588b5f7e612417aaf4aa0c437cd04",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q26",
+      "question_type": "short",
+      "rubric_sha256": "dc2e99e0be129e94734e00889a38a1ce0ea95ba8ce46285bfb1a6412dd0745cc"
+    },
+    {
+      "answer_sha256": "c69d4e3c8ab2c54c407dc71fad8758b1fac498df6b9ed0e7bba8739a21cbe5fd",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q27",
+      "question_type": "short",
+      "rubric_sha256": "c88ef81ac92d2931f89123fc5fcef1bc7a2a14069e7c1c1ea060f9b112c7afda"
+    },
+    {
+      "answer_sha256": "a3517a5de61d5e8935450b968cde67a61e92bf31796679e90295a6c2c6d07b01",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q29",
+      "question_type": "short",
+      "rubric_sha256": "0c9b12f35c88c22ab969689c428d9706ac219f97068dc5c83d311580a62d7106"
+    },
+    {
+      "answer_sha256": "72d2c78b768bf1b13f71a3c156aed758146555ba52d594ce2d1241c88dacd641",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q30",
+      "question_type": "long",
+      "rubric_sha256": "b223be7ff2d3a1f6efd2173dabb3d40412b6434314ecf016747488bea2502c5c"
+    },
+    {
+      "answer_sha256": "47d054b80e3d17b73d6e871c264f87034ee10e67f661c5d83acec765be72b187",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q31",
+      "question_type": "long",
+      "rubric_sha256": "e34d3db48bf0b2a88c3e99944a562439658e42f1978f4c95b03e2930186317cb"
+    },
+    {
+      "answer_sha256": "9160df112648561ff0650a69c5267571f734cbd02739ce99dc59081a085f2b95",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q32",
+      "question_type": "long",
+      "rubric_sha256": "34710547eb2d0afbc39fc65238dd80623dfc1f2e8993be09437ed9cdb95e3c3f"
+    },
+    {
+      "answer_sha256": "b243685abfe31452d15ba829fa0c36fbeb1d1d7c531c22c3c753feeb778cd637",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q33",
+      "question_type": "long",
+      "rubric_sha256": "9156645452625d72a4591c652e84b80d292318eb44f68ec73a261906f7f64e1c"
+    },
+    {
+      "answer_sha256": "40c69bdf422961daec65c5a2a67b9fc0a0071ea224b2dfd96df9f874a94a8772",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q34",
+      "question_type": "case_based",
+      "rubric_sha256": "23f3a32d468d5bbee58e8890644d0a85d640416b6f7f6f0ef46eae03c61c76b6"
+    },
+    {
+      "answer_sha256": "e2fb370fd41ae678b52a2581e968508bac66a365b6ff77e3f22f8deb8fca27c1",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q35",
+      "question_type": "case_based",
+      "rubric_sha256": "2f7158042c1dffcd9034a24229554fc8bf0cbf223a5de3cf79d9d25fd41afb92"
+    },
+    {
+      "answer_sha256": "a2dd63489e598a4e988143928d0b879139ef2b5ef22e4863dc871c038516cd1d",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2023-sst-s5-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "9c962bfdf3551bb7e157a9cb016435d800d29857ec9995d597d5958c4da0a028"
+    },
+    {
+      "answer_sha256": "c730d303dffb8ef769deffb0e52ae22cbdb7e8c2eda74f5f1c2bc25ca2ef3f45",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "965ebbd8803248118be04d38df8806025b2238b751e43d2d724990f2dc1bb2da"
+    },
+    {
+      "answer_sha256": "82275b73eb53ca20d46f3515eb88c477d44050b0986e6fa9eecfbcbf9739307f",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q2",
+      "question_type": "case_based",
+      "rubric_sha256": "f84d187ca89a07fd3cfbef7a3364d181a4fcc4f6917600cce677408a614e13fd"
+    },
+    {
+      "answer_sha256": "f8651543144b23a89bdc341ecae472a88ab8feba4b18aafa62329019314d034d",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q3",
+      "question_type": "short",
+      "rubric_sha256": "89e2814ce0f65fe097c3385e93d3c44c4425d7757c95581018fb65bf3bf6de1b"
+    },
+    {
+      "answer_sha256": "3819787c2f23f83f92a84ebac7bca5ea8ab281978204522b35f311c8c11b180e",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q4",
+      "question_type": "long",
+      "rubric_sha256": "905256c8443c8cfa7e467559f619748977cd1146798aae8ce1668d0990bbdeb2"
+    },
+    {
+      "answer_sha256": "92d930a529987d1b8e42176bfd6bb4d8bc3ae8965e3b97464efb4831093d3492",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q5",
+      "question_type": "long",
+      "rubric_sha256": "8583ff719c58e2df4b6c1b0bceea81a33f8cc38efcf682cf7f460ccee06916b0"
+    },
+    {
+      "answer_sha256": "8f9ddf80f14b2c51e6327bc217305ae132d36f8929d77730bb0336203fb385b8",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q6",
+      "question_type": "case_based",
+      "rubric_sha256": "2e85150f07b8c3cf90eec3d91ec89338523d4db9aa8836cc5a731423c9fcc914"
+    },
+    {
+      "answer_sha256": "64049b8b2804032955a925c6a1141e8ba1f2b666b6c1d3154869c1066bc5eaeb",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q7",
+      "question_type": "case_based",
+      "rubric_sha256": "dda2f2e7f01307d82028355fdb0be613055569bc20feb49222f99c1e9171db27"
+    },
+    {
+      "answer_sha256": "049dad850adfa4037c0e605d8dbbf99b19871a05a05c99ffb6694672875240f5",
+      "marks": 12,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s4-q8",
+      "question_type": "short",
+      "rubric_sha256": "20a788339862d886fd82fc32662d1187582f4beae2343726cbd8d441397a9021"
+    },
+    {
+      "answer_sha256": "d6755b9aef2918f33c9ad11a95c4d920aad83e9b2a5256e497ceb6225c56e789",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s5-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "dde19be051d0406f458a304a2e5ac25fa6de2a4296762133c09191fb63114769"
+    },
+    {
+      "answer_sha256": "5ee048b5e5be9374e9664bf83f823e9523f7e4410cbada65dbd46dbb3e59d71b",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s5-q2",
+      "question_type": "case_based",
+      "rubric_sha256": "8fe8a3f58d295290e2fe05236919d8a316bb11c228af2fdd4b915b38a388c388"
+    },
+    {
+      "answer_sha256": "414cc83ab2bcef786f3c3b5c40c13f3c8e2365fc94db4d18b6ad654db097834c",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s5-q4",
+      "question_type": "long",
+      "rubric_sha256": "d0c6bd0926d3afbf6bf0f15d8e08e38d2c4c86bc4accfc94a8bfca37a3cb6fd1"
+    },
+    {
+      "answer_sha256": "99e09e8c3603e132da3c93d912a32fb7318fb43ea0cc28c95a253bd61864da27",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-english-s5-q6",
+      "question_type": "case_based",
+      "rubric_sha256": "d07386be39c7a9566693cc6b53845ec0b16df3ce40b7090021796731c2b64a4d"
+    },
+    {
+      "answer_sha256": "b7e8c4e76335ede51fb016561cfb361c6495b3fb9b3bcce24f6f213a631b1fc8",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s2-q26",
+      "question_type": "short",
+      "rubric_sha256": "10c24a121e93193de3c6fbc275c3f58e2c46aeb1c58e47b61090114e75ae0b7b"
+    },
+    {
+      "answer_sha256": "b590db15ddf66eabc46aeb9cc88202fc3deae631b15bcff03994b86fac8815f7",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s2-q29",
+      "question_type": "short",
+      "rubric_sha256": "77cdd533da6d22b5287f5b28020cec8919e1364ca3c0a186f71328fac789e8a3"
+    },
+    {
+      "answer_sha256": "bd56b2fa32ae5ca0c4a6d156d68edea37dcc233bd4ae5d34745613f3998ad74a",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s2-q30",
+      "question_type": "short",
+      "rubric_sha256": "8a2ce7dcde4440a0474dbd2a65b575ee7ca697cb2ea12ac230c47b63691dbdd3"
+    },
+    {
+      "answer_sha256": "0a13bf3bb2e4f5cd0fb00a488fa536cb2a793b32ffc425c9fcfc73cd2176f7f2",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s2-q35",
+      "question_type": "long",
+      "rubric_sha256": "7aeabc91a194e805abf56ef473e81fa69e09f73e1a84f90f0894e1d72cae9bc7"
+    },
+    {
+      "answer_sha256": "dc72c58fe7b1342c41adcd22c238091ccfcd7fae0d5c4d2c4be1115e890c9d40",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s3-q32",
+      "question_type": "long",
+      "rubric_sha256": "03727423fb1b269715a0f82e8fd3a75b44f83e9531925e5be840275230685eb1"
+    },
+    {
+      "answer_sha256": "2e891badd3c20a29d8ad05ae26ae630b54581b5f62c1a2b22f5f27173e257c5e",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s3-q35",
+      "question_type": "long",
+      "rubric_sha256": "0633d5edcd6666ec07313463453e59a0f0b214589581882680367c0c38bdcdeb"
+    },
+    {
+      "answer_sha256": "aac531200ad1fc3fd8cf2ad0a1db0015c3d968e2fa09243dcbc75d8567e06d03",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s3-q37",
+      "question_type": "case_based",
+      "rubric_sha256": "9b1b7ea8f8ad739583350beaa3eb53eafa45591380020cd87ff2d5cab62c187c"
+    },
+    {
+      "answer_sha256": "172a94b3eb3912fc7fbcb9f1418c3285458b9e674df1d37392fa9933e0f87cad",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s3-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "0fa5939859d6e678db06cfe76dbbe3380e6689313fbebe94f9e2c1e3aefec88c"
+    },
+    {
+      "answer_sha256": "385fcde727d9c81a6f2f1cb612539dd6c82a098afca6e4075e511ec2f698854c",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s4-q34",
+      "question_type": "long",
+      "rubric_sha256": "6e1f795cd415ea735eccd3cf0364d04c6a2f3bd1a23f6772fd5e7aefef77467c"
+    },
+    {
+      "answer_sha256": "21fbdc9e9fe32d9f26df1d480e19f44a0f87ff823acee45b735e244d199b5767",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s4-q35",
+      "question_type": "long",
+      "rubric_sha256": "8d15743aced823172f68f84f1726c9fddec57aab5b4a2f2d4df1b9517cf0e3ec"
+    },
+    {
+      "answer_sha256": "6b143646e13c8232dbcf3190084826dcdff4e1317acb8a370691f9fe3e321b9f",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s5-q32",
+      "question_type": "long",
+      "rubric_sha256": "0f8ef3de8a74f991f8470e8bc302d693ec912876cbf120238b52625d43372f14"
+    },
+    {
+      "answer_sha256": "3bf03a4349435b5affa198b1c6bd4f15f8a471ec40c39ec8cd4970315f3f2fdd",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s5-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "9f7ffd48e66ac52f6e65b63fb979fe603df5588a34d87be629fd3e63ccf0b66a"
+    },
+    {
+      "answer_sha256": "ff5a9781ba61ae37acfba9c242f0695ca34823196c54ff8cd20d036c7e0e4d9a",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-maths-s5-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "7fe8bd2cad877fc4703008566fd6a4558b398bd1f11c243b465f137f30973008"
+    },
+    {
+      "answer_sha256": "49e992974813f56b80a3c0cf8156b252356d88224bd4458fc7a8ff7698fa386e",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "089263fa03c0b4933107aec20eaffef5dba8bc876b5f406927b284b5530fcace"
+    },
+    {
+      "answer_sha256": "142b4bfe9a716feb79f30ddbffcd552643cbeeec2a5d875987dc2c332a8721fa",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "66435b5dd887f5d9d2470d1fd9d65df6eab1929a13861c00972c408f4765e606"
+    },
+    {
+      "answer_sha256": "9af91cb185a3748eebb5681503d0170b492026e99bc0d00c3c6c1a3a38c8bb7e",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "17cfd72131f292c4039de63d793f1e91c67d433b78a988e9cb44437879d80aef"
+    },
+    {
+      "answer_sha256": "54b3a9a0b6f858f057ec0aca102c213266677b26a788ffc95be12401516a6f4f",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q24",
+      "question_type": "very_short",
+      "rubric_sha256": "4bbcb30888557b8517c32933b02eb65541628016e325a8dd43e385e972415919"
+    },
+    {
+      "answer_sha256": "d91862fa8d10639306ff9ddae6f2fade6a8eea380cc761eae2f93f34bd3cdc56",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q25",
+      "question_type": "very_short",
+      "rubric_sha256": "dc8dac80a644275d249d211d7a71856a0a0ae26e836b9d67a9d0ccd10a3ca412"
+    },
+    {
+      "answer_sha256": "7ad34a6df059a4d1c569b7485f1214e6ce3d50c550ce3917fa3e3a08ab45d21a",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q26",
+      "question_type": "very_short",
+      "rubric_sha256": "227d9c75fb1781a685ab2ee9d923ab1a9a1ba9ea473b6d44b6a2d937eff90af2"
+    },
+    {
+      "answer_sha256": "c1059fbdd0da14ac9d62f3a49ab2fb0c77cb79cfcae8f443dba6a998660fab8d",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q34",
+      "question_type": "long",
+      "rubric_sha256": "39f9cd1197d13252900476bf0e9c928610395f05e678dc8f2b1f9d5ae411a54a"
+    },
+    {
+      "answer_sha256": "1b86fa3404fd1c093f94915733b4e24a6b917b906cc98c1fb1c6fbf00fee1953",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q35",
+      "question_type": "long",
+      "rubric_sha256": "6d60ba6c03e4806ad8be21cfca37eca1e2053368158a1abc827b6a889bab5ef8"
+    },
+    {
+      "answer_sha256": "57c26bc94b866d242a59fe0ad8c80f84f63a159dd75aaaeb81f9d7d059f5d42b",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q37",
+      "question_type": "case_based",
+      "rubric_sha256": "6978bf1514609c395dbc78d587209683b2daf7aeb00a829ca56f4497b3e1fbe5"
+    },
+    {
+      "answer_sha256": "3b2da7596777d1c37dd457ed3eadda1660488135dbc14495e2cc8e338a68806a",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s4-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "dddeba50551f6c19288727095acc996d9b3030d8737a9a6323d61c88424aba35"
+    },
+    {
+      "answer_sha256": "46c83e15db13452ea518c3cab0e1255929ebb5de2a16305ca11e3fb5174ab072",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s5-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "1c2112c669c060f4a21c78d98d093ee815e5c367f4d1e2a8dc42eab8bd3db205"
+    },
+    {
+      "answer_sha256": "2d2335da96bccde254ec9759e8cfa32d054e2ec5d26e1785539323f1b4c8f291",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s5-q22",
+      "question_type": "very_short",
+      "rubric_sha256": "256d13489829d781ab23f401bfdbd2cb6fe84892a9e97eb8bd0fa39bc3e0d7be"
+    },
+    {
+      "answer_sha256": "8cbebb23038cc30ff19a6e97a90142c62a3fcc691560afe1bbb960d98e3e39c2",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s5-q23",
+      "question_type": "very_short",
+      "rubric_sha256": "7012ce538aa0f8fb40a4ae4d9493550b8a8913dd5a8328c13bb5d0d240a2dea0"
+    },
+    {
+      "answer_sha256": "7e4d0dd8e2b33bc3418661152eb35cf7afd30c100cae0d61f5052f4a740c3ce7",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s5-q34",
+      "question_type": "long",
+      "rubric_sha256": "378f240f6997a13efbbf96cbdc1df6750b3434ae499353b0c2439568845ee84a"
+    },
+    {
+      "answer_sha256": "37f92dc28fae2d60df2b8e339c058cb1ed71338ea5926a2990201777ddb4e2eb",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s5-q37",
+      "question_type": "case_based",
+      "rubric_sha256": "5ff6ba018984ff0048f56c08be2108d1d41a90146d1e529e5308b3c32192bda0"
+    },
+    {
+      "answer_sha256": "0498749c744541f4fb98e17e14058f0e13b37f6ea8162be9604925458fbbab34",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-science-s5-q38",
+      "question_type": "case_based",
+      "rubric_sha256": "adc40b2f3be7f73b422a719ce7cbaff2da58849edbe5f0b1e222cf16950d7b96"
+    },
+    {
+      "answer_sha256": "0c32da18a6d5f5983283cfcbe0d2c526a083a830a38273857e525a2111aaea97",
+      "marks": 2,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q21",
+      "question_type": "very_short",
+      "rubric_sha256": "b35e2d6fefff65f56838a830025f103faaa7f6ac2a3d2127564136a426d93a09"
+    },
+    {
+      "answer_sha256": "bb28c9a2e3a22c42e7c8e2d6489dc32bdcf4810b9284dd88b1f1847369ba2662",
+      "marks": 3,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q25",
+      "question_type": "short",
+      "rubric_sha256": "cf9fd61a96e8eb5ca896760b3958887afbe3617754e22583c0076945ecef5516"
+    },
+    {
+      "answer_sha256": "a1af3607fd65faba747ebe4d6804dfedd03de4fe780dad462bfbc541517bf035",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q30",
+      "question_type": "long",
+      "rubric_sha256": "4036797319c9e4c38ee2db7783305daf6a8e29c9a93c9146c9e37fd934849afd"
+    },
+    {
+      "answer_sha256": "7f2ce5534916ad0e7f473cee8ed658ca971dedb0e8e608474eb36f581006b6fa",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q31",
+      "question_type": "long",
+      "rubric_sha256": "78b48c5c424a3b4eb7648d11d8357399a117ecd03af88ac132fff03da9caccd2"
+    },
+    {
+      "answer_sha256": "9e01fc2a10ed72316f3450dd5351ae54930323958d77906eac9df5c6df3d1905",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q32",
+      "question_type": "long",
+      "rubric_sha256": "e2ef44ae68331a4e1830a93ff05e3eeded23206043fc32d79b1161e356cc4773"
+    },
+    {
+      "answer_sha256": "ec513b50f912f3089dc5c668dbaaa04d65eb0a6cdfb2883a1778e0c4fd065824",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q33",
+      "question_type": "long",
+      "rubric_sha256": "679102a5e278db435954e11dbf7e8d8bb0e50985218707a4f157ec859be75e11"
+    },
+    {
+      "answer_sha256": "a9d3ce688fdf7c80ee683df836798aad73e1ff5806590f9e89f0d697b3266d22",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q34",
+      "question_type": "case_based",
+      "rubric_sha256": "9c6624838d7a75c50882b2a5c00919cc8b110d0e3018f6e17c365a8cff4a96c0"
+    },
+    {
+      "answer_sha256": "5d0ac79c34c0e929f95713eb693794f443b2cc7561cb91438ebcd56602241a9b",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q35",
+      "question_type": "case_based",
+      "rubric_sha256": "8ff5bdffc371ed26cb2c70be92a0f1d9a1199c2a181c178b894a7087a7db82a3"
+    },
+    {
+      "answer_sha256": "4b34f52f57de3882b1ca452a267a90c029773a3c388e7c53a8ab86014d81d6b8",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s2-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "8ce433e926f2d592b0ff1cc1d648ce36823c32dd2f66d3fc3c000f99951b1da4"
+    },
+    {
+      "answer_sha256": "9664329257a50e455076cef73da51c97160ecbec3d86d30a08b77109577a66e4",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s3-q31",
+      "question_type": "long",
+      "rubric_sha256": "34a2da337817e3a699f3db1b13c5a1d194067aff8dcbf7cc9cfc38fe88d8cb80"
+    },
+    {
+      "answer_sha256": "151b48a0fa253a6307316642fc2df24e995e9118218ddbbbaef5149272f748be",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s3-q32",
+      "question_type": "long",
+      "rubric_sha256": "aff06e9efe211454629987d85f4f0d8f0a7253ccf54369727b4193d99d6a0402"
+    },
+    {
+      "answer_sha256": "8c6f49e9438d87d3721a602a2b10cb8603a81f47b44439edba0e5dcb087d038f",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s3-q34",
+      "question_type": "case_based",
+      "rubric_sha256": "48941f86fddf81ccefab59e0760ca3711191437595dd9946efdebcd8bac9c33e"
+    },
+    {
+      "answer_sha256": "10ae539a888dc68a36145dc20c46ee0b56ee2595472a20282635746631b28785",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s3-q35",
+      "question_type": "case_based",
+      "rubric_sha256": "a4a1bc1bd533371c40e512289c3590bf7cb303f5a1b0fbef5b6136092985d1d2"
+    },
+    {
+      "answer_sha256": "9ec8d58b564b05554cdef9cd97a14375e5efeb8036c9d340d4bec255631ec090",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s3-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "3779ede3f1514bb4cd5319184638e23e7b0d9e4db9fb1dfd3d37dd57fdbab22b"
+    },
+    {
+      "answer_sha256": "71f90fdc9b87e7c0c28744d02c5050317f533a83209b33078dde5496a44dd09b",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s4-q34",
+      "question_type": "case_based",
+      "rubric_sha256": "6582238def627d386e7d9c8fc4880c72ec4772f01a4b231cda05093d9853f2ea"
+    },
+    {
+      "answer_sha256": "58d59588c62305b051ec9662a7d6b9bf6eeee5bf17d2f8ed6a4d648420245a87",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s4-q36",
+      "question_type": "case_based",
+      "rubric_sha256": "f69d732ca0a3e8e97e1cf1a73fe60a7619b32331515c8692487ff1fe52db80a3"
+    },
+    {
+      "answer_sha256": "7a9f27e359f0d5b990ad3852c705fa8b0f4f2c77a08fbf0e73f9af3dbebb12ac",
+      "marks": 4,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2024-sst-s5-q34",
+      "question_type": "case_based",
+      "rubric_sha256": "78d201ba6385fa6ba989c42ef8e93b230182a5255f6fe7c1ba721d82f051172a"
+    },
+    {
+      "answer_sha256": "76d8329f567f6db4a01a72bbe87195e2f278cd93f0eef1e54c31733af8fa753c",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2025-english-s1-q1",
+      "question_type": "case_based",
+      "rubric_sha256": "9674ceab8837a32356c3748a945235285b6bd997a7dc31ee1aada7b2e79cf73e"
+    },
+    {
+      "answer_sha256": "245cc12457eff7a00100428a2b80726839582e128ecf814927028924e3cccd8f",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2025-english-s1-q2",
+      "question_type": "case_based",
+      "rubric_sha256": "391bd5e7b4cc1dcf6d74ec0c27a9aab328d0e8af32b2ee4b747eb20627f24372"
+    },
+    {
+      "answer_sha256": "ecf98a459047c2ee89f3fa1e974ba338e020f72c4176b741fe2e001e8389f3b1",
+      "marks": 10,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2025-english-s1-q3",
+      "question_type": "very_short",
+      "rubric_sha256": "3fd7f600650ddf4cab7e6074ba15446f1104f87a14c6ed4c4a11053701d534ee"
+    },
+    {
+      "answer_sha256": "eae08689962edea5885cf5ee94669e8bbfec644ac479537d06d5428bf60bc8c5",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2025-english-s1-q4",
+      "question_type": "long",
+      "rubric_sha256": "f25161ec63467a4ab7c282847834818cb70a122d8fe03a81bd148751b1417edb"
+    },
+    {
+      "answer_sha256": "a6949a959fe65a67811195cbfe34c0543f9b9e8f64760625c748f55e570cd4e9",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2025-english-s1-q5",
+      "question_type": "long",
+      "rubric_sha256": "6763a5d23bc4749f2db4806f70cc11bc9b7fad750bcc865e08501c770227853c"
+    },
+    {
+      "answer_sha256": "461b05d0bdfbbea55b584ee42dfccd18bd9b48015b5a2632e5ac473d8e488c17",
+      "marks": 5,
+      "model_id": "minimaxai/minimax-m3.1-flash",
+      "question_id": "2025-english-s1-q6",
+      "question_type": "short",
+      "rubric_sha256": "ad2bed7ab55ac1bcf197351f2c90bcccfc39719efc2965abb45705230467f726"
+    }
+  ],
+  "records_sha256": "21a2f505b2fddd0bf68689f2ede384d75bab581242036be21e0ba214f19951a4",
+  "release": "v6_verified_1",
+  "scoring_engine_version": "scoring_engine_v6_1_verified_or"
+}

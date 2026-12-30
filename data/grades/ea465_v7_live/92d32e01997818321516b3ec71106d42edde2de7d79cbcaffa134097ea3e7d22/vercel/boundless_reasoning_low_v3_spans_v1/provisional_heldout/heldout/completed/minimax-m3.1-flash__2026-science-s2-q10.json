@@ -1,0 +1,333 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s2-q10",
+    "job": "d433c677a269238237ff975d6d1880c37e4117636b0a47ad1b803836f8b45477",
+    "candidate": "1a057e54828f78db27f4870cd0962565308c099e3382da59478acb3114d5624b",
+    "prompt_sha256": "7703ede9650487e3c28b5044149910d03fc36618e021e278bde2a4a2e78ce3f2",
+    "request": "c101e7adb56f294819fcc4e277934467b78acd33e6e3755d6dee94036bfbc51d",
+    "reserved": 5736,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s2-q10",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "The timing and amount of hormone released are regulated by feedback mechanism.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States timing/amount regulated by feedback mechanisms.; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "For example, if the sugar levels in the blood rise, they are detected by the cells of the pancreas which respond by producing more insulin. As the blood sugar level falls, insulin secretion is reduced.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Correct example: pancreas detects rise in blood sugar, secretes more insulin; reduced when sugar falls.; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "Electrical impulse reaches only those cells that are connected by nervous tissue, not each and every cell in the animal body.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States impulse cannot pass directly to all cells (muscle/gland), matching official limitation; REVIEW: wording differs slightly.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "Once an electrical impulse is generated in the cell and transmitted, the cell will take some time to reset its mechanism before it can generate and transmit a new impulse. / Transmission of electrical impulses is not a continuous process.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Reset-time limitation not mentioned."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1389,
+      "completion_tokens": 638,
+      "total_tokens": 2027,
+      "cost": 0.000228731,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 374,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000228731,
+      "gateway_cost": 0.000228731
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:28:04Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States timing/amount regulated by feedback mechanisms.\",\"evidence\":\"**(a)** The timing and amount of hormone secreted by a gland are regulated by **feedback mechanisms** (neural or hormonal control). For example, when the blood sugar level rises, the cells of the pancreas detect this and secrete **more insulin**; as the blood sugar level falls, insulin secretion decreases and **glucagon** is secreted. Thus, the gland controls both *when* and *how much* hormone is\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Correct example: pancreas detects rise in blood sugar, secretes more insulin; reduced when sugar falls.\",\"evidence\":\"**(a)** The timing and amount of hormone secreted by a gland are regulated by **feedback mechanisms** (neural or hormonal control). For example, when the blood sugar level rises, the cells of the pancreas detect this and secrete **more insulin**; as the blood sugar level falls, insulin secretion decreases and **glucagon** is secreted. Thus, the gland controls both *when* and *how much* hormone is\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States impulse cannot pass directly to all cells (muscle/gland), matching official limitation; REVIEW: wording differs slightly.\",\"evidence\":\"2. They **cannot pass directly from one cell to another** across a synapse or to muscle/gland cells; a chemical transmitter is needed to carry the message.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Reset-time limitation not mentioned.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Chemical transmitter needed across synapse is a valid other relevant limitation; cap 2 for part (b) enforced by Python.\",\"evidence\":\"2. They **cannot pass directly from one cell to another** across a synapse or to muscle/gland cells; a chemical transmitter is needed to carry the message.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 0,
+          "end": 399,
+          "quote": "**(a)** The timing and amount of hormone secreted by a gland are regulated by **feedback mechanisms** (neural or hormonal control). For example, when the blood sugar level rises, the cells of the pancreas detect this and secrete **more insulin**; as the blood sugar level falls, insulin secretion decreases and **glucagon** is secreted. Thus, the gland controls both *when* and *how much* hormone is"
+        }
+      ],
+      "b": [
+        {
+          "start": 627,
+          "end": 782,
+          "quote": "2. They **cannot pass directly from one cell to another** across a synapse or to muscle/gland cells; a chemical transmitter is needed to carry the message."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "States timing/amount regulated by feedback mechanisms.",
+        "evidence": "**(a)** The timing and amount of hormone secreted by a gland are regulated by **feedback mechanisms** (neural or hormonal control). For example, when the blood sugar level rises, the cells of the pancreas detect this and secrete **more insulin**; as the blood sugar level falls, insulin secretion decreases and **glucagon** is secreted. Thus, the gland controls both *when* and *how much* hormone is"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Correct example: pancreas detects rise in blood sugar, secretes more insulin; reduced when sugar falls.",
+        "evidence": "**(a)** The timing and amount of hormone secreted by a gland are regulated by **feedback mechanisms** (neural or hormonal control). For example, when the blood sugar level rises, the cells of the pancreas detect this and secrete **more insulin**; as the blood sugar level falls, insulin secretion decreases and **glucagon** is secreted. Thus, the gland controls both *when* and *how much* hormone is"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "States impulse cannot pass directly to all cells (muscle/gland), matching official limitation; REVIEW: wording differs slightly.",
+        "evidence": "2. They **cannot pass directly from one cell to another** across a synapse or to muscle/gland cells; a chemical transmitter is needed to carry the message."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Reset-time limitation not mentioned.",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Chemical transmitter needed across synapse is a valid other relevant limitation; cap 2 for part (b) enforced by Python.",
+        "evidence": "2. They **cannot pass directly from one cell to another** across a synapse or to muscle/gland cells; a chemical transmitter is needed to carry the message."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s2-q10"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "a067b335b81f24b8ccf07f41e900281b7c5320028054044d291d39807ce322c8",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "378b96d917a7ac6384398b1c2e7e352149a7f73e3ed7df5a83a33b221de1261b",
+      "answer_sha256": "2e2f9eab2867af1146fcf0cf518b711a21c510ab9b93f5a330bad14f7b8eb29a",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c101e7adb56f294819fcc4e277934467b78acd33e6e3755d6dee94036bfbc51d",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "d03ca3bec8e3efd20b92fc421120add38c247cea87dc8a1bde462d1459172f38"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHGW9CQGBC0WF63Y7ZT0JR",
+    "object": "chat.completion",
+    "created": 1798133285,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"States timing/amount regulated by feedback mechanisms.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Correct example: pancreas detects rise in blood sugar, secretes more insulin; reduced when sugar falls.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"States impulse cannot pass directly to all cells (muscle/gland), matching official limitation; REVIEW: wording differs slightly.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Reset-time limitation not mentioned.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Chemical transmitter needed across synapse is a valid other relevant limitation; cap 2 for part (b) enforced by Python.\"}]}]}",
+          "reasoning": "Part (a): feedback mechanism stated (E0001) \u2014 step 0 awarded. Example: pancreas/insulin \u2014 step 1 awarded. Part (b): limitations given: short distances, cannot pass cell to cell. Official: (2) reaches only connected cells; (3) reset time. Candidate's points: \"travel only short distances\" \u2014 not exactly official; \"cannot pass directly from one cell to another across synapse\" \u2014 related to limitation that impulse reaches only connected cells? Actually official limitation 2 is about cells connected by nervous tissue. Candidate's point 2 about synapse needing chemical transmitter is a different but arguably valid limitation. Hmm. \"Cannot pass directly from one cell to another\" \u2014 this is a recognized limitation (NCERT mentions impulse reaches only cells connected by nervous tissue; and cell takes time to reset). Candidate's points are alternative valid limitations. Marking scheme has OTHER RELEVANT point [4] marks=1.0. Rules: choice b any_n=2 cap 2. So award best 2 of steps 2,3,4. Candidate's point 1 (short distances) \u2014 not standard; point 2 (chemical needed across synapse) \u2014 could count as other relevant. I'd award step 4 for point 2, and step 2? \"Cannot pass directly from one cell to another\" is close to \"reaches only cells connected by nervous tissue\"? Not quite \u2014 it's about synapse transmission. I'll award step 2 as REVIEW? Safer: award step 2 tentatively? The candidate's limitation 2 essentially says electrical impulse can't pass to all cells directly \u2014 similar meaning to official limitation. I'll award step 2 with REVIEW flag, and step 4 for the synapse/chemical point. Cap 2 for b.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a): feedback mechanism stated (E0001) \u2014 step 0 awarded. Example: pancreas/insulin \u2014 step 1 awarded. Part (b): limitations given: short distances, cannot pass cell to cell. Official: (2) reaches only connected cells; (3) reset time. Candidate's points: \"travel only short distances\" \u2014 not exactly official; \"cannot pass directly from one cell to another across synapse\" \u2014 related to limitation that impulse reaches only connected cells? Actually official limitation 2 is about cells connected by nervous tissue. Candidate's point 2 about synapse needing chemical transmitter is a different but arguably valid limitation. Hmm. \"Cannot pass directly from one cell to another\" \u2014 this is a recognized limitation (NCERT mentions impulse reaches only cells connected by nervous tissue; and cell takes time to reset). Candidate's points are alternative valid limitations. Marking scheme has OTHER RELEVANT point [4] marks=1.0. Rules: choice b any_n=2 cap 2. So award best 2 of steps 2,3,4. Candidate's point 1 (short distances) \u2014 not standard; point 2 (chemical needed across synapse) \u2014 could count as other relevant. I'd award step 4 for point 2, and step 2? \"Cannot pass directly from one cell to another\" is close to \"reaches only cells connected by nervous tissue\"? Not quite \u2014 it's about synapse transmission. I'll award step 2 as REVIEW? Safer: award step 2 tentatively? The candidate's limitation 2 essentially says electrical impulse can't pass to all cells directly \u2014 similar meaning to official limitation. I'll award step 2 with REVIEW flag, and step 4 for the synapse/chemical point. Cap 2 for b.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133281119,
+                        "endTime": 1798133285008,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "15fb65159f44c45085c4d7e7c8508cf7",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000228731",
+              "marketCost": "0.000228731",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000228731",
+              "inferenceCost": "0.000228731",
+              "inputInferenceCost": "0.000090285",
+              "outputInferenceCost": "0.000138446",
+              "generationId": "gen_01MAMHGW9CQGBC0WF63Y7ZT0JR"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1389,
+      "completion_tokens": 638,
+      "total_tokens": 2027,
+      "cost": 0.000228731,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 374,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000228731,
+      "gateway_cost": 0.000228731
+    },
+    "system_fingerprint": "fp_4ffja5p2hy",
+    "generationId": "gen_01MAMHGW9CQGBC0WF63Y7ZT0JR"
+  }
+}

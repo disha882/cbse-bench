@@ -1,0 +1,398 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s5-q15",
+    "job": "5711483d41e3316a9f1ab5c3d31c2a989584e089222b48cf89ed0d8eac7eb3fc",
+    "candidate": "ab7fb871c10990bb3bdf9afa8617009bbdd2b0692c4a573a8b8bf6b32b7614fc",
+    "prompt_sha256": "c82b688da2fc099ead03ee36b3b07307ab3d7f5fba1e9142ec41b6f03a74eff2",
+    "request": "9a32d19b80e623c165aab11eb502af7547b69697c01095bde97b7dbc3725edad",
+    "reserved": 5071,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s5-q15",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Structure $\\rightarrow$ Bowman\u2019s capsule is a cup shaped end of a coiled tube (nephron)",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cup-like structure at beginning of nephron stated"
+      },
+      {
+        "step_index": 1,
+        "part": "(a)",
+        "choice": "",
+        "step": "Function $\\rightarrow$ Bowman\u2019s capsule collects the filtrate from the blood.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Function given as filtration of blood; equivalent to collecting filtrate"
+      },
+      {
+        "step_index": 2,
+        "part": "(b)",
+        "choice": "",
+        "step": "Most of the water, salt, glucose, amino acids are selectively reabsorbed from the filtrate into the blood as the urine flows along the tubular part of nephron.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Selective reabsorption of filtrate into bloodstream explained"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Excretion is the process of removal of metabolic wastes/ nitrogenous waste/ urea/uric acid from the body.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Excretion defined as removal of metabolic waste products; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "a",
+        "step": "It is essential for survival of a living organism as the excretory products are toxic and harmful to the organism.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Harmful/toxic wastes if accumulated justify necessity; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Both lungs and kidneys remove metabolic waste / Lungs remove carbon dioxide gas ($CO_2$) from the blood while kidneys remove nitrogenous wastes like urea from the blood.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Both remove waste products from body; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Both lungs and kidneys have thin-walled blood capillaries involved in exchange of gases and filtration of blood respectively.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Thin-walled capillaries similarity not stated; homeostasis point not in scheme"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1793,
+      "completion_tokens": 492,
+      "total_tokens": 2285,
+      "cost": 0.000223309,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 170,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000223309,
+      "gateway_cost": 0.000223309
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:08:39Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cup-like structure at beginning of nephron stated\",\"evidence\":\"- **Structure:** Bowman\u2019s capsule is a cup-like structure at the beginning of the nephron in the kidney. It surrounds the glomerulus, a network of capillaries.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Function given as filtration of blood; equivalent to collecting filtrate\",\"evidence\":\"- **Function:** It plays a crucial role in the filtration of blood. It allows water, ions, and small molecules to pass through while retaining larger molecules like proteins and blood cells.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Selective reabsorption of filtrate into bloodstream explained\",\"evidence\":\"- The kidneys filter about 180 liters of fluid daily, but most of this fluid is reabsorbed back into the bloodstream as it passes through the nephrons. Only a small fraction (about 1-2 liters) is excreted as urine. This reabsorption ensures that essential substances are retained in the body while waste products are removed.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Excretion defined as removal of metabolic waste products\",\"evidence\":\"- **Definition:** Excretion is the process by which metabolic waste products and excess substances are removed from the body.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Harmful/toxic wastes if accumulated justify necessity\",\"evidence\":\"- **Necessity:** Excretion is necessary for maintaining homeostasis. It helps in removing harmful waste products like urea, excess salts, and toxins, which, if accumulated, can be detrimental to the body's functioning.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Both remove waste products from body\",\"evidence\":\"- Both lungs and kidneys are involved in the removal of waste products from the body.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"Thin-walled capillaries similarity not stated; homeostasis point not in scheme\",\"evidence\":\"- Both organs help in maintaining the homeostasis of the body by regulating the levels of various substances (e.g., lungs regulate carbon dioxide, kidneys regulate water and electrolytes).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 838,
+          "end": 963,
+          "quote": "- **Definition:** Excretion is the process by which metabolic waste products and excess substances are removed from the body."
+        },
+        {
+          "start": 967,
+          "end": 1185,
+          "quote": "- **Necessity:** Excretion is necessary for maintaining homeostasis. It helps in removing harmful waste products like urea, excess salts, and toxins, which, if accumulated, can be detrimental to the body's functioning."
+        }
+      ],
+      "b": [
+        {
+          "start": 1246,
+          "end": 1331,
+          "quote": "- Both lungs and kidneys are involved in the removal of waste products from the body."
+        },
+        {
+          "start": 1335,
+          "end": 1523,
+          "quote": "- Both organs help in maintaining the homeostasis of the body by regulating the levels of various substances (e.g., lungs regulate carbon dioxide, kidneys regulate water and electrolytes)."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      1,
+      2
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Cup-like structure at beginning of nephron stated",
+        "evidence": "- **Structure:** Bowman\u2019s capsule is a cup-like structure at the beginning of the nephron in the kidney. It surrounds the glomerulus, a network of capillaries."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Function given as filtration of blood; equivalent to collecting filtrate",
+        "evidence": "- **Function:** It plays a crucial role in the filtration of blood. It allows water, ions, and small molecules to pass through while retaining larger molecules like proteins and blood cells."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Selective reabsorption of filtrate into bloodstream explained",
+        "evidence": "- The kidneys filter about 180 liters of fluid daily, but most of this fluid is reabsorbed back into the bloodstream as it passes through the nephrons. Only a small fraction (about 1-2 liters) is excreted as urine. This reabsorption ensures that essential substances are retained in the body while waste products are removed."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Excretion defined as removal of metabolic waste products",
+        "evidence": "- **Definition:** Excretion is the process by which metabolic waste products and excess substances are removed from the body."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Harmful/toxic wastes if accumulated justify necessity",
+        "evidence": "- **Necessity:** Excretion is necessary for maintaining homeostasis. It helps in removing harmful waste products like urea, excess salts, and toxins, which, if accumulated, can be detrimental to the body's functioning."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Both remove waste products from body",
+        "evidence": "- Both lungs and kidneys are involved in the removal of waste products from the body."
+      },
+      {
+        "item": 6,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "attempted": true,
+        "reason": "Thin-walled capillaries similarity not stated; homeostasis point not in scheme",
+        "evidence": "- Both organs help in maintaining the homeostasis of the body by regulating the levels of various substances (e.g., lungs regulate carbon dioxide, kidneys regulate water and electrolytes)."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s5-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "902bc5d63b167aba6937d40130ee4cfa2d9b8a4fc8dd43df25096d6e3fb49f01",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "8c07e56ee3461bd6b3c109c20a2ce22cb356a23e129b3cea06640e8c3849fc8c",
+      "answer_sha256": "56663a4c9df284003af3a1c66c11fb8ef6d5823e5737e5a3f73ebf8f0c61a254",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "9a32d19b80e623c165aab11eb502af7547b69697c01095bde97b7dbc3725edad",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "6711d897a1fbb8e1e8a9cdc6b004034d39d36f3fbafa31f009c21b8bb2cc1c2d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMKV4AK7MH1ANGY7WJ3CJ37",
+    "object": "chat.completion",
+    "created": 1798135720,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Cup-like structure at beginning of nephron stated\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Function given as filtration of blood; equivalent to collecting filtrate\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Selective reabsorption of filtrate into bloodstream explained\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Excretion defined as removal of metabolic waste products\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Harmful/toxic wastes if accumulated justify necessity\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Both remove waste products from body\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Thin-walled capillaries similarity not stated; homeostasis point not in scheme\"}]}]}",
+          "reasoning": "(a) structure: cup-like at beginning of nephron \u2014 yes. Function: collects filtrate? Candidate says filtration of blood \u2014 that's the process, not \"collects filtrate\". Borderline; filtration role is function of Bowman's capsule; scheme says collects filtrate. Filtration of blood is essentially the function \u2014 I'd award? The scheme's function is \"collects the filtrate\". Candidate describes filtration role. Equivalent? Bowman's capsule's function is filtration \u2014 accept. I'll award with note. Actually safer: award, reason equivalent.\n\n(b) reabsorption \u2014 yes.\n(c)a definition \u2014 yes; necessity \u2014 toxic/harmful \u2014 yes.\n(c)b: item5: both remove waste \u2014 yes (removal of metabolic waste). item6: thin capillaries \u2014 not stated. Award item5 only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "(a) structure: cup-like at beginning of nephron \u2014 yes. Function: collects filtrate? Candidate says filtration of blood \u2014 that's the process, not \"collects filtrate\". Borderline; filtration role is function of Bowman's capsule; scheme says collects filtrate. Filtration of blood is essentially the function \u2014 I'd award? The scheme's function is \"collects the filtrate\". Candidate describes filtration role. Equivalent? Bowman's capsule's function is filtration \u2014 accept. I'll award with note. Actually safer: award, reason equivalent.\n\n(b) reabsorption \u2014 yes.\n(c)a definition \u2014 yes; necessity \u2014 toxic/harmful \u2014 yes.\n(c)b: item5: both remove waste \u2014 yes (removal of metabolic waste). item6: thin capillaries \u2014 not stated. Award item5 only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798135714172,
+                        "endTime": 1798135720627,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "2472e35dff7c176d2fdf5f70fe90fad6",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000223309",
+              "marketCost": "0.000223309",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000223309",
+              "inferenceCost": "0.000223309",
+              "inputInferenceCost": "0.000116545",
+              "outputInferenceCost": "0.000106764",
+              "generationId": "gen_01MAMKV4AK7MH1ANGY7WJ3CJ37"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1793,
+      "completion_tokens": 492,
+      "total_tokens": 2285,
+      "cost": 0.000223309,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 170,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000223309,
+      "gateway_cost": 0.000223309
+    },
+    "system_fingerprint": "fp_i75g7cyd2o",
+    "generationId": "gen_01MAMKV4AK7MH1ANGY7WJ3CJ37"
+  }
+}

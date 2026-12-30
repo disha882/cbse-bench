@@ -1,0 +1,352 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s4-q12",
+    "job": "97f7c3783e3bb06e3892b25510c3f41b3696dc45263cf71188b6e81124d487da",
+    "candidate": "3d10efbb05e5cca9644828274844b12f96aca6219ee13cc026d605f5608bbe05",
+    "prompt_sha256": "e601a90e8b77b7923c366531500e1a9aac787ba8802e907411285d28efac82d7",
+    "request": "c22e3a3df31985b9b540718442f940bb07423dc7f6ba24e0b85f265f5b0627e0",
+    "reserved": 5851,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q12",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "As his pancreatic duct is blocked, enzymes for digestion will not be transported to small intestine / The blockage will cause difficulty in digestion of proteins, carbohydrates and fats.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Enzymes cannot reach duodenum; digestion of proteins, fats, carbohydrates impaired.; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Insulin secretion is already affected.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Insulin secretion falls, diabetes worsens.; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "Reflex action",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Reflex action stated.; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "An automatic and quick response to a stimulus which does not involve thinking.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Definition: rapid, automatic response without conscious thought.; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Stimulus -> Receptor -> sensory neuron -> relay neuron (spinal cord) -> Motor neuron -> effector (muscle) response.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Flow chart shows stimulus\u2192receptor\u2192sensory\u2192relay\u2192motor\u2192muscle response.; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1550,
+      "completion_tokens": 244,
+      "total_tokens": 1794,
+      "cost": 0.000153698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153698,
+      "gateway_cost": 0.000153698
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:30:25Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Enzymes cannot reach duodenum; digestion of proteins, fats, carbohydrates impaired.\",\"evidence\":\"- **Exocrine function impaired:** pancreatic juice cannot reach the duodenum, so digestion of proteins, fats and carbohydrates becomes incomplete, causing indigestion.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Insulin secretion falls, diabetes worsens.\",\"evidence\":\"- **Endocrine function affected:** if the blockage/damage extends to the islets of Langerhans, insulin secretion falls, blood glucose rises and Varun's diabetes worsens.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Reflex action stated.\",\"evidence\":\"**Reflex action.**\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Definition: rapid, automatic response without conscious thought.\",\"evidence\":\"**Definition:** A sudden, rapid, involuntary and automatic response to a stimulus, without any conscious thought or will, carried out by the nervous system (spinal cord).\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Flow chart shows stimulus\u2192receptor\u2192sensory\u2192relay\u2192motor\u2192muscle response.\",\"evidence\":\"Hot iron rod touches the hand (stimulus)\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 336,
+          "end": 503,
+          "quote": "- **Exocrine function impaired:** pancreatic juice cannot reach the duodenum, so digestion of proteins, fats and carbohydrates becomes incomplete, causing indigestion."
+        },
+        {
+          "start": 504,
+          "end": 673,
+          "quote": "- **Endocrine function affected:** if the blockage/damage extends to the islets of Langerhans, insulin secretion falls, blood glucose rises and Varun's diabetes worsens."
+        }
+      ],
+      "b": [
+        {
+          "start": 719,
+          "end": 737,
+          "quote": "**Reflex action.**"
+        },
+        {
+          "start": 739,
+          "end": 909,
+          "quote": "**Definition:** A sudden, rapid, involuntary and automatic response to a stimulus, without any conscious thought or will, carried out by the nervous system (spinal cord)."
+        },
+        {
+          "start": 928,
+          "end": 968,
+          "quote": "Hot iron rod touches the hand (stimulus)"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Enzymes cannot reach duodenum; digestion of proteins, fats, carbohydrates impaired.",
+        "evidence": "- **Exocrine function impaired:** pancreatic juice cannot reach the duodenum, so digestion of proteins, fats and carbohydrates becomes incomplete, causing indigestion."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Insulin secretion falls, diabetes worsens.",
+        "evidence": "- **Endocrine function affected:** if the blockage/damage extends to the islets of Langerhans, insulin secretion falls, blood glucose rises and Varun's diabetes worsens."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Reflex action stated.",
+        "evidence": "**Reflex action.**"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Definition: rapid, automatic response without conscious thought.",
+        "evidence": "**Definition:** A sudden, rapid, involuntary and automatic response to a stimulus, without any conscious thought or will, carried out by the nervous system (spinal cord)."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Flow chart shows stimulus\u2192receptor\u2192sensory\u2192relay\u2192motor\u2192muscle response.",
+        "evidence": "Hot iron rod touches the hand (stimulus)"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q12"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "4f50182a1a509e66746c44efcd1cc8611f847f7b44d2eb1477a01b1a5aa96d1a",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b29bd38c754ad6799945a6ef3059ad0ae0c5d148a23581bd011d4c2863e2f4e2",
+      "answer_sha256": "3feb242420ef4269986f40577d381f3e21f00c1ae8a4a8d817c7dc745bfff246",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c22e3a3df31985b9b540718442f940bb07423dc7f6ba24e0b85f265f5b0627e0",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1a5ecf9dcc04698b4c36d4f3053f9203625a8a4cce54a0ed0def3d9dd0232255"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHN7D5A4HR145JAFGBE5DV",
+    "object": "chat.completion",
+    "created": 1798133426,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Enzymes cannot reach duodenum; digestion of proteins, fats, carbohydrates impaired.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Insulin secretion falls, diabetes worsens.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Reflex action stated.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Definition: rapid, automatic response without conscious thought.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Flow chart shows stimulus\u2192receptor\u2192sensory\u2192relay\u2192motor\u2192muscle response.\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133423544,
+                        "endTime": 1798133426007,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6c4ac13c559254453a52e9d2eeca72ef",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000153698",
+              "marketCost": "0.000153698",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000153698",
+              "inferenceCost": "0.000153698",
+              "inputInferenceCost": "0.00010075",
+              "outputInferenceCost": "0.000052948",
+              "generationId": "gen_01MAMHN7D5A4HR145JAFGBE5DV"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1550,
+      "completion_tokens": 244,
+      "total_tokens": 1794,
+      "cost": 0.000153698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000153698,
+      "gateway_cost": 0.000153698
+    },
+    "system_fingerprint": "fp_v98jdv7hbw",
+    "generationId": "gen_01MAMHN7D5A4HR145JAFGBE5DV"
+  }
+}

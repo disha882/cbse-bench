@@ -1,0 +1,615 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "main",
+    "name": "minimax-m3.1-flash__2025-sst-s6-q32",
+    "job": "ecf970190eacf03e3ceef9f686872e45bc8a22460d34494e84535492b6273c52",
+    "candidate": "feeb4b2aa0dc9f095002cd646d3f32100671a28a40729e5887061654b2b361bb",
+    "prompt_sha256": "c7c9b04395fdf710db9592155718fa9cd901dd3d11bfefa74d230a865c9f1da6",
+    "request": "6a4eccb5448896789105a3b7179a50c00c3707a698389e68fb0f55674797f4c5",
+    "reserved": 2430,
+    "judge": "zai/glm-5.3-flash"
+  },
+  "provenance": {
+    "source_kind": "recovery_missing_candidate",
+    "answer_source": "data/runs/ea465_v7_candidate_recovery/20261226_vercel_4k/minimax-m3.1-flash/main/answers.jsonl",
+    "answer_sha256": "d1e62a60ac26885daddcb0b158b219e3a999d8709f528726de1fb4e38b3d0c62",
+    "candidate_row_sha256": "feeb4b2aa0dc9f095002cd646d3f32100671a28a40729e5887061654b2b361bb",
+    "rubric_sha256": "96ccf713ded6c9243297776951c555307328a650ddae71c778e3edf88f6a3525",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "config_version": "boundless_reasoning_low_v3_spans_v1"
+  },
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2025-sst-s6-q32",
+    "evaluated_model_id": "minimax/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Alluvial soil have been deposited by three important Himalayan river systems\u2013 the Indus, the Ganga and the Brahmaputra.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Deposition by rivers with Indus, Ganga, Brahmaputra valleys named; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "The alluvial soil consists of various proportions of sand, silt and clay.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sandy loam to clay loam texture implies sand/silt/clay mix; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "As we move inlands towards the river valleys, soil particles appear somewhat bigger in size.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Inland particle size point not mentioned"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "In the upper reaches of the river valley i.e. near the place of the break of slope, the soils are coarse, commonly found in piedmont plains such as Duars, Chos and Terai.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Coarse soils near break of slope/Duars/Chos/Terai absent"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "According to their age alluvial soils can be classified as old alluvial (Bangar) and new alluvial (Khadar).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Khadar (new) and Bangar (old) classification given; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "The bangar soil has higher concentration of kanker nodules than the Khadar. Khadar has more fine particles and is more fertile than the bangar.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Bangar has kankar nodules; Khadar more fertile; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "Mostly these soils contain adequate proportion of potash, phosphoric acid and lime, ideal for the growth of sugarcane, paddy, wheat and other cereal and pulse crops.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Rich in potash and lime; crops listed in E0005 (phosphoric acid partly contradicted); not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "Due to its high fertility, regions of alluvial soils are intensively cultivated and densely populated.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Very fertile, supports intensive cultivation; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "stages",
+        "choice": "b",
+        "step": "Identification and inventory of resources across the regions of the country.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Survey and inventory of resources identified as Stage I; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "stages",
+        "choice": "b",
+        "step": "This involves surveying, mapping and qualitative and quantitative estimation and measurement of the resources.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Surveying, mapping, estimation via remote sensing described; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "stages",
+        "choice": "b",
+        "step": "Evolving a planning structure endowed with appropriate technology, skill and institutional set up for implementing resource development plans.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Planning structure with suitable technology and implementation; not counted by enforced rule"
+      },
+      {
+        "step_index": 11,
+        "part": "stages",
+        "choice": "b",
+        "step": "Matching the resource development plans with overall national development plans.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Matching resource potential with national/regional plans; REVIEW: partially matches; not counted by enforced rule"
+      },
+      {
+        "step_index": 12,
+        "part": "stages",
+        "choice": "b",
+        "step": "India has made concerted efforts for achieving the goals of resource planning.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "India's efforts via commissions and Five-Year Plans; not counted by enforced rule"
+      },
+      {
+        "step_index": 13,
+        "part": "need",
+        "choice": "b",
+        "step": "Resources are essential for development.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Resources essential for development not stated"
+      },
+      {
+        "step_index": 14,
+        "part": "need",
+        "choice": "b",
+        "step": "Technology and quality human resources are prerequisites for development of any region.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Technology and quality human resources point absent"
+      },
+      {
+        "step_index": 15,
+        "part": "need",
+        "choice": "b",
+        "step": "Uneven distribution of resources.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Uneven distribution causing regional imbalance stated; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2235,
+      "completion_tokens": 1364,
+      "total_tokens": 3599,
+      "cost": 0.000441263,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 614,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000441263,
+      "gateway_cost": 0.000441263
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-26T09:06:02Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Deposition by rivers with Indus, Ganga, Brahmaputra valleys named\",\"evidence\":\"1. **Formation and Location:** Formed by deposition of fine sediments (alluvium) carried by rivers; found in flood plains, river deltas and coastal plains (e.g., Indo-Gangetic, Brahmaputra and Indus valleys).\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sandy loam to clay loam texture implies sand/silt/clay mix\",\"evidence\":\"2. **Texture:** Generally sandy loam to clay loam, porous and well-drained.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Inland particle size point not mentioned\",\"evidence\":null},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Coarse soils near break of slope/Duars/Chos/Terai absent\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Khadar (new) and Bangar (old) classification given\",\"evidence\":\"5. **Types:**\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Bangar has kankar nodules; Khadar more fertile\",\"evidence\":\"- **Bangar (Old Alluvium):** older deposits on higher terraces; less fertile, contains kankar (lime) nodules.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Rich in potash and lime; crops listed in E0005 (phosphoric acid partly contradicted)\",\"evidence\":\"3. **Mineral content:** Rich in **potash and lime**, but poor in **nitrogen, humus and phosphates**; hence it needs irrigation, manure and fertilisers.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Very fertile, supports intensive cultivation\",\"evidence\":\"4. **Fertility:** Very fertile, supports intensive cultivation of rice, wheat, maize, sugarcane, cotton and jute.\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Survey and inventory of resources identified as Stage I\",\"evidence\":\"1. **Survey and Inventory (Stage I):** Surveying and enumerating all resources of the country/region \u2014 land, water, minerals, forests, etc. \u2014 using conventional methods, aerial photography and remote sensing; preparing resource maps, utilisation maps and **gap analysis** (difference between resource potential and needs).\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Surveying, mapping, estimation via remote sensing described\",\"evidence\":\"1. **Survey and Inventory (Stage I):** Surveying and enumerating all resources of the country/region \u2014 land, water, minerals, forests, etc. \u2014 using conventional methods, aerial photography and remote sensing; preparing resource maps, utilisation maps and **gap analysis** (difference between resource potential and needs).\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Planning structure with suitable technology and implementation\",\"evidence\":\"2. **Formulation of Planning Structure (Stage II):** Preparing a conservation and development strategy, matching resource potential with developmental needs, choosing suitable technology, framing regional/national development plans and checking environmental impacts, with implementation through **five-year plans, state plans and land-use/watershed development programmes**.\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Matching resource potential with national/regional plans; REVIEW: partially matches\",\"evidence\":\"2. **Formulation of Planning Structure (Stage II):** Preparing a conservation and development strategy, matching resource potential with developmental needs, choosing suitable technology, framing regional/national development plans and checking environmental impacts, with implementation through **five-year plans, state plans and land-use/watershed development programmes**.\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"India's efforts via commissions and Five-Year Plans\",\"evidence\":\"*In India, resource planning began with the Royal Commission on Agriculture (1873), the National Planning Committee (1937) and the National Resources Planning Committee (1943), and is implemented through the Five-Year Plans (from 1951) at national and state levels.*\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Resources essential for development not stated\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Technology and quality human resources point absent\",\"evidence\":null},{\"item\":15,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Uneven distribution causing regional imbalance stated\",\"evidence\":\"1. Resources are **unevenly distributed** (minerals, water, forests, coal, water resources), creating regional imbalance.\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: sustainable development, conservation, equitable development\",\"evidence\":\"3. Rational and planned use ensures **sustainable development** and prevents over-exploitation of resources.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 39,
+          "end": 247,
+          "quote": "1. **Formation and Location:** Formed by deposition of fine sediments (alluvium) carried by rivers; found in flood plains, river deltas and coastal plains (e.g., Indo-Gangetic, Brahmaputra and Indus valleys)."
+        },
+        {
+          "start": 248,
+          "end": 323,
+          "quote": "2. **Texture:** Generally sandy loam to clay loam, porous and well-drained."
+        },
+        {
+          "start": 324,
+          "end": 475,
+          "quote": "3. **Mineral content:** Rich in **potash and lime**, but poor in **nitrogen, humus and phosphates**; hence it needs irrigation, manure and fertilisers."
+        },
+        {
+          "start": 476,
+          "end": 589,
+          "quote": "4. **Fertility:** Very fertile, supports intensive cultivation of rice, wheat, maize, sugarcane, cotton and jute."
+        },
+        {
+          "start": 590,
+          "end": 603,
+          "quote": "5. **Types:**"
+        },
+        {
+          "start": 715,
+          "end": 824,
+          "quote": "- **Bangar (Old Alluvium):** older deposits on higher terraces; less fertile, contains kankar (lime) nodules."
+        }
+      ],
+      "b": [
+        {
+          "start": 911,
+          "end": 1233,
+          "quote": "1. **Survey and Inventory (Stage I):** Surveying and enumerating all resources of the country/region \u2014 land, water, minerals, forests, etc. \u2014 using conventional methods, aerial photography and remote sensing; preparing resource maps, utilisation maps and **gap analysis** (difference between resource potential and needs)."
+        },
+        {
+          "start": 1234,
+          "end": 1609,
+          "quote": "2. **Formulation of Planning Structure (Stage II):** Preparing a conservation and development strategy, matching resource potential with developmental needs, choosing suitable technology, framing regional/national development plans and checking environmental impacts, with implementation through **five-year plans, state plans and land-use/watershed development programmes**."
+        },
+        {
+          "start": 1651,
+          "end": 1772,
+          "quote": "1. Resources are **unevenly distributed** (minerals, water, forests, coal, water resources), creating regional imbalance."
+        },
+        {
+          "start": 2175,
+          "end": 2441,
+          "quote": "*In India, resource planning began with the Royal Commission on Agriculture (1873), the National Planning Committee (1937) and the National Resources Planning Committee (1943), and is implemented through the Five-Year Plans (from 1951) at national and state levels.*"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 4.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Deposition by rivers with Indus, Ganga, Brahmaputra valleys named",
+        "evidence": "1. **Formation and Location:** Formed by deposition of fine sediments (alluvium) carried by rivers; found in flood plains, river deltas and coastal plains (e.g., Indo-Gangetic, Brahmaputra and Indus valleys)."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Sandy loam to clay loam texture implies sand/silt/clay mix",
+        "evidence": "2. **Texture:** Generally sandy loam to clay loam, porous and well-drained."
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Inland particle size point not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Coarse soils near break of slope/Duars/Chos/Terai absent",
+        "evidence": null
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Khadar (new) and Bangar (old) classification given",
+        "evidence": "5. **Types:**"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Bangar has kankar nodules; Khadar more fertile",
+        "evidence": "- **Bangar (Old Alluvium):** older deposits on higher terraces; less fertile, contains kankar (lime) nodules."
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Rich in potash and lime; crops listed in E0005 (phosphoric acid partly contradicted)",
+        "evidence": "3. **Mineral content:** Rich in **potash and lime**, but poor in **nitrogen, humus and phosphates**; hence it needs irrigation, manure and fertilisers."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Very fertile, supports intensive cultivation",
+        "evidence": "4. **Fertility:** Very fertile, supports intensive cultivation of rice, wheat, maize, sugarcane, cotton and jute."
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Survey and inventory of resources identified as Stage I",
+        "evidence": "1. **Survey and Inventory (Stage I):** Surveying and enumerating all resources of the country/region \u2014 land, water, minerals, forests, etc. \u2014 using conventional methods, aerial photography and remote sensing; preparing resource maps, utilisation maps and **gap analysis** (difference between resource potential and needs)."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Surveying, mapping, estimation via remote sensing described",
+        "evidence": "1. **Survey and Inventory (Stage I):** Surveying and enumerating all resources of the country/region \u2014 land, water, minerals, forests, etc. \u2014 using conventional methods, aerial photography and remote sensing; preparing resource maps, utilisation maps and **gap analysis** (difference between resource potential and needs)."
+      },
+      {
+        "item": 10,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Planning structure with suitable technology and implementation",
+        "evidence": "2. **Formulation of Planning Structure (Stage II):** Preparing a conservation and development strategy, matching resource potential with developmental needs, choosing suitable technology, framing regional/national development plans and checking environmental impacts, with implementation through **five-year plans, state plans and land-use/watershed development programmes**."
+      },
+      {
+        "item": 11,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Matching resource potential with national/regional plans; REVIEW: partially matches",
+        "evidence": "2. **Formulation of Planning Structure (Stage II):** Preparing a conservation and development strategy, matching resource potential with developmental needs, choosing suitable technology, framing regional/national development plans and checking environmental impacts, with implementation through **five-year plans, state plans and land-use/watershed development programmes**."
+      },
+      {
+        "item": 12,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "India's efforts via commissions and Five-Year Plans",
+        "evidence": "*In India, resource planning began with the Royal Commission on Agriculture (1873), the National Planning Committee (1937) and the National Resources Planning Committee (1943), and is implemented through the Five-Year Plans (from 1951) at national and state levels.*"
+      },
+      {
+        "item": 13,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Resources essential for development not stated",
+        "evidence": null
+      },
+      {
+        "item": 14,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Technology and quality human resources point absent",
+        "evidence": null
+      },
+      {
+        "item": 15,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Uneven distribution causing regional imbalance stated",
+        "evidence": "1. Resources are **unevenly distributed** (minerals, water, forests, coal, water resources), creating regional imbalance."
+      },
+      {
+        "item": 16,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Other relevant: sustainable development, conservation, equitable development",
+        "evidence": "3. Rational and planned use ensures **sustainable development** and prevents over-exploitation of resources."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2025-sst-s6-q32"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "b26f82785093f315c804ae026d1813d50f9c4b859f98c5ff78511b851b2bd631",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "expanded",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "ea8350d596a2a4f6ed889abd8971b0211cabce6f2a47309b010cbf0d868bdc46",
+      "marking_sha256": "44d989397d57acd46d674f141ebda1cf628548d9ed10265ae9b69163ff69ab6f",
+      "rubric_sha256": "96ccf713ded6c9243297776951c555307328a650ddae71c778e3edf88f6a3525",
+      "answer_sha256": "d1e62a60ac26885daddcb0b158b219e3a999d8709f528726de1fb4e38b3d0c62",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6a4eccb5448896789105a3b7179a50c00c3707a698389e68fb0f55674797f4c5",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "d236746261510d5be9b2fbbc68fa4d91674e79d434d8944d61adba4aa18db399"
+    }
+  },
+  "response": {
+    "id": "gen_01MARSJP844BYVV72HA2SKKKY7",
+    "object": "chat.completion",
+    "created": 1798275963,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Deposition by rivers with Indus, Ganga, Brahmaputra valleys named\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Sandy loam to clay loam texture implies sand/silt/clay mix\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Inland particle size point not mentioned\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Coarse soils near break of slope/Duars/Chos/Terai absent\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Khadar (new) and Bangar (old) classification given\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Bangar has kankar nodules; Khadar more fertile\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Rich in potash and lime; crops listed in E0005 (phosphoric acid partly contradicted)\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Very fertile, supports intensive cultivation\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Survey and inventory of resources identified as Stage I\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Surveying, mapping, estimation via remote sensing described\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Planning structure with suitable technology and implementation\"},{\"item\":11,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Matching resource potential with national/regional plans; REVIEW: partially matches\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"India's efforts via commissions and Five-Year Plans\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Resources essential for development not stated\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Technology and quality human resources point absent\"},{\"item\":15,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Uneven distribution causing regional imbalance stated\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0016\",\"reason\":\"Other relevant: sustainable development, conservation, equitable development\"}]}]}",
+          "reasoning": "Evaluate (a) items 0-7, (b) items 8-16. Candidate chose both? They answered both (a) and (b). Rules: choice a any 5 cap 5; b stages any 3 cap 3; need any 2 cap 2. Evaluate all items.\n\n(a):\n0: deposited by rivers \u2014 E0002 mentions deposition by rivers, but not the three Himalayan systems... mentions Indus, Brahmaputra valleys. Partially \u2014 deposited by rivers, names Indus/Brahmaputra/Ganga valleys. Award? Marking objective: deposited by three Himalayan river systems. E0002 says formed by deposition of fine sediments carried by rivers; Indo-Gangetic, Brahmaputra and Indus valleys. Close enough \u2014 award.\n1: sand, silt, clay proportions \u2014 E0003 texture sandy loam to clay loam \u2014 not exactly. Not award? It's a texture statement, not proportions of sand/silt/clay. Borderline; I'd not award. Actually sandy loam to clay loam implies mixture. REVIEW? I'll not award, reason: texture stated but not proportions. Hmm, semantic equivalence \u2014 \"consists of various proportions of sand, silt and clay\" vs \"sandy loam to clay loam\" \u2014 reasonably equivalent. Award.\n2: inland bigger particles \u2014 absent. Not awarded.\n3: coarse near break of slope, Duars/Chos/Terai \u2014 absent. Not.\n4: Bangar/Khadar classification \u2014 E0006-8. Award.\n5: kankar nodules, khadar more fertile \u2014 E0007/E0008. Award.\n6: potash, lime, crops \u2014 E0004 rich in potash and lime (poor phosphates \u2014 contradicts phosphoric acid), E0005 crops. Partially. Award? Potash and lime present, crops listed. Award.\n7: fertile, intensively cultivated \u2014 E0005. Award.\nThat's 5+ (0,1,4,5,6,7 = 6). Cap 5.\n\n(b) stages:\n8: identification/inventory \u2014 E0011. Award.\n9: surveying, mapping, estimation \u2014 E0011. Award.\n10: planning structure with technology/skill/institution \u2014 E0012. Award.\n11: matching with national plans \u2014 E0012 mentions matching resource potential with developmental needs, framing regional/national plans. Partially \u2014 award? \"matching resource development plans with overall national development plans\" \u2014 E0012 says framing regional/national development plans. Borderline; award with REVIEW? I'll award.\n12: India concerted efforts \u2014 E0019. Award.\nNeed:\n13: resources essential for development \u2014 not explicitly. Not.\n14: technology and quality human resources \u2014 not. Not.\n15: uneven distribution \u2014 E0014. Award.\n16: other relevant \u2014 E0015/16/17/18. Award.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Evaluate (a) items 0-7, (b) items 8-16. Candidate chose both? They answered both (a) and (b). Rules: choice a any 5 cap 5; b stages any 3 cap 3; need any 2 cap 2. Evaluate all items.\n\n(a):\n0: deposited by rivers \u2014 E0002 mentions deposition by rivers, but not the three Himalayan systems... mentions Indus, Brahmaputra valleys. Partially \u2014 deposited by rivers, names Indus/Brahmaputra/Ganga valleys. Award? Marking objective: deposited by three Himalayan river systems. E0002 says formed by deposition of fine sediments carried by rivers; Indo-Gangetic, Brahmaputra and Indus valleys. Close enough \u2014 award.\n1: sand, silt, clay proportions \u2014 E0003 texture sandy loam to clay loam \u2014 not exactly. Not award? It's a texture statement, not proportions of sand/silt/clay. Borderline; I'd not award. Actually sandy loam to clay loam implies mixture. REVIEW? I'll not award, reason: texture stated but not proportions. Hmm, semantic equivalence \u2014 \"consists of various proportions of sand, silt and clay\" vs \"sandy loam to clay loam\" \u2014 reasonably equivalent. Award.\n2: inland bigger particles \u2014 absent. Not awarded.\n3: coarse near break of slope, Duars/Chos/Terai \u2014 absent. Not.\n4: Bangar/Khadar classification \u2014 E0006-8. Award.\n5: kankar nodules, khadar more fertile \u2014 E0007/E0008. Award.\n6: potash, lime, crops \u2014 E0004 rich in potash and lime (poor phosphates \u2014 contradicts phosphoric acid), E0005 crops. Partially. Award? Potash and lime present, crops listed. Award.\n7: fertile, intensively cultivated \u2014 E0005. Award.\nThat's 5+ (0,1,4,5,6,7 = 6). Cap 5.\n\n(b) stages:\n8: identification/inventory \u2014 E0011. Award.\n9: surveying, mapping, estimation \u2014 E0011. Award.\n10: planning structure with technology/skill/institution \u2014 E0012. Award.\n11: matching with national plans \u2014 E0012 mentions matching resource potential with developmental needs, framing regional/national plans. Partially \u2014 award? \"matching resource development plans with overall national development plans\" \u2014 E0012 says framing regional/national development plans. Borderline; award with REVIEW? I'll award.\n12: India concerted efforts \u2014 E0019. Award.\nNeed:\n13: resources essential for development \u2014 not explicitly. Not.\n14: technology and quality human resources \u2014 not. Not.\n15: uneven distribution \u2014 E0014. Award.\n16: other relevant \u2014 E0015/16/17/18. Award.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798275946836,
+                        "endTime": 1798275963541,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "440033ce65a18911888e91dde47a5972",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000441263",
+              "marketCost": "0.000441263",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000441263",
+              "inferenceCost": "0.000441263",
+              "inputInferenceCost": "0.000145275",
+              "outputInferenceCost": "0.000295988",
+              "generationId": "gen_01MARSJP844BYVV72HA2SKKKY7"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2235,
+      "completion_tokens": 1364,
+      "total_tokens": 3599,
+      "cost": 0.000441263,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 614,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000441263,
+      "gateway_cost": 0.000441263
+    },
+    "system_fingerprint": "fp_bq72u1dag9",
+    "generationId": "gen_01MARSJP844BYVV72HA2SKKKY7"
+  }
+}

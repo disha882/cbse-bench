@@ -1,0 +1,301 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-sst-s5-q8",
+    "job": "fde62e21012b27ea4cf57cc786ec863ce744464751c1b09f3d6753aa145924db",
+    "candidate": "861affee82e2c1f6233c97379f1c8961133ff2c46338a259745a2587c4cd0c5b",
+    "prompt_sha256": "64eb344cb912b9a0fba8d1aa92a322b4b7f46de5d74ea35443ae1529bbfc7dcc",
+    "request": "68154056f17b7768b07faeaf37fb0fdc10d05dfc70576aa9816b4f4f78e2396c",
+    "reserved": 5135,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q8",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "8.1",
+        "choice": "",
+        "step": "Devotion to an icon like Bharat Mata came to be seen as evidence of one\u2019s nationalism in India.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Icons inspired nationalism/collective belonging, matching devotion to icon as evidence of nationalism."
+      },
+      {
+        "step_index": 1,
+        "part": "8.1",
+        "choice": "",
+        "step": "Folk tradition in the form of songs, music and rhymes were encouraged in order to discover one\u2019s national identity and restore a sense of pride in one\u2019s past.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Folk traditions not mentioned."
+      },
+      {
+        "step_index": 2,
+        "part": "8.1",
+        "choice": "",
+        "step": "In carrying the national flag, holding it aloft, during marches became a symbol of defiance.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "National flag/defiance not mentioned."
+      },
+      {
+        "step_index": 3,
+        "part": "8.2",
+        "choice": "",
+        "step": "The British through their writings saw Indians as backward and primitive, incapable of governing themselves. In response, Indians began looking into the past to discover India\u2019s great achievements.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Counters British portrayal of Indians as backward/primitive by highlighting past achievements."
+      },
+      {
+        "step_index": 4,
+        "part": "8.2",
+        "choice": "",
+        "step": "These nationalist histories urged the readers to take pride in India\u2019s great achievements in the past and struggle to change the miserable conditions of life under British rule.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Urge to take pride and struggle not stated; 8.2 cap already met."
+      },
+      {
+        "step_index": 5,
+        "part": "8.3",
+        "choice": "",
+        "step": "Nationalist historians wrote about the glorious developments in ancient times when art and architecture, science and mathematics, religion and culture, law and philosophy, crafts and trade had flourished.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Glorious ancient past with flourishing art, science, culture etc. listed."
+      },
+      {
+        "step_index": 6,
+        "part": "8.3",
+        "choice": "",
+        "step": "This glorious time, in their view, was followed by a history of decline, when India was colonised.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Present depicted as decline and misery under British colonial rule."
+      },
+      {
+        "step_index": 7,
+        "part": "8.3",
+        "choice": "",
+        "step": "These nationalist histories urged the readers to take pride in India\u2019s great achievements in the past and struggle to change the miserable conditions of life under British rule.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Urge to struggle for change present but 8.3 cap of 2 reached."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1747,
+      "completion_tokens": 629,
+      "total_tokens": 2376,
+      "cost": 0.000250048,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 216,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250048,
+      "gateway_cost": 0.000250048
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:22:42Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Icons inspired nationalism/collective belonging, matching devotion to icon as evidence of nationalism.\",\"evidence\":\"(8.1) Icons helped to unite Indians during the freedom struggle by serving as symbols that inspired a feeling of nationalism and fostered a sense of collective belonging.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Folk traditions not mentioned.\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"National flag/defiance not mentioned.\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Counters British portrayal of Indians as backward/primitive by highlighting past achievements.\",\"evidence\":\"(8.2) Nationalists felt the need to rewrite Indian history to instill a sense of pride in the nation, countering the British portrayal of Indians as backward and primitive, and to highlight India\u2019s great achievements.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Urge to take pride and struggle not stated; 8.2 cap already met.\",\"evidence\":null},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Glorious ancient past with flourishing art, science, culture etc. listed.\",\"evidence\":\"(8.3) Nationalist histories portrayed India\u2019s past as a time of glory with flourishing art, architecture, science, mathematics, religion, culture, law, philosophy, crafts, and trade. They depicted the present as a period of decline and misery under British colonial rule, urging readers to struggle for change.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Present depicted as decline and misery under British colonial rule.\",\"evidence\":\"(8.3) Nationalist histories portrayed India\u2019s past as a time of glory with flourishing art, architecture, science, mathematics, religion, culture, law, philosophy, crafts, and trade. They depicted the present as a period of decline and misery under British colonial rule, urging readers to struggle for change.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Urge to struggle for change present but 8.3 cap of 2 reached.\",\"evidence\":\"(8.3) Nationalist histories portrayed India\u2019s past as a time of glory with flourishing art, architecture, science, mathematics, religion, culture, law, philosophy, crafts, and trade. They depicted the present as a period of decline and misery under British colonial rule, urging readers to struggle for change.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond capped answers.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q8"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "cff35e8599d0de0f282d208f5468d88aca7acb09dd374d5ced3145b7ed9a6ba8",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "e3c146b65615d64dc870c955b73b5a7429e56379bac4c4d1f5d04e2b4bef9794",
+      "answer_sha256": "1ce96dcd3010130c2abfb5c041f01a124da7259852d15a54356a69bf9091a347",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "68154056f17b7768b07faeaf37fb0fdc10d05dfc70576aa9816b4f4f78e2396c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a22eb61dc26910c5e58a9ee438d2a86ad90b6ae0c68213514bedfc98b5182eaa"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMMMSMCDXN0JH9J4VRXC4DG",
+    "object": "chat.completion",
+    "created": 1798136563,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Icons inspired nationalism/collective belonging, matching devotion to icon as evidence of nationalism.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Folk traditions not mentioned.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"National flag/defiance not mentioned.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Counters British portrayal of Indians as backward/primitive by highlighting past achievements.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Urge to take pride and struggle not stated; 8.2 cap already met.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Glorious ancient past with flourishing art, science, culture etc. listed.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Present depicted as decline and misery under British colonial rule.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Urge to struggle for change present but 8.3 cap of 2 reached.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond capped answers.\"}]}]}",
+          "reasoning": "8.1: any 1 of items 0-2. E0001 gives general nationalism via icons \u2014 closest to item 0 (devotion to icon as evidence of nationalism). Award item 0, cap 1. Items 1,2 not attempted.\n8.2: any 1 of 3-4. E0002 matches item 3 (British saw backward). Award 3, cap 1. Item 4 not needed but attempted? E0002 doesn't mention item 4 content. Mark 4 attempted false.\n8.3: any 2 of 5-7 (+8). E0003 covers 5 and 6 (and 7). Award 5 and 6, cap 2. Item 7 attempted (evidence E0003) but capped \u2014 awarded false due to cap? Cap enforced by Python; I should mark awarded true? Rules say Python enforces caps. I'll award 5,6 true; 7 attempted true, awarded false (cap). Item 8 not attempted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "8.1: any 1 of items 0-2. E0001 gives general nationalism via icons \u2014 closest to item 0 (devotion to icon as evidence of nationalism). Award item 0, cap 1. Items 1,2 not attempted.\n8.2: any 1 of 3-4. E0002 matches item 3 (British saw backward). Award 3, cap 1. Item 4 not needed but attempted? E0002 doesn't mention item 4 content. Mark 4 attempted false.\n8.3: any 2 of 5-7 (+8). E0003 covers 5 and 6 (and 7). Award 5 and 6, cap 2. Item 7 attempted (evidence E0003) but capped \u2014 awarded false due to cap? Cap enforced by Python; I should mark awarded true? Rules say Python enforces caps. I'll award 5,6 true; 7 attempted true, awarded false (cap). Item 8 not attempted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798136555209,
+                        "endTime": 1798136563694,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "9e528e965df7c926246c1a4818dc44ab",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000250048",
+              "marketCost": "0.000250048",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000250048",
+              "inferenceCost": "0.000250048",
+              "inputInferenceCost": "0.000113555",
+              "outputInferenceCost": "0.000136493",
+              "generationId": "gen_01MAMMMSMCDXN0JH9J4VRXC4DG"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1747,
+      "completion_tokens": 629,
+      "total_tokens": 2376,
+      "cost": 0.000250048,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 216,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000250048,
+      "gateway_cost": 0.000250048
+    },
+    "system_fingerprint": "fp_b9l5euf10b",
+    "generationId": "gen_01MAMMMSMCDXN0JH9J4VRXC4DG"
+  }
+}

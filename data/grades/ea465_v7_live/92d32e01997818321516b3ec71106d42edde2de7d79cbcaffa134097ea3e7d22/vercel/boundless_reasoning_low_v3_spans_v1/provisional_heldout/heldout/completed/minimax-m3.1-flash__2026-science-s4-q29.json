@@ -1,0 +1,358 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s4-q29",
+    "job": "ea70b9777c7a1aa3473483e11d3aedced52ff7524d2f18dd8c85967eb3fb3beb",
+    "candidate": "89d95a86cff343c413ab138a985f87d15f2870901f08f40266496de3784b9ffe",
+    "prompt_sha256": "efd5b2650458a0358d474053a024836bd8ee83bf7060ed65867ec18948556a9c",
+    "request": "8e41f01395b045548dcc5303b1a1419469c75a8d26fcd3b22223908368f9d86b",
+    "reserved": 5079,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q29",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(i)",
+        "choice": "a",
+        "step": "Carbon cannot form C4+ cation because removal of four electrons is energetically not possible. Carbon cannot form C4\u2212 anion because nucleus with six protons cannot hold ten electrons.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Cation: losing 4 electrons highly unstable (energetically not possible); anion: gain of 4 electrons giving 10 electrons stated. Anion reasoning differs slightly from scheme (octet vs nucleus hold) REVIEW:"
+      },
+      {
+        "step_index": 1,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "A series of compounds in which the same functional group substitutes for hydrogen in carbon chain is called a homologous series.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Defines homologous series with same functional group, successive members differ by CH2; equivalent to scheme."
+      },
+      {
+        "step_index": 2,
+        "part": "(ii)",
+        "choice": "a",
+        "step": "Because of higher molecular mass of C4H10 than C3H8 or C2H6.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Larger size/more electrons giving stronger intermolecular forces; equivalent to higher molecular mass reasoning."
+      },
+      {
+        "step_index": 3,
+        "part": "(iii)",
+        "choice": "a",
+        "step": "Ethanoic acid / acetic acid / CH3COOH is formed / $CH_3-CH_2OH \\xrightarrow{acidified K_2Cr_2O_7 + Heat} CH_3COOH$",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Ethanol oxidised to ethanoic acid (CH3COOH) shown with equations."
+      },
+      {
+        "step_index": 4,
+        "part": "(i)(I)",
+        "choice": "b",
+        "step": "Propanal",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 5,
+        "part": "(i)(II)",
+        "choice": "b",
+        "step": "Propyne",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 6,
+        "part": "(ii)(I)",
+        "choice": "b",
+        "step": "Ester group",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 7,
+        "part": "(ii)(II)",
+        "choice": "b",
+        "step": "$CH_3COOH + C_2H_5OH \\xrightarrow{conc. H_2SO_4} CH_3COOC_2H_5 + H_2O$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      },
+      {
+        "step_index": 8,
+        "part": "(iii)",
+        "choice": "b",
+        "step": "Soaps reacts with calcium and magnesium salts present in hard water to form scum (insoluble substance).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Option B not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2089,
+      "completion_tokens": 619,
+      "total_tokens": 2708,
+      "cost": 0.000270108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 194,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000270108,
+      "gateway_cost": 0.000270108
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:31:24Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Cation: losing 4 electrons highly unstable (energetically not possible); anion: gain of 4 electrons giving 10 electrons stated. Anion reasoning differs slightly from scheme (octet vs nucleus hold) REVIEW:\",\"evidence\":\"- To form **C\u2074\u207a**, it would have to lose all 4 valence electrons, leaving only 2 electrons (1s\u00b2) \u2014 highly unstable.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Defines homologous series with same functional group, successive members differ by CH2; equivalent to scheme.\",\"evidence\":\"**(ii)** **Homologous series:** A family of organic compounds having the same general formula, same functional group and similar chemical properties, in which successive members differ by one **\u2013CH\u2082\u2013** group (one carbon and two hydrogen atoms).\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Larger size/more electrons giving stronger intermolecular forces; equivalent to higher molecular mass reasoning.\",\"evidence\":\"C\u2084H\u2081\u2080 has a larger molecular size and more electrons than C\u2083H\u2088 or C\u2082H\u2086, so the **London dispersion forces (van der Waals forces)** between its molecules are stronger. More energy is therefore needed to separate the molecules, giving C\u2084H\u2081\u2080 higher melting and boiling points.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Ethanol oxidised to ethanoic acid (CH3COOH) shown with equations.\",\"evidence\":\"CH\u2083CHO + [O] \u2192 CH\u2083COOH\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Option B not attempted.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 85,
+          "end": 200,
+          "quote": "- To form **C\u2074\u207a**, it would have to lose all 4 valence electrons, leaving only 2 electrons (1s\u00b2) \u2014 highly unstable."
+        },
+        {
+          "start": 408,
+          "end": 652,
+          "quote": "**(ii)** **Homologous series:** A family of organic compounds having the same general formula, same functional group and similar chemical properties, in which successive members differ by one **\u2013CH\u2082\u2013** group (one carbon and two hydrogen atoms)."
+        },
+        {
+          "start": 654,
+          "end": 927,
+          "quote": "C\u2084H\u2081\u2080 has a larger molecular size and more electrons than C\u2083H\u2088 or C\u2082H\u2086, so the **London dispersion forces (van der Waals forces)** between its molecules are stronger. More energy is therefore needed to separate the molecules, giving C\u2084H\u2081\u2080 higher melting and boiling points."
+        },
+        {
+          "start": 1165,
+          "end": 1187,
+          "quote": "CH\u2083CHO + [O] \u2192 CH\u2083COOH"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q29"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2adb73691e3e82b82574431465a2311f95806e36a93a34971e8e2962283b3693",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "70f26111af451b08c64c00b4d80f120ff82614ef8433f896044694fd42bc25d6",
+      "answer_sha256": "6da53f86d70e1e61ace0265ec1a6735f8a2ed0fe96f90a544c2814be12dc22a7",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "8e41f01395b045548dcc5303b1a1419469c75a8d26fcd3b22223908368f9d86b",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "2c969242ff732321d96557bfd4527335d52f57664e186dd6c29f591a278547d4"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHPZ2VVS4SGAQP89ZV9G6K",
+    "object": "chat.completion",
+    "created": 1798133485,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Cation: losing 4 electrons highly unstable (energetically not possible); anion: gain of 4 electrons giving 10 electrons stated. Anion reasoning differs slightly from scheme (octet vs nucleus hold) REVIEW:\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Defines homologous series with same functional group, successive members differ by CH2; equivalent to scheme.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Larger size/more electrons giving stronger intermolecular forces; equivalent to higher molecular mass reasoning.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0010\",\"reason\":\"Ethanol oxidised to ethanoic acid (CH3COOH) shown with equations.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Option B not attempted.\"}]}]}",
+          "reasoning": "Option A chosen. Items 0-3 evaluated; 4-8 not attempted (choice b).\n\nItem 0: cation \u2014 losing 4 electrons highly unstable \u2014 matches \"energetically not possible\". Anion: gaining 4 electrons giving 10 electrons \u2014 but official reason: nucleus with 6 protons cannot hold 10 electrons. Candidate says exceeding stable octet \u2014 that's a different (incorrect-ish) reason but 10 electrons stated. Hmm, \"exceeding stable octet\" \u2014 actually gaining 4 electrons gives 10 electrons; the official reason is nucleus can't hold 10. Candidate's reason is arguably wrong (10 electrons would be Ne config, stable). But they state 10 electrons. Partial credit? Item is 2 marks combined; awarded true/false per item. I'd award true since cation reason correct and anion mentions 10 electrons; but reason differs. Flag REVIEW? I'll award with note.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Option A chosen. Items 0-3 evaluated; 4-8 not attempted (choice b).\n\nItem 0: cation \u2014 losing 4 electrons highly unstable \u2014 matches \"energetically not possible\". Anion: gaining 4 electrons giving 10 electrons \u2014 but official reason: nucleus with 6 protons cannot hold 10 electrons. Candidate says exceeding stable octet \u2014 that's a different (incorrect-ish) reason but 10 electrons stated. Hmm, \"exceeding stable octet\" \u2014 actually gaining 4 electrons gives 10 electrons; the official reason is nucleus can't hold 10. Candidate's reason is arguably wrong (10 electrons would be Ne config, stable). But they state 10 electrons. Partial credit? Item is 2 marks combined; awarded true/false per item. I'd award true since cation reason correct and anion mentions 10 electrons; but reason differs. Flag REVIEW? I'll award with note.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133480572,
+                        "endTime": 1798133485820,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "abfd1fdc75f6fb2f0261772dec3d158a",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000270108",
+              "marketCost": "0.000270108",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000270108",
+              "inferenceCost": "0.000270108",
+              "inputInferenceCost": "0.000135785",
+              "outputInferenceCost": "0.000134323",
+              "generationId": "gen_01MAMHPZ2VVS4SGAQP89ZV9G6K"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2089,
+      "completion_tokens": 619,
+      "total_tokens": 2708,
+      "cost": 0.000270108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 194,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000270108,
+      "gateway_cost": 0.000270108
+    },
+    "system_fingerprint": "fp_9yai0uzpi2",
+    "generationId": "gen_01MAMHPZ2VVS4SGAQP89ZV9G6K"
+  }
+}

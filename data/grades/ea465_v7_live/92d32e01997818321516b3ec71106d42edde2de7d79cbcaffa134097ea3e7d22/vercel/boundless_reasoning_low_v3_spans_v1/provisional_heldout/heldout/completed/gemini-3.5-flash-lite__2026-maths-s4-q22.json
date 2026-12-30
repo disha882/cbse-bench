@@ -1,0 +1,241 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-maths-s4-q22",
+    "job": "966959bd75fbc576f1d7c3e761a21304670a55069cec2f5ba065c7ba0dad60b1",
+    "candidate": "d6f0f61dba18d12825f66a450d205f37cf8d3ce8885884c1193126e74f91e843",
+    "prompt_sha256": "2a0d17593933418dcbc4d5ba71312e164fa15b33f68b8a89921892f8ac300e20",
+    "request": "14e8f2fe7ad962b1488bdf180417dcb2f5054d0cf717afee53d11675e5459b19",
+    "reserved": 5463,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s4-q22",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "\\Delta ADC \\sim \\Delta BAC",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "AA similarity of the two triangles established (CAB~CDA, equivalent to ADC~BAC)"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "\\implies \\frac{DC}{AC} = \\frac{AC}{BC}",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Correct ratio of corresponding sides, equivalent to DC/AC = AC/BC"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "\\implies AC^2 = DC \\times BC \\text{ or } CA^2 = CB \\times CD",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Cross-multiplication gives CA^2 = CB \u00d7 CD"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1253,
+      "completion_tokens": 202,
+      "total_tokens": 1455,
+      "cost": 0.000125279,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000125279,
+      "gateway_cost": 0.000125279
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T13:58:30Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"AA similarity of the two triangles established (CAB~CDA, equivalent to ADC~BAC)\",\"evidence\":\"$\\\\Delta CAB \\\\sim \\\\Delta CDA$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Correct ratio of corresponding sides, equivalent to DC/AC = AC/BC\",\"evidence\":\"$$\\\\frac{CA}{CD} = \\\\frac{CB}{CA}$$\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Cross-multiplication gives CA^2 = CB \u00d7 CD\",\"evidence\":\"$$CA^2 = CB \\\\times CD$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s4-q22"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "5fd4b0b50f8b1919a17e2c5a065bef26505959dcc4958c90bea220f1d41b92a6",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "039a178dde2c58e65a061befa27f17cfd125145d45e30329ea70c858c514b24f",
+      "answer_sha256": "d16b98b8fd1d0ec2907dcdb504eec9294cac53b477fda4e6ad62d1bbb7e4db5d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "14e8f2fe7ad962b1488bdf180417dcb2f5054d0cf717afee53d11675e5459b19",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "57d258a6a3a7c3aa2f125737aef6f11056b9a6159f457c1ba35e0ce59aadd1fd"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5H78PER4MMGC4SQ9D4NPX",
+    "object": "chat.completion",
+    "created": 1798120711,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"AA similarity of the two triangles established (CAB~CDA, equivalent to ADC~BAC)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Correct ratio of corresponding sides, equivalent to DC/AC = AC/BC\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0013\",\"reason\":\"Cross-multiplication gives CA^2 = CB \u00d7 CD\"}]}]}",
+          "reasoning": "Similarity stated (CAB~CDA vs ADC~BAC \u2014 equivalent). Ratio CA/CD = CB/CA equivalent to DC/AC = AC/BC. Award all.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Similarity stated (CAB~CDA vs ADC~BAC \u2014 equivalent). Ratio CA/CD = CB/CA equivalent to DC/AC = AC/BC. Award all.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120709432,
+                        "endTime": 1798120711202,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "d2ea0cfe8dad6e79bc63f8f0dd653b8d",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000125279",
+              "marketCost": "0.000125279",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000125279",
+              "inferenceCost": "0.000125279",
+              "inputInferenceCost": "0.000081445",
+              "outputInferenceCost": "0.000043834",
+              "generationId": "gen_01MAM5H78PER4MMGC4SQ9D4NPX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1253,
+      "completion_tokens": 202,
+      "total_tokens": 1455,
+      "cost": 0.000125279,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000125279,
+      "gateway_cost": 0.000125279
+    },
+    "system_fingerprint": "fp_90coquwutz",
+    "generationId": "gen_01MAM5H78PER4MMGC4SQ9D4NPX"
+  }
+}

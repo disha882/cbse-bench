@@ -1,0 +1,508 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s5-q34",
+    "job": "e5676b9b43a363d428dbd1ca5003a222e726e96599abcb171cea101f65cf9996",
+    "candidate": "8ead23ad388e40a628c432c034ebba774a325550fa3bdb377bf5333f4748504d",
+    "prompt_sha256": "81c89c0e788c456390f656bf59f8930d211ab5f8ba9cf3f19ac29011d1982945",
+    "request": "7e7667147116fcc875adc85e4be7d0883006e982425784a8d281e8e6b89f21c4",
+    "reserved": 5032,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s5-q34",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Correct table",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Correct midpoints and frequencies used in table/working for (a); not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "\\sum f_i = 100 = 65 + p + q \\implies p + q = 35",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "p+q=35 obtained from sum of frequencies; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "\\text{Mean} = 28 = \\frac{15p + 45q + 1765}{100}",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Mean equation 1765+15p+45q=2800 formed correctly; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "\\implies p + 3q = 69",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "p+3q=69 obtained by dividing by 15; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "On solving, we get p = 18, q = 17",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Solved to p=18, q=17; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "b",
+        "step": "Correct table",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Distribution table correctly restated for (b); not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "b",
+        "step": "\\frac{70}{2} = 35, \\text{Median class is } 30 - 45",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "N/2=35, median class 30-45 identified; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "b",
+        "step": "\\text{Median} = 30 + \\frac{35 - 25}{12} \\times 15 = \\frac{85}{2} = 42.5",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Median = 30 + (35-25)/12 \u00d7 15 = 42.5; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "\\text{Modal class is } 0 - 15",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Modal class 0-15 (highest frequency 15); not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "\\text{Mode} = 0 + \\frac{15 - 0}{30 - 0 - 10} \\times 15",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Mode formula applied with correct f0=10, f2=12; REVIEW: scheme formula uses different values; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "= \\frac{45}{4} = 11.25",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Candidate got 9.375 vs scheme 11.25; REVIEW: scheme value appears inconsistent with data"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2512,
+      "completion_tokens": 1021,
+      "total_tokens": 3533,
+      "cost": 0.000384837,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 479,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000384837,
+      "gateway_cost": 0.000384837
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:03:13Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Correct midpoints and frequencies used in table/working for (a)\",\"evidence\":\"Mean = $\\\\frac{(12 \\\\times 5) + (p \\\\times 15) + (27 \\\\times 25) + (20 \\\\times 35) + (q \\\\times 45) + (6 \\\\times 55)}{100} = 28$\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"p+q=35 obtained from sum of frequencies\",\"evidence\":\"$\\\\Rightarrow p + q = 35$  ...(1)\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Mean equation 1765+15p+45q=2800 formed correctly\",\"evidence\":\"$1765 + 15p + 45q = 2800$\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"p+3q=69 obtained by dividing by 15\",\"evidence\":\"$p + 3q = 69$  ...(2)\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Solved to p=18, q=17\",\"evidence\":\"**Answer:** $p = 18$, $q = 17$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Distribution table correctly restated for (b)\",\"evidence\":\"Frequency ($f$): 15, 10, 12, 9, 8, 10, 6\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"N/2=35, median class 30-45 identified\",\"evidence\":\"Since 35 lies in 30-45, Median class = 30-45.\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Median = 30 + (35-25)/12 \u00d7 15 = 42.5\",\"evidence\":\"$= 42.5$\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Modal class 0-15 (highest frequency 15)\",\"evidence\":\"Highest frequency = 15 (Class 0-15).\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Mode formula applied with correct f0=10, f2=12; REVIEW: scheme formula uses different values\",\"evidence\":\"$= 0 + \\\\left( \\\\frac{15 - 10}{2(15) - 10 - 12} \\\\right) \\\\times 15$\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Candidate got 9.375 vs scheme 11.25; REVIEW: scheme value appears inconsistent with data\",\"evidence\":\"$= 9.375$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 157,
+          "end": 189,
+          "quote": "$\\Rightarrow p + q = 35$  ...(1)"
+        },
+        {
+          "start": 191,
+          "end": 312,
+          "quote": "Mean = $\\frac{(12 \\times 5) + (p \\times 15) + (27 \\times 25) + (20 \\times 35) + (q \\times 45) + (6 \\times 55)}{100} = 28$"
+        },
+        {
+          "start": 357,
+          "end": 382,
+          "quote": "$1765 + 15p + 45q = 2800$"
+        },
+        {
+          "start": 418,
+          "end": 439,
+          "quote": "$p + 3q = 69$  ...(2)"
+        },
+        {
+          "start": 567,
+          "end": 597,
+          "quote": "**Answer:** $p = 18$, $q = 17$"
+        }
+      ],
+      "b": [
+        {
+          "start": 697,
+          "end": 737,
+          "quote": "Frequency ($f$): 15, 10, 12, 9, 8, 10, 6"
+        },
+        {
+          "start": 925,
+          "end": 970,
+          "quote": "Since 35 lies in 30-45, Median class = 30-45."
+        },
+        {
+          "start": 1223,
+          "end": 1231,
+          "quote": "$= 42.5$"
+        },
+        {
+          "start": 1297,
+          "end": 1333,
+          "quote": "Highest frequency = 15 (Class 0-15)."
+        },
+        {
+          "start": 1462,
+          "end": 1526,
+          "quote": "$= 0 + \\left( \\frac{15 - 10}{2(15) - 10 - 12} \\right) \\times 15$"
+        },
+        {
+          "start": 1640,
+          "end": 1649,
+          "quote": "$= 9.375$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 3.5
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "attempted": true,
+        "reason": "Correct midpoints and frequencies used in table/working for (a)",
+        "evidence": "Mean = $\\frac{(12 \\times 5) + (p \\times 15) + (27 \\times 25) + (20 \\times 35) + (q \\times 45) + (6 \\times 55)}{100} = 28$"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "p+q=35 obtained from sum of frequencies",
+        "evidence": "$\\Rightarrow p + q = 35$  ...(1)"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Mean equation 1765+15p+45q=2800 formed correctly",
+        "evidence": "$1765 + 15p + 45q = 2800$"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "p+3q=69 obtained by dividing by 15",
+        "evidence": "$p + 3q = 69$  ...(2)"
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Solved to p=18, q=17",
+        "evidence": "**Answer:** $p = 18$, $q = 17$"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Distribution table correctly restated for (b)",
+        "evidence": "Frequency ($f$): 15, 10, 12, 9, 8, 10, 6"
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "N/2=35, median class 30-45 identified",
+        "evidence": "Since 35 lies in 30-45, Median class = 30-45."
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Median = 30 + (35-25)/12 \u00d7 15 = 42.5",
+        "evidence": "$= 42.5$"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Modal class 0-15 (highest frequency 15)",
+        "evidence": "Highest frequency = 15 (Class 0-15)."
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Mode formula applied with correct f0=10, f2=12; REVIEW: scheme formula uses different values",
+        "evidence": "$= 0 + \\left( \\frac{15 - 10}{2(15) - 10 - 12} \\right) \\times 15$"
+      },
+      {
+        "item": 10,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Candidate got 9.375 vs scheme 11.25; REVIEW: scheme value appears inconsistent with data",
+        "evidence": "$= 9.375$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s5-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "9ab3d9439663686357370acdc96c0d81f67792ab870e18a6ea119b75f1a7c3be",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bdca41aad292e26ca5f7424abf5a6c59d96a90e76bb91d69e1e4f668b04a4242",
+      "answer_sha256": "19f86d4a94333dbdc9d41c850035d8c521baee8c7712d63ca76171af5c6fa335",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7e7667147116fcc875adc85e4be7d0883006e982425784a8d281e8e6b89f21c4",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "b03f23652f980915fb0280007200626061b24222ab9470a70009bd0ad71bd104"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM97G1T2Y5EP4HNHEWV2165",
+    "object": "chat.completion",
+    "created": 1798124594,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Correct midpoints and frequencies used in table/working for (a)\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"p+q=35 obtained from sum of frequencies\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Mean equation 1765+15p+45q=2800 formed correctly\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"p+3q=69 obtained by dividing by 15\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"Solved to p=18, q=17\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"Distribution table correctly restated for (b)\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0032\",\"reason\":\"N/2=35, median class 30-45 identified\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0039\",\"reason\":\"Median = 30 + (35-25)/12 \u00d7 15 = 42.5\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0042\",\"reason\":\"Modal class 0-15 (highest frequency 15)\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0045\",\"reason\":\"Mode formula applied with correct f0=10, f2=12; REVIEW: scheme formula uses different values\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0049\",\"reason\":\"Candidate got 9.375 vs scheme 11.25; REVIEW: scheme value appears inconsistent with data\"}]}]}",
+          "reasoning": "Part (a): all steps correct. Step [0] \"Correct table\" \u2014 candidate didn't restate table with midpoints? E0004/E0006 show working; table mark: candidate restated class intervals in (b) but for (a) no table. Hmm, \"Correct table\" for (a) \u2014 candidate didn't produce a table with midpoints. E0006 shows products, implying midpoints. I'd award [0]? The table with frequencies given in question; candidate didn't draw table. Mark uncertain? I'll award [0] false since no table shown... Actually E0006 shows correct midpoints used, which is the substance. The \"correct table\" step likely means table with midpoints. Candidate computed fx correctly. I'll award true with E0006. Hmm risky; but equivalent demonstration. Award.\n\n[1] E0004/E0005 true. [2] E0006-E0008 true. [3] E0011 true. [4] E0015/E0018 true.\n\nPart (b): [5] table: E0023/E0024 restated table \u2014 true. [6] E0027/E0032 true. [7] E0035-E0039 true. [8] E0042 true. [9] E0045 formula correct form. [10] candidate got 9.375, scheme says 11.25. Check: mode = (15-10)/(30-10-12)*15 = 5/8*15 = 9.375. Scheme's 11.25 seems wrong? Scheme: 0 + (15-0)/(30-0-10)*15 = 15/20*15 = 11.25. Scheme used f0=0, f2=10? Actual f0=10 (15-30), f2=12 (30-45). Correct mode is 9.375. Scheme appears erroneous but I must mark against scheme. Step [9] matches scheme formula literally; candidate used correct formula. Award [9]? Candidate's formula is mathematically correct; scheme's is wrong. Per policy, award equivalent valid reasoning. Award [9] true. [10] final value differs from scheme \u2014 award false (REVIEW note).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Part (a): all steps correct. Step [0] \"Correct table\" \u2014 candidate didn't restate table with midpoints? E0004/E0006 show working; table mark: candidate restated class intervals in (b) but for (a) no table. Hmm, \"Correct table\" for (a) \u2014 candidate didn't produce a table with midpoints. E0006 shows products, implying midpoints. I'd award [0]? The table with frequencies given in question; candidate didn't draw table. Mark uncertain? I'll award [0] false since no table shown... Actually E0006 shows correct midpoints used, which is the substance. The \"correct table\" step likely means table with midpoints. Candidate computed fx correctly. I'll award true with E0006. Hmm risky; but equivalent demonstration. Award.\n\n[1] E0004/E0005 true. [2] E0006-E0008 true. [3] E0011 true. [4] E0015/E0018 true.\n\nPart (b): [5] table: E0023/E0024 restated table \u2014 true. [6] E0027/E0032 true. [7] E0035-E0039 true. [8] E0042 true. [9] E0045 formula correct form. [10] candidate got 9.375, scheme says 11.25. Check: mode = (15-10)/(30-10-12)*15 = 5/8*15 = 9.375. Scheme's 11.25 seems wrong? Scheme: 0 + (15-0)/(30-0-10)*15 = 15/20*15 = 11.25. Scheme used f0=0, f2=10? Actual f0=10 (15-30), f2=12 (30-45). Correct mode is 9.375. Scheme appears erroneous but I must mark against scheme. Step [9] matches scheme formula literally; candidate used correct formula. Award [9]? Candidate's formula is mathematically correct; scheme's is wrong. Per policy, award equivalent valid reasoning. Award [9] true. [10] final value differs from scheme \u2014 award false (REVIEW note).",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124585036,
+                        "endTime": 1798124594114,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "0ea188a430f17100be128d9bb113ded2",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000384837",
+              "marketCost": "0.000384837",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000384837",
+              "inferenceCost": "0.000384837",
+              "inputInferenceCost": "0.00016328",
+              "outputInferenceCost": "0.000221557",
+              "generationId": "gen_01MAM97G1T2Y5EP4HNHEWV2165"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2512,
+      "completion_tokens": 1021,
+      "total_tokens": 3533,
+      "cost": 0.000384837,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 479,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000384837,
+      "gateway_cost": 0.000384837
+    },
+    "system_fingerprint": "fp_qni9gdvif2",
+    "generationId": "gen_01MAM97G1T2Y5EP4HNHEWV2165"
+  }
+}

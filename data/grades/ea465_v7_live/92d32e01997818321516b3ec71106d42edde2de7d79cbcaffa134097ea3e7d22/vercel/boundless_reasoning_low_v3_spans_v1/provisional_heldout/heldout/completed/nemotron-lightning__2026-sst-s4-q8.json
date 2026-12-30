@@ -1,0 +1,287 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "nemotron-lightning__2026-sst-s4-q8",
+    "job": "bf92b61efd44b8db5ab0e21472d322fc6db904d8b10a307c0792a9b1e937a74c",
+    "candidate": "78c985e3e0a12e7a0c14a0e8b4158d6c9fe3b04dba6d92fd6a445d2cb30d7ff4",
+    "prompt_sha256": "e6a7f1c3b5692023631202a83840c858dfb72015c2e741e85e1965f2e635688c",
+    "request": "efd4e77cb324a16317f173e5ae0e721c59f05d300fd30a3d14544e472e3fcf4f",
+    "reserved": 5184,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s4-q8",
+    "evaluated_model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "8.1",
+        "choice": "",
+        "step": "(i) The failure of the Cripps Mission created widespread discontentment in India. This led Gandhiji to launch Quit India movement calling for complete withdrawal of the British from India.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Failure of Cripps Mission created discontentment leading Gandhiji to launch Quit India Movement."
+      },
+      {
+        "step_index": 1,
+        "part": "8.2",
+        "choice": "",
+        "step": "(i) The Congress Working Committee, in its meeting in Wardha on 14 July 1942, passed the historic \u2018Quit India\u2019 resolution demanding the immediate transfer of power to Indians and quit India.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Wardha CWC resolution point not stated; AICC endorsement given but credited under item 2."
+      },
+      {
+        "step_index": 2,
+        "part": "8.2",
+        "choice": "",
+        "step": "(ii) On 8th August 1942 in Bombay, the All India Congress Committee endorsed the resolution which called for a non-violent mass struggle on the widest possible scale throughout the country. It was on this occasion that Gandhiji delivered the famous \u2018Do or Die\u2019 speech.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "AICC endorsement and 'Do or Die' call for non-violent mass struggle mentioned."
+      },
+      {
+        "step_index": 3,
+        "part": "8.2",
+        "choice": "",
+        "step": "(iii) The call for \u2018Quit India\u2019 almost brought the state machinery to a standstill in large parts of the country as people voluntarily threw themselves into the thick of the movement.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Standstill of state machinery point not mentioned."
+      },
+      {
+        "step_index": 4,
+        "part": "8.3",
+        "choice": "",
+        "step": "(i) The Quit India movement saw the active participation of many women leaders like Aruna Asaf Ali and Matangini Hazra in Bengal, Kanaklata Barua in Assam and Rama Devi in Orissa.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Names women leaders Matangini Hazra, Kanaklata Barua, Rama Devi as active participants."
+      },
+      {
+        "step_index": 5,
+        "part": "8.3",
+        "choice": "",
+        "step": "(ii) They participated in large numbers in hartals, and demonstrations and processions accompanied by national songs and slogans.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Participation in hartals/demonstrations point not mentioned."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1858,
+      "completion_tokens": 521,
+      "total_tokens": 2379,
+      "cost": 0.000233827,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 167,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000233827,
+      "gateway_cost": 0.000233827
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T18:52:43Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Failure of Cripps Mission created discontentment leading Gandhiji to launch Quit India Movement.\",\"evidence\":\"8.1 The failure of the Cripps Mission and the effects of World War II created widespread discontentment, which led Gandhiji to launch the Quit India Movement demanding immediate British withdrawal.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Wardha CWC resolution point not stated; AICC endorsement given but credited under item 2.\",\"evidence\":\"8.2 It was historic because it called for immediate transfer of power to Indians, was endorsed by the All India Congress Committee, and featured Gandhiji\u2019s iconic \u2018Do or Die\u2019 call for a non-violent mass struggle on the widest scale.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"AICC endorsement and 'Do or Die' call for non-violent mass struggle mentioned.\",\"evidence\":\"8.2 It was historic because it called for immediate transfer of power to Indians, was endorsed by the All India Congress Committee, and featured Gandhiji\u2019s iconic \u2018Do or Die\u2019 call for a non-violent mass struggle on the widest scale.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Standstill of state machinery point not mentioned.\",\"evidence\":null},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Names women leaders Matangini Hazra, Kanaklata Barua, Rama Devi as active participants.\",\"evidence\":\"8.3 Women such as Matangini Hazra, Kanaklata Barua and Rama Devi actively participated, bringing thousands of ordinary people into the movement and making it truly inclusive across regions and social groups.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Participation in hartals/demonstrations point not mentioned.\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: women made movement inclusive across regions and social groups.\",\"evidence\":\"8.3 Women such as Matangini Hazra, Kanaklata Barua and Rama Devi actively participated, bringing thousands of ordinary people into the movement and making it truly inclusive across regions and social groups.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q8"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "03c820a03c8a093639724e6d6e217da8ff6fe76e2735094c0a542f107149f58c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "nemotron-lightning",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a0a2dfc1f5b0a3effbb4766f0fc0a7dffe3824d52a1e62bad40f435bae6021cf",
+      "answer_sha256": "0907a9fb5668aae54484feae863d8455035df0c11e69e9755a52ae3f667b6c82",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "efd4e77cb324a16317f173e5ae0e721c59f05d300fd30a3d14544e472e3fcf4f",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "0b4bc8e7ab4813187797bcd140150270a014cddf99609a3c779cdf14bca40bb7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMPBQBR3D1PN6D2CRD9KQZX",
+    "object": "chat.completion",
+    "created": 1798138364,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0001\",\"reason\":\"Failure of Cripps Mission created discontentment leading Gandhiji to launch Quit India Movement.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Wardha CWC resolution point not stated; AICC endorsement given but credited under item 2.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"AICC endorsement and 'Do or Die' call for non-violent mass struggle mentioned.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Standstill of state machinery point not mentioned.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Names women leaders Matangini Hazra, Kanaklata Barua, Rama Devi as active participants.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Participation in hartals/demonstrations point not mentioned.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Other relevant: women made movement inclusive across regions and social groups.\"}]}]}",
+          "reasoning": "8.1: E0001 matches. 8.2: E0002 covers AICC endorsement, Do or Die \u2014 matches item 1 or 2; award one (cap 1). Item 1 (Wardha resolution) not stated; item 2 covered. Award item 2. 8.3: E0003 covers item 4 (women leaders). Item 5 (hartals) not really. Cap 2, any 2 \u2014 only one point present, so award item 4 only. Item 6 other relevant: E0003 \"bringing thousands of ordinary people... inclusive\" \u2014 arguably other relevant; but cap? Rules don't cap other. Could award item 6? It's a distinct point about inclusivity. I'll award item 6 with E0003.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "8.1: E0001 matches. 8.2: E0002 covers AICC endorsement, Do or Die \u2014 matches item 1 or 2; award one (cap 1). Item 1 (Wardha resolution) not stated; item 2 covered. Award item 2. 8.3: E0003 covers item 4 (women leaders). Item 5 (hartals) not really. Cap 2, any 2 \u2014 only one point present, so award item 4 only. Item 6 other relevant: E0003 \"bringing thousands of ordinary people... inclusive\" \u2014 arguably other relevant; but cap? Rules don't cap other. Could award item 6? It's a distinct point about inclusivity. I'll award item 6 with E0003.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798138355095,
+                        "endTime": 1798138364150,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "ce3edf3b82e4daf495a903055379d502",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000233827",
+              "marketCost": "0.000233827",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000233827",
+              "inferenceCost": "0.000233827",
+              "inputInferenceCost": "0.00012077",
+              "outputInferenceCost": "0.000113057",
+              "generationId": "gen_01MAMPBQBR3D1PN6D2CRD9KQZX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1858,
+      "completion_tokens": 521,
+      "total_tokens": 2379,
+      "cost": 0.000233827,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 167,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000233827,
+      "gateway_cost": 0.000233827
+    },
+    "system_fingerprint": "fp_5cpbah2fwf",
+    "generationId": "gen_01MAMPBQBR3D1PN6D2CRD9KQZX"
+  }
+}

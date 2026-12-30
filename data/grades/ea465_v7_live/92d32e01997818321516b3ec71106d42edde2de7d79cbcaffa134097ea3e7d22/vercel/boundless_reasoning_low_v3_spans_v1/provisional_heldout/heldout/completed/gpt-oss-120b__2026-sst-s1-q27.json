@@ -1,0 +1,603 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gpt-oss-120b__2026-sst-s1-q27",
+    "job": "4d27ca060a024a0ec83e20302dfd9bed667d985aa1a409282555af1afd5dd0b3",
+    "candidate": "f2332dcc27e2f70aab7c687a94589092298d7a50d23890400b6806656c5844e4",
+    "prompt_sha256": "d5af92ceed86191693aaab91e302c624bc6ef5e8ce8e8eb3ac1a554ccd18849a",
+    "request": "5d6f6e483b0000a632696d851f6025811b0e32574f697a2584f176f8fb78c838",
+    "reserved": 5595,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s1-q27",
+    "evaluated_model_id": "openai/gpt-oss-120b",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Democracy ensures that citizens have the power to elect their representatives and control the rulers through participation in elections.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Elections/vote out mentioned but no explicit point that citizens elect representatives and control rulers; REVIEW: borderline"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "A basic outcome of democracy is that the government is accountable to the citizens.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Representatives answerable to the people for actions and policies; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Citizens can question decisions and procedures are followed before decisions are made.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Citizens can demand explanations and question authority; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "a",
+        "step": "Democratic governments aim to be responsive to the needs and expectations of the people.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Government policies reflect needs and grievances of populace; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "a",
+        "step": "Citizens have the right and means to examine how decisions are taken, ensuring that government actions are transparent.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Checking authority via institutions stated but transparency/right to examine decisions not explicit"
+      },
+      {
+        "step_index": 5,
+        "part": "",
+        "choice": "a",
+        "step": "Democracy develops institutions and processes that allow citizens to participate in decision-making.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Freedom enables participation in public life and contestation of power; not counted by enforced rule"
+      },
+      {
+        "step_index": 6,
+        "part": "",
+        "choice": "a",
+        "step": "Democracy is considered a legitimate government because it is people\u2019s own government, chosen by them.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Legitimacy derived from free, fair elections, i.e., people's own government; not counted by enforced rule"
+      },
+      {
+        "step_index": 7,
+        "part": "",
+        "choice": "a",
+        "step": "Practices such as free and fair elections, open public debate, and citizens\u2019 right to information strengthen the accountability, responsiveness and legitimacy of the government.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Free and fair elections and constitutional norms strengthen legitimacy/accountability; not counted by enforced rule"
+      },
+      {
+        "step_index": 8,
+        "part": "",
+        "choice": "b",
+        "step": "Democracy promotes dignity and freedom of the individual.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Dignity of citizens as core democratic value; freedom in E0009; not counted by enforced rule"
+      },
+      {
+        "step_index": 9,
+        "part": "",
+        "choice": "b",
+        "step": "The passion for respect and freedom are the basis of democracy.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Dignity forms the moral basis of democratic values; not counted by enforced rule"
+      },
+      {
+        "step_index": 10,
+        "part": "",
+        "choice": "b",
+        "step": "Respect to and equal treatment of women are necessary ingredients of a democratic society.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Non-discrimination irrespective of gender; REVIEW: women's equal treatment only implicit; not counted by enforced rule"
+      },
+      {
+        "step_index": 11,
+        "part": "",
+        "choice": "b",
+        "step": "Democracy in India has strengthened the claims of the disadvantaged and discriminated castes for equal status and equal opportunity.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Claims of disadvantaged/discriminated castes not discussed"
+      },
+      {
+        "step_index": 12,
+        "part": "",
+        "choice": "b",
+        "step": "It makes ordinary citizens value their democratic rights.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Civil-political liberties including right to vote valued by citizens; not counted by enforced rule"
+      },
+      {
+        "step_index": 13,
+        "part": "",
+        "choice": "b",
+        "step": "It transforms people from the status of a subject into that of a citizen.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Subject-to-citizen transformation not mentioned"
+      },
+      {
+        "step_index": 14,
+        "part": "",
+        "choice": "b",
+        "step": "It provides a method to resolve conflict.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Method to resolve conflict not mentioned"
+      },
+      {
+        "step_index": 15,
+        "part": "",
+        "choice": "b",
+        "step": "It promotes equality among citizens.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equal rights and non-discrimination promote equality among citizens; not counted by enforced rule"
+      },
+      {
+        "step_index": 16,
+        "part": "",
+        "choice": "b",
+        "step": "Democracy guarantees rights of citizens.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Civil-political liberties/rights of citizens guaranteed; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 2134,
+      "completion_tokens": 1285,
+      "total_tokens": 3419,
+      "cost": 0.000417555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 487,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000417555,
+      "gateway_cost": 0.000417555
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T15:45:16Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Elections/vote out mentioned but no explicit point that citizens elect representatives and control rulers; REVIEW: borderline\",\"evidence\":\"| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Representatives answerable to the people for actions and policies\",\"evidence\":\"| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Citizens can demand explanations and question authority\",\"evidence\":\"| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Government policies reflect needs and grievances of populace\",\"evidence\":\"| **Responsiveness** | Government policies and services reflect the needs, aspirations and grievances of the populace. | Guarantees that the state reacts to public opinion, thereby maintaining public trust and preventing alienation. |\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Checking authority via institutions stated but transparency/right to examine decisions not explicit\",\"evidence\":\"| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Freedom enables participation in public life and contestation of power\",\"evidence\":\"| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Legitimacy derived from free, fair elections, i.e., people's own government\",\"evidence\":\"| **Legitimacy** | The right of the government to rule is accepted by the majority because it is derived from free, fair elections and adherence to constitutional norms. | Provides moral and legal sanction for state actions; without legitimacy, even accountable and responsive governments face resistance and instability. |\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Free and fair elections and constitutional norms strengthen legitimacy/accountability\",\"evidence\":\"| **Legitimacy** | The right of the government to rule is accepted by the majority because it is derived from free, fair elections and adherence to constitutional norms. | Provides moral and legal sanction for state actions; without legitimacy, even accountable and responsive governments face resistance and instability. |\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Dignity of citizens as core democratic value; freedom in E0009\",\"evidence\":\"| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Dignity forms the moral basis of democratic values\",\"evidence\":\"| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Non-discrimination irrespective of gender; REVIEW: women's equal treatment only implicit\",\"evidence\":\"| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Claims of disadvantaged/discriminated castes not discussed\",\"evidence\":null},{\"item\":12,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Civil-political liberties including right to vote valued by citizens\",\"evidence\":\"| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Subject-to-citizen transformation not mentioned\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Method to resolve conflict not mentioned\",\"evidence\":null},{\"item\":15,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equal rights and non-discrimination promote equality among citizens\",\"evidence\":\"| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Civil-political liberties/rights of citizens guaranteed\",\"evidence\":\"| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Cap of five already reached for choice b; no additional point needed\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 575,
+          "end": 881,
+          "quote": "| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |"
+        },
+        {
+          "start": 882,
+          "end": 1116,
+          "quote": "| **Responsiveness** | Government policies and services reflect the needs, aspirations and grievances of the populace. | Guarantees that the state reacts to public opinion, thereby maintaining public trust and preventing alienation. |"
+        },
+        {
+          "start": 1117,
+          "end": 1440,
+          "quote": "| **Legitimacy** | The right of the government to rule is accepted by the majority because it is derived from free, fair elections and adherence to constitutional norms. | Provides moral and legal sanction for state actions; without legitimacy, even accountable and responsive governments face resistance and instability. |"
+        },
+        {
+          "start": 1681,
+          "end": 1937,
+          "quote": "| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |"
+        }
+      ],
+      "b": [
+        {
+          "start": 1441,
+          "end": 1680,
+          "quote": "| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |"
+        },
+        {
+          "start": 1681,
+          "end": 1937,
+          "quote": "| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "ambiguous",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "overlapping_evidence",
+    "alternative_scores": {
+      "a": 5.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Elections/vote out mentioned but no explicit point that citizens elect representatives and control rulers; REVIEW: borderline",
+        "evidence": "| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Representatives answerable to the people for actions and policies",
+        "evidence": "| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |"
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Citizens can demand explanations and question authority",
+        "evidence": "| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |"
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Government policies reflect needs and grievances of populace",
+        "evidence": "| **Responsiveness** | Government policies and services reflect the needs, aspirations and grievances of the populace. | Guarantees that the state reacts to public opinion, thereby maintaining public trust and preventing alienation. |"
+      },
+      {
+        "item": 4,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Checking authority via institutions stated but transparency/right to examine decisions not explicit",
+        "evidence": "| **Accountability** | Elected representatives are answerable to the people for their actions, policies and use of public resources. | Ensures that power is not arbitrary; citizens can demand explanations, vote out ineffective leaders, and use institutions (parliament, courts, media) to check authority. |"
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Freedom enables participation in public life and contestation of power",
+        "evidence": "| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |"
+      },
+      {
+        "item": 6,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Legitimacy derived from free, fair elections, i.e., people's own government",
+        "evidence": "| **Legitimacy** | The right of the government to rule is accepted by the majority because it is derived from free, fair elections and adherence to constitutional norms. | Provides moral and legal sanction for state actions; without legitimacy, even accountable and responsive governments face resistance and instability. |"
+      },
+      {
+        "item": 7,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Free and fair elections and constitutional norms strengthen legitimacy/accountability",
+        "evidence": "| **Legitimacy** | The right of the government to rule is accepted by the majority because it is derived from free, fair elections and adherence to constitutional norms. | Provides moral and legal sanction for state actions; without legitimacy, even accountable and responsive governments face resistance and instability. |"
+      },
+      {
+        "item": 8,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Dignity of citizens as core democratic value; freedom in E0009",
+        "evidence": "| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |"
+      },
+      {
+        "item": 9,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Dignity forms the moral basis of democratic values",
+        "evidence": "| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |"
+      },
+      {
+        "item": 10,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Non-discrimination irrespective of gender; REVIEW: women's equal treatment only implicit",
+        "evidence": "| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |"
+      },
+      {
+        "item": 11,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Claims of disadvantaged/discriminated castes not discussed",
+        "evidence": null
+      },
+      {
+        "item": 12,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Civil-political liberties including right to vote valued by citizens",
+        "evidence": "| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |"
+      },
+      {
+        "item": 13,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Subject-to-citizen transformation not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 14,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Method to resolve conflict not mentioned",
+        "evidence": null
+      },
+      {
+        "item": 15,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Equal rights and non-discrimination promote equality among citizens",
+        "evidence": "| **Dignity of citizens** | Recognition of each individual\u2019s inherent worth, irrespective of caste, creed, gender or economic status. | Forms the moral basis for equal rights, non\u2011discrimination and social justice\u2014core democratic values. |"
+      },
+      {
+        "item": 16,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Civil-political liberties/rights of citizens guaranteed",
+        "evidence": "| **Freedom of citizens** | Civil\u2011political liberties such as freedom of speech, assembly, association and the right to vote. | Enables participation in public life, dissent, and the contestation of power, which are indispensable for a vibrant democracy. |"
+      },
+      {
+        "item": 17,
+        "awarded": false,
+        "attempted": false,
+        "reason": "Cap of five already reached for choice b; no additional point needed",
+        "evidence": null
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s1-q27"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3dea3e06d058525940c3e44e6c74d7f1fc74e8225907b0b416ba6d812008c68c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gpt-oss-120b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "be2563dc8e3ba41042a2b4e9ee770676d34b41f2ed8fe8fc84fb0db6a4655fd0",
+      "answer_sha256": "51862acad8cab53ae07740de476a711a08b1021706c3e57148db92df74570b93",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "5d6f6e483b0000a632696d851f6025811b0e32574f697a2584f176f8fb78c838",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "1054eb076b683b606922dae26918f2c078f64ac10571d3d92222abccb134222d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMBMDCS5SZGMMHDKWE43C0F",
+    "object": "chat.completion",
+    "created": 1798127117,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Elections/vote out mentioned but no explicit point that citizens elect representatives and control rulers; REVIEW: borderline\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Representatives answerable to the people for actions and policies\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Citizens can demand explanations and question authority\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Government policies reflect needs and grievances of populace\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Checking authority via institutions stated but transparency/right to examine decisions not explicit\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Freedom enables participation in public life and contestation of power\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Legitimacy derived from free, fair elections, i.e., people's own government\"},{\"item\":7,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Free and fair elections and constitutional norms strengthen legitimacy/accountability\"},{\"item\":8,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Dignity of citizens as core democratic value; freedom in E0009\"},{\"item\":9,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Dignity forms the moral basis of democratic values\"},{\"item\":10,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Non-discrimination irrespective of gender; REVIEW: women's equal treatment only implicit\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Claims of disadvantaged/discriminated castes not discussed\"},{\"item\":12,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Civil-political liberties including right to vote valued by citizens\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Subject-to-citizen transformation not mentioned\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Method to resolve conflict not mentioned\"},{\"item\":15,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Equal rights and non-discrimination promote equality among citizens\"},{\"item\":16,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Civil-political liberties/rights of citizens guaranteed\"},{\"item\":17,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Cap of five already reached for choice b; no additional point needed\"}]}]}",
+          "reasoning": "Candidate covers both branches. Evaluate items 0-8 (a) and 8-17 (b). Cap 5 each.\n\n(a): E0005 accountability answerable \u2192 item1. E0005 citizens can demand explanations, vote out \u2192 item2? Item2: citizens can question decisions and procedures followed \u2014 E0005 \"citizens can demand explanations\" yes. Item3 responsiveness \u2192 E0006. Item4 transparency/right to examine decisions \u2192 E0005 \"use institutions to check authority\"? Not clearly transparency. Item6 legitimacy people's own government \u2192 E0007 \"derived from free, fair elections\" \u2014 legitimacy accepted by majority; close to item6? Item6 says legitimacy because people's own government chosen by them \u2014 E0007 says right to rule accepted because derived from free fair elections \u2014 equivalent. Item0 electing representatives \u2192 E0005 \"vote out ineffective leaders\" implies elections; weak. Item7 free and fair elections etc. \u2192 E0007 mentions free fair elections, E0009 right to vote. Award item7? It's about practices strengthening accountability/responsiveness/legitimacy \u2014 E0007 covers. Item5 institutions for participation \u2192 E0005 institutions (parliament, courts, media) to check authority \u2014 that's checking, not decision-making participation. E0009 \"enables participation in public life\" \u2014 participation yes. Award item5 via E0009? That's under dignity/freedom branch but content matches. Hmm, spans are mixed. I'll award item5 via E0009.\n\nAward a: items 1,2,3,6,7 \u2192 5 points. Item0 maybe also but cap 5. Item4 not clearly.\n\n(b): item8 dignity and freedom \u2192 E0008/E0009. item9 passion for respect and freedom basis \u2192 E0008 moral basis. item10 women equal treatment \u2192 E0008 \"irrespective of caste, creed, gender\" \u2014 partial, mentions gender non-discrimination; award? \"Respect to and equal treatment of women\" \u2014 E0008 covers gender non-discrimination; award REVIEW maybe. I'll award. item12 value democratic rights \u2192 E0009 liberties. item16 guarantees rights \u2192 E0009. item15 equality among citizens \u2192 E0008 \"equal rights\". That's 5: 8,9,10,15,16.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Candidate covers both branches. Evaluate items 0-8 (a) and 8-17 (b). Cap 5 each.\n\n(a): E0005 accountability answerable \u2192 item1. E0005 citizens can demand explanations, vote out \u2192 item2? Item2: citizens can question decisions and procedures followed \u2014 E0005 \"citizens can demand explanations\" yes. Item3 responsiveness \u2192 E0006. Item4 transparency/right to examine decisions \u2192 E0005 \"use institutions to check authority\"? Not clearly transparency. Item6 legitimacy people's own government \u2192 E0007 \"derived from free, fair elections\" \u2014 legitimacy accepted by majority; close to item6? Item6 says legitimacy because people's own government chosen by them \u2014 E0007 says right to rule accepted because derived from free fair elections \u2014 equivalent. Item0 electing representatives \u2192 E0005 \"vote out ineffective leaders\" implies elections; weak. Item7 free and fair elections etc. \u2192 E0007 mentions free fair elections, E0009 right to vote. Award item7? It's about practices strengthening accountability/responsiveness/legitimacy \u2014 E0007 covers. Item5 institutions for participation \u2192 E0005 institutions (parliament, courts, media) to check authority \u2014 that's checking, not decision-making participation. E0009 \"enables participation in public life\" \u2014 participation yes. Award item5 via E0009? That's under dignity/freedom branch but content matches. Hmm, spans are mixed. I'll award item5 via E0009.\n\nAward a: items 1,2,3,6,7 \u2192 5 points. Item0 maybe also but cap 5. Item4 not clearly.\n\n(b): item8 dignity and freedom \u2192 E0008/E0009. item9 passion for respect and freedom basis \u2192 E0008 moral basis. item10 women equal treatment \u2192 E0008 \"irrespective of caste, creed, gender\" \u2014 partial, mentions gender non-discrimination; award? \"Respect to and equal treatment of women\" \u2014 E0008 covers gender non-discrimination; award REVIEW maybe. I'll award. item12 value democratic rights \u2192 E0009 liberties. item16 guarantees rights \u2192 E0009. item15 equality among citizens \u2192 E0008 \"equal rights\". That's 5: 8,9,10,15,16.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798127105463,
+                        "endTime": 1798127117239,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "07fc0d9910ac9a6738d376ae67af8a05",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000417555",
+              "marketCost": "0.000417555",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000417555",
+              "inferenceCost": "0.000417555",
+              "inputInferenceCost": "0.00013871",
+              "outputInferenceCost": "0.000278845",
+              "generationId": "gen_01MAMBMDCS5SZGMMHDKWE43C0F"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2134,
+      "completion_tokens": 1285,
+      "total_tokens": 3419,
+      "cost": 0.000417555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 487,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000417555,
+      "gateway_cost": 0.000417555
+    },
+    "system_fingerprint": "fp_uq5ysbaq01",
+    "generationId": "gen_01MAMBMDCS5SZGMMHDKWE43C0F"
+  }
+}

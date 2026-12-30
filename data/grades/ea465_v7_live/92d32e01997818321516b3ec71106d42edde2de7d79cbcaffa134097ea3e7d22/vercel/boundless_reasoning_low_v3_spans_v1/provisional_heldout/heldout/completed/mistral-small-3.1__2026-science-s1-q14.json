@@ -1,0 +1,277 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "mistral-small-3.1__2026-science-s1-q14",
+    "job": "4dc12a053f7efb339aa509a85f1104162cf3222c1db6bd7aef15f781ec5e5ab2",
+    "candidate": "12ab0a467bcc0e5d7460e81cde39cc6614286cc416700393072da342e7818da5",
+    "prompt_sha256": "b1c07f5040d3cedca0fa5b63518dd55fc6713f862e3ec558fd42b778b0ff836e",
+    "request": "9cfad6677857f2bf0834ff5984b926215952cb83180a04d1cae3fabde39a9564",
+    "reserved": 5881,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s1-q14",
+    "evaluated_model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "a",
+        "choice": "",
+        "step": "Nephron: Filtration/Structural/Functional unit of the kidney. / Filters nitrogenous wastes from the blood.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Nephron described as kidney part functioning in filtration/excretion"
+      },
+      {
+        "step_index": 1,
+        "part": "a",
+        "choice": "",
+        "step": "Neuron: Structural/Functional unit of the nervous system. / Transmits information from one part of the body to another.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.0,
+        "reason": "Neuron as basic unit of nervous system transmitting impulses; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "b",
+        "choice": "",
+        "step": "Sensory Nerve: Carries impulse from receptors to CNS/ Brain and Spinal cord.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sensory nerve carries impulses from receptors to CNS"
+      },
+      {
+        "step_index": 3,
+        "part": "b",
+        "choice": "",
+        "step": "Motor Nerve: Carries impulse from CNS/Brain and Spinal cord to the motor area/ effector organ.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.0,
+        "reason": "Motor nerve carries impulses from CNS to effectors; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "c",
+        "choice": "",
+        "step": "Consumers: Organisms that feed on producers and other consumers. / Transfer energy through the food chain.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Consumers feed on other organisms; energy transfer via food chains"
+      },
+      {
+        "step_index": 5,
+        "part": "c",
+        "choice": "",
+        "step": "Decomposers: Organisms that breakdown dead organic matter into simpler inorganic substances. / Recycle nutrients back into the environment.",
+        "marks": 0.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.0,
+        "reason": "Decomposers break down dead organisms, recycle nutrients; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1641,
+      "completion_tokens": 314,
+      "total_tokens": 1955,
+      "cost": 0.000174803,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000174803,
+      "gateway_cost": 0.000174803
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T11:45:49Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Nephron described as kidney part functioning in filtration/excretion\",\"evidence\":\"- Functions in filtration, reabsorption, secretion, and excretion of substances to form urine.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Neuron as basic unit of nervous system transmitting impulses\",\"evidence\":\"- Basic unit of the nervous system.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sensory nerve carries impulses from receptors to CNS\",\"evidence\":\"- Carries impulses from receptors to the central nervous system (CNS).\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Motor nerve carries impulses from CNS to effectors\",\"evidence\":\"- Carries impulses from the CNS to effectors (muscles and glands).\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Consumers feed on other organisms; energy transfer via food chains\",\"evidence\":\"- Organisms that obtain energy by feeding on other organisms.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Decomposers break down dead organisms, recycle nutrients\",\"evidence\":\"- Organisms that break down dead or decaying organisms and waste materials.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"reason\":\"No extra point needed; all scheme points covered\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s1-q14"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "6976a6ab0ae8967f8eafdc3a8decc9ea7433cf611b3a7b55f0c3ca04831f57db",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "mistral-small-3.1",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "a83e0d15b3715503f07b9f0913911f22d250e1305a6076411e17ed7fd6899b93",
+      "answer_sha256": "d47325521be80e95ccd8e19c8c4ec47cb80b1c389e386a24de672fec4be4082e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "9cfad6677857f2bf0834ff5984b926215952cb83180a04d1cae3fabde39a9564",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "3b805aa6fcd3e58bb9fb8dbd7f076fb85c18d209e5950ca7682e66e6083b95fc"
+    }
+  },
+  "response": {
+    "id": "gen_01MAKXY7KB442B3KTE5T567XAE",
+    "object": "chat.completion",
+    "created": 1798112749,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Nephron described as kidney part functioning in filtration/excretion\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Neuron as basic unit of nervous system transmitting impulses\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0012\",\"reason\":\"Sensory nerve carries impulses from receptors to CNS\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Motor nerve carries impulses from CNS to effectors\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0019\",\"reason\":\"Consumers feed on other organisms; energy transfer via food chains\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0023\",\"reason\":\"Decomposers break down dead organisms, recycle nutrients\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":null,\"evidence_id\":null,\"reason\":\"No extra point needed; all scheme points covered\"}]}]}",
+          "reasoning": "All correct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All correct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798112747139,
+                        "endTime": 1798112749783,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "26a260c3bdcdec2dd15b054793a11bcb",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000174803",
+              "marketCost": "0.000174803",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000174803",
+              "inferenceCost": "0.000174803",
+              "inputInferenceCost": "0.000106665",
+              "outputInferenceCost": "0.000068138",
+              "generationId": "gen_01MAKXY7KB442B3KTE5T567XAE"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1641,
+      "completion_tokens": 314,
+      "total_tokens": 1955,
+      "cost": 0.000174803,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000174803,
+      "gateway_cost": 0.000174803
+    },
+    "system_fingerprint": "fp_uu5xm0ttm5",
+    "generationId": "gen_01MAKXY7KB442B3KTE5T567XAE"
+  }
+}

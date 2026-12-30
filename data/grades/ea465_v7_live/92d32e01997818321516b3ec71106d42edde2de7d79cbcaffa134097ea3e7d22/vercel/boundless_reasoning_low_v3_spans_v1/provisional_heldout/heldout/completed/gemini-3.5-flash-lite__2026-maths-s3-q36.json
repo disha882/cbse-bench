@@ -1,0 +1,375 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-maths-s3-q36",
+    "job": "8f79a306e5400b840502118dd5f151c285e69d66a59a89f75ce5dcd84b16719d",
+    "candidate": "694708150ad1562a99a23889fa4cb2412a5417cdc7f32186d91433baf09784ac",
+    "prompt_sha256": "3ad35eb5748e68be4ae1ae01065c4b6595def37fdcfa4a0a815e978ddeaf418e",
+    "request": "040b5bdb0a9a9f2c6423746bae4288e4fd1e73aaf87c3e15ac85f6c589359cd7",
+    "reserved": 5771,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-maths-s3-q36",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "i",
+        "choice": "",
+        "step": "p(1) = \u2013(1)^2 + 2(1) + 8 = 9. Height of the arch is 9 feet.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Vertex method gives p(1)=9, equivalent working shown"
+      },
+      {
+        "step_index": 1,
+        "part": "ii",
+        "choice": "a",
+        "step": "p(x) = \u2013x^2 + 2x + 8 = \u2013(x \u2013 4)(x + 2). Zeroes are \u2013 2 and 4.",
+        "marks": 1.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.5,
+        "reason": "Factorisation (x-4)(x+2)=0, zeroes 4 and -2 correct; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "ii",
+        "choice": "a",
+        "step": "Points B and A on the graph represent the zeroes.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Zeroes stated but graph points A/B not identified; REVIEW: possible equivalent credit"
+      },
+      {
+        "step_index": 3,
+        "part": "ii",
+        "choice": "b",
+        "step": "Zeroes are \u2013 2 and 4. Coordinates of point A and B are (4, 0) and (\u2013 2, 0).",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Coordinates (4,0),(-2,0) not explicitly stated; REVIEW:"
+      },
+      {
+        "step_index": 4,
+        "part": "ii",
+        "choice": "b",
+        "step": "Span of the arch AB = 4 + 2 = 6 feet.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Span = |4-(-2)| = 6 units, valid alternative method; not counted by enforced rule"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "",
+        "step": "p(0) = \u2013(0)^2 + 2(0) + 8 = 8. Intersects y-axis at (0, 8).",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "p(0)=8, intersection (0,8) correct"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1801,
+      "completion_tokens": 534,
+      "total_tokens": 2335,
+      "cost": 0.000232943,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 229,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000232943,
+      "gateway_cost": 0.000232943
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T13:57:52Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Vertex method gives p(1)=9, equivalent working shown\",\"evidence\":\"Height of the arch = $p(1) = -(1)^2 + 2(1) + 8 = -1 + 2 + 8 = 9$ units.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"reason\":\"Factorisation (x-4)(x+2)=0, zeroes 4 and -2 correct\",\"evidence\":\"$(x - 4)(x + 2) = 0$\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Zeroes stated but graph points A/B not identified; REVIEW: possible equivalent credit\",\"evidence\":\"Zeroes are $4$ and $-2$.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Coordinates (4,0),(-2,0) not explicitly stated; REVIEW:\",\"evidence\":\"From part (ii)(a), the zeroes are $4$ and $-2$.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Span = |4-(-2)| = 6 units, valid alternative method\",\"evidence\":\"Span = $|4 - (-2)| = 6$ units.\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"p(0)=8, intersection (0,8) correct\",\"evidence\":\"$p(0) = -(0)^2 + 2(0) + 8 = 8$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 501,
+          "end": 521,
+          "quote": "$(x - 4)(x + 2) = 0$"
+        },
+        {
+          "start": 542,
+          "end": 566,
+          "quote": "Zeroes are $4$ and $-2$."
+        }
+      ],
+      "b": [
+        {
+          "start": 683,
+          "end": 730,
+          "quote": "From part (ii)(a), the zeroes are $4$ and $-2$."
+        },
+        {
+          "start": 731,
+          "end": 761,
+          "quote": "Span = $|4 - (-2)| = 6$ units."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [
+      0,
+      5
+    ],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 1.5,
+      "b": 1.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 2.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Vertex method gives p(1)=9, equivalent working shown",
+        "evidence": "Height of the arch = $p(1) = -(1)^2 + 2(1) + 8 = -1 + 2 + 8 = 9$ units."
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.5,
+        "attempted": true,
+        "reason": "Factorisation (x-4)(x+2)=0, zeroes 4 and -2 correct",
+        "evidence": "$(x - 4)(x + 2) = 0$"
+      },
+      {
+        "item": 2,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Zeroes stated but graph points A/B not identified; REVIEW: possible equivalent credit",
+        "evidence": "Zeroes are $4$ and $-2$."
+      },
+      {
+        "item": 3,
+        "awarded": false,
+        "attempted": true,
+        "reason": "Coordinates (4,0),(-2,0) not explicitly stated; REVIEW:",
+        "evidence": "From part (ii)(a), the zeroes are $4$ and $-2$."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Span = |4-(-2)| = 6 units, valid alternative method",
+        "evidence": "Span = $|4 - (-2)| = 6$ units."
+      },
+      {
+        "item": 5,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "p(0)=8, intersection (0,8) correct",
+        "evidence": "$p(0) = -(0)^2 + 2(0) + 8 = 8$"
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q36"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "48de351b8ca686e0b5c0aaea73bdeab99e67ceae9eac45911a4cda9cc2946ac7",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "873e4e8739660a3ebab2a5dcc06b1c0134421015981e7511b5ef83f17268c77a",
+      "answer_sha256": "ae4e4b899540f5e9d40ed3eb6ea992591e3bcf541ff6d268a9c8dbf5d431d382",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "040b5bdb0a9a9f2c6423746bae4288e4fd1e73aaf87c3e15ac85f6c589359cd7",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "a2d03d7c027f97840f52320b2d35c309fa7972667d8e96e739bf3f26ca45edcf"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5FZDTP6HCF1MCYAF6ZEJJ",
+    "object": "chat.completion",
+    "created": 1798120673,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Vertex method gives p(1)=9, equivalent working shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.5,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Factorisation (x-4)(x+2)=0, zeroes 4 and -2 correct\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0011\",\"reason\":\"Zeroes stated but graph points A/B not identified; REVIEW: possible equivalent credit\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0014\",\"reason\":\"Coordinates (4,0),(-2,0) not explicitly stated; REVIEW:\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0015\",\"reason\":\"Span = |4-(-2)| = 6 units, valid alternative method\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"p(0)=8, intersection (0,8) correct\"}]}]}",
+          "reasoning": "All items correct. Item 0: vertex method, p(1)=9 \u2713. Item 1: zeroes \u2713. Item 2: points B and A on graph \u2014 candidate doesn't mention graph points; but equivalent? Item 2 is 0.5 for identifying points on graph; candidate states zeroes only. Not demonstrated \u2014 award false? It's part of choice a cap 2. Candidate didn't reference graph points. Mark false (attempted true, evidence E0011?). Actually zeroes are 4 and -2; points on graph represent zeroes \u2014 candidate didn't state coordinates. I'll award false with REVIEW? It's essentially restating zeroes; the step's objective is identifying points on graph. Not shown. Award false. Items 3,4: b branch \u2014 candidate used zeroes from (a); span=6 \u2713. Item 3: coordinates (4,0),(-2,0) not stated; span computed from zeroes. Award item 4 true, item 3 false? Candidate says \"distance between zeroes\" \u2014 coordinates not given. Award false for 3. Item 5 \u2713.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "All items correct. Item 0: vertex method, p(1)=9 \u2713. Item 1: zeroes \u2713. Item 2: points B and A on graph \u2014 candidate doesn't mention graph points; but equivalent? Item 2 is 0.5 for identifying points on graph; candidate states zeroes only. Not demonstrated \u2014 award false? It's part of choice a cap 2. Candidate didn't reference graph points. Mark false (attempted true, evidence E0011?). Actually zeroes are 4 and -2; points on graph represent zeroes \u2014 candidate didn't state coordinates. I'll award false with REVIEW? It's essentially restating zeroes; the step's objective is identifying points on graph. Not shown. Award false. Items 3,4: b branch \u2014 candidate used zeroes from (a); span=6 \u2713. Item 3: coordinates (4,0),(-2,0) not stated; span computed from zeroes. Award item 4 true, item 3 false? Candidate says \"distance between zeroes\" \u2014 coordinates not given. Award false for 3. Item 5 \u2713.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798120668628,
+                        "endTime": 1798120673042,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "f9ab355063b84471442fc0b94a993dd0",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000232943",
+              "marketCost": "0.000232943",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000232943",
+              "inferenceCost": "0.000232943",
+              "inputInferenceCost": "0.000117065",
+              "outputInferenceCost": "0.000115878",
+              "generationId": "gen_01MAM5FZDTP6HCF1MCYAF6ZEJJ"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1801,
+      "completion_tokens": 534,
+      "total_tokens": 2335,
+      "cost": 0.000232943,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 229,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000232943,
+      "gateway_cost": 0.000232943
+    },
+    "system_fingerprint": "fp_fwmagepuu2",
+    "generationId": "gen_01MAM5FZDTP6HCF1MCYAF6ZEJJ"
+  }
+}

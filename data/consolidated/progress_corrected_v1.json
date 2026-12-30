@@ -1,0 +1,55 @@
+{
+  "version": "progress_corrected_v1",
+  "generated": "2026-12-23T14:30:00.000000",
+  "v7_ledger_main": {
+    "valid": 6278,
+    "manual_review": 1578,
+    "pending_glm": 8562,
+    "missing_candidate": 282
+  },
+  "v7_ledger_heldout": {
+    "valid": 763,
+    "manual_review": 137,
+    "pending_glm": 2391,
+    "missing_candidate": 9
+  },
+  "v3_provisional_main": {
+    "completed_valid": 479,
+    "manual_review": 187,
+    "failed": 26,
+    "total_provisional": 692
+  },
+  "v3_provisional_heldout": {
+    "completed_valid": 0,
+    "manual_review": 0,
+    "total_provisional": 0
+  },
+  "budget": {
+    "spent_usd": 0.729353402,
+    "reserved_usd": 0.00128078,
+    "approved_usd": 4.5,
+    "stop_threshold_usd": 4.25,
+    "remaining_usd": 3.519365818
+  },
+  "throughput": {
+    "cases_per_hour": 659,
+    "cost_per_case_usd": 0.001054
+  },
+  "queue_scopes": {
+    "main_dispatchable": 8560,
+    "heldout_dispatchable": 2391,
+    "outstanding_api_requests": 5447,
+    "note": "Held-out questions are NOT being evaluated by active worker (worker only runs main provisional)"
+  },
+  "timeline": {
+    "hours_remaining_at_current_rate": 16.6,
+    "cases_possible_with_remaining_budget": 3338,
+    "estimated_cases_evaluable": 3338,
+    "note": "Worker will stop automatically when spending approaches $4.25 threshold. Held-out evaluation has NOT started."
+  },
+  "scope_distinctions": {
+    "runner_scope": "Active worker only evaluates V3 main provisional (boundless_reasoning_low_v3_spans_v1)",
+    "consolidated_scope": "Progress.json tracks all models including unattempted held-out",
+    "heldout_status": "All 2,391 held-out pairs are pending_glm in V7 ledger; NOT in active worker queue"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemini-3.5-flash-lite__2026-science-s4-q12",
+    "job": "27e75d58abffd10c66a2344c06df88c3dabdcc758babe4f3b1f09286e4c1e3ee",
+    "candidate": "02ea77d813e50cc783ca2b11874ae7a60bd2e8e6f07fb62565287d20d9b2f2e9",
+    "prompt_sha256": "d91988a54714d7d172b7a773bd3a3087c29fcf160e754f407e528ef37393c71f",
+    "request": "c62784ce31b20d465240ccc3a8eaa11d260d5e353a3389ebc8b2ef0265dd441c",
+    "reserved": 5627,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q12",
+    "evaluated_model_id": "gemini-3.5-flash-lite",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": 2.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "As his pancreatic duct is blocked, enzymes for digestion will not be transported to small intestine / The blockage will cause difficulty in digestion of proteins, carbohydrates and fats.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Insulin secretion is already affected.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "Reflex action",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Reflex action stated"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "An automatic and quick response to a stimulus which does not involve thinking.",
+        "marks": 0.5,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Definition matches: rapid involuntary response to stimulus"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Stimulus -> Receptor -> sensory neuron -> relay neuron (spinal cord) -> Motor neuron -> effector (muscle) response.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Flow chart shows full reflex arc path correctly"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1320,
+      "completion_tokens": 206,
+      "total_tokens": 1526,
+      "cost": 0.000130502,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000130502,
+      "gateway_cost": 0.000130502
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:04:42Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Reflex action stated\",\"evidence\":\"* **Type of action:** Reflex action.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Definition matches: rapid involuntary response to stimulus\",\"evidence\":\"* **Definition:** A reflex action is a sudden, rapid, and involuntary response of the body to a stimulus, controlled by the spinal cord to protect the body from harm.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Flow chart shows full reflex arc path correctly\",\"evidence\":\"$$\\\\text{Stimulus (Hot iron)} \\\\longrightarrow \\\\text{Receptor in skin} \\\\longrightarrow \\\\text{Sensory neuron} \\\\longrightarrow \\\\text{Spinal cord (Integration center)} \\\\longrightarrow \\\\text{Motor neuron} \\\\longrightarrow \\\\text{Effector (Muscles of hand)} \\\\longrightarrow \\\\text{Response (Withdrawal of hand)}$$\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 13,
+          "end": 49,
+          "quote": "* **Type of action:** Reflex action."
+        },
+        {
+          "start": 50,
+          "end": 216,
+          "quote": "* **Definition:** A reflex action is a sudden, rapid, and involuntary response of the body to a stimulus, controlled by the spinal cord to protect the body from harm."
+        },
+        {
+          "start": 252,
+          "end": 555,
+          "quote": "$$\\text{Stimulus (Hot iron)} \\longrightarrow \\text{Receptor in skin} \\longrightarrow \\text{Sensory neuron} \\longrightarrow \\text{Spinal cord (Integration center)} \\longrightarrow \\text{Motor neuron} \\longrightarrow \\text{Effector (Muscles of hand)} \\longrightarrow \\text{Response (Withdrawal of hand)}$$"
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q12"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "799f6537e54bb704258902582f710325b3473c7672094ceb852ed72a5bc769ea",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemini-3.5-flash-lite",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "b29bd38c754ad6799945a6ef3059ad0ae0c5d148a23581bd011d4c2863e2f4e2",
+      "answer_sha256": "9ca2426e996d7beada88582b61c1229f04ad2b939ad2a68abb637142cc09815e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "c62784ce31b20d465240ccc3a8eaa11d260d5e353a3389ebc8b2ef0265dd441c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "4b1a81ca5b3f79b5288d8ba35355ce4bd90b204741ea29069be42f7999d1c1a7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM5WK094SV4417YG6J9C0NX",
+    "object": "chat.completion",
+    "created": 1798121083,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Reflex action stated\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Definition matches: rapid involuntary response to stimulus\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Flow chart shows full reflex arc path correctly\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798121081885,
+                        "endTime": 1798121083593,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6c4ac13c559254453a52e9d2eeca72ef",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000130502",
+              "marketCost": "0.000130502",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000130502",
+              "inferenceCost": "0.000130502",
+              "inputInferenceCost": "0.0000858",
+              "outputInferenceCost": "0.000044702",
+              "generationId": "gen_01MAM5WK094SV4417YG6J9C0NX"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1320,
+      "completion_tokens": 206,
+      "total_tokens": 1526,
+      "cost": 0.000130502,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000130502,
+      "gateway_cost": 0.000130502
+    },
+    "system_fingerprint": "fp_s6wkv4x7v6",
+    "generationId": "gen_01MAM5WK094SV4417YG6J9C0NX"
+  }
+}

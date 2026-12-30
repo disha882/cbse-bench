@@ -1,0 +1,263 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "gemma-4-26b__2026-sst-s5-q35",
+    "job": "8f62be0e7af96059a54bc436ad597267c0f473ac668c836dc36c43d3e9dca8ee",
+    "candidate": "c3340cb512908de38fcd2ecdd7bba3bf7012e2070419416a4b7ebd899b43f5a4",
+    "prompt_sha256": "d0df1049974eb7e00b5010eec0ad468069c56dd377825602414b7ae05aef0f45",
+    "request": "66b5fde60ce3f76bff9a085b71cf23ea852f78d6b24f03f1160357c380116a4b",
+    "reserved": 5737,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-sst-s5-q35",
+    "evaluated_model_id": "@cf/google/gemma-4-26b-a4b-it",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 3.0,
+    "awarded_marks": 3.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "",
+        "step": "Rapid improvement in technology has stimulated the globalisation process. For instance, the past fifty years have seen several improvements in transportation technology. This has made much faster delivery of goods across long distances possible at lower costs.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Transportation improvements reducing cost/time of moving goods across long distances explained."
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "",
+        "step": "Telecommunication facilities (tele graph, telephone including mobile phones, fax) are used to contact one another around the world, to access information instantly, and to communicate from remote areas.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "ICT point covers telecommunications enabling instant global communication."
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "",
+        "step": "Support by satellite communication devices has further facilitated information and communication technology.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Satellite only mentioned within single merged ICT point; no separate explanation, would double-count E0003."
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "",
+        "step": "The internet has transformed the way we obtain and share information. The Internet also allows us to send instant electronic mail (e-mail) and talk (voice-mail) across the world at negligible costs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Internet mentioned within same merged ICT point; no distinct explanation of e-mail/information sharing."
+      },
+      {
+        "step_index": -1,
+        "part": "",
+        "choice": "",
+        "step": "Other relevant point",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "reason": "counted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1304,
+      "completion_tokens": 622,
+      "total_tokens": 1926,
+      "cost": 0.000219734,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 368,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000219734,
+      "gateway_cost": 0.000219734
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:47:10Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Transportation improvements reducing cost/time of moving goods across long distances explained.\",\"evidence\":\"1.  **Improvements in Transportation:** Advancements in transport technology, such as faster ships, aircraft, and containerization, have significantly reduced the cost and time required to move goods and people across long distances, facilitating international trade.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"ICT point covers telecommunications enabling instant global communication.\",\"evidence\":\"2.  **Information and Communication Technology (ICT):** The rapid development of the internet, telecommunications, and satellite technology allows for the instant transfer of information, data, and services across the globe. This has enabled businesses to manage operations and communicate with clients anywhere in the world.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Satellite only mentioned within single merged ICT point; no separate explanation, would double-count E0003.\",\"evidence\":\"2.  **Information and Communication Technology (ICT):** The rapid development of the internet, telecommunications, and satellite technology allows for the instant transfer of information, data, and services across the globe. This has enabled businesses to manage operations and communicate with clients anywhere in the world.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Internet mentioned within same merged ICT point; no distinct explanation of e-mail/information sharing.\",\"evidence\":\"2.  **Information and Communication Technology (ICT):** The rapid development of the internet, telecommunications, and satellite technology allows for the instant transfer of information, data, and services across the globe. This has enabled businesses to manage operations and communicate with clients anywhere in the world.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Other relevant: global supply chains and integration of production across national markets.\",\"evidence\":\"3.  **Integration of Production:** Technology has enabled the creation of global supply chains. Companies can now easily outsource services (like IT or customer support) and manufacture components in different countries, integrating various national markets into a single global production process.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s5-q35"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "3d2820e599e71ae9836532ef72b662eebe6d24f2e8c9600bf206fa6fee3d274c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "gemma-4-26b",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "bf1d0e14bc340ea7e1f3b20b558006de29760783b50dc758ed8dfa46816e93eb",
+      "answer_sha256": "fdd9f4f98ae919c83c6817912ada5174d8fc85f8b648fb5c98206179249e0329",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "66b5fde60ce3f76bff9a085b71cf23ea852f78d6b24f03f1160357c380116a4b",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "284207584c02d568856a65c78e757bc18ef479c62b3e658651d488c5afb001b9"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM8A8EBXQBKASZN4JA50S4Z",
+    "object": "chat.completion",
+    "created": 1798123631,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Transportation improvements reducing cost/time of moving goods across long distances explained.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"ICT point covers telecommunications enabling instant global communication.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Satellite only mentioned within single merged ICT point; no separate explanation, would double-count E0003.\"},{\"item\":3,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Internet mentioned within same merged ICT point; no distinct explanation of e-mail/information sharing.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Other relevant: global supply chains and integration of production across national markets.\"}]}]}",
+          "reasoning": "Item 0: transportation \u2014 E0002 yes. Item 1: telecom \u2014 E0003 yes. Item 2: satellite \u2014 E0003 mentions satellite technology but briefly; part of ICT point. Could award item 2? E0003 mentions satellite technology allowing instant transfer \u2014 arguably covers. But double-counting: E0003 covers both 1 and 2? Policy says don't double-count same evidence. Item 2 is satellite communication facilitating ICT \u2014 E0003 does mention it. I'll award item 2 with E0003? Risk of double-count. The scheme expects distinct points; candidate merged. I'll award item 1 (E0003) and item 2 also from E0003 since satellite explicitly mentioned \u2014 but \"do not double-count same evidence across multiple steps.\" Safer: award item 1, not item 2; item 3 internet \u2014 E0003 mentions internet. Hmm. Candidate's ICT point covers internet, telecom, satellite. That's one point, not three. Award item 1 only? But internet point [3] is distinct. The candidate's single ICT argument covers all three; awarding all three would be triple-counting one point. I'll award item 1 (E0003) and item 3 (internet explicitly mentioned, E0003) \u2014 still same evidence. Strictly, award one. I'll award item 1 only, flag REVIEW for 2 and 3? Simpler: award 0 (E0002), 1 (E0003), and 4 other relevant (E0004 global supply chains/integration of production). That gives 3 marks. Items 2,3 not awarded (merged into one point, no separate explanation). Reason: covered within single ICT point, no separate development.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Item 0: transportation \u2014 E0002 yes. Item 1: telecom \u2014 E0003 yes. Item 2: satellite \u2014 E0003 mentions satellite technology but briefly; part of ICT point. Could award item 2? E0003 mentions satellite technology allowing instant transfer \u2014 arguably covers. But double-counting: E0003 covers both 1 and 2? Policy says don't double-count same evidence. Item 2 is satellite communication facilitating ICT \u2014 E0003 does mention it. I'll award item 2 with E0003? Risk of double-count. The scheme expects distinct points; candidate merged. I'll award item 1 (E0003) and item 2 also from E0003 since satellite explicitly mentioned \u2014 but \"do not double-count same evidence across multiple steps.\" Safer: award item 1, not item 2; item 3 internet \u2014 E0003 mentions internet. Hmm. Candidate's ICT point covers internet, telecom, satellite. That's one point, not three. Award item 1 only? But internet point [3] is distinct. The candidate's single ICT argument covers all three; awarding all three would be triple-counting one point. I'll award item 1 (E0003) and item 3 (internet explicitly mentioned, E0003) \u2014 still same evidence. Strictly, award one. I'll award item 1 only, flag REVIEW for 2 and 3? Simpler: award 0 (E0002), 1 (E0003), and 4 other relevant (E0004 global supply chains/integration of production). That gives 3 marks. Items 2,3 not awarded (merged into one point, no separate explanation). Reason: covered within single ICT point, no separate development.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798123626978,
+                        "endTime": 1798123631576,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "91b8e9ac904a06b38c57b528bfb13a83",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000219734",
+              "marketCost": "0.000219734",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000219734",
+              "inferenceCost": "0.000219734",
+              "inputInferenceCost": "0.00008476",
+              "outputInferenceCost": "0.000134974",
+              "generationId": "gen_01MAM8A8EBXQBKASZN4JA50S4Z"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1304,
+      "completion_tokens": 622,
+      "total_tokens": 1926,
+      "cost": 0.000219734,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 368,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000219734,
+      "gateway_cost": 0.000219734
+    },
+    "system_fingerprint": "fp_nenndk1efo",
+    "generationId": "gen_01MAM8A8EBXQBKASZN4JA50S4Z"
+  }
+}

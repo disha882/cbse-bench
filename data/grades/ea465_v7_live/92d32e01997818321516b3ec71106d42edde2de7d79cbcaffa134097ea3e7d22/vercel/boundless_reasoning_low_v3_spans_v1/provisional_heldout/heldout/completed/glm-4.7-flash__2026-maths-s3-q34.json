@@ -1,0 +1,323 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "glm-4.7-flash__2026-maths-s3-q34",
+    "job": "2cf8adef94f3de4431a34c4e0b82b4a73cedfd6d08f0dc2c596dc40901ee2890",
+    "candidate": "032901c0dca42370452c69882dbd3dc2cc83bd3af540ddf40e64b8374bcb4259",
+    "prompt_sha256": "8a065a17c99f9cc8d2d96ff84b482af12cf11b5953b07398303623be2e0fba3b",
+    "request": "6f24a9510f7c7039b816f840122e58dd7eff46be631c0f62892c4fdb947fe412",
+    "reserved": 5852,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-maths-s3-q34",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 5.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "Correct graph of equation x \u2013 2y = 3",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Correct graph of equation 3x \u2013 8y = 7",
+        "marks": 2.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "a",
+        "step": "Correct solution x = 5 and y = 1",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Part (a) not attempted"
+      },
+      {
+        "step_index": 3,
+        "part": "i",
+        "choice": "b",
+        "step": "x \u2013 3y = \u2013 10 and x \u2013 2y = 10",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Equations A-3B=-10 and A-2B=10 correctly formed"
+      },
+      {
+        "step_index": 4,
+        "part": "ii",
+        "choice": "b",
+        "step": "\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}, consistent with unique solution",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Determinant D=1\u22600, unique solution shown"
+      },
+      {
+        "step_index": 5,
+        "part": "iii",
+        "choice": "b",
+        "step": "Solving equations, x = 50 and y = 20",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Solving via Cramer's rule gives A=50, B=20"
+      },
+      {
+        "step_index": 6,
+        "part": "iii",
+        "choice": "b",
+        "step": "Present ages of Adil and Bharat are 50 years and 20 years respectively.",
+        "marks": 2.0,
+        "awarded": true,
+        "awarded_marks": 2.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 2.0,
+        "reason": "Present ages 50 and 20 years stated"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1899,
+      "completion_tokens": 306,
+      "total_tokens": 2205,
+      "cost": 0.000189837,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189837,
+      "gateway_cost": 0.000189837
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T14:58:59Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Part (a) not attempted\",\"evidence\":null},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Equations A-3B=-10 and A-2B=10 correctly formed\",\"evidence\":\"$\\\\Rightarrow A - 3B = -10$  (Equation 1)\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Determinant D=1\u22600, unique solution shown\",\"evidence\":\"$D = \\\\begin{vmatrix} 1 & -3 \\\\\\\\ 1 & -2 \\\\end{vmatrix} = (1)(-2) - (-3)(1) = -2 + 3 = 1$\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Solving via Cramer's rule gives A=50, B=20\",\"evidence\":\"$A = \\\\frac{D_A}{D} = \\\\frac{50}{1} = 50$\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"reason\":\"Present ages 50 and 20 years stated\",\"evidence\":\"**Answer:** The present age of Adil is 50 years and the present age of Bharat is 20 years.\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "b"
+    ],
+    "attempted_alternative": "b",
+    "alternative_answer_order": [
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [],
+      "b": [
+        {
+          "start": 183,
+          "end": 223,
+          "quote": "$\\Rightarrow A - 3B = -10$  (Equation 1)"
+        },
+        {
+          "start": 510,
+          "end": 595,
+          "quote": "$D = \\begin{vmatrix} 1 & -3 \\\\ 1 & -2 \\end{vmatrix} = (1)(-2) - (-3)(1) = -2 + 3 = 1$"
+        },
+        {
+          "start": 944,
+          "end": 983,
+          "quote": "$A = \\frac{D_A}{D} = \\frac{50}{1} = 50$"
+        },
+        {
+          "start": 1025,
+          "end": 1115,
+          "quote": "**Answer:** The present age of Adil is 50 years and the present age of Bharat is 20 years."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "unattempted",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 0.0,
+      "b": 5.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-maths-s3-q34"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "691657bb567c930953de08902fb1acf7d289149075c84bfd5fddbb43ba0e23e1",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "44351d60a417aea06137668d929485dbf821402ea05235173dc81a94f302f1d8",
+      "answer_sha256": "141f321cf81d3ade609665a0f21121acba70dd23b200f09565ba669dd649276f",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "6f24a9510f7c7039b816f840122e58dd7eff46be631c0f62892c4fdb947fe412",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "b45b972b8a749d8a61dc6f3b3f62f66bcc634419c544baaef1a8ee94f1857d7d"
+    }
+  },
+  "response": {
+    "id": "gen_01MAM8ZYZYDVMN1YMJ4MEFPXMP",
+    "object": "chat.completion",
+    "created": 1798124340,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Part (a) not attempted\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Equations A-3B=-10 and A-2B=10 correctly formed\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0017\",\"reason\":\"Determinant D=1\u22600, unique solution shown\"},{\"item\":5,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0024\",\"reason\":\"Solving via Cramer's rule gives A=50, B=20\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":2.0,\"attempted\":true,\"evidence_id\":\"E0026\",\"reason\":\"Present ages 50 and 20 years stated\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798124338196,
+                        "endTime": 1798124340896,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "e46c6f3ed9a8f3814fd0a0542e5d9535",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000189837",
+              "marketCost": "0.000189837",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000189837",
+              "inferenceCost": "0.000189837",
+              "inputInferenceCost": "0.000123435",
+              "outputInferenceCost": "0.000066402",
+              "generationId": "gen_01MAM8ZYZYDVMN1YMJ4MEFPXMP"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1899,
+      "completion_tokens": 306,
+      "total_tokens": 2205,
+      "cost": 0.000189837,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000189837,
+      "gateway_cost": 0.000189837
+    },
+    "system_fingerprint": "fp_nlu6map0mb",
+    "generationId": "gen_01MAM8ZYZYDVMN1YMJ4MEFPXMP"
+  }
+}

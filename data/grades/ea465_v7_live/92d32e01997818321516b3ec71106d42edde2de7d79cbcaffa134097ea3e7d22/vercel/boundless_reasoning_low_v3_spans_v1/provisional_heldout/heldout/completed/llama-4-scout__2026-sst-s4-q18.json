@@ -1,0 +1,289 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "llama-4-scout__2026-sst-s4-q18",
+    "job": "15810358728637d1abc07bc7510a29841602b5c27b826f88f3388f9bea6247aa",
+    "candidate": "eab87c3f2a867fe46826d8f17d0b402eed2e4c5c4b1f6ba6b0054cd2d7cd3c7a",
+    "prompt_sha256": "a31b05f90dcaa047cd2846d89a4dcf45ed94ce438b2caf070bc8347df226c6bb",
+    "request": "2894ba61aef950a1c81a89b0b3eac72f9dde4e99ff3c9651e5b03e9e22f2693e",
+    "reserved": 5012,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s4-q18",
+    "evaluated_model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "18.1",
+        "choice": "",
+        "step": "(i) Sardar Sarovar Project provides irrigation facilities to 18.45 lakh hectare of land, covering 3112 villages in 15 districts of Gujarat.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States irrigation to 18.45 lakh hectares, 3112 villages, 15 districts of Gujarat."
+      },
+      {
+        "step_index": 1,
+        "part": "18.2",
+        "choice": "",
+        "step": "(i) The Sardar Sarovar Project is designed to cover the requirement of water in drought prone and desert areas of all these four states.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Covers four states to meet water needs of drought-prone and desert areas."
+      },
+      {
+        "step_index": 2,
+        "part": "18.2",
+        "choice": "",
+        "step": "(ii) It is also aimed to provide irrigation facilities in some areas in Gujarat, Rajasthan and Maharashtra.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Cap of 1 mark for 18.2 already reached; irrigation point not separately credited."
+      },
+      {
+        "step_index": 3,
+        "part": "18.3",
+        "choice": "",
+        "step": "(i) Sardar Sarovar Projects provides drinking water facilities to the draught prone areas of these states.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Assured water supply to drought-prone areas; equivalent to drinking water point. REVIEW: drinking water not explicitly stated."
+      },
+      {
+        "step_index": 4,
+        "part": "18.3",
+        "choice": "",
+        "step": "(ii) It irrigates large areas of agricultural lands ensuring food security to large populations.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Irrigation of large areas in Gujarat, Rajasthan, Maharashtra. REVIEW: food security not explicitly mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "18.3",
+        "choice": "",
+        "step": "(iii) It also generates hydro-electric energy which is renewable and clean energy source.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of hydro-electric/renewable energy."
+      },
+      {
+        "step_index": 6,
+        "part": "18.3",
+        "choice": "",
+        "step": "(iv) It also ensures recharge of ground water supporting sustainable water management.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of groundwater recharge."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1759,
+      "completion_tokens": 654,
+      "total_tokens": 2413,
+      "cost": 0.000256253,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 260,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000256253,
+      "gateway_cost": 0.000256253
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T16:48:34Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States irrigation to 18.45 lakh hectares, 3112 villages, 15 districts of Gujarat.\",\"evidence\":\"Sardar Sarovar Project is considered important for Gujarat as it will provide irrigation facilities to 18.45 lakh hectares of land, covering 3112 villages in 15 districts, and make the drought-prone area drought-proof.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Covers four states to meet water needs of drought-prone and desert areas.\",\"evidence\":\"The Sardar Sarovar Project is designed to cover four states (Maharashtra, Madhya Pradesh, Gujarat, and Rajasthan) to meet the requirement of water in drought-prone and desert areas, specifically to irrigate lands in these regions.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"reason\":\"Cap of 1 mark for 18.2 already reached; irrigation point not separately credited.\",\"evidence\":\"The Sardar Sarovar Project is designed to cover four states (Maharashtra, Madhya Pradesh, Gujarat, and Rajasthan) to meet the requirement of water in drought-prone and desert areas, specifically to irrigate lands in these regions.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Assured water supply to drought-prone areas; equivalent to drinking water point. REVIEW: drinking water not explicitly stated.\",\"evidence\":\"- Providing assured water supply to make drought-prone areas drought-proof.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Irrigation of large areas in Gujarat, Rajasthan, Maharashtra. REVIEW: food security not explicitly mentioned.\",\"evidence\":\"- Supporting irrigation in 18.45 lakh hectares of land in Gujarat, 2,46,000 hectares in Rajasthan, and 37,500 hectares in Maharashtra.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of hydro-electric/renewable energy.\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No mention of groundwater recharge.\",\"evidence\":null},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond capped scheme.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [],
+    "attempted_alternative": null,
+    "alternative_answer_order": [],
+    "alternative_evidence": {},
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q18"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "32e4e782551583fd30a85fabd9225466f70c66bfc359e6f737e77159af4c3d08",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "llama-4-scout",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "1c07330de3a7e65cfdff9ebf10311ae79abf2ad5f0e67641d4a8dafbd414ccc4",
+      "answer_sha256": "8615faec5b997079d037540b36ec0686ecf1af96f337c5e9b90e2cc219115f2e",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "2894ba61aef950a1c81a89b0b3eac72f9dde4e99ff3c9651e5b03e9e22f2693e",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "e66de5033dab2f594d3cf2a7d738e47616b9ae50a835b184bd14d499fdba806c"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMF8HW4X1QHEDQ4PXX20RY2",
+    "object": "chat.completion",
+    "created": 1798130915,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States irrigation to 18.45 lakh hectares, 3112 villages, 15 districts of Gujarat.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Covers four states to meet water needs of drought-prone and desert areas.\"},{\"item\":2,\"awarded\":false,\"awarded_marks\":null,\"attempted\":true,\"evidence_id\":\"E0005\",\"reason\":\"Cap of 1 mark for 18.2 already reached; irrigation point not separately credited.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Assured water supply to drought-prone areas; equivalent to drinking water point. REVIEW: drinking water not explicitly stated.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Irrigation of large areas in Gujarat, Rajasthan, Maharashtra. REVIEW: food security not explicitly mentioned.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of hydro-electric/renewable energy.\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No mention of groundwater recharge.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond capped scheme.\"}]}]}",
+          "reasoning": "18.1: E0003 matches step 0. 18.2: E0005 matches step 1 (drought prone/desert areas of four states). Step 2 (irrigation in Gujarat, Rajasthan, Maharashtra) \u2014 E0005 says \"irrigate lands in these regions\" \u2014 arguably matches step 2 too, but cap 1 for 18.2. Rule any_n=1 cap=1, so only one point awarded. 18.3: any 2 of steps 3-6. E0008: assured water supply/drought-proof \u2014 close to step 3 (drinking water to drought prone areas)? Step 3 says drinking water facilities; E0008 says assured water supply making drought-proof \u2014 arguably equivalent, REVIEW maybe. E0009: irrigation of large areas \u2014 step 4 (food security not stated, but irrigation of large agricultural areas... E0009 doesn't mention food security; step 4 requires irrigation ensuring food security). Hmm. E0009 irrigation large areas \u2014 partially matches step 4. E0010 water resource management \u2014 step 6 groundwater recharge? Not really. Award step 3 (E0008) and step 4 (E0009, REVIEW). Cap 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "18.1: E0003 matches step 0. 18.2: E0005 matches step 1 (drought prone/desert areas of four states). Step 2 (irrigation in Gujarat, Rajasthan, Maharashtra) \u2014 E0005 says \"irrigate lands in these regions\" \u2014 arguably matches step 2 too, but cap 1 for 18.2. Rule any_n=1 cap=1, so only one point awarded. 18.3: any 2 of steps 3-6. E0008: assured water supply/drought-proof \u2014 close to step 3 (drinking water to drought prone areas)? Step 3 says drinking water facilities; E0008 says assured water supply making drought-proof \u2014 arguably equivalent, REVIEW maybe. E0009: irrigation of large areas \u2014 step 4 (food security not stated, but irrigation of large agricultural areas... E0009 doesn't mention food security; step 4 requires irrigation ensuring food security). Hmm. E0009 irrigation large areas \u2014 partially matches step 4. E0010 water resource management \u2014 step 6 groundwater recharge? Not really. Award step 3 (E0008) and step 4 (E0009, REVIEW). Cap 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798130911148,
+                        "endTime": 1798130915301,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "6bf409a9998d2729726a009638ea4819",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000256253",
+              "marketCost": "0.000256253",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000256253",
+              "inferenceCost": "0.000256253",
+              "inputInferenceCost": "0.000114335",
+              "outputInferenceCost": "0.000141918",
+              "generationId": "gen_01MAMF8HW4X1QHEDQ4PXX20RY2"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1759,
+      "completion_tokens": 654,
+      "total_tokens": 2413,
+      "cost": 0.000256253,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 260,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000256253,
+      "gateway_cost": 0.000256253
+    },
+    "system_fingerprint": "fp_toen0co6u0",
+    "generationId": "gen_01MAMF8HW4X1QHEDQ4PXX20RY2"
+  }
+}

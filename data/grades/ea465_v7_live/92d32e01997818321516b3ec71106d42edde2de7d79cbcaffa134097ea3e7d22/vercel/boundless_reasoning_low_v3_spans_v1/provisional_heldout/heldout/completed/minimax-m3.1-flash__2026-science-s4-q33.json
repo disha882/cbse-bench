@@ -1,0 +1,352 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "minimax-m3.1-flash__2026-science-s4-q33",
+    "job": "92f3e3cdb658273903460ca470aae5ce978cb54413ea80323ac4dff6482327ff",
+    "candidate": "3dfeef323f3061419695e455d1fbc52447f4ec959a1256e1af45898fef4a0823",
+    "prompt_sha256": "ea24e7afc653b7e85bcac277bb46b0c3d64da0ce5592c062c771bd93ea57be8e",
+    "request": "af6460d11b7440e0e97f7a0d12315be7347b84b0565044bae56461db5c2bc3e5",
+    "reserved": 5638,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-science-s4-q33",
+    "evaluated_model_id": "minimaxai/minimax-m3.1-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 2.0,
+    "awarded_marks": null,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "",
+        "choice": "a",
+        "step": "$I = \\frac{P}{V} = \\frac{2000}{200} = 10\\text{ A}$",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "I = P/V = 2000/200 = 10 A shown; not counted by enforced rule"
+      },
+      {
+        "step_index": 1,
+        "part": "",
+        "choice": "a",
+        "step": "Current passing through electric heater is 10A which is much more than rated value (4A) of fuse. Hence fuse will melt and break the circuit. So, it cannot be used.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "10 A > 4 A, fuse melts, cannot be used; not counted by enforced rule"
+      },
+      {
+        "step_index": 2,
+        "part": "",
+        "choice": "b",
+        "step": "An electromagnet is formed by wrapping a current carrying insulated copper wire in the form of coil around a magnetic material like soft iron core. / By placing a magnetic material like soft iron as a core material inside the current carrying solenoid.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Insulated copper wire coil around soft iron core; not counted by enforced rule"
+      },
+      {
+        "step_index": 3,
+        "part": "",
+        "choice": "b",
+        "step": "Number of turns of coil.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Increasing number of turns; not counted by enforced rule"
+      },
+      {
+        "step_index": 4,
+        "part": "",
+        "choice": "b",
+        "step": "Current flowing through the coil.",
+        "marks": 0.5,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 0.5,
+        "reason": "Increasing current through coil; not counted by enforced rule"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1382,
+      "completion_tokens": 227,
+      "total_tokens": 1609,
+      "cost": 0.000139089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000139089,
+      "gateway_cost": 0.000139089
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:31:31Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"I = P/V = 2000/200 = 10 A shown\",\"evidence\":\"I = P/V = 2000/200 = **10 A**\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"10 A > 4 A, fuse melts, cannot be used\",\"evidence\":\"The fuse is rated 4 A, but the heater draws 10 A (> 4 A). Hence, **no, the fuse cannot be used** with this heater \u2014 it would blow (melt) and break the circuit.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Insulated copper wire coil around soft iron core\",\"evidence\":\"**(B)** An electromagnet is made by winding a coil of **insulated copper wire around a soft iron core** (e.g., a nail or iron rod) and connecting the coil to a battery/cell through a switch.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Increasing number of turns\",\"evidence\":\"1. **Increasing the number of turns** in the coil.\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"reason\":\"Increasing current through coil\",\"evidence\":\"2. **Increasing the current** flowing through the coil (e.g., by using more cells in series).\"}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a",
+      "b"
+    ],
+    "attempted_alternative": null,
+    "alternative_answer_order": [
+      "a",
+      "b"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 37,
+          "end": 66,
+          "quote": "I = P/V = 2000/200 = **10 A**"
+        },
+        {
+          "start": 68,
+          "end": 227,
+          "quote": "The fuse is rated 4 A, but the heater draws 10 A (> 4 A). Hence, **no, the fuse cannot be used** with this heater \u2014 it would blow (melt) and break the circuit."
+        }
+      ],
+      "b": [
+        {
+          "start": 229,
+          "end": 419,
+          "quote": "**(B)** An electromagnet is made by winding a coil of **insulated copper wire around a soft iron core** (e.g., a nail or iron rod) and connecting the coil to a battery/cell through a switch."
+        },
+        {
+          "start": 476,
+          "end": 526,
+          "quote": "1. **Increasing the number of turns** in the coil."
+        },
+        {
+          "start": 527,
+          "end": 620,
+          "quote": "2. **Increasing the current** flowing through the coil (e.g., by using more cells in series)."
+        }
+      ]
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": true,
+    "alternative_status": "both_attempted",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "attempted_correctly"
+    },
+    "alternative_review_reason": "internal_or_rule_unverified",
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 2.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "provisional_marks": 0.0,
+    "alternative_evaluations": [
+      {
+        "item": 0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "I = P/V = 2000/200 = 10 A shown",
+        "evidence": "I = P/V = 2000/200 = **10 A**"
+      },
+      {
+        "item": 1,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "10 A > 4 A, fuse melts, cannot be used",
+        "evidence": "The fuse is rated 4 A, but the heater draws 10 A (> 4 A). Hence, **no, the fuse cannot be used** with this heater \u2014 it would blow (melt) and break the circuit."
+      },
+      {
+        "item": 2,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "attempted": true,
+        "reason": "Insulated copper wire coil around soft iron core",
+        "evidence": "**(B)** An electromagnet is made by winding a coil of **insulated copper wire around a soft iron core** (e.g., a nail or iron rod) and connecting the coil to a battery/cell through a switch."
+      },
+      {
+        "item": 3,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Increasing number of turns",
+        "evidence": "1. **Increasing the number of turns** in the coil."
+      },
+      {
+        "item": 4,
+        "awarded": true,
+        "awarded_marks": 0.5,
+        "attempted": true,
+        "reason": "Increasing current through coil",
+        "evidence": "2. **Increasing the current** flowing through the coil (e.g., by using more cells in series)."
+      }
+    ],
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q33"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8695c54bc5d8e51f73f4dd6a0f0df165eab6b4bdd01de26e17f524da48bcacbe",
+    "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "minimax-m3.1-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "69a6cb6b976b052aff0d43aac5ea40c948c4deebee7a24828c4358e97f7b4804",
+      "answer_sha256": "54977288a062c1724e83c30173cf8b37c7ca9016bc31cf0255b63b86bc239273",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "af6460d11b7440e0e97f7a0d12315be7347b84b0565044bae56461db5c2bc3e5",
+        "candidate_provenance_overlay_sha256": "8e931448770a80b9670fd3e171e1409b371abfcebc46c8a272115bfd468e284c",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "f69726a70db861ad0bd0d6d4fe5a4650ad4affb0b4cd896ff75e72688e9da9c7"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMHQ6YPGVPC59BBK5XAP6CH",
+    "object": "chat.completion",
+    "created": 1798133492,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"I = P/V = 2000/200 = 10 A shown\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"10 A > 4 A, fuse melts, cannot be used\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Insulated copper wire coil around soft iron core\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Increasing number of turns\"},{\"item\":4,\"awarded\":true,\"awarded_marks\":0.5,\"attempted\":true,\"evidence_id\":\"E0007\",\"reason\":\"Increasing current through coil\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798133488621,
+                        "endTime": 1798133492092,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "b063adf1cd35f9e7f0e8c327c1403694",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000139089",
+              "marketCost": "0.000139089",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000139089",
+              "inferenceCost": "0.000139089",
+              "inputInferenceCost": "0.00008983",
+              "outputInferenceCost": "0.000049259",
+              "generationId": "gen_01MAMHQ6YPGVPC59BBK5XAP6CH"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1382,
+      "completion_tokens": 227,
+      "total_tokens": 1609,
+      "cost": 0.000139089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000139089,
+      "gateway_cost": 0.000139089
+    },
+    "system_fingerprint": "fp_z3fd11yr48",
+    "generationId": "gen_01MAMHQ6YPGVPC59BBK5XAP6CH"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout",
+    "name": "meta-muse-ember__2026-science-s4-q15",
+    "job": "b0d993d4c18c69f9dea18ff6dc96f5e9d312a813b07fc8cecc5ed71a67c1a40e",
+    "candidate": "56145e17f207b635e1c444cca9c66837813c91c552a46530fa93a45ff88ce55c",
+    "prompt_sha256": "015030c91687476b6b475ec7e0eef974a7ccab803e5f3a5e58fa943f313e8e90",
+    "request": "7574a43731ec1d60a2e1ab6782656a085b1a28a38ebf474176baaa8137f6b778",
+    "reserved": 5914,
+    "judge": "zai/glm-5.3-flash",
+    "provisional": true
+  },
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "previously_exposed_in_pilot": false,
+  "status": "valid",
+  "grade": {
+    "question_id": "2026-science-s4-q15",
+    "evaluated_model_id": "meta/muse-ember-1.1:free",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 4.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "(a)",
+        "choice": "",
+        "step": "Due to hydrotropism, the roots grow towards area of water availability so that they can absorb water and minerals.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Roots grow towards water to absorb water and minerals"
+      },
+      {
+        "step_index": 1,
+        "part": "(b)",
+        "choice": "",
+        "step": "Auxins promote cell elongation / Auxin regulates the tropic responses like bending (growth) of stem towards light.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Auxin promotes cell elongation; causes bending towards light"
+      },
+      {
+        "step_index": 2,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Movement by sensitive plants: Non-directional, Fast, Growth independent movement",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Sensitive plant: non-directional movement"
+      },
+      {
+        "step_index": 3,
+        "part": "(c)",
+        "choice": "a",
+        "step": "Tropic Movements by plants: Directional, Slow, Growth related",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Tropic: slow, growth-related"
+      },
+      {
+        "step_index": 4,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Movement of Roots: Grows towards gravity / Positive geotropism; Grows away from light / Negative phototropism",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      },
+      {
+        "step_index": 5,
+        "part": "(c)",
+        "choice": "b",
+        "step": "Movement of Shoots: Grows away from gravity / Negative geotropism; Grows towards light / Positive phototropism",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted"
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "ok",
+    "error_status": null,
+    "counts_toward_performance": true,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1613,
+      "completion_tokens": 291,
+      "total_tokens": 1904,
+      "cost": 0.000167992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000167992,
+      "gateway_cost": 0.000167992
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-24T17:06:35Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Roots grow towards water to absorb water and minerals\",\"evidence\":\"Roots grow towards water present in the soil. This helps the plant to absorb water and minerals essential for survival and growth.\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Auxin promotes cell elongation; causes bending towards light\",\"evidence\":\"Auxin is a plant hormone produced at the shoot tip. It promotes cell elongation and growth. Its unequal distribution causes differential growth, resulting in bending of shoots towards light and away from gravity.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Sensitive plant: non-directional movement\",\"evidence\":\"| It is a non-directional, nastic movement in response to touch. | It is a directional growth movement in response to light, gravity, water, etc. |\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Tropic: slow, growth-related\",\"evidence\":\"| It is rapid and occurs due to change in turgor pressure of cells, without growth. | It is slow and occurs due to differential growth regulated by hormones like auxin. |\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted\",\"evidence\":null},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No extra relevant point beyond scheme\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 512,
+          "end": 659,
+          "quote": "| It is a non-directional, nastic movement in response to touch. | It is a directional growth movement in response to light, gravity, water, etc. |"
+        },
+        {
+          "start": 660,
+          "end": 830,
+          "quote": "| It is rapid and occurs due to change in turgor pressure of cells, without growth. | It is slow and occurs due to differential growth regulated by hormones like auxin. |"
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [
+      0,
+      1
+    ],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 2.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-science-s4-q15"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "2ba55e46d398ecdfd86672f05937af6a2253766540f917133d2db9cf1956e5ba",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "meta-muse-ember",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "417cb93ca46390ae8125eba2792063b97eed8296508da1fc435bc23cdda4db9d",
+      "answer_sha256": "69242267dcbd904fd05f9f6c85cc3b5f8c84a2e035c1a68fa5d63e078b8e200d",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "7574a43731ec1d60a2e1ab6782656a085b1a28a38ebf474176baaa8137f6b778",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "c8d7e4e2e64b6cd22d7feff9e5b1963b725d0408cdcbf652c0aaed280c264c58"
+    }
+  },
+  "response": {
+    "id": "gen_01MAMG9KZDZMK476SAB9X2FQRD",
+    "object": "chat.completion",
+    "created": 1798131996,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0002\",\"reason\":\"Roots grow towards water to absorb water and minerals\"},{\"item\":1,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0004\",\"reason\":\"Auxin promotes cell elongation; causes bending towards light\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0008\",\"reason\":\"Sensitive plant: non-directional movement\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0009\",\"reason\":\"Tropic: slow, growth-related\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted\"},{\"item\":6,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No extra relevant point beyond scheme\"}]}]}",
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798131994623,
+                        "endTime": 1798131996793,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "a35b490fe81cdbf68ec223df3d06c02b",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000167992",
+              "marketCost": "0.000167992",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000167992",
+              "inferenceCost": "0.000167992",
+              "inputInferenceCost": "0.000104845",
+              "outputInferenceCost": "0.000063147",
+              "generationId": "gen_01MAMG9KZDZMK476SAB9X2FQRD"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1613,
+      "completion_tokens": 291,
+      "total_tokens": 1904,
+      "cost": 0.000167992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000167992,
+      "gateway_cost": 0.000167992
+    },
+    "system_fingerprint": "fp_m6nkd0avuk",
+    "generationId": "gen_01MAMG9KZDZMK476SAB9X2FQRD"
+  }
+}

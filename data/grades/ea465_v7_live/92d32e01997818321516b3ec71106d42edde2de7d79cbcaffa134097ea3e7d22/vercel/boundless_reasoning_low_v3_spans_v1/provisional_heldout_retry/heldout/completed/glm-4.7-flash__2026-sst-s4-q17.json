@@ -1,0 +1,414 @@
+{
+  "binding": {
+    "config_version": "boundless_reasoning_low_v3_spans_v1",
+    "snapshot": "92d32e01997818321516b3ec71106d42edde2de7d79cbcaffa134097ea3e7d22",
+    "mode": "heldout_retry",
+    "name": "glm-4.7-flash__2026-sst-s4-q17",
+    "candidate": "675db5ebffd260c4197d384c2f0f037ea114471671e881bb74e8ba5236328fe5",
+    "request": "70d0716da31df363a01186236826b7a8a5a995e3152c69ffc3bb73658cf072e5",
+    "judge": "z-ai/glm-5.3-flash",
+    "evaluation_type": "AI-graded / GLM-evaluated"
+  },
+  "evaluation_type": "AI-graded / GLM-evaluated",
+  "previously_exposed_in_pilot": false,
+  "status": "manual_review",
+  "grade": {
+    "question_id": "2026-sst-s4-q17",
+    "evaluated_model_id": "@cf/zai-org/glm-4.7-flash",
+    "judge_model_id": "z-ai/glm-5.3-flash",
+    "judge_provider": "vercel",
+    "max_marks": 5.0,
+    "awarded_marks": 4.0,
+    "per_step_evaluation": [
+      {
+        "step_index": 0,
+        "part": "role",
+        "choice": "a",
+        "step": "(i) Petroleum or mineral oil is the next major energy source in India after coal. It provides fuel for heat and lighting.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "States petroleum is a vital energy source and provides fuel; 'after coal' not stated but equivalent role credited."
+      },
+      {
+        "step_index": 1,
+        "part": "role",
+        "choice": "a",
+        "step": "(ii) It provides lubricants for machinery.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "No mention of lubricants for machinery."
+      },
+      {
+        "step_index": 2,
+        "part": "role",
+        "choice": "a",
+        "step": "(iii) It provides raw materials for a number of manufacturing industries like synthetic textile, fertiliser and numerous chemical industries.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Raw material for petrochemical industry producing plastics, synthetic fibres, detergents."
+      },
+      {
+        "step_index": 3,
+        "part": "distribution",
+        "choice": "a",
+        "step": "(i) Mumbai High, Gujarat and Assam are major petroleum production areas in India.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Names Assam and Bombay High as major production areas; Gujarat only implied via Gulf of Khambhat. REVIEW: partial match."
+      },
+      {
+        "step_index": 4,
+        "part": "distribution",
+        "choice": "a",
+        "step": "(ii) Ankeleshwar is the most important field of Gujarat.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Ankeleshwar not mentioned."
+      },
+      {
+        "step_index": 5,
+        "part": "distribution",
+        "choice": "a",
+        "step": "(iii) Assam is the oldest oil producing state of India.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "Assam as oldest oil producing state not mentioned."
+      },
+      {
+        "step_index": 6,
+        "part": "distribution",
+        "choice": "a",
+        "step": "(iv) Digboi, Naharkatiya and Moran-Hugrijan are the important oil fields in Assam.",
+        "marks": 1.0,
+        "awarded": true,
+        "awarded_marks": 1.0,
+        "evaluated_awarded": true,
+        "evaluated_marks": 1.0,
+        "reason": "Digboi, Naharkatiya, Moran(-Hugrijan) named as Assam oil fields."
+      },
+      {
+        "step_index": 7,
+        "part": "role",
+        "choice": "b",
+        "step": "(i) Coal is the most abundantly available fossil fuel in India. It provides a substantial part of the nation\u2019s energy needs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 8,
+        "part": "role",
+        "choice": "b",
+        "step": "(ii) It is used for power generation.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 9,
+        "part": "role",
+        "choice": "b",
+        "step": "(iii) It is used to supply energy to industry as well as for domestic needs.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 10,
+        "part": "role",
+        "choice": "b",
+        "step": "(iv) India is highly dependent on coal for meeting its commercial energy requirements.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 11,
+        "part": "distribution",
+        "choice": "b",
+        "step": "(i) The principal lignite reserves are in Neyveli in Tamil Nadu and are used for generation of electricity.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 12,
+        "part": "distribution",
+        "choice": "b",
+        "step": "(ii) The major resources of Gondwana coal, which are metallurgical coal, are located in Damodar valley (West Bengal- Jharkhand). Jharia, Raniganj, Bokaro are important coalfields.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 13,
+        "part": "distribution",
+        "choice": "b",
+        "step": "(iii) The Godavari, Mahanadi, Son and Wardha valleys also contain coal deposits.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      },
+      {
+        "step_index": 14,
+        "part": "distribution",
+        "choice": "b",
+        "step": "(iv) Tertiary coals occur in the north eastern states of Meghalaya, Assam, Arunachal Pradesh and Nagaland.",
+        "marks": 1.0,
+        "awarded": false,
+        "awarded_marks": 0.0,
+        "evaluated_awarded": false,
+        "evaluated_marks": 0.0,
+        "reason": "OR branch (b) not attempted."
+      }
+    ],
+    "rubric_evaluation": [],
+    "scoring_method": "ai_judge",
+    "review_status": "manual_review",
+    "error_status": null,
+    "counts_toward_performance": false,
+    "answer_mock": false,
+    "token_usage": {
+      "prompt_tokens": 1840,
+      "completion_tokens": 942,
+      "total_tokens": 2782,
+      "cost": 0.000324014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 255,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000324014,
+      "gateway_cost": 0.000324014
+    },
+    "estimated_cost_usd": 0.0,
+    "mock": false,
+    "judge_prompt_version": "auto_marker_v8_source_spans_v1",
+    "judge_schema_version": "judge_schema_v3_attempt_evidence",
+    "scoring_engine_version": "scoring_engine_v6_1_verified_or",
+    "timestamp": "2026-12-25T14:28:03Z",
+    "raw_judge_response": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"States petroleum is a vital energy source and provides fuel; 'after coal' not stated but equivalent role credited.\",\"evidence\":\"Petroleum acts as a vital source of energy for both domestic and industrial use. It is the primary raw material for the petrochemical industry, which produces plastics, synthetic fibres, and detergents. It is also the main source of fuel for automobiles, aircraft, ships, and thermal power plants.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"reason\":\"No mention of lubricants for machinery.\",\"evidence\":\"Petroleum acts as a vital source of energy for both domestic and industrial use. It is the primary raw material for the petrochemical industry, which produces plastics, synthetic fibres, and detergents. It is also the main source of fuel for automobiles, aircraft, ships, and thermal power plants.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Raw material for petrochemical industry producing plastics, synthetic fibres, detergents.\",\"evidence\":\"Petroleum acts as a vital source of energy for both domestic and industrial use. It is the primary raw material for the petrochemical industry, which produces plastics, synthetic fibres, and detergents. It is also the main source of fuel for automobiles, aircraft, ships, and thermal power plants.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Names Assam and Bombay High as major production areas; Gujarat only implied via Gulf of Khambhat. REVIEW: partial match.\",\"evidence\":\"1.  **Onshore:** The major onshore fields are located in the **Assam** region (e.g., Digboi, Naharkatiya, Moran-Hugerganj).\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Ankeleshwar not mentioned.\",\"evidence\":null},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"Assam as oldest oil producing state not mentioned.\",\"evidence\":null},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"reason\":\"Digboi, Naharkatiya, Moran(-Hugrijan) named as Assam oil fields.\",\"evidence\":\"1.  **Onshore:** The major onshore fields are located in the **Assam** region (e.g., Digboi, Naharkatiya, Moran-Hugerganj).\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"OR branch (b) not attempted.\",\"evidence\":null},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"reason\":\"No additional relevant point beyond credited items.\",\"evidence\":null}]}]}",
+    "response_diagnostics": null,
+    "request_attempts": 1,
+    "attempted_alternatives": [
+      "a"
+    ],
+    "attempted_alternative": "a",
+    "alternative_answer_order": [
+      "a"
+    ],
+    "alternative_evidence": {
+      "a": [
+        {
+          "start": 80,
+          "end": 377,
+          "quote": "Petroleum acts as a vital source of energy for both domestic and industrial use. It is the primary raw material for the petrochemical industry, which produces plastics, synthetic fibres, and detergents. It is also the main source of fuel for automobiles, aircraft, ships, and thermal power plants."
+        },
+        {
+          "start": 499,
+          "end": 622,
+          "quote": "1.  **Onshore:** The major onshore fields are located in the **Assam** region (e.g., Digboi, Naharkatiya, Moran-Hugerganj)."
+        }
+      ],
+      "b": []
+    },
+    "shared_compulsory_parts": [],
+    "ambiguous_alternatives": false,
+    "alternative_status": "attempted_correctly",
+    "alternative_states": {
+      "a": "attempted_correctly",
+      "b": "unattempted"
+    },
+    "alternative_review_reason": null,
+    "alternative_scores": {
+      "a": 4.0,
+      "b": 0.0
+    },
+    "alternative_rule": {
+      "source": null,
+      "internal_or": "unverified",
+      "scope": "No verified rule for this paper."
+    },
+    "batch_case_id": "CASE_1",
+    "batch_question_ids": [
+      "2026-sst-s4-q17"
+    ],
+    "finish_reason": "stop",
+    "source_span_version": "source_spans_v3_1",
+    "source_span_raw_sha256": "8a9277e0d141c9b3b6281d73af83f4c91c58a974526250a674f016afdcb54a42",
+    "returned_model_id": "zai/glm-5.3-flash",
+    "production": {
+      "release": "v6_verified_1",
+      "phase": "heldout",
+      "model": "glm-4.7-flash",
+      "dataset_sha256": "017adaecac15c0e02f5523530609ee957d1ca787b626a8616e775d82502b264c",
+      "marking_sha256": "450900b302257556b77d030726140613787951208d6343a060628a4ac7907737",
+      "rubric_sha256": "2442c09bd4eb32357cdba409d05b8220133db16e5df134d87e7064f05f88462e",
+      "answer_sha256": "c4a3a8f1b10cd818ea49342a6fa92d53776e5b16bc41bcf3f79fe848f8a4e391",
+      "scoring_engine": "scoring_engine_v6_1_verified_or",
+      "judge_prompt": "auto_marker_v8_source_spans_v1",
+      "judge_config": {
+        "judge_provider": "vercel",
+        "judge_model": "zai/glm-5.3-flash",
+        "schema": "judge_schema_v3_attempt_evidence",
+        "temperature": 0,
+        "batch_size": 1,
+        "max_output_tokens": 3072,
+        "request_timeout": 180,
+        "max_retries": 0,
+        "reasoning_effort": "low",
+        "clear_thinking": null,
+        "request_sha256": "70d0716da31df363a01186236826b7a8a5a995e3152c69ffc3bb73658cf072e5",
+        "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+        "upstream": "boundless",
+        "provider_model": "zai/glm-5.3-flash",
+        "config_version": "boundless_reasoning_low_v3_spans_v1",
+        "retry_config_sha256": "af4c84ce5bc1ab80896270c0ba55e12a1770a530fdf572ff0aa0ec98ce02c07e"
+      },
+      "judge_config_sha256": "690f18b5360e04c7273495fc9e36f701950e697cfa81c91b7943c2b052ad7557"
+    }
+  },
+  "response": {
+    "id": "gen_01MAPSKQ68S9VNVR17N0APMA14",
+    "object": "chat.completion",
+    "created": 1798208883,
+    "model": "zai/glm-5.3-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"results\":[{\"question_id\":\"CASE_1\",\"evaluations\":[{\"item\":0,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"States petroleum is a vital energy source and provides fuel; 'after coal' not stated but equivalent role credited.\"},{\"item\":1,\"awarded\":false,\"awarded_marks\":0.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"No mention of lubricants for machinery.\"},{\"item\":2,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0003\",\"reason\":\"Raw material for petrochemical industry producing plastics, synthetic fibres, detergents.\"},{\"item\":3,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Names Assam and Bombay High as major production areas; Gujarat only implied via Gulf of Khambhat. REVIEW: partial match.\"},{\"item\":4,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Ankeleshwar not mentioned.\"},{\"item\":5,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"Assam as oldest oil producing state not mentioned.\"},{\"item\":6,\"awarded\":true,\"awarded_marks\":1.0,\"attempted\":true,\"evidence_id\":\"E0006\",\"reason\":\"Digboi, Naharkatiya, Moran(-Hugrijan) named as Assam oil fields.\"},{\"item\":7,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":8,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":9,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":10,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":11,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":12,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":13,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":14,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"OR branch (b) not attempted.\"},{\"item\":15,\"awarded\":false,\"awarded_marks\":null,\"attempted\":false,\"evidence_id\":null,\"reason\":\"No additional relevant point beyond credited items.\"}]}]}",
+          "reasoning": "Choice (a) attempted. Role: E0003 covers fuel for heat/lighting? \"vital source of energy... fuel for automobiles...\" \u2014 item 0 (next major energy source after coal, fuel for heat and lighting) \u2014 partially: fuel source yes; \"next major after coal\" not stated. Award item 0? It provides fuel \u2014 yes, award. Item 1 lubricants \u2014 not mentioned. Item 2 raw materials for manufacturing industries \u2014 petrochemical, plastics, synthetic fibres \u2014 award. Distribution: item 3 Mumbai High, Gujarat, Assam \u2014 Assam and Bombay High yes; Gujarat? Gulf of Khambhat is Gujarat-ish but not explicit. Award item 3 (major areas: Assam, Bombay High \u2014 two of three; scheme says \"Mumbai High, Gujarat and Assam are major areas\" \u2014 partial; award? I'd award since two named, REVIEW maybe. Item 6 Digboi, Naharkatiya, Moran \u2014 yes award. Item 4 Ankeleshwar \u2014 no. Item 5 Assam oldest \u2014 no. Cap distribution 2: items 3 and 6 awarded = 2. Role cap 3: items 0 and 2 = 2.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Choice (a) attempted. Role: E0003 covers fuel for heat/lighting? \"vital source of energy... fuel for automobiles...\" \u2014 item 0 (next major energy source after coal, fuel for heat and lighting) \u2014 partially: fuel source yes; \"next major after coal\" not stated. Award item 0? It provides fuel \u2014 yes, award. Item 1 lubricants \u2014 not mentioned. Item 2 raw materials for manufacturing industries \u2014 petrochemical, plastics, synthetic fibres \u2014 award. Distribution: item 3 Mumbai High, Gujarat, Assam \u2014 Assam and Bombay High yes; Gujarat? Gulf of Khambhat is Gujarat-ish but not explicit. Award item 3 (major areas: Assam, Bombay High \u2014 two of three; scheme says \"Mumbai High, Gujarat and Assam are major areas\" \u2014 partial; award? I'd award since two named, REVIEW maybe. Item 6 Digboi, Naharkatiya, Moran \u2014 yes award. Item 4 Ankeleshwar \u2014 no. Item 5 Assam oldest \u2014 no. Cap distribution 2: items 3 and 6 awarded = 2. Role cap 3: items 0 and 2 = 2.",
+              "format": "unknown",
+              "index": 0
+            }
+          ],
+          "provider_metadata": {
+            "boundless": {},
+            "gateway": {
+              "routing": {
+                "originalModelId": "zai/glm-5.3-flash",
+                "resolvedProvider": "boundless",
+                "fallbacksAvailable": [],
+                "canonicalSlug": "zai/glm-5.3-flash",
+                "finalProvider": "boundless",
+                "modelAttemptCount": 1,
+                "modelAttempts": [
+                  {
+                    "canonicalSlug": "zai/glm-5.3-flash",
+                    "success": true,
+                    "providerAttemptCount": 1,
+                    "providerAttempts": [
+                      {
+                        "provider": "boundless",
+                        "credentialType": "system",
+                        "success": true,
+                        "startTime": 1798208871642,
+                        "endTime": 1798208883134,
+                        "statusCode": 200
+                      }
+                    ]
+                  }
+                ],
+                "totalProviderAttemptCount": 1,
+                "clientSessionId": "09901be2a3d58da7336bb01cc4a3c7e6",
+                "clientSessionIdSource": "fingerprint"
+              },
+              "cost": "0.000324014",
+              "marketCost": "0.000324014",
+              "surchargeCost": "0",
+              "gatewayCost": "0.000324014",
+              "inferenceCost": "0.000324014",
+              "inputInferenceCost": "0.0001196",
+              "outputInferenceCost": "0.000204414",
+              "generationId": "gen_01MAPSKQ68S9VNVR17N0APMA14"
+            }
+          }
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1840,
+      "completion_tokens": 942,
+      "total_tokens": 2782,
+      "cost": 0.000324014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": null,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 255,
+        "image_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "market_cost": 0.000324014,
+      "gateway_cost": 0.000324014
+    },
+    "system_fingerprint": "fp_75kou2zl5f",
+    "generationId": "gen_01MAPSKQ68S9VNVR17N0APMA14"
+  }
+}
