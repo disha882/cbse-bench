@@ -34,8 +34,20 @@ LIMITS = {"rpm": 30, "tpm": 6000, "rpd": 1000}
 MODES = ("diagnostic", "pilot", "main", "heldout")
 
 
+def _checked_text(path, expected):
+    """Verify file integrity, tolerating LF/CRLF-only line-ending differences across OS checkouts."""
+    try:
+        return prod.checked(path, expected)
+    except ValueError:
+        data = path.read_bytes()
+        lf = data.replace(b"\r\n", b"\n")
+        if prod.sha(lf) == expected or prod.sha(lf.replace(b"\n", b"\r\n")) == expected:
+            return data
+        raise
+
+
 def controls(audit):
-    data = json.loads(prod.checked(prod.ROOT / "data/controlled_answers_v5_verified.json", CONTROL_SHA))
+    data = json.loads(_checked_text(prod.ROOT / "data/controlled_answers_v5_verified.json", CONTROL_SHA))
     cases = []
     for n in (24, 3, 4, 7, 10, 14, 17, 18, 21, 25, 27, 33, 34, 37, 44):
         x = data[n]
@@ -106,7 +118,7 @@ class Release:
         for name, digest in self.summary["implementation"].items():
             if name == "auto_marker.py":
                 continue  # V2 explicitly versions the evidence-prompt change below.
-            prod.checked(prod.ROOT / name, digest)
+            _checked_text(prod.ROOT / name, digest)
         self.audit = Audit()
         self.manifest = ROOT / self.summary["manifest"]
         self.sha = self.manifest.stem.split("-")[1]
