@@ -1590,64 +1590,142 @@ elif page == "Answer Explorer":
 # Auto-marker & Human Validation
 # ============================================================
 elif page == "Auto-marker & Human Validation":
-    st.header("Auto-marker and human validation")
-    st.write("Workflow: Question → Model Answer → Official Marking Scheme → Step-by-Step Evaluation → Awarded Marks → Human Validation")
+    st.header("Auto-Marker & Human Validation")
+    st.caption("Workflow: Question → Model Answer → Official Marking Scheme → Step-by-Step Evaluation → Human Validation")
 
-    st.subheader("GLM 5.3 Flash primary evaluation progress")
-    for m in CANONICAL_MODELS:
-        grades = D["glm"][m["key"]]["by_q"]
-        valid = sum(1 for r in grades.values() if r.get("counts_toward_performance"))
-        je = sum(1 for r in grades.values() if r.get("review_status") == "judge_error")
-        st.write(f"{m['name']}: {valid} valid, {je} judge errors, {len(grades)} records")
+    tab_human, tab_auto = st.tabs(["Human Validation (50-Sample Check)", "Auto-Marker Progress & Rubric Example"])
 
-    st.subheader("Judge runs and API platforms")
-    if _progress_agg is not None:
-        eval_rows = []
-        for r in _progress_agg.eval_progress():
-            eval_rows.append({
-                "Run": r["run_dir"],
-                "Judge": r["judge_model"],
-                "Judge platform": r["judge_platform"],
-                "Evaluated model": r["evaluated_model"],
-                "Records": r["records"],
-                "Valid": r["valid"],
-            })
-        if eval_rows:
-            st.dataframe(pd.DataFrame(eval_rows), use_container_width=True, hide_index=True)
+    with tab_human:
+        human_records = [r for r in D["human_grades"] if r.get("review_status") in ("graded", "manual_review")]
+        graded_records = [r for r in D["human_grades"] if r.get("review_status") == "graded" and r.get("human_marks") is not None]
+        sample_rows = read_jsonl(DATA / "teacher_validation" / "internal_human50" / "sample.jsonl")
+        sample_by_eid = {s.get("eval_id"): s for s in sample_rows if s.get("eval_id")}
 
-    st.subheader("Historical Gemini experiments (separate)")
-    for m in CANONICAL_MODELS:
-        grades = D["gemini_hist"][m["key"]]["by_q"]
-        if grades:
+        total_human_marks = sum(float(r.get("human_marks") or 0.0) for r in graded_records)
+        total_human_max = sum(float(r.get("max_marks") or 0.0) for r in graded_records)
+        avg_human_pct = round(100.0 * total_human_marks / total_human_max, 1) if total_human_max > 0 else 0.0
+        subjects_covered = sorted({(sample_by_eid.get(r.get("eval_id")) or {}).get("subject") for r in graded_records} - {None, ""})
+
+        c1, c2, c3, c4 = st.columns(4)
+        c1.metric("Human Graded", f"{D['human_graded_count']} / 50")
+        c2.metric("Completion", f"{round(100.0 * D['human_graded_count'] / 50.0)}%")
+        c3.metric("Avg Human Score", f"{avg_human_pct}%" if graded_records else "—")
+        c4.metric("Subjects Covered", len(subjects_covered))
+
+        st.progress(min(1.0, D["human_graded_count"] / 50.0))
+        st.caption("Blind internal human evaluation against official CBSE marking schemes (target: 90% within one mark; blind identity map is not exposed).")
+
+        if graded_records:
+            human_table = []
+            for r in sorted(graded_records, key=lambda x: str(x.get("eval_id") or "")):
+                s = sample_by_eid.get(r.get("eval_id"), {})
+                hm = float(r.get("human_marks") or 0.0)
+                mx = float(r.get("max_marks") or 0.0)
+                human_table.append({
+                    "Eval ID": r.get("eval_id"),
+                    "Question ID": r.get("question_id"),
+                    "Subject": str(s.get("subject") or "—").title(),
+                    "Type": str(s.get("type") or "—"),
+                    "Human Marks": hm,
+                    "Max Marks": mx,
+                    "Score %": round(100.0 * hm / mx, 1) if mx > 0 else 0.0,
+                })
+            hdf = pd.DataFrame(human_table)
+            st.subheader("Subject Summary (Blind 50-Answer Sample)")
+            subj_rows = []
+            for subj, grp in hdf.groupby("Subject"):
+                sm_m = float(grp["Human Marks"].sum())
+                sm_x = float(grp["Max Marks"].sum())
+                subj_rows.append({
+                    "Subject": subj,
+                    "Questions": len(grp),
+                    "Marks": f"{sm_m:.1f} / {sm_x:.1f}",
+                    "Avg Score %": round(100.0 * sm_m / sm_x, 1) if sm_x > 0 else 0.0,
+                })
+            st.dataframe(pd.DataFrame(subj_rows), use_container_width=True, hide_index=True)
+
+            with st.expander("All 50 Human-Graded Records", expanded=False):
+                st.dataframe(hdf, use_container_width=True, hide_index=True)
+
+            pick_eid = st.selectbox(
+                "Inspect a human-graded answer",
+                options=[row["Eval ID"] for row in human_table],
+                index=0,
+            )
+            picked_grade = next((r for r in graded_records if r.get("eval_id") == pick_eid), None)
+            picked_sample = sample_by_eid.get(pick_eid, {})
+            if picked_grade and picked_sample:
+                st.markdown(f"**{pick_eid} · {picked_sample.get('question_id')}** — Human Marks: **{picked_grade.get('human_marks')} / {picked_grade.get('max_marks')}**")
+                st.write(picked_sample.get("question", ""))
+                step_rows = []
+                for idx, step in enumerate(picked_sample.get("marking_scheme") or []):
+                    step_rows.append({
+                        "Step": step.get("part") or f"Step {idx + 1}",
+                        "Official Criterion": step.get("step", ""),
+                        "Max": step.get("marks", 0),
+                        "Awarded": (picked_grade.get("step_marks") or {}).get(str(idx), 0.0),
+                    })
+                if step_rows:
+                    st.dataframe(pd.DataFrame(step_rows), use_container_width=True, hide_index=True)
+
+    with tab_auto:
+        st.subheader("GLM 5.3 Flash Primary Auto-Marker Progress")
+        auto_rows = []
+        for m in CANONICAL_MODELS:
+            grades = D["glm"][m["key"]]["by_q"]
             valid = sum(1 for r in grades.values() if r.get("counts_toward_performance"))
-            st.write(f"{m['name']}: {valid} valid, {len(grades)} records (experimental)")
+            je = sum(1 for r in grades.values() if r.get("review_status") == "judge_error")
+            auto_rows.append({
+                "Model": m["name"],
+                "Platform": m["platform"],
+                "Valid Grades": valid,
+                "Judge Errors": je,
+                "Total Records": len(grades),
+            })
+        st.dataframe(pd.DataFrame(auto_rows), use_container_width=True, hide_index=True)
 
-    st.subheader("Step-wise evaluation example")
-    example_grade = None
-    for m in CANONICAL_MODELS:
-        for r in D["glm"][m["key"]]["by_q"].values():
-            if r.get("counts_toward_performance"):
-                example_grade = r
+        st.subheader("Step-by-Step Auto-Marker Example")
+        example_grade = None
+        for m in CANONICAL_MODELS:
+            for r in D["glm"][m["key"]]["by_q"].values():
+                if r.get("counts_toward_performance") and r.get("per_step_evaluation"):
+                    example_grade = r
+                    break
+            if example_grade:
                 break
         if example_grade:
-            break
-    if example_grade:
-        st.json({
-            "question_id": example_grade.get("question_id"),
-            "awarded": example_grade.get("awarded_marks"),
-            "max": example_grade.get("max_marks"),
-            "per_step": example_grade.get("per_step_evaluation", [])[:5],
-        })
-    else:
-        st.info("No valid GLM 5.3 Flash grade example available yet.")
+            st.caption(
+                f"Question `{example_grade.get('question_id')}` · Awarded: "
+                f"**{example_grade.get('awarded_marks')} / {example_grade.get('max_marks')}**"
+            )
+            ex_steps = [
+                {
+                    "Step": s.get("step", ""),
+                    "Awarded": s.get("awarded_marks", s.get("awarded")),
+                    "Max": s.get("max_marks"),
+                    "Reason": s.get("reason", ""),
+                }
+                for s in (example_grade.get("per_step_evaluation") or [])
+            ]
+            st.dataframe(pd.DataFrame(ex_steps), use_container_width=True, hide_index=True)
+        else:
+            st.info("No valid GLM 5.3 Flash grade example available yet.")
 
-    st.subheader("Human validation progress")
-    st.write(f"Graded: {D['human_graded_count']} / 50")
-    st.write("Target agreement: 90% within one mark. Agreement metrics (MAE, exact/within-one) will be computed "
-             "when sufficient paired human/auto grades exist.")
-    st.progress(D["human_graded_count"] / 50.0 if 50 else 0.0)
-    st.caption("Internal human evaluation is not presented as qualified teacher validation. "
-               "Blind evaluation identity map is not exposed.")
+        with st.expander("Technical Judge Run Details", expanded=False):
+            if _progress_agg is not None:
+                eval_rows = [
+                    {
+                        "Run": r["run_dir"],
+                        "Judge": r["judge_model"],
+                        "Judge platform": r["judge_platform"],
+                        "Evaluated model": r["evaluated_model"],
+                        "Records": r["records"],
+                        "Valid": r["valid"],
+                    }
+                    for r in _progress_agg.eval_progress()
+                ]
+                if eval_rows:
+                    st.dataframe(pd.DataFrame(eval_rows), use_container_width=True, hide_index=True)
 
 # ============================================================
 # Cost & Resources
